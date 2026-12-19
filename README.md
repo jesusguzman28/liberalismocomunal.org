@@ -111,6 +111,8 @@ Los registros DNS del dominio deben conservar los registros MX del proveedor de 
 ## Contenido y páginas
 
 - `/`: Plataforma principal.
+- `/mi-distrito/`: Selector de distrito.
+- `/mi-distrito/{departamento}/{provincia}/{distrito}/`: Página directa del distrito con ocho temas, dieciséis propuestas preliminares, fichas y simulación editable de presupuesto. Por ejemplo, `/mi-distrito/apurimac/abancay/circa/`.
 - `/proyecto/`: Presentación del proyecto.
 - `/pedro-jesus-guzman-ramos/`: Página oficial del autor.
 - `/liberalismo-peruano/`: Historia e ideas del liberalismo peruano.
@@ -125,6 +127,16 @@ Los registros DNS del dominio deben conservar los registros MX del proveedor de 
 - `/contacto/`: Información de contacto.
 - `/privacidad/`: Política de privacidad.
 - `/aviso-legal/`: Aviso legal.
+
+La portada incluye un mapa interactivo que amplía departamentos, provincias y distritos. Las capas de provincias y distritos se cargan por departamento desde `public/maps/` al navegar; los desplegables permiten seleccionar cualquier distrito del catálogo incluso si su límite no está disponible. El botón «Ver problemas y soluciones» abre la página del distrito seleccionado. El build genera rutas directas para todo el catálogo de UBIGEO. Las propuestas no son diagnósticos territoriales verificados; deben evaluarse con datos y actores locales.
+
+### Piloto de investigación territorial
+
+El mapa distingue tres estados a nivel distrital: análisis editorial publicado, perfil con datos oficiales y pendiente. En los niveles de departamento y provincia, el color indica que la zona **contiene** distritos con avances; no atribuye un diagnóstico a todo el territorio.
+
+La primera zona trabajada es Páucar del Sara Sara (Ayacucho). Sus diez distritos muestran población proyectada de 2023 y datos censales de agua y saneamiento de 2017, cada uno con año y enlace a la tabla original del INEI. Pausa tiene, además, un análisis editorial piloto sobre saneamiento, residuos orgánicos y actualización de la demanda. La evidencia, la interpretación, el primer paso y los indicadores se separan en cada prioridad. Los demás nueve perfiles siguen marcados como estadísticos: no se consideran diagnósticos validados ni se les atribuyen prioridades locales definitivas. Los datos y estados se mantienen en `src/data/territorial-research.js`; ampliar la cobertura exige añadir fuentes y revisión editorial, no solo colorear el mapa.
+
+La página de Pausa usa una vista propia (`src/PausaPage.jsx`) con siete temas territoriales. Puyusca (`src/PuyuscaPage.jsx`) tiene un análisis territorial completo con el mismo formato que Lampa: ocho proyectos (basura, alertas ante lluvias e incendios, riego, leche y truchas, saneamiento, adultos mayores, educación y laguna Parinacochas), con diagnóstico, servicios provinciales, inventario de 60 centros poblados, simuladores y presupuestos editables. Datos en `src/data/puyusca*.js`; registro de investigación en `content/territorial/puyusca.md`. Lampa y Puyusca comparten el componente `src/DistrictPortfolio.jsx`.
 
 ## Mantenimiento recomendado
 

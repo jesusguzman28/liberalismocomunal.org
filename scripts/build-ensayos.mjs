@@ -132,9 +132,10 @@ writeFileSync(join(root, 'public', 'feed.xml'), feed)
 // --- sitemap.xml: reemplaza el bloque gestionado entre marcadores ---
 if (existsSync(sitemapPath)) {
   let sitemap = readFileSync(sitemapPath, 'utf8')
-  const today = new Date().toISOString().slice(0, 10)
-  const managed = ensayos.map(e => `  <url><loc>${siteUrl}/ensayos/${e.slug}/</loc><lastmod>${e.fecha}</lastmod><changefreq>never</changefreq><priority>0.6</priority></url>`).join('\n')
-  const block = `<!-- ENSAYOS:START -->\n  <url><loc>${siteUrl}/ensayos/</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n${managed}\n<!-- ENSAYOS:END -->`
+  const previousIndexDate = sitemap.match(/\/ensayos\/<\/loc><lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1]
+  const indexDate = [previousIndexDate, ...ensayos.map(e => e.fecha)].filter(Boolean).sort().at(-1)
+  const managed = ensayos.map(e => `  <url><loc>${siteUrl}/ensayos/${e.slug}/</loc><lastmod>${e.fecha}</lastmod></url>`).join('\n')
+  const block = `<!-- ENSAYOS:START -->\n  <url><loc>${siteUrl}/ensayos/</loc><lastmod>${indexDate}</lastmod></url>\n${managed}\n<!-- ENSAYOS:END -->`
   if (sitemap.includes('<!-- ENSAYOS:START -->')) {
     sitemap = sitemap.replace(/<!-- ENSAYOS:START -->[\s\S]*?<!-- ENSAYOS:END -->/, block)
   } else {

@@ -1,0 +1,20 @@
+.district-hero.has-place h1{font-size:clamp(46px,6vw,76px)}
+.district-overview{background:var(--ink);color:var(--paper);padding:78px 0 86px;scroll-margin-top:20px}
+.district-overview-head{display:flex;align-items:end;justify-content:space-between;gap:38px;margin-bottom:32px}
+.district-overview-head h2{font-size:clamp(38px,5vw,60px);line-height:1.06}
+.district-overview-head h2 i{color:var(--gold)}
+.district-overview-head>p{max-width:370px;color:#c6d2c8;font-size:14px;line-height:1.6;margin:0 0 3px}
+.problem-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.problem-card{background:#fffdf8;color:var(--ink);padding:27px;display:flex;flex-direction:column}
+.problem-card h3{font:600 29px/1.13 'Alegreya',serif;margin:17px 0 20px}
+.problem-solutions{border-top:1px solid var(--line);padding-top:18px}
+.problem-solutions>b{display:block;color:var(--orange);font:500 10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.07em;margin-bottom:13px}
+.problem-solutions>div+div{border-top:1px solid var(--line);padding-top:13px;margin-top:13px}
+.problem-solutions strong{display:block;font-size:14px}
+.problem-solutions p{color:var(--muted);font-size:12px;line-height:1.5;margin:5px 0 0}
+.problem-card button{align-self:flex-start;display:flex;align-items:center;gap:8px;margin-top:auto;padding:20px 0 4px;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:700 13px 'DM Sans',sans-serif;cursor:pointer}
+.problem-card button:hover{color:var(--orange);border-color:var(--orange)}
+.district-overview-note{color:#c6d2c8;font-size:12px;line-height:1.5;margin:26px 0 0}
+.district-overview+.district-workspace{padding-top:72px}
+@media(max-width:700px){.district-overview{padding:60px 0}.district-overview-head{display:block}.district-overview-head>p{margin-top:22px}.problem-grid{grid-template-columns:1fr}.problem-card{padding:22px}.problem-card h3{font-size:26px}.district-overview+.district-workspace{padding-top:55px}}
+@media print{.district-overview{display:none!important}}

@@ -1,0 +1,58 @@
+// Genera rutas legibles para cada distrito tras la compilación de Vite.
+// Las páginas son noindex hasta que exista contenido territorial propio.
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { districtPath } from '../src/district-url.js'
+import { lampaTitle, lampaDescription, lampaProjects } from '../src/data/lampa.js'
+import { puyuscaTitle, puyuscaDescription, puyuscaProjects } from '../src/data/puyusca.js'
+
+const root = dirname(dirname(fileURLToPath(import.meta.url)))
+const dist = join(root, 'dist')
+const template = readFileSync(join(dist, 'mi-distrito', 'index.html'), 'utf8')
+const places = JSON.parse(readFileSync(join(root, 'src', 'data', 'ubigeos.json'), 'utf8'))
+const site = 'https://liberalismocomunal.org'
+const titleCase = value => value.toLocaleLowerCase('es-PE').replace(/(^|[\s-])\p{L}/gu, match => match.toLocaleUpperCase('es-PE'))
+const escapeHtml = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
+const routes = new Set()
+// Distritos con análisis editorial publicado: se indexan y llevan su contenido en el HTML estático.
+const editorial = {
+  '050804': { title: lampaTitle, description: lampaDescription, projects: lampaProjects, heading: 'Lampa, Páucar del Sara Sara, Ayacucho', figure: '<figure><img src="/plaza-lampa.jpg" alt="Fiesta Qero Qayles en la plaza de Lampa, 2017" width="1280" height="720"/><figcaption>Foto de <a href="https://commons.wikimedia.org/wiki/File:Qero_Qayles._Llegada_de_cargadores_a_la_Plaza_del_distrito_de_Lampa.jpg">Sebastian Velazco Motta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption></figure>' },
+  '050706': { title: puyuscaTitle, description: puyuscaDescription, projects: puyuscaProjects, heading: 'Puyusca, Parinacochas, Ayacucho', figure: '<figure><img src="/laguna-parinacochas-incahuasi.jpg" alt="Volcán Sara Sara y laguna Parinacochas desde Incahuasi, 2002" width="858" height="576"/><figcaption>Foto de <a href="https://commons.wikimedia.org/wiki/File:Le_volcan_Sarasara_et_le_lac_Parinacochas._Vue_des_hauteurs_d%27Incawasi.jpg">Pierre-Olivier Combelles</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption></figure>' },
+}
+
+for (const place of places) {
+  const path = districtPath(place)
+  if (routes.has(path)) throw new Error(`Ruta distrital duplicada: ${path}`)
+  routes.add(path)
+  const district = titleCase(place.distrito)
+  const province = titleCase(place.provincia)
+  const department = titleCase(place.departamento)
+  const published = editorial[place.ubigeo]
+    const title = escapeHtml(published ? published.title : `Problemas y soluciones para ${district} | Liberalismo Comunal`)
+  const description = escapeHtml(published ? published.description : `Explora problemas municipales y soluciones preliminares para ${district}, ${province}, ${department}. Revisa pasos, indicadores y una simulación de presupuesto.`)
+  const url = `${site}${path}`
+  let html = template
+    .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
+    .replace(/<meta name="description" content="[^"]*"\s*\/>/, `<meta name="description" content="${description}" />`)
+    .replace(/<meta name="robots" content="[^"]*"\s*\/>/, `<meta name="robots" content="${published ? 'index, follow, max-image-preview:large' : 'noindex, follow'}" />`)
+    .replace(/<meta property="og:title" content="[^"]*"\s*\/>/, `<meta property="og:title" content="${title}" />`)
+    .replace(/<meta property="og:description" content="[^"]*"\s*\/>/, `<meta property="og:description" content="${description}" />`)
+    .replace(/<meta property="og:url" content="[^"]*"\s*\/>/, `<meta property="og:url" content="${url}" />`)
+    .replace(/<meta name="twitter:title" content="[^"]*"\s*\/>/, `<meta name="twitter:title" content="${title}" />`)
+    .replace(/<meta name="twitter:description" content="[^"]*"\s*\/>/, `<meta name="twitter:description" content="${description}" />`)
+    .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
+    .replace('<h1>Problemas y soluciones municipales por distrito</h1>', `<h1>Problemas y soluciones para ${escapeHtml(district)}, ${escapeHtml(province)}</h1>`)
+    .replace('Selecciona departamento, provincia y distrito para explorar ocho áreas de trabajo y dieciséis soluciones municipales preliminares.', `En ${escapeHtml(district)}, ${escapeHtml(province)}, ${escapeHtml(department)}, puedes explorar ocho áreas de trabajo y dieciséis soluciones municipales preliminares.`)
+  if (published) {
+    const projects = published.projects.map(project => `<article><h2><a href="${path}?problema=${project.id}">${escapeHtml(project.title)}</a></h2><p>${escapeHtml(project.summary)}</p><p>${escapeHtml(project.highlight)} · ${escapeHtml(project.highlightLabel)}</p></article>`).join('')
+    html = html
+      .replace(/<link rel="canonical" href="[^"]*"\s*\/>/, `<link rel="canonical" href="${url}" />`)
+      .replace(/<main>[\s\S]*?<\/main>/, `<main><h1>${published.heading}</h1><p>${description}</p>${published.figure}${projects}<p><a href="/mi-distrito/">Explorar otro distrito</a></p></main>`)
+  }
+  const output = join(dist, path, 'index.html')
+  mkdirSync(dirname(output), { recursive: true })
+  writeFileSync(output, html)
+}
+
+console.log(`Generadas ${routes.size} rutas distritales legibles en dist/`)

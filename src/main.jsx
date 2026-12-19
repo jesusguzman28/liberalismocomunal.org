@@ -2,6 +2,8 @@ import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowUpRight, Menu, X, Mountain, Users, Sprout, Scale, Radio, ChevronDown } from 'lucide-react'
 import './styles.css'
+import MiDistrito from './MiDistrito.jsx'
+import HomeMap from './HomeMap.jsx'
 
 const principles = [
   { icon: Users, number: '01', title: 'La reciprocidad es libertad', text: 'En el ayni, la minka y la feria la gente coopera entre iguales y porque quiere. Ahí nadie obedece a un comisario, y eso no tiene nada de socialismo de Estado.' },
@@ -62,6 +64,7 @@ function TopicRoute({data}) {
 
 function Router() {
   const path = window.location.pathname.endsWith('/') ? window.location.pathname : `${window.location.pathname}/`
+  if (path.startsWith('/mi-distrito/')) return <MiDistrito />
   if (path === '/pedro-jesus-guzman-ramos/') return <AuthorRoute />
   if (topicPages[path]) return <TopicRoute data={topicPages[path]} />
   return <App />
@@ -78,6 +81,7 @@ function App() {
         <a className="brand" href="#inicio" onClick={close}><span className="brand-mark">↗</span><span>liberalismo<br/><em>comunal</em></span></a>
         <button className="menu-btn" onClick={() => setOpen(!open)} aria-label={open ? 'Cerrar menú' : 'Abrir menú'} aria-expanded={open}>{open ? <X /> : <Menu />}</button>
         <div className={`nav-links ${open ? 'is-open' : ''}`}>
+          <a href="/mi-distrito/" onClick={close}>Mi distrito</a>
           <a href="/liberalismo-comunal/" onClick={close}>Doctrina</a>
           <a href="/manifiesto/" onClick={close}>Manifiesto</a>
           <a href="/ensayos/" onClick={close}>Ensayos</a>
@@ -92,17 +96,13 @@ function App() {
     <main id="inicio">
       <section className="hero container">
         <div className="hero-copy">
-          <p className="eyebrow"><span></span> Libertad en los Andes</p>
-          <h1>La libertad<br /><i>ya era nuestra.</i></h1>
-          <p className="hero-lead">Nadie la trajo de afuera. Estaba en el ayni, en la minka, en la feria del domingo y en la ronda que cuida el pueblo de noche.</p>
-          <p className="hero-signature">Pedro Jesús Guzmán Ramos <span>·</span> autor de Libertad en los Andes</p>
-          <div className="hero-actions"><a className="button button-dark" href="#manifiesto">Conocer la doctrina <ArrowUpRight size={17}/></a><a className="text-link" href="#libro">Ver Libertad en los Andes <span>↓</span></a></div>
+          <p className="eyebrow"><span></span> Ideas para cada distrito del Perú</p>
+          <h1>El desarrollo<br /><i>empieza en tu distrito.</i></h1>
+          <p className="hero-lead">Elige tu distrito, identifica un desafío y explora ideas para resolverlo desde el territorio. Un espacio abierto para autoridades, equipos municipales y vecinos.</p>
+          <p className="hero-signature">Liberalismo Comunal <span>·</span> conocimiento y decisiones desde abajo</p>
+          <div className="hero-actions"><a className="button button-dark" href="/mi-distrito/">Explorar mi distrito <ArrowUpRight size={17}/></a><a className="text-link" href="#doctrina">Conocer nuestras ideas <span>↓</span></a></div>
         </div>
-        <div className="hero-art" aria-label="Portada de Libertad en los Andes">
-          <img src="/tapa-libertad.webp" alt="Portada de Libertad en los Andes: comuneros levantando un muro de piedra en la puna" width="559" height="794" />
-          <div className="hero-art-caption"><b>LIBERTAD EN LOS ANDES</b><span>Pedro Jesús Guzmán Ramos</span></div>
-          <span className="art-note">AYNI<br /><small>hoy por ti,<br />mañana por mí</small></span>
-        </div>
+        <HomeMap />
       </section>
 
       <section id="manifiesto" className="manifesto section-dark"><div className="container manifesto-grid"><p className="eyebrow warm"><span></span> La idea central</p><div><blockquote>"No venimos a importar la libertad. Venimos a reconocerla donde ya estaba."</blockquote><p className="manifesto-text"><em>Libertad en los Andes</em> sale a buscarla al campo, a la feria, al comité de riego, a las rondas y a la chacra con título o sin él. Liberalismo Comunal toma esa tesis y la convierte en propuesta política para el Perú.</p><a className="light-link" href="#autor">Sobre el autor <ArrowUpRight size={16}/></a></div></div></section>

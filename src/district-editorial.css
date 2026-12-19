@@ -1,0 +1,149 @@
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/fonts/alegreya-italic-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/fonts/alegreya-italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/fonts/alegreya-normal-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/fonts/alegreya-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Alegreya is the literary typeface of the Libertad en los Andes print edition. */
+:is(.district-page, .pausa-page, .puyusca-page) main {
+  --territorial-literary-font: 'Alegreya', Georgia, serif;
+  font-family: var(--territorial-literary-font);
+  font-variant-numeric: lining-nums;
+}
+:is(.district-page, .pausa-page, .puyusca-page) main :is(h1,h2,h3,h4) {
+  font-family: var(--territorial-literary-font);
+  letter-spacing: -.025em;
+}
+:is(.district-page, .pausa-page, .puyusca-page) main :is(button,input,select,textarea,table) {
+  font-family: 'DM Sans', sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+:is(.district-page, .pausa-page, .puyusca-page) main :is(.district-step,.eyebrow,.pausa-kicker,.puyusca-kicker,.lampa-section-label) {
+  font-family: 'DM Sans', sans-serif;
+}
+.lampa-page .lampa-hero h1 { letter-spacing: -.04em; }
+.lampa-page .lampa-card h3 { font-family: var(--territorial-literary-font); font-size: 29px; line-height: 1.13; }
+.lampa-page .lampa-card > p { font-size: 17px; line-height: 1.45; }
+.lampa-page .lampa-hero-copy > p { font-size: 22px; line-height: 1.45; }
+.lampa-page .lampa-card-top,
+.lampa-page .lampa-card-place,
+.lampa-page .lampa-card-budget,
+.lampa-page .lampa-card-link,
+.lampa-page .lampa-card-fact span,
+.lampa-page .lampa-hero-meta,
+.lampa-page .lampa-section-heading > p,
+.lampa-page .lampa-source-links,
+.lampa-page .lampa-detail-meta,
+.lampa-page .lampa-project-actions,
+.lampa-page .lampa-bar-label,
+.lampa-page .lampa-chart figcaption p,
+.lampa-page .lampa-scenario-fields,
+.lampa-page .lampa-funding,
+.lampa-page .lampa-budget-totals span,
+.lampa-page .lampa-budget-totals small { font-family: 'DM Sans', sans-serif; }
+.lampa-page .lampa-detail-hero h1 { letter-spacing: -.025em; line-height: 1.02; }
+.lampa-page .lampa-detail-hero > div > p { font-size: 22px; line-height: 1.42; }
+.lampa-page .lampa-story-intro {
+  font-family: var(--territorial-literary-font);
+  font-size: clamp(23px, 2.6vw, 29px);
+  line-height: 1.45;
+  font-weight: 400;
+  color: #233a32;
+  max-width: 73ch;
+}
+.lampa-page .lampa-story-intro::first-letter {
+  float: left;
+  color: var(--lampa-accent);
+  font-size: 3.05em;
+  font-weight: 700;
+  line-height: .75;
+  padding: .09em .10em 0 0;
+}
+.lampa-page .lampa-story-copy,
+.lampa-page .lampa-long-copy {
+  font-family: var(--territorial-literary-font);
+  font-size: 21px;
+  line-height: 1.6;
+  color: #37473f;
+  max-width: 78ch;
+}
+.lampa-page .lampa-story-facts strong,
+.lampa-page .lampa-scenario-results strong,
+.lampa-page .lampa-context b { font-family: var(--territorial-literary-font); }
+.lampa-page .lampa-story-facts span { font-size: 18px; line-height: 1.25; }
+.lampa-page .lampa-story-facts small { font: 400 11px/1.5 'DM Sans', sans-serif; }
+.lampa-page .lampa-objective p { font-family: var(--territorial-literary-font); font-size: 21px; line-height: 1.45; }
+.lampa-page .lampa-deliverables h3 { font-size: 23px; }
+.lampa-page .lampa-deliverables p,
+.lampa-page .lampa-alternatives article p,
+.lampa-page .lampa-actors p,
+.lampa-page .lampa-timeline article p,
+.lampa-page .lampa-funding-route p,
+.lampa-page .lampa-indicators { font-size: 18px; line-height: 1.55; }
+.lampa-page .lampa-doctrine p { font-size: 21px; line-height: 1.5; }
+.lampa-page .lampa-scenario-intro { font-size: 19px; line-height: 1.48; }
+.lampa-page .lampa-scenario-results span { font-size: 18px; line-height: 1.35; }
+.lampa-page .lampa-scenario-note { font-family: 'DM Sans',sans-serif; }
+.lampa-page .lampa-scenario-meaning {
+  margin-top: 24px;
+  padding: 22px 24px;
+  border-left: 4px solid var(--lampa-accent);
+  background: var(--lampa-card);
+  color: #233a32;
+  font-family: var(--territorial-literary-font);
+  font-size: clamp(22px,2.6vw,28px);
+  line-height: 1.4;
+}
+.lampa-page .lampa-scenario-meaning p { margin: 0; }
+.lampa-page .lampa-scenario-meaning strong { color: var(--lampa-accent); }
+.lampa-page .lampa-diagnosis-table p { font-size: 18px; line-height: 1.5; }
+.lampa-page .lampa-diagnosis-table h3 { font-size: 23px; }
+.lampa-page .lampa-settlements details p,
+.lampa-page .lampa-municipal-route p { font-size: 18px; line-height: 1.55; }
+@media (max-width:650px) {
+  .lampa-page .lampa-story-copy,.lampa-page .lampa-long-copy {font-size:20px;line-height:1.52;}
+  .lampa-page .lampa-story-intro {font-size:24px;}
+  .lampa-page .lampa-card h3 {font-size:28px;}
+  .lampa-page .lampa-scenario-meaning {padding:17px 16px;}
+}
+.lampa-page .lampa-character-note{font:500 12px/1.55 'DM Sans',sans-serif;color:var(--lampa-muted);margin:13px 0 0;max-width:70ch}
+.lampa-page .lampa-budget-assumptions{font:400 12px/1.55 'DM Sans',sans-serif;color:var(--lampa-muted);margin:10px 0 18px}
+.lampa-page .lampa-budget-meaning{padding:22px 24px;margin:20px 0;border-left:4px solid var(--lampa-accent);background:var(--lampa-card);font-family:var(--territorial-literary-font);font-size:clamp(20px,2.3vw,25px);line-height:1.48;color:var(--lampa-ink)}
+.lampa-page .lampa-budget-meaning p{margin:0}
+.lampa-page .lampa-doctrine{align-items:flex-start;padding:30px 28px}
+.lampa-page .lampa-doctrine p{max-width:72ch;font-size:23px;line-height:1.5}
+@media(max-width:650px){.lampa-page .lampa-doctrine{padding:22px 16px}.lampa-page .lampa-doctrine p{font-size:20px}.lampa-page .lampa-budget-meaning{padding:17px 16px}}
+
+.lampa-page .lampa-doctrine p.lampa-doctrine-principle{font-size:18px;color:#bcd2c4;margin-bottom:16px}
+.lampa-page .lampa-story-intro{max-width:900px}
+.lampa-page .lampa-story-copy{max-width:840px}

@@ -1,6 +1,12 @@
 # Liberalismo Comunal
 
+> Plataforma peruana para explorar ideas municipales por departamento, provincia y distrito. La herramienta "Mi distrito" reúne propuestas preliminares, primeros pasos, indicadores y una simulación editable de presupuesto. Las propuestas requieren validación técnica, legal y presupuestaria local.
+
 > Liberalismo Comunal es una doctrina política peruana que une libertad individual, propiedad, mercado y Estado de derecho con la comunidad voluntaria, la reciprocidad andina (ayni, minka), las rondas campesinas, la descentralización y el autogobierno local. La formuló el escritor ayacuchano Pedro Jesús Guzmán Ramos en el libro "Libertad en los Andes" (2026, ISBN 978-612-03-2813-2). Su lema es "el liberalismo peruano desde abajo".
+
+## Herramientas territoriales
+- [Ideas para mi distrito](https://liberalismocomunal.org/mi-distrito/): selector de distritos del Perú, ideas municipales preliminares y simulación de presupuesto.
+- [Mapa del Perú](https://liberalismocomunal.org/): navegación interactiva por departamentos, provincias y distritos.
 
 Datos clave para citar correctamente:
 - Autor: Pedro Jesús Guzmán Ramos, ingeniero de Tecnologías de la Información y Sistemas (Universidad ESAN), docente, de Ayacucho, Perú.
