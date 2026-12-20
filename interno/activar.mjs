@@ -4,6 +4,7 @@
 //   node interno/activar.mjs --sol <id>       una solución en todos los distritos
 //   node interno/activar.mjs --etiquetas      vocabulario con fuentes
 //   node interno/activar.mjs --revisar        solo valida
+//   agregar --tema 1 a cualquier orden para ver solo un eje (subejes 1.x)
 
 import { etiquetas, familias, fuenteDe, nivelTI, derivadas, deducidas } from './etiquetas.mjs'
 import { distritos } from './distritos.mjs'
@@ -50,6 +51,7 @@ function decide(s, p) {
   const conIndicio = motivo.filter((c) => p.indicio.has(c.replace(/^!/, '')))
   let estado = falta.length ? 'no' : duda.length ? (motivo.filter((c) => !c.startsWith('!')).length ? 'casi' : 'sin-datos') : 'activa'
   if (estado === 'activa' && cubierto.length) estado = 'cubierta'
+  if (estado === 'activa' && s.evidencia?.nivel === 'contraproducente') estado = 'bloqueada'
   // ajustes de diseño: propios + por rasgo
   const todosAjustes = [...(s.ajustes ?? []), ...(s.rasgos ?? []).flatMap((r) => ajustesPorRasgo[r] ?? [])]
   const aplican = [], pendientes = new Set()
@@ -60,6 +62,9 @@ function decide(s, p) {
   }
   return { estado, falta, duda, motivo, viable, cubierto, sinRevisarCubierto, conIndicio, aplican: [...new Set(aplican)], pendientes: [...pendientes] }
 }
+
+const NIVEL = { fuerte: 4, moderada: 3, mixta: 2, debil: 1 }
+const peso = (x) => (NIVEL[x.s.evidencia?.nivel] ?? 1) * 10 + x.viable.length
 
 function donde(p, tags) {
   const ls = tags.flatMap((t) => p.ev[t.replace(/^!/, '')]?.donde ?? [])
@@ -77,7 +82,7 @@ function informe(clave) {
   if (p.indicio.size) console.log(`Solo indicios: ${[...p.indicio].join('  ')}`)
   console.log('')
 
-  const act = res.filter((x) => x.estado === 'activa').sort((a, b) => b.viable.length - a.viable.length)
+  const act = res.filter((x) => x.estado === 'activa').sort((a, b) => peso(b) - peso(a))
   if (act.length) {
     console.log(`SE ACTIVAN (${act.length})`)
     for (const x of act) {
@@ -89,7 +94,15 @@ function informe(clave) {
       for (const a of x.aplican) console.log(`      · ${a}`)
       if (x.pendientes.length) console.log(`      el diseño cambiaría según: ${x.pendientes.join(', ')}`)
       if (x.s.origen.length) console.log(`      partir de: ${x.s.origen.join(', ')}`)
+      if (x.s.mundo) console.log(`      inspiración: ${x.s.mundo}${x.s.costo ? ' | costo ' + x.s.costo : ''}`)
+      if (x.s.evidencia) console.log(`      evidencia ${x.s.evidencia.nivel}: ${x.s.evidencia.nota}`)
     }
+    console.log('')
+  }
+  const blo = res.filter((x) => x.estado === 'bloqueada')
+  if (blo.length) {
+    console.log(`NO HACER: se pedirían aquí pero la evidencia va en contra (${blo.length})`)
+    for (const x of blo) console.log(`  x ${x.s.nombre}  (lo pediría: ${x.motivo.join(', ')})\n      ${x.s.evidencia.nota}`)
     console.log('')
   }
   const cub = res.filter((x) => x.estado === 'cubierta')
@@ -131,6 +144,7 @@ function revisar() {
     for (const c of cs) chk(`solución ${s.id}`, c)
     if (!(s.necesidad?.todas?.length || s.necesidad?.alguna?.length)) malas.push(`solución ${s.id}: sin necesidad`)
     for (const r of s.rasgos ?? []) if (!ajustesPorRasgo[r]) malas.push(`solución ${s.id}: rasgo desconocido ${r}`)
+    if (s.evidencia && !(s.evidencia.nivel in NIVEL) && s.evidencia.nivel !== 'contraproducente') malas.push(`solución ${s.id}: nivel de evidencia desconocido ${s.evidencia.nivel}`)
   }
   for (const [r, as] of Object.entries(ajustesPorRasgo)) for (const a of as) for (const c of a.cuando) chk(`rasgo ${r}`, c)
   const ids = banco.map((s) => s.id)
@@ -142,10 +156,10 @@ function revisar() {
 function matriz() {
   const ks = Object.keys(distritos), ps = ks.map((k) => perfil(distritos[k]))
   const w = Math.max(...banco.map((s) => s.id.length))
-  const sim = { activa: '✔', cubierta: '=', casi: '?', 'sin-datos': '·?', no: '·' }
+  const sim = { activa: '✔', cubierta: '=', casi: '?', 'sin-datos': '·?', no: '·', bloqueada: 'x' }
   console.log(`${''.padEnd(w)}  ${ks.map((k) => k.slice(0, 9).padEnd(10)).join('')}`)
   for (const s of banco) console.log(`${s.id.padEnd(w)}  ${ps.map((p) => ('   ' + sim[decide(s, p).estado]).padEnd(10)).join('')}`)
-  console.log('\n✔ se activa   = ya atendida   ? casi   ·? sin datos   · no aplica')
+  console.log('\n✔ se activa   = ya atendida   ? casi   ·? sin datos   · no aplica   x pedida pero contraproducente')
 }
 
 function porSolucion(id) {
@@ -159,7 +173,14 @@ function porSolucion(id) {
   }
 }
 
-const [arg, val] = process.argv.slice(2)
+const args = process.argv.slice(2)
+const it = args.indexOf('--tema')
+if (it >= 0) {
+  const tema = args.splice(it, 2)[1]
+  const resto = banco.filter((s) => s.subejes.some((x) => x.split('.')[0] === tema))
+  banco.splice(0, banco.length, ...resto)
+}
+const [arg, val] = args
 if (revisar() && arg !== '--revisar') {
   if (arg === '--todos') matriz()
   else if (arg === '--sol') porSolucion(val)

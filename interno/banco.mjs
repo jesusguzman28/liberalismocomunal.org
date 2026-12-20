@@ -76,6 +76,8 @@ export const ajustesPorRasgo = {
   ],
 }
 
+import { bancoSeguridad } from './banco-seguridad.mjs'
+
 export const banco = [
   // ---------------- Residuos y agua
   {
@@ -229,7 +231,7 @@ export const banco = [
     id: 'riego-turnos-transparentes', tipo: 'necesidad',
     nombre: 'Agua de riego completa, turnos públicos y mantenimiento',
     subejes: ['6.5'],
-    necesidad: { todas: ['riego:canales', 'eco:agricultura'], alguna: ['peligro:lluvias', 'peligro:sequia', 'riesgo:sequia-alto', 'riego:obra-en-curso'] },
+    necesidad: { todas: ['riego:canales', 'eco:agricultura'], alguna: ['peligro:lluvias', 'peligro:sequia', 'riesgo:sequia-alto', 'riego:obra-en-curso', 'seguridad:conflictos-agua-riego'] },
     viable: ['comunidad:faenas-activas'],
     rasgos: ['obra', 'comunicacion'],
     ajustes: [{ cuando: ['tic:celular-alto'], diseño: 'Turnos publicados en grupo de regantes y pizarra en el canal.' }],
@@ -286,16 +288,6 @@ export const banco = [
     subejes: ['6.1', '2.9'],
     necesidad: { todas: ['eco:mineria-artesanal'] },
     rasgos: ['comunicacion'],
-    origen: [],
-  },
-  {
-    id: 'abigeato-registro-ganado', tipo: 'necesidad',
-    nombre: 'Registro y marcado de ganado con alerta comunal ante robos',
-    subejes: ['1.6', '6.4'],
-    necesidad: { todas: ['seguridad:abigeato'] },
-    viable: ['org:rondas'],
-    rasgos: ['comunicacion'],
-    ajustes: [{ cuando: ['seguridad:sin-comisaria'], diseño: 'Sin comisaría en el distrito: protocolo de aviso directo a la comisaría de la provincia y a las rondas, con registro de cada caso.' }],
     origen: [],
   },
   {
@@ -544,17 +536,5 @@ export const banco = [
     ajustes: [{ cuando: ['org:comunidades-campesinas'], diseño: 'Respetar el territorio comunal: el catastro urbano no titula ni redibuja tierras comunales.' }],
     origen: [],
   },
-  {
-    id: 'central-camaras-analitica', tipo: 'necesidad',
-    nombre: 'Central de seguridad con cámaras integradas y análisis de eventos',
-    subejes: ['1.3', '1.4'],
-    necesidad: { todas: ['seguridad:delitos-altos', 'pob:urbana'] },
-    viable: ['ti>=3', 'seguridad:serenazgo'],
-    rasgos: ['equipo-exterior', 'digital'],
-    ajustes: [
-      { cuando: ['ti<=2'], diseño: 'Sin capacidad TI propia: empezar por iluminación, rondas y cámaras en 2-3 puntos críticos antes de una central.' },
-      { cuando: ['entorno:ruido-alto'], diseño: 'Complementar con altavoces de disuasión en los puntos críticos.' },
-    ],
-    origen: [],
-  },
+  ...bancoSeguridad,
 ]
