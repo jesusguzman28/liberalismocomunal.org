@@ -77,23 +77,10 @@ export const ajustesPorRasgo = {
 }
 
 import { bancoSeguridad } from './banco-seguridad.mjs'
+import { bancoLimpieza } from './banco-limpieza.mjs'
 
 export const banco = [
   // ---------------- Residuos y agua
-  {
-    id: 'basura-compost-cierre-botadero', tipo: 'necesidad',
-    nombre: 'Recojo por rutas, compost de orgánicos y cierre del botadero',
-    subejes: ['2.1', '2.2', '2.5', '2.8'],
-    necesidad: { alguna: ['residuos:botadero', 'residuos:quema-alta'] },
-    viable: ['eco:agricultura', 'eco:ganaderia-leche'], cubierto: ['cubre:residuos'],
-    rasgos: ['traslado', 'comunicacion'],
-    ajustes: [
-      { cuando: ['pob:dispersa'], diseño: 'En anexos lejanos no hay camión que sostener: compost familiar y punto de acopio de inorgánicos mensual.' },
-      { cuando: ['pob:urbana'], diseño: 'Rutas con horario fijo por calle y aviso de llegada; medir cumplimiento de rutas y destino de toneladas.' },
-      { cuando: ['clima:frio-extremo'], diseño: 'Con heladas el compost es lento: usar composteras cerradas o lombricultura en invernadero.' },
-    ],
-    origen: ['puyusca/residuos', 'lampa/residuos'],
-  },
   {
     id: 'saneamiento-viviendas-dispersas', tipo: 'necesidad',
     nombre: 'Baño digno y agua segura para viviendas fuera de la red',
@@ -537,4 +524,5 @@ export const banco = [
     origen: [],
   },
   ...bancoSeguridad,
+  ...bancoLimpieza,
 ]

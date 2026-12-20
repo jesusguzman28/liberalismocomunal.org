@@ -12,6 +12,7 @@ Herramienta del equipo, no se publica en la web. Etiqueta cada distrito y dice q
 - `distritos.mjs`: perfil de cada distrito. `num` con números del Censo 2025 y del directorio de centros poblados; `si` y `no` para lo comprobado que no sale de números (`'etiqueta?'` = solo indicio); `ev` con dónde, año y fuente de cada etiqueta.
 - `banco.mjs`: soluciones. Cada una tiene `necesidad` (lo único que activa), `excluye`, `viable` (suma a favor), `cubierto` (ya hay programa: revisar antes), `rasgos` y `ajustes`. Los ajustes comunes viven en `ajustesPorRasgo` (equipo-exterior, sonido, comunicacion, obra, traslado, digital, venta) y se aplican a todas las soluciones con ese rasgo.
 - `banco-seguridad.mjs`: banco del tema 1 (seguridad y convivencia, subejes 1.1 a 1.10), unas 77 ideas probadas en el mundo. Además de los campos de arriba, cada una lleva `mundo` (de dónde viene), `evidencia` (fuerte, moderada, mixta, debil o contraproducente, con una nota) y `costo`. Las de evidencia contraproducente no se proponen nunca: si el distrito las pediría, salen en "NO HACER" para tener el argumento listo. Las activadas se ordenan por fuerza de evidencia.
+- `banco-limpieza.mjs`: banco del tema 2 (limpieza pública y medio ambiente, subejes 2.1 a 2.10), 52 ideas con el mismo formato. Reemplaza a la antigua solución única de basura, partida en cobertura, compost familiar, acopio en anexos, cierre de botadero y relleno mancomunado.
 - `activar.mjs`: el cruce.
 
 ## Uso
