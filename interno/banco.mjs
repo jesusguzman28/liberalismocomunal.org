@@ -78,34 +78,10 @@ export const ajustesPorRasgo = {
 
 import { bancoSeguridad } from './banco-seguridad.mjs'
 import { bancoLimpieza } from './banco-limpieza.mjs'
+import { bancoAgua } from './banco-agua.mjs'
 
 export const banco = [
   // ---------------- Residuos y agua
-  {
-    id: 'saneamiento-viviendas-dispersas', tipo: 'necesidad',
-    nombre: 'Baño digno y agua segura para viviendas fuera de la red',
-    subejes: ['3.6', '3.8'],
-    necesidad: { todas: ['servicio:saneamiento-brecha'] },
-    viable: ['servicio:jass', 'agua:manantiales'], cubierto: ['cubre:saneamiento'],
-    rasgos: ['obra'],
-    ajustes: [
-      { cuando: ['pob:dispersa'], diseño: 'Solución por vivienda (UBS con biodigestor o arrastre hidráulico), no red de desagüe.' },
-      { cuando: ['pob:concentrada'], diseño: 'Evaluar ampliación de red y tratamiento colectivo.' },
-      { cuando: ['clima:frio-extremo'], diseño: 'Biodigestores rinden poco con frío: preferir compostera seca o caseta abrigada.' },
-      { cuando: ['agua:rio'], diseño: 'Ubicar pozos y tratamientos lejos del río y de captaciones.' },
-    ],
-    origen: ['puyusca/agua', 'lampa/agua'],
-  },
-  {
-    id: 'agua-cloracion-jass', tipo: 'necesidad',
-    nombre: 'Cloración y control mensual del agua con las JASS',
-    subejes: ['3.3', '3.6'],
-    necesidad: { todas: ['servicio:jass'], alguna: ['servicio:agua-no-clorada', 'salud:anemia-alta', 'salud:dci-alta'] },
-    viable: ['org:comunidades-campesinas'],
-    rasgos: ['traslado', 'comunicacion'],
-    ajustes: [{ cuando: ['relieve:accidentado'], diseño: 'Un operador por sistema; no esperar a que baje a la capital.' }],
-    origen: [],
-  },
   {
     id: 'monitoreo-agua-participativo', tipo: 'necesidad',
     nombre: 'Monitoreo participativo de la calidad del agua con resultados públicos',
@@ -525,4 +501,5 @@ export const banco = [
   },
   ...bancoSeguridad,
   ...bancoLimpieza,
+  ...bancoAgua,
 ]
