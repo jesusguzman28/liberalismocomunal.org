@@ -2,7 +2,7 @@
 
 **Liberalismo Comunal · Banco de iniciativas para el desarrollo local**
 
-Versión 1.8 · Investigación y diseño de proyectos desde cada territorio
+Versión 1.9 · Investigación y diseño de proyectos desde cada territorio
 
 ## 1. Propósito
 
@@ -660,11 +660,44 @@ Aplicar una prueba de especificidad a cada propuesta antes de pasarla a la carte
 
 Cuando una iniciativa se origina en una aspiración provincial, señalar específicamente qué necesidades de los pueblos la justifican. Si aparece una propuesta de turismo, identificar su atractivo, la demanda posible y la voluntad de las comunidades de participar. Si se plantea IA, identificar cuál es la tarea local que mejoraría, con qué datos y recursos, y quién comprobará su beneficio. Si se plantea una institución educativa, un mercado o un servicio de salud, mostrar el acceso que realmente podría mejorar. La coherencia doctrinaria se demuestra con decisiones específicas que amplían las libertades de quienes viven allí.
 
+### 5.17. Codificación de hallazgos con el catálogo de 10 ejes y 100 subejes
+
+Para que los diagnósticos de distintos distritos se puedan comparar y sumar, cada hallazgo, evaluación, decisión de pertinencia e iniciativa lleva el código del subeje que le corresponde en el catálogo del apartado 13 (por ejemplo, 3.6 Saneamiento rural y JASS). El catálogo ordena la gestión municipal en 10 ejes de 10 subejes cada uno y propone para cada subeje una acción típica, los actores que suelen intervenir y un indicador inicial.
+
+El catálogo es una herramienta de clasificación y de búsqueda. Las áreas obligatorias de este apartado 5 siguen definiendo qué se investiga, y el diagnóstico sigue definiendo qué se propone. Un subeje sin hallazgo se registra como tal, sin forzar una iniciativa. Los subejes pensados para ciudades (serenazgo, videovigilancia, nomenclatura, estacionamiento, habilitaciones urbanas) pueden quedar como "no aplicable" en distritos rurales, con su razón documentada. El indicador sugerido se reemplaza cuando el territorio ofrece uno más pertinente o mejor medido.
+
+Algunas áreas obligatorias no tienen subeje propio porque dependen de varios sectores. Se codifican con el subeje más cercano y se identifican con su nombre, por ejemplo "7.1 Alcohol y salud mental". La correspondencia es la siguiente:
+
+| Área de la metodología | Subejes donde se registra |
+| --- | --- |
+| 5.1 Economía, trabajo y libertad de producir | Eje 6 completo; 5.7 Formalización predial; 5.10 Suelo comunal y patrimonio |
+| 5.2 Salud y acceso a la atención; EsSalud provincial (5.13 B) | 7.1 Prevención y acceso a salud; 7.3 Salubridad alimentaria |
+| 5.3 Alimentación, desarrollo infantil y anemia | 7.2 Nutrición y primera infancia; 7.5 Apoyo alimentario |
+| 5.4 Educación; educación superior provincial (5.13 C) | 8.1 a 8.6; 6.7 Empleo y formación laboral |
+| 5.5 Turismo, patrimonio y cultura | 6.9 Turismo y artesanía; 8.7 Cultura e identidad local; 8.8 Patrimonio y archivos |
+| 5.6 Agua, saneamiento y seguridad hídrica | Eje 3 completo; 6.5 Riego productivo |
+| 5.7 Basura, limpieza pública y residuos | 2.1 a 2.8 |
+| 5.8 Alcohol, salud mental y convivencia | Sin subeje propio: 7.1, con apoyo de 1.8 Convivencia y conflictos y 1.9 Orden en locales públicos |
+| 5.9 Embarazo adolescente y madres jóvenes | Sin subeje propio: 7.6 Niñez y adolescencia, con apoyo de 8.1 Permanencia escolar y 1.10 Prevención de violencia |
+| 5.10 Peligros naturales y riesgo de desastres | Eje 9 completo; 4.5 Drenaje pluvial; 5.9 Expansión y ocupación insegura |
+| 5.11 Caminos, movilidad y terminales (5.13 F) | 4.1, 4.2, 4.4 y 4.7 |
+| 5.11 Energía y conectividad | Sin subeje propio para electricidad: 6.10 Inversión y conectividad digital; 1.5 Entornos seguros para alumbrado |
+| 5.11 Ambiente | 2.9 Contaminación local; 2.10 Parques y áreas verdes; 3.4 Fuentes y reservas |
+| 5.11 Minería y recursos | Sin subeje propio: 5.10 Suelo comunal y patrimonio; 2.9 Contaminación local |
+| 5.11 Inclusión y cuidados | 7.7 Personas adultas mayores; 7.8 Discapacidad e inclusión; 4.3 Veredas y accesibilidad |
+| 5.11 Instituciones y gobierno local | Eje 10 completo |
+| 5.13 D Comunicación de emergencias | 9.4 Alerta temprana |
+| 5.13 E Mercados, ferias y comercio | 6.2 Comercio ambulatorio; 6.3 Mercados de abastos; 6.6 Logística y acceso a mercados |
+| 5.14 Seguridad ciudadana | Eje 1 completo |
+| 5.15 Sistemas de información e IA | Transversal: se registra en el subeje de la tarea que mejora (por ejemplo, 1.3 Atención de alertas o 10.8 Trámites y atención al vecino) |
+
+Hay pares de subejes cercanos que conviene separar con un criterio fijo. La primera respuesta ante violencia familiar o sexual va en 1.10 y el acompañamiento posterior, en 7.9. La calidad física y la vida útil de una obra van en 4.10 y su presupuesto, pagos y cambios de plazo, en 10.5. El riego para producir va en 6.5 y la protección de captaciones de agua para consumo, en 3.4.
+
 ## 6. Fase III. Priorizar y construir una agenda distrital
 
 ### Paso 6. Agrupar problemas con sentido territorial
 
-Cruzar todas las localidades y construir una matriz de necesidades a partir de las conclusiones de pertinencia del apartado 5.16. Agrupar problemas cuando compartan causas, mecanismos y posibilidades de solución. Para cada grupo, registrar las diferencias entre localidades y las situaciones que requieren una atención propia. La cartera incluirá las iniciativas pertinentes, con independencia del número de temas cubiertos por ellas.
+Cruzar todas las localidades y construir una matriz de necesidades a partir de las conclusiones de pertinencia del apartado 5.16. Agrupar problemas cuando compartan causas, mecanismos y posibilidades de solución. El código de subeje del apartado 5.17 ayuda a encontrar problemas parecidos en distintas localidades; el grupo se forma por la causa compartida, aunque reúna códigos de ejes diferentes. Para cada grupo, registrar las diferencias entre localidades y las situaciones que requieren una atención propia. La cartera incluirá las iniciativas pertinentes, con independencia del número de temas cubiertos por ellas.
 
 | Problema o potencial | Localidades | Evidencia | Causa principal | Población afectada | Escala de acción |
 | --- | --- | --- | --- | --- | --- |
@@ -1151,6 +1184,7 @@ Registrar las convocatorias de financiamiento únicamente después de revisar su
 - [ ] Se investigaron las condiciones y servicios reales de seguridad ciudadana, así como las oportunidades de prevención, respuesta y coordinación apoyadas por sistemas de información, integración de cámaras, análisis inteligente de eventos y lectura de placas cuando correspondan.
 - [ ] Se evaluaron las oportunidades de sistemas de información, automatización e IA en todas las áreas. Cada propuesta tecnológica tiene una finalidad concreta, datos adecuados, alternativas comparadas, responsables, costos de funcionamiento, criterios de prueba y medición de resultados, con controles pertinentes de privacidad, legalidad y supervisión.
 - [ ] Se identificaron causas, capacidades, diferencias entre localidades y oportunidades.
+- [ ] Cada hallazgo, evaluación e iniciativa lleva su código de subeje según el apartado 5.17, y los subejes no aplicables tienen su razón documentada.
 - [ ] Se registró la decisión de pertinencia de cada tema y localidad, según el apartado 5.16. Las iniciativas tienen una necesidad u oportunidad local justificada, y los temas que no requieren proyectos se mantienen en el diagnóstico con su conclusión sustentada.
 - [ ] Cada cifra y afirmación relevante tiene una fuente, año y ámbito coherentes.
 - [ ] Se revisaron inversiones y servicios existentes y se justifican las iniciativas nuevas.
@@ -1169,10 +1203,247 @@ Registrar las convocatorias de financiamiento únicamente después de revisar su
 
 Al asignar un nuevo UBIGEO, proceder en el orden del flujograma. Iniciar por el inventario, investigar las localidades una a una y registrar los problemas, capacidades y fuentes. Buscar tanto datos oficiales como evidencia local en toda la red pública disponible. Revisar todos los temas obligatorios del apartado 5, evaluar su estado y evolución con el cuadro del apartado 5.12 e identificar los peligros naturales propios del territorio. Investigar la oferta de servicios de referencia de la provincia según el apartado 5.13 y analizar oportunidades de acceso que la población puede haber normalizado. Realizar la investigación específica de seguridad ciudadana del apartado 5.14 y el diagnóstico transversal de sistemas de información, gobierno digital e IA del apartado 5.15. Completar una primera matriz antes de generar títulos de proyectos.
 
-Después investigar causas y respuestas existentes, registrar la decisión de pertinencia de cada tema con el método del apartado 5.16, priorizar y comparar alternativas, aplicando el método a las condiciones concretas de ese distrito. Utilizar las mismas estructuras de inventario, evidencia, diagnóstico, cartera y fichas en todo el país, con contenido propio de cada territorio. Las personas, sus necesidades, su organización y sus oportunidades guían las decisiones sobre qué proyectos formular, qué soluciones o tecnologías estudiar y a qué escala intervenir. La cartera se construye con las iniciativas que se justifican desde el lugar, sin exigir un número fijo ni un proyecto en cada categoría.
+Después investigar causas y respuestas existentes, registrar la decisión de pertinencia de cada tema con el método del apartado 5.16, codificar cada hallazgo con el catálogo del apartado 13, priorizar y comparar alternativas, aplicando el método a las condiciones concretas de ese distrito. Utilizar las mismas estructuras de inventario, evidencia, diagnóstico, cartera y fichas en todo el país, con contenido propio de cada territorio. Las personas, sus necesidades, su organización y sus oportunidades guían las decisiones sobre qué proyectos formular, qué soluciones o tecnologías estudiar y a qué escala intervenir. La cartera se construye con las iniciativas que se justifican desde el lugar, sin exigir un número fijo ni un proyecto en cada categoría.
 
 Guardar el trabajo de investigación de forma que pueda continuarse y actualizarse. Cada hallazgo debe poder localizarse en su fuente y cada propuesta debe poder rastrearse hasta la necesidad u oportunidad que la originó.
 
 Entregar al final el inventario de localidades, la matriz de evidencias, el diagnóstico y evaluación por tema, el inventario de peligros naturales y brechas de preparación, la matriz de servicios y oportunidades provinciales, las conclusiones de pertinencia por localidad y tema, las prioridades razonadas, la revisión de las intervenciones existentes y la cartera de propuestas originales. Cada ficha individual debe incluir la explicación didáctica, los datos y visualizaciones, la solución paso a paso, sus escenarios de impacto, los costos y la ruta de financiamiento. Actualizar la página territorial y el avance en el mapa al publicar los análisis.
 
 El trabajo concluye cuando la municipalidad dispone de una agenda comprensible y accionable, las comunidades pueden examinar sus fundamentos y las iniciativas tienen una ruta para probar sus resultados.
+
+## 13. Anexo. Catálogo de 10 ejes y 100 subejes de gestión distrital
+
+Catálogo de codificación del apartado 5.17. Cada subeje propone una acción típica del distrito, los actores que suelen intervenir y un indicador para medir el avance. Son referencias de trabajo: la acción y el indicador definitivos salen del diagnóstico de cada lugar, y la distribución legal de funciones depende de la materia, del territorio y del prestador.
+
+Para usar una ficha, ubicar el problema por barrio, anexo o centro poblado; identificar quién presta el servicio y quién puede corregir la falla; acordar qué gana cada participante, quién cubre el costo y cómo se verificará el resultado; y fijar un valor inicial, una meta y una fecha de revisión. La colaboración vecinal es voluntaria. Comparar los resultados entre zonas urbanas y rurales.
+
+### Eje 1. Seguridad y convivencia ciudadana
+
+¿En qué lugares y horarios el vecino necesita una respuesta más rápida?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **1.1 Diagnóstico del delito** | Cruzar reportes y recorridos con zonas de alto riesgo. Distinguir hechos denunciados de percepción de inseguridad. | Comisaría y juntas vecinales | % de sectores con diagnóstico actualizado. |
+| **1.2 Patrullaje preventivo** | Programar recorridos de serenazgo, donde exista, según la hora y el riesgo de cada zona. | Serenazgo y Policía Nacional | % de rondas críticas verificadas. |
+| **1.3 Atención de alertas** | Registrar llamadas, clasificar la urgencia y confirmar la llegada o la derivación al servicio competente. | Central municipal y emergencias | Mediana de minutos hasta la llegada, por zona. |
+| **1.4 Videovigilancia** | Verificar operatividad, acceso autorizado, custodia de imágenes y reparación de fallas. | Seguridad ciudadana e informática | % de horas de cámara disponibles. |
+| **1.5 Entornos seguros** | Corregir obstáculos visuales y solicitar la reparación de luminarias en paraderos, parques y calles. | Obras y distribuidora eléctrica | Días hasta corregir la falla reportada. |
+| **1.6 Redes vecinales** | Acordar enlaces voluntarios y medios de alerta con barrios, comunidades y rondas donde corresponda. | Vecinos, comunidades y comisaría | % de alertas con respuesta comunicada. |
+| **1.7 Rutas escolares seguras** | Detectar cruces de riesgo, aglomeraciones y puntos de acoso en entradas y salidas escolares. | Escuelas, familias y Policía | % de accesos críticos con medidas verificadas. |
+| **1.8 Convivencia y conflictos** | Atender disputas por uso de espacios comunes y orientar a conciliación cuando proceda. | Participación vecinal y centros de conciliación | % de acuerdos revisados que se cumplen. |
+| **1.9 Orden en locales públicos** | Fiscalizar horarios, licencias y condiciones autorizadas en establecimientos con incidencias recurrentes. | Fiscalización y Policía según el caso | % de locales que reinciden en 90 días. |
+| **1.10 Prevención de violencia** | Activar rutas de protección ante violencia familiar o sexual. Preservar la reserva y evitar la conciliación entre las partes. | Policía, salud y centros de atención especializada | % de alertas urgentes derivadas según protocolo. |
+
+**Cooperación voluntaria.** La municipalidad puede acordar con las juntas vecinales un canal reservado y un plazo de respuesta. El vecino que comunica una incidencia recibe seguimiento sin exponerse ni tener que patrullar.
+
+*Ley 27972, arts. 83 y 85*
+
+### Eje 2. Limpieza pública y medio ambiente
+
+¿Se recoge la basura de todos los sectores y se puede demostrar dónde termina?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **2.1 Cobertura y frecuencia** | Registrar viviendas, mercados y anexos atendidos. Identificar calles inaccesibles y días sin servicio. | Limpieza pública y centros poblados | % de viviendas atendidas con la frecuencia prevista. |
+| **2.2 Rutas y contingencias** | Medir tiempos, capacidad y disponibilidad de vehículos. Activar una ruta de respaldo ante averías o bloqueos. | Operaciones y mantenimiento | % de rutas completadas en el turno previsto. |
+| **2.3 Recojo omitido** | Abrir un aviso por calle, asignar responsable y verificar el retiro antes de cerrar el reclamo. | Atención vecinal y limpieza pública | Horas de demora hasta el retiro efectivo. |
+| **2.4 Barrido y espacios públicos** | Programar barrido y vaciado de papeleras según tránsito, ferias, mercados y fiestas. | Cuadrillas y organizadores | % de puntos limpios en inspecciones aleatorias. |
+| **2.5 Botaderos y puntos críticos** | Retirar acumulaciones, identificar por qué reaparecen y verificar el lugar al mes de intervenir. | Fiscalización, provincia y vecinos | % de puntos que vuelven a acumular basura en 30 días. |
+| **2.6 Residuos voluminosos y especiales** | Fijar jornadas para muebles y canales diferenciados para escombros, aparatos y residuos peligrosos con gestores habilitados. | Operadores habilitados y generadores | % de solicitudes con entrega documentada. |
+| **2.7 Transporte y transferencia** | Registrar la salida de cada carga y contrastar vehículo, hora, peso y destino con la recepción autorizada. | Transportista y estación receptora | % de viajes con recepción acreditada. |
+| **2.8 Tratamiento y disposición final** | Diferenciar lo que se procesa, lo que se rechaza y lo que ingresa al relleno. Verificar el destino de los rechazos. | Provincia, planta y relleno sanitario | % del peso recolectado con destino final comprobado. |
+| **2.9 Contaminación local** | Atender ruido, humo y vertimientos. Inspeccionar o remitir el caso a la autoridad que corresponda y verificar la corrección. | Fiscalización y autoridades ambientales | % de casos con corrección verificada. |
+| **2.10 Parques y áreas verdes** | Conservar árboles, juegos, suelos, riego y mobiliario. Priorizar zonas con menor acceso a espacios públicos. | Parques y jardines, asociaciones vecinales | % de parques que cumplen el estándar local. |
+
+**Cooperación voluntaria.** Cada barrio puede elegir entre horarios viables. Si una ruta falla, el municipio informa la hora de reposición y publica el cumplimiento. El vecino gana previsibilidad y el personal evita viajes improductivos.
+
+*Ley 27972, arts. 73 y 80. Decreto Legislativo 1278, arts. 23 y 24*
+
+### Eje 3. Agua y saneamiento
+
+¿Qué hogares reciben agua segura, durante cuántas horas y quién resuelve las fallas?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **3.1 Cobertura de agua** | Ubicar viviendas sin conexión o con abastecimiento inseguro y acordar soluciones diferenciadas para anexos dispersos. | Prestador y organizaciones comunales | % de viviendas con acceso al servicio. |
+| **3.2 Continuidad y presión** | Comparar horas reales de suministro y presión entre sectores altos, bajos y rurales. | Prestador de agua y usuarios | Horas diarias de suministro por sector. |
+| **3.3 Calidad del agua** | Apoyar el control del tratamiento, registrar resultados y seguir las medidas correctivas del prestador. | Prestador y autoridad sanitaria | % de muestras conformes entre las evaluadas. |
+| **3.4 Fuentes y reservas** | Identificar riesgos en captaciones, reservorios y zonas de recarga. Acordar acciones para el estiaje. | Comunidades, prestador y autoridad del agua | % de captaciones con riesgos prioritarios atendidos. |
+| **3.5 Fugas y averías** | Consolidar reportes, identificar pérdidas repetidas y coordinar reparaciones y reposición de la vía. | Prestador y obras municipales | Mediana de horas de reparación. |
+| **3.6 Saneamiento rural y JASS** | Dar asistencia técnica a las juntas administradoras de servicios de saneamiento en operación, cuotas y mantenimiento. | Área técnica municipal y JASS | % de sistemas rurales operativos. |
+| **3.7 Alcantarillado** | Priorizar conexiones faltantes, atoros, colapsos y reboses que afecten viviendas o calles. | Prestador y autoridad sanitaria | Reboses por mes y por sector. |
+| **3.8 Saneamiento sin red** | Coordinar soluciones sanitarias apropiadas para viviendas dispersas y mantenimiento seguro de las unidades. | Área técnica y hogares usuarios | % de unidades inspeccionadas operativas. |
+| **3.9 Aguas residuales** | Verificar con el operador qué volumen recibe tratamiento, cómo se maneja el lodo y qué ocurre con las descargas. | Operador y autoridades competentes | % del volumen recolectado que se trata. |
+| **3.10 Financiamiento y reposición** | Estimar el costo anual de operar el sistema y programar la reposición de bombas, tuberías y equipos. | Prestador, JASS y presupuesto | % del costo anual de mantenimiento financiado. |
+
+**Cooperación voluntaria.** En sistemas comunales, la junta puede mostrar cuánto de la cuota familiar financia insumos, reparaciones y reservas. Los usuarios pueden contrastar ese gasto con las horas reales de servicio.
+
+*Ley 27972, art. 80. Orientación de la PCM sobre las JASS*
+
+### Eje 4. Infraestructura y movilidad
+
+¿Puede una persona llegar al mercado, la escuela y el centro de salud durante todo el año?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **4.1 Mantenimiento de calles** | Inventariar baches, hundimientos y daños en calles de responsabilidad local. Priorizar por riesgo y uso. | Obras y mantenimiento | % de vías locales en estado bueno o regular. |
+| **4.2 Caminos vecinales** | Coordinar conservación de accesos rurales, afirmado y rehabilitación de tramos que aíslan anexos. | Provincia, distrito y comunidades | Días al año sin acceso vehicular por localidad. |
+| **4.3 Veredas y accesibilidad** | Eliminar desniveles, obstáculos y discontinuidades. Conectar rampas con destinos cotidianos. | Obras y organizaciones de discapacidad | % de rutas evaluadas con paso accesible continuo. |
+| **4.4 Puentes y pasos peatonales** | Inventariar estructuras, comunicar daños y gestionar inspecciones y restricciones con el titular de la vía. | Titular de la vía y especialistas | % de fallas graves con medida de protección. |
+| **4.5 Drenaje pluvial** | Mantener cunetas, alcantarillas y sumideros antes de las lluvias. Verificar dónde descarga el agua. | Obras y gestión del riesgo | Puntos que se inundan nuevamente por temporada. |
+| **4.6 Seguridad vial** | Priorizar cruces, señalización, visibilidad y reducción de velocidad en coordinación con la autoridad vial. | Provincia y Policía de Tránsito | Siniestros con lesiones en cruces intervenidos. |
+| **4.7 Transporte y paraderos** | Documentar demanda y tiempos de espera. Proponer ajustes de rutas y paraderos a la autoridad competente. | Provincia o autoridad de transporte | Minutos de espera en hora punta por sector. |
+| **4.8 Carga y estacionamiento** | Acordar zonas y horarios para reparto, carga y estacionamiento según el marco vial aplicable. | Comerciantes y autoridad de tránsito | Minutos de bloqueo en puntos observados. |
+| **4.9 Infraestructura comunal** | Programar mantenimiento de locales, plazas, losas y equipamiento según uso, estado y accesibilidad. | Administradores y usuarios | % de instalaciones disponibles para uso. |
+| **4.10 Calidad y vida útil de obras** | Verificar avance físico, recepción, corrección de defectos, garantías y mantenimiento posterior. | Supervisión y unidad de obras | % de obras en uso un año después de la entrega. |
+
+**Cooperación voluntaria.** Antes de abrir una vía, comparar el ahorro de tiempo para las familias con el costo de conservarla. Publicar un calendario de mantenimiento para que transportistas y vecinos puedan comprobar el servicio.
+
+*Ley 27972, arts. 79 y 81*
+
+### Eje 5. Ordenamiento territorial y propiedad
+
+¿Dónde puede crecer el distrito y qué información necesita una familia antes de construir?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **5.1 Planificación territorial** | Identificar suelo urbano, rural, agrícola y de protección. Compatibilizar los planes distritales con los provinciales. | Provincia y comunidades | % de sectores con información territorial vigente. |
+| **5.2 Catastro urbano y rural** | Actualizar lotes, construcciones, linderos de referencia y usos. Diferenciar registro catastral y título de propiedad. | Catastro y entidades de información predial | % de predios con ficha revisada. |
+| **5.3 Nomenclatura y direcciones** | Ordenar numeración y nombres de vías para facilitar emergencias, entregas y acceso a servicios. | Catastro y organizaciones barriales | % de viviendas con dirección identificable. |
+| **5.4 Zonificación y usos** | Informar usos compatibles y tramitar propuestas de cambios ante la autoridad competente. | Planeamiento distrital y provincia | Días para responder consultas de uso. |
+| **5.5 Habilitaciones urbanas** | Revisar accesos, aportes, servicios y condiciones del terreno según la modalidad del expediente. | Desarrollo urbano y prestadores | % de expedientes resueltos dentro de plazo. |
+| **5.6 Edificaciones** | Orientar licencias, verificar obras y atender construcciones que afecten la seguridad o los predios vecinos. | Licencias y fiscalización de obras | % de observaciones críticas subsanadas. |
+| **5.7 Formalización predial** | Orientar sobre antecedentes, documentación y trámites. Derivar la titulación o inscripción a la entidad correspondiente. | Provincia, COFOPRI y registros públicos | % de expedientes derivados con respuesta. |
+| **5.8 Espacios de uso público** | Delimitar y proteger plazas, pasajes, veredas y accesos comunes respetando el debido procedimiento. | Patrimonio y fiscalización | Metros cuadrados de uso público recuperados. |
+| **5.9 Expansión y ocupación insegura** | Identificar ocupaciones en quebradas, cauces o laderas expuestas y coordinar medidas preventivas. | Gestión del riesgo y autoridad del agua | Nuevas ocupaciones detectadas en zonas de alto riesgo. |
+| **5.10 Suelo comunal y patrimonio** | Incorporar límites reconocidos, acuerdos comunales y restricciones patrimoniales en las decisiones territoriales. | Comunidades y autoridades agrarias y culturales | % de expedientes sensibles con revisión documentada. |
+
+**Cooperación voluntaria.** Publicar mapas y requisitos comprensibles ayuda a reducir la incertidumbre de familias y pequeños negocios. Los propietarios pueden pedir la corrección de datos y seguir el estado del trámite.
+
+*Ley 27972, art. 79. Los títulos dependen de la autoridad competente*
+
+### Eje 6. Desarrollo económico y empleo
+
+¿Qué barreras impiden a una familia vender, contratar o llevar su producción al mercado?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **6.1 Licencias y apertura de negocios** | Simplificar orientación, requisitos y seguimiento para negocios de diferente tamaño y nivel de riesgo. | Licencias y emprendedores | Días de trámite por tipo de licencia. |
+| **6.2 Comercio ambulatorio** | Identificar demanda, acordar reglas de uso de espacios y evaluar alternativas que mantengan acceso a clientes y paso peatonal. | Asociaciones, fiscalización y provincia | % de corredores con paso peatonal libre. |
+| **6.3 Mercados de abastos** | Mejorar distribución de puestos, servicios, seguridad, carga y condiciones sanitarias. | Administración y comerciantes | % de puestos con servicios operativos. |
+| **6.4 Agricultura y ganadería** | Detectar pérdidas por falta de asistencia, acceso a insumos o sanidad agropecuaria y canalizar servicios especializados. | Productores y agencias agrarias | % de productores atendidos que resuelven la dificultad reportada. |
+| **6.5 Riego productivo** | Priorizar mantenimiento de canales y pequeñas obras según competencias y acuerdos sobre operación futura. | Organizaciones de usuarios y autoridades agrarias | Hectáreas con riego restablecido. |
+| **6.6 Logística y acceso a mercados** | Coordinar acopio, calendario de cosechas, transporte compartido y contacto con compradores. | Productores y transportistas | Costo de llevar un kilogramo al mercado de referencia. |
+| **6.7 Empleo y formación laboral** | Vincular vacantes verificadas con formación técnica, prácticas y orientación laboral. | Empresas, institutos y sector Trabajo | % de inscritos colocados a los tres meses. |
+| **6.8 Emprendimiento y asociatividad** | Orientar sobre costos, formalización, canales de venta y asociaciones voluntarias de pequeños negocios. | Gremios y centros empresariales | % de negocios atendidos activos al año. |
+| **6.9 Turismo y artesanía** | Organizar circuitos, señalización, información al visitante y acceso de artesanos a ferias y canales de venta. | Prestadores y asociaciones culturales | Ventas por participante en ferias comparables. |
+| **6.10 Inversión y conectividad digital** | Identificar locales, servicios y brechas de cobertura que limitan negocios. Coordinar soluciones con inversionistas y operadores. | Operadores, empresas y gobierno regional | % de zonas productivas con conectividad comprobada. |
+
+**Cooperación voluntaria.** Los productores pueden agrupar voluntariamente sus pedidos de transporte. La municipalidad facilita horarios, datos de demanda y un espacio de encuentro. Cada participante compara el flete individual con el compartido.
+
+*Ley 27972, arts. 83 y 86*
+
+### Eje 7. Salud y protección social
+
+¿Quién queda sin atención y en qué punto se interrumpe el acceso al servicio?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **7.1 Prevención y acceso a salud** | Identificar barreras de traslado, horarios e idioma. Coordinar campañas y seguimiento con establecimientos de salud. | Red de salud y agentes comunitarios | % de derivaciones con atención confirmada. |
+| **7.2 Nutrición y primera infancia** | Coordinar seguimiento de controles, orientación alimentaria y acceso a servicios para familias con niños pequeños. | Salud y programas de infancia | % de menores del grupo atendido con controles al día. |
+| **7.3 Salubridad alimentaria** | Inspeccionar higiene, almacenamiento y manipulación en mercados y establecimientos dentro de la competencia municipal. | Fiscalización sanitaria y comerciantes | % de locales que corrigen incumplimientos. |
+| **7.4 Sanidad animal y zoonosis** | Coordinar campañas veterinarias, tenencia responsable y atención de reportes de animales que representan riesgo. | Salud, veterinarios y propietarios | % de reportes con intervención verificada. |
+| **7.5 Apoyo alimentario** | Organizar padrones, entregas y control de calidad en los programas alimentarios que correspondan. | Comités y programas sociales | % de entregas completas y puntuales. |
+| **7.6 Niñez y adolescencia** | Brindar orientación y protección mediante la Defensoría Municipal del Niño y del Adolescente y derivar situaciones de riesgo. | DEMUNA y red de protección | % de casos con seguimiento dentro del plazo. |
+| **7.7 Personas adultas mayores** | Detectar aislamiento y barreras de acceso. Conectar a las personas con servicios, redes de apoyo y actividades elegidas. | Centro integral del adulto mayor y salud | % de solicitudes de apoyo atendidas. |
+| **7.8 Discapacidad e inclusión** | Orientar sobre servicios, accesibilidad, certificación ante salud y acceso a oportunidades educativas o laborales. | Oficina municipal de discapacidad y aliados | % de barreras reportadas que se corrigen. |
+| **7.9 Atención a víctimas de violencia** | Asegurar orientación confidencial y continuidad del apoyo después de la primera respuesta de seguridad. | Servicios especializados y protección social | % de derivaciones con recepción confirmada. |
+| **7.10 Acceso a programas sociales** | Facilitar empadronamiento, actualización socioeconómica y orientación sobre requisitos y reclamos. | Unidad local de empadronamiento y MIDIS | Días de espera para la visita de empadronamiento. |
+
+**Cooperación voluntaria.** Una visita coordinada de varios servicios en un anexo reduce tiempo y pasajes. Los hogares pueden elegir participar y reciben una respuesta sobre su gestión. Los reportes públicos solo muestran datos agregados.
+
+*Ley 27972, arts. 80 y 84. La atención clínica corresponde al sector salud*
+
+### Eje 8. Educación, cultura y deporte
+
+¿Qué oportunidades tienen los niños, jóvenes y adultos fuera del horario escolar?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **8.1 Permanencia escolar** | Identificar barreras de transporte, distancia y acceso. Coordinar apoyo para estudiantes en riesgo de abandonar la escuela. | Familias, escuelas y UGEL | % de estudiantes derivados que retoman la asistencia. |
+| **8.2 Condiciones de los locales educativos** | Registrar problemas de agua, servicios higiénicos, accesos e infraestructura y concertar intervenciones autorizadas. | UGEL, directores y titular del local | % de incidencias prioritarias corregidas. |
+| **8.3 Bibliotecas y lectura** | Ofrecer préstamo, espacios de estudio, materiales en lenguas locales y actividades para diferentes edades. | Bibliotecas y docentes | Usuarios que regresan durante el trimestre. |
+| **8.4 Competencias digitales** | Facilitar equipos, conectividad y talleres prácticos sobre trámites, programación y uso de servicios digitales. | Institutos y organizaciones locales | % de participantes que completan una tarea sin ayuda. |
+| **8.5 Formación técnica comunitaria** | Organizar cursos breves de oficios y habilidades con evaluación práctica y horarios compatibles con el trabajo. | Institutos, técnicos y artesanos | % de inscritos que demuestran la competencia. |
+| **8.6 Juventud y participación** | Abrir espacios de decisión y acompañar proyectos voluntarios de jóvenes en barrios y anexos. | Organizaciones juveniles y centros educativos | % de propuestas elegidas que llegan a ejecutarse. |
+| **8.7 Cultura e identidad local** | Fomentar música, danza, quechua, memoria oral y transmisión de saberes con participación de sus portadores. | Artistas, mayores y comunidades | % de talleres que completan el ciclo previsto. |
+| **8.8 Patrimonio y archivos** | Inventariar bienes y archivos, documentar daños y coordinar su conservación con las entidades competentes. | Ministerio de Cultura y custodios locales | % de bienes priorizados con acción de conservación. |
+| **8.9 Deporte formativo** | Programar escuelas deportivas, ligas y uso equitativo de instalaciones por edad, sexo y localidad. | Clubes, escuelas y entrenadores | % de inscritos con asistencia regular. |
+| **8.10 Recreación y vida comunitaria** | Organizar actividades accesibles para familias y mayores, con rotación de sedes entre barrios y centros poblados. | Asociaciones y gestores de espacios | % de localidades con programación trimestral. |
+
+**Cooperación voluntaria.** Una biblioteca o una cancha pueden ampliar sus horarios mediante acuerdos con instituciones y clubes. Publicar turnos, costos y condiciones de acceso evita que un solo grupo monopolice el espacio.
+
+*Ley 27972, art. 82. Coordinación con la UGEL y los centros educativos*
+
+### Eje 9. Gestión de riesgos y emergencias
+
+¿Quién recibe la alerta, quién interviene y cuánto tarda el distrito en recuperar los servicios básicos?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **9.1 Conocimiento del riesgo** | Identificar población, viviendas, vías y servicios expuestos a sismos, huaicos, inundaciones, incendios y heladas. | Equipo técnico, comunidad y CENEPRED | % de sectores con riesgos actualizados. |
+| **9.2 Prevención de nuevos riesgos** | Revisar la exposición del terreno antes de aprobar obras o proponer nuevos equipamientos públicos. | Planeamiento, catastro y especialistas | % de proyectos revisados antes de elegir el sitio. |
+| **9.3 Reducción del riesgo existente** | Priorizar intervenciones en taludes, drenajes o infraestructura vulnerable según evaluación técnica. | Obras y entidades competentes | % de puntos críticos con riesgo reducido y verificado. |
+| **9.4 Alerta temprana** | Definir quién recibe avisos oficiales, quién los difunde y qué canales de respaldo operan si fallan la energía o internet. | Autoridades técnicas, radio y comunidades | Minutos entre aviso oficial y recepción en anexos. |
+| **9.5 Rutas de evacuación** | Verificar rutas, zonas seguras y accesos para personas con movilidad reducida en distintos escenarios. | Defensa Civil y organizaciones locales | % de rutas señalizadas y transitables en la revisión. |
+| **9.6 Preparación y simulacros** | Ensayar funciones de brigadas, personal y servicios de apoyo. Corregir fallas de comunicación y tiempos de salida. | Escuelas, brigadas y bomberos | % de fallas del simulacro corregidas a tiempo. |
+| **9.7 Coordinación de respuesta** | Activar responsables, registrar incidencias, evaluar daños y solicitar apoyo cuando se supera la capacidad local. | Centro de operaciones local y niveles superiores | Tiempo hasta el primer reporte verificado. |
+| **9.8 Ayuda humanitaria** | Preparar inventarios, albergues accesibles y distribución según necesidades y daños verificados. | Logística, salud y protección social | % de hogares priorizados atendidos en el plazo previsto. |
+| **9.9 Continuidad de servicios** | Acordar respaldo para agua, comunicaciones, limpieza, accesos y trámites urgentes ante interrupciones. | Prestadores y administración municipal | Horas sin servicio esencial por evento. |
+| **9.10 Rehabilitación y recuperación** | Restablecer accesos y servicios. Incorporar medidas para reducir la exposición antes de reconstruir. | Distrito, región y titulares de infraestructura | Días para recuperar los servicios prioritarios. |
+
+**Cooperación voluntaria.** El distrito puede pactar ayuda mutua con sus vecinos para compartir equipos y transporte. Cada parte obtiene respaldo cuando su propia capacidad resulta insuficiente. El acuerdo debe definir costos y tiempos de activación.
+
+*Ley 29664, art. 14. Orientaciones de la PCM sobre emergencias locales*
+
+### Eje 10. Gobierno, transparencia y participación comunal
+
+¿Puede el vecino saber qué se prometió, cuánto costó, quién respondió y qué cambió?
+
+| Subeje | Acción en el distrito | A quién involucrar | Indicador sugerido |
+| --- | --- | --- | --- |
+| **10.1 Planificación y prioridades** | Definir brechas por localidad, resultados esperados y responsables. Vincular los planes con el presupuesto anual. | Planeamiento y organizaciones territoriales | % de objetivos con indicador, responsable y recursos. |
+| **10.2 Presupuesto participativo** | Informar recursos disponibles, evaluar propuestas con criterios públicos y explicar las decisiones a los proponentes. | Presupuesto y agentes participantes | % de acuerdos viables con avance publicado. |
+| **10.3 Tributos y costo de servicios** | Explicar el costo de los servicios, facilitar pagos y atender errores del padrón y reclamos tributarios. | Rentas y administración tributaria | % de reclamos resueltos dentro del plazo. |
+| **10.4 Compras y contrataciones** | Publicar requerimientos, proveedores, entregables, conformidades y penalidades aplicables. | Abastecimiento y áreas usuarias | % de entregas conformes dentro del plazo. |
+| **10.5 Inversión y seguimiento de obras** | Comparar presupuesto, pagos, avance físico y cambios de plazo. Informar por qué se paraliza o reinicia una obra. | Inversiones, obras y supervisión | % de proyectos con desviación de plazo explicada. |
+| **10.6 Transparencia y rendición de cuentas** | Difundir contratos, actas, ejecución de gastos y resultados en formatos comprensibles y en canales presenciales. | Secretaría y responsable de transparencia | % de solicitudes de información respondidas a tiempo. |
+| **10.7 Integridad y control** | Gestionar conflictos de interés, proteger las denuncias y comprobar la corrección de hallazgos de control. | Integridad, administración y órganos de control | % de medidas correctivas verificadas al vencimiento. |
+| **10.8 Trámites y atención al vecino** | Reducir pasos repetidos, dar número de seguimiento y ofrecer atención digital y presencial accesible. | Atención ciudadana e informática | Mediana de días hasta la solución, por trámite. |
+| **10.9 Participación y autogobierno local** | Convocar a barrios, anexos y comunidades. Registrar propuestas, disensos y compromisos en las lenguas pertinentes. | Concejo, juntas y comunidades | % de propuestas con respuesta pública motivada. |
+| **10.10 Personal, bienes y cooperación municipal** | Asegurar responsables y reemplazos, conservar equipos y evaluar convenios para prestar servicios entre distritos. | Administración y municipios aliados | % de servicios críticos con respaldo probado. |
+
+**Cooperación voluntaria.** Cada propuesta vecinal puede recibir una respuesta motivada, un costo estimado y un responsable. La comunidad obtiene poder de seguimiento y el municipio identifica prioridades antes de comprometer recursos.
+
+*Ley 27972, arts. 9, 20, 53 y 111 a 120. Orientaciones de la PCM sobre participación*
+
+### De la ficha a la decisión
+
+**Identificar a quién le corresponde actuar.** Distinguir la tarea del distrito, la del prestador y la de otras autoridades. La columna de actores orienta la coordinación. Antes de comprometer presupuesto, revisar las normas sectoriales, los convenios y la titularidad de cada servicio.
+
+**Elegir prioridades con datos.** Comparar el daño posible, cuántas personas se ven afectadas, la desigualdad entre localidades y el costo de mantener la solución, con la matriz del paso 7. Atender primero los riesgos urgentes para la vida o las interrupciones críticas. Publicar los criterios y las alternativas descartadas.
+
+**Medir sin ocultar las fallas.** Para cada porcentaje, registrar el numerador, el total de referencia, la fecha, la zona y la fuente. Si faltan datos, marcar "información insuficiente", como en el apartado 5.12. Registrar por separado lo que se cumple y lo que se verifica: un camión puede completar su recorrido y descargar en un lugar indebido.
+
+Ejemplo hipotético de recolección de residuos: si se completaron 18 de 20 rutas programadas, el cumplimiento fue del 90 %. Si se documentó el destino de 8 de las 10 toneladas recogidas, la trazabilidad fue del 80 %. El primer dato exige reponer dos rutas y el segundo, aclarar el destino de dos toneladas. La constancia de ingreso a la planta debe complementarse con registros de procesamiento y disposición de los rechazos.
+
+### Fuentes de consulta del catálogo
+
+- [JNE, Ley Orgánica de Municipalidades, Ley 27972](https://www.gob.pe/institucion/jne/normas-legales/8133550-ley-organica-de-municipalidades-ley-n-27972)
+- [MINAM, Ley de Gestión Integral de Residuos Sólidos, D. Leg. 1278](https://cdn.www.gob.pe/uploads/document/file/12809/Decreto-Legislativo-N_-1278.pdf)
+- [PCM, Funciones municipales en relación con las JASS](https://www.gob.pe/12295-rol-de-las-municipalidades-en-relaci-n-con-las-juntas-administradoras-de-servicios-de-saneamiento-jass)
+- [PCM, Gestión de emergencias desde el nivel local de gobierno](https://www.gob.pe/36517-gestion-de-emergencias-desde-el-nivel-local-de-gobierno)
+- [PCM, Participación de los vecinos en el gobierno local](https://www.gob.pe/96495-participacion-de-los-vecinos-en-el-gobierno-local)
+- [Congreso, Ley 31254 sobre trabajo municipal y limpieza pública](https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31254-FTE.pdf)
+
+En limpieza pública, la Ley 31254 prohíbe la tercerización e intermediación laboral de los servicios que prestan los obreros municipales comprendidos en la norma. Verificar la vigencia y la modalidad legal aplicable antes de evaluar alternativas de gestión.

@@ -1,0 +1,41 @@
+# Clasificación interna de distritos
+
+Herramienta del equipo, no se publica en la web. Etiqueta cada distrito y dice qué soluciones del banco se activan, cómo hay que adaptarlas a ese lugar y qué falta averiguar.
+
+## La idea en una línea
+
+**La necesidad activa, el contexto adapta.** Una red de alertas se activa porque hubo lluvias o huaicos; que sea con megáfono por anexo (pueblo silencioso entre quebradas) o con sirenas de alta potencia y mensaje al celular (ciudad con tráfico) lo decide el contexto.
+
+## Archivos
+
+- `etiquetas.mjs`: vocabulario de unas 170 etiquetas en 23 familias, cada familia con la fuente donde se verifica. Incluye `derivadas()`, que calcula solas las etiquetas que salen de números (población, servicios, TIC, altitud, relieve), y `deducidas()`, que saca el contexto (ruido, clima) de otras etiquetas.
+- `distritos.mjs`: perfil de cada distrito. `num` con números del Censo 2025 y del directorio de centros poblados; `si` y `no` para lo comprobado que no sale de números (`'etiqueta?'` = solo indicio); `ev` con dónde, año y fuente de cada etiqueta.
+- `banco.mjs`: soluciones. Cada una tiene `necesidad` (lo único que activa), `excluye`, `viable` (suma a favor), `cubierto` (ya hay programa: revisar antes), `rasgos` y `ajustes`. Los ajustes comunes viven en `ajustesPorRasgo` (equipo-exterior, sonido, comunicacion, obra, traslado, digital, venta) y se aplican a todas las soluciones con ese rasgo.
+- `activar.mjs`: el cruce.
+
+## Uso
+
+```
+node interno/activar.mjs puyusca              # informe del distrito
+node interno/activar.mjs --todos              # matriz distritos x soluciones
+node interno/activar.mjs --sol alerta-comunal-clima
+node interno/activar.mjs --etiquetas          # vocabulario con fuentes
+node interno/activar.mjs --revisar            # solo valida
+```
+
+El informe trae: SE ACTIVAN (con dónde, ajustes de diseño y qué revisar antes), YA ATENDIDAS, CASI, SIN DATOS, QUÉ AVERIGUAR PRIMERO (ordenado por cuántas soluciones activa o define) y NO APLICAN.
+
+## Para llegar a todo el Perú
+
+1. Llenar `num` de los 1 892 distritos con un script sobre la API de cuadros interactivos del Censo 2025 (la misma consulta que se usó para Puyusca y Lampa) y el directorio de centros poblados. Eso solo ya decide unas 15 etiquetas por distrito.
+2. Cargar listas oficiales por ubigeo: escenario de heladas y friaje de CENEPRED, zona sísmica E.030, VRAEM, frontera, ANP y amortiguamiento, pasivos mineros, conflictos de la Defensoría, tipo MEF, RENAMU (nivel TI), OSIPTEL (señal).
+3. Lo que no tiene fuente nacional (ruido, faenas, desconfianza, robo de equipos) se llena a mano al investigar cada distrito.
+
+## Reglas de la casa
+
+- Un dato desconocido nunca activa ni descarta.
+- Activar significa "estudiarla aquí", no "proponerla". La ficha se adapta con la metodología (apartado 5.16).
+- Una solución se activa por un problema. El recurso (tener leche, tener una laguna) va en `viable`; en las de tipo `oportunidad` el recurso debe venir con una señal de demanda o de cuidado.
+- `peligro:*` es lo que ya pasó; `riesgo:*` es lo que dicen los escenarios oficiales aunque no haya pasado.
+- No escribir a mano lo que se calcula: `--revisar` avisa.
+- Etiqueta nueva: primero en `etiquetas.mjs` con su criterio y fuente.
