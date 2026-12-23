@@ -51,11 +51,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 20 | 140202 | Cañaris, Ferreñafe, Lambayeque | 84.5 | 12,593 | 69 % | 52 % | 14 % | 23 % | 6/6 | perfil publicado |
 | 21 | 211104 | Caracoto, San Roman, Puno | 84.1 | 10,089 | 94 % | 52 % | 10 % | 27 % | 6/6 | perfil publicado |
 | 22 | 210407 | Zepita, Chucuito, Puno | 83.9 | 21,577 | 39 % | 57 % | 16 % | 26 % | 6/6 | perfil publicado |
-| 23 | 160107 | Napo, Maynas, Loreto | 83.2 | 12,417 | 79 % | 59 % | 13 % | 20 % | 6/6 | pendiente |
-| 24 | 160210 | Santa Cruz, Alto Amazonas, Loreto | 83.2 | 4,661 | 93 % | 47 % | 48 % | 26 % | 6/6 | pendiente |
-| 25 | 160605 | Sarayacu, Ucayali, Loreto | 83.2 | 15,898 | 86 % | 14 % | 18 % | 31 % | 6/6 | pendiente |
-| 26 | 170202 | Fitzcarrald, Manu, Madre De Dios | 82.8 | 1,218 | 80 % | 63 % | 41 % | 26 % | 5/6 | pendiente |
-| 27 | 160106 | Mazan, Maynas, Loreto | 82.6 | 11,733 | 68 % | 52 % | 20 % | 22 % | 6/6 | pendiente |
+| 23 | 160107 | Napo, Maynas, Loreto | 83.2 | 12,417 | 79 % | 59 % | 13 % | 20 % | 6/6 | perfil publicado |
+| 24 | 160210 | Santa Cruz, Alto Amazonas, Loreto | 83.2 | 4,661 | 93 % | 47 % | 48 % | 26 % | 6/6 | perfil publicado |
+| 25 | 160605 | Sarayacu, Ucayali, Loreto | 83.2 | 15,898 | 86 % | 14 % | 18 % | 31 % | 6/6 | perfil publicado |
+| 26 | 170202 | Fitzcarrald, Manu, Madre De Dios | 82.8 | 1,218 | 80 % | 63 % | 41 % | 26 % | 5/6 | perfil publicado |
+| 27 | 160106 | Mazan, Maynas, Loreto | 82.6 | 11,733 | 68 % | 52 % | 20 % | 22 % | 6/6 | perfil publicado |
 | 28 | 160404 | San Pablo, Mariscal Ramon Castilla, Loreto | 82.1 | 13,497 | 78 % | 35 % | 12 % | 26 % | 6/6 | pendiente |
 | 29 | 120608 | Rio Tambo, Satipo, Junin | 81.9 | 38,569 | 65 % | 25 % | 30 % | 28 % | 6/6 | pendiente |
 | 30 | 210103 | Amantani, Puno, Puno | 81.4 | 3,387 | 84 % | 47 % | 5 % | 35 % | 6/6 | pendiente |
@@ -156,6 +156,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 20 | 140202 | Cañaris, Ferreñafe, Lambayeque | 84.5 | 12,593 | 69 % | 52 % | 14 % | 23 % | 6/6 | perfil publicado |
 | 21 | 211104 | Caracoto, San Roman, Puno | 84.1 | 10,089 | 94 % | 52 % | 10 % | 27 % | 6/6 | perfil publicado |
 | 22 | 210407 | Zepita, Chucuito, Puno | 83.9 | 21,577 | 39 % | 57 % | 16 % | 26 % | 6/6 | perfil publicado |
+| 23 | 160107 | Napo, Maynas, Loreto | 83.2 | 12,417 | 79 % | 59 % | 13 % | 20 % | 6/6 | perfil publicado |
+| 24 | 160210 | Santa Cruz, Alto Amazonas, Loreto | 83.2 | 4,661 | 93 % | 47 % | 48 % | 26 % | 6/6 | perfil publicado |
+| 25 | 160605 | Sarayacu, Ucayali, Loreto | 83.2 | 15,898 | 86 % | 14 % | 18 % | 31 % | 6/6 | perfil publicado |
+| 26 | 170202 | Fitzcarrald, Manu, Madre De Dios | 82.8 | 1,218 | 80 % | 63 % | 41 % | 26 % | 5/6 | perfil publicado |
+| 27 | 160106 | Mazan, Maynas, Loreto | 82.6 | 11,733 | 68 % | 52 % | 20 % | 22 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |

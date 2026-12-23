@@ -33,7 +33,79 @@ const callaru = ['Caretas · 4/9/2026', 'https://caretas.pe/nacional/loreto-ticu
 const mamagpampa = ['Perú Construye, con informe de la Contraloría · 11/5/2026', 'https://peruconstruye.net/2026/05/11/lambayeque-obra-de-salud-paralizada-canaris/']
 const balanceZepita = ['Radio Onda Azul · 10/10/2026', 'https://radioondaazul.com/alcalde-de-zepita-reconoce-compromisos-incumplidos-y-deja-obras-clave-para-la-proxima-gestion/']
 
+const contraloriaMazan = ['Contraloría · 20/1/2026', 'https://www.gob.pe/institucion/contraloria/noticias/1337896-contraloria-supervisa-obras-y-programas-sociales-en-mazan']
+const dragasLoreto = ['Energiminas, con el reporte MAAP · 17/8/2026', 'https://energiminas.com/2026/08/17/mas-de-700-dragas-mineras-en-loreto-entre-2025-y-2026-pese-a-controles-del-estado/']
+const sismo2019 = ['El Comercio · 28/5/2019', 'https://elcomercio.pe/peru/loreto/sector-educativo-afectado-sismo-loreto-noticia-ecpm-639272-noticia/']
+const yomibato = ['Actualidad Ambiental · 2/9/2024', 'https://www.actualidadambiental.pe/bebe-yomibato-comunidad-nativa/']
+const planManu = ['Actualidad Ambiental · 4/3/2026', 'https://www.actualidadambiental.pe/culminan-talleres-plan-de-desarrollo-manu/']
+
 export const perfiles = {
+  160107: {
+    nombre: 'Napo',
+    intro: 'El distrito del Napo se organiza alrededor de Santa Clotilde, donde está el principal establecimiento de salud del río. Casi ocho de cada diez viviendas no tienen red de agua ni pilón, y más de la mitad no tiene baño.',
+    dato: ['1 560', 'viviendas sin baño, de un total de 2 793 · 2025'],
+    hallazgos: [
+      ['Malaria', '469 casos hasta la semana 37 de 2026, frente a 565 en el mismo periodo de 2025. El distrito está en riesgo alto.', geresa],
+      ['Dragas en el río', 'Un monitoreo satelital publicado en 2026 incluye al Napo entre los ríos de Loreto con dragas de minería ilegal. No da una cifra propia para el distrito.', dragasLoreto],
+      ['Obras en la capital', 'En agosto de 2026 la región entregó más de 2 km de pistas y veredas en Santa Clotilde, por más de S/ 24 millones.', ['Diario La Región · 18/8/2026', 'https://diariolaregion.com/rene-chavez-cumple-con-santa-clotilde-y-entrega-obra-esperada-por-mas-de-70-anos/']],
+      ['Historias clínicas digitales', 'En enero de 2025 la PUCP anunció un plan piloto en el hospital de Santa Clotilde que funciona sin internet. No hallamos sus resultados.', ['Justo Medio · 6/1/2025', 'https://justomedio.com/estudiantes-peruanos-desarrollan-sistema-digital-de-historias-clinicas-para-comunidades-rurales/']],
+      ['Jóvenes que se organizan', 'En 2026 Santa Clotilde reunió a estudiantes de tres colegios en el primer congreso de jóvenes líderes napurunas.', ['Vicariato San José del Amazonas · 21/10/2026', 'https://www.sanjosedelamazonas.org/2026/10/21/1o-congreso-de-jovenes-lideres-napurunas-nuestra-identidad-nos-une-nuestro-liderazgo-nos-impulsa-y-nuestras-acciones-transforman/']],
+    ],
+    ideas: [aguaPorLocalidad, ['Análisis de mercurio', 'Medir agua, peces y personas en las comunidades cercanas a las dragas, y devolver los resultados en palabras claras.', 'Últimos estudios y qué laboratorio puede hacerlos.'], promotores, ['Invertir también fuera de la capital', 'Comparar en público cuánto se gasta en Santa Clotilde y cuánto en las otras 85 localidades.', 'Presupuesto ejecutado por localidad en los últimos cuatro años.'], banos],
+  },
+  160210: {
+    nombre: 'Santa Cruz',
+    intro: 'Santa Cruz vive a orillas del río Huallaga, en Alto Amazonas. De cada cien viviendas, 93 no tienen red de agua ni pilón, y casi la mitad no tiene luz.',
+    dato: ['541', 'viviendas sin energía eléctrica, de un total de 1 137 · 2025'],
+    hallazgos: [
+      ['Tos ferina', '38 casos hasta la semana 37 de 2026. Es el sexto distrito de Loreto con más casos, pese a su poca población.', geresa],
+      ['Expuesto a la crecida', 'En marzo de 2026 el Huallaga llegó al nivel de alerta roja en Yurimaguas. El Senamhi incluyó a Santa Cruz entre los centros poblados que podían afectarse.', ['Infobae · 22/3/2026', 'https://www.infobae.com/peru/2026/03/22/rio-huallaga-alcanza-nivel-critico-y-activa-alerta-roja-en-loreto-ocho-centros-poblados-en-riesgo-segun-el-senamhi/']],
+      ['También falta agua en la sequía', 'En 2023 la Defensoría identificó comunidades del distrito aisladas y con falta de alimentos y agua potable.', ['Defensoría del Pueblo · Informe 227', 'https://www.defensoria.gob.pe/wp-content/uploads/2024/10/Informe-defensorial-n.%C2%B0-227-.pdf']],
+      ['El sismo de 2019', 'El terremoto destruyó el puesto de salud de Huatapi y dañó la escuela y el puesto de Progreso. No hallamos si fueron reconstruidos.', sismo2019],
+      ['Pueblo indígena', '805 personas declararon haber aprendido a hablar en una lengua originaria distinta de las más extendidas. El cuadro censal no indica cuál.', censo2025],
+    ],
+    ideas: [vacunas, ['Agua para crecida y sequía', 'Lluvia almacenada y pozos elevados que sirvan en las dos temporadas.', 'Qué comunidades se quedan sin agua y en qué meses.'], ['Revisar lo que dañó el sismo', 'Visita a Huatapi y Progreso, y lista pública de lo que falta reconstruir.', 'Estado actual de cada escuela y puesto de salud.'], ['Aviso de crecida', 'Radio comunal conectada con la estación de Yurimaguas y puntos altos acordados.', 'Cuántas horas tarda la crecida en llegar a cada caserío.'], luzIdea],
+  },
+  160605: {
+    nombre: 'Sarayacu',
+    intro: 'En Sarayacu el río Ucayali se lleva pueblos enteros. En 2025 la erosión dejó sin casa a cientos de personas en Juancito, su localidad más poblada según el censo de 2017.',
+    dato: ['3 083', 'viviendas sin red de agua ni pilón · 2025'],
+    hallazgos: [
+      ['Juancito perdió sus casas', 'Hasta marzo de 2025, 930 personas habían perdido su vivienda por la erosión, según el centro regional de emergencias.', ['Andina · 22/3/2025', 'https://andina.pe/agencia/noticia-lluvias-loreto-suman-mas-20-mil-afectados-distritos-declarados-emergencia-1023256.aspx']],
+      ['Lejos de la ayuda', 'Desde Iquitos hasta Juancito se tarda unas 20 horas en deslizador.', ['Canal N · 4/3/2025', 'https://canaln.pe/peru/300-casas-colapsan-crecida-rio-ucayali-n481303']],
+      ['Reubicación en evaluación', 'En febrero de 2025 el alcalde dijo que buscaban alternativas para reubicar a las familias en riesgo, y que hacía falta mucha inversión. No hallamos un proyecto aprobado.', ['Exitosa · 9/2/2025', 'https://www.exitosanoticias.pe/exitosa-peru/loreto-erosion-terrenos-desborde-rio-ucayali-destruye-47-viviendas-san-juancito-n144812']],
+      ['Deforestación en Tierra Blanca', 'En marzo de 2025 se informó que la fiscalía ambiental investigaba el desbosque en tres colonias menonitas de la zona. No conocemos una sentencia.', ['Resumen Latinoamericano · 21/3/2025', 'https://www.resumenlatinoamericano.org/2025/03/21/peru-menonitas-el-desafio-pendiente-de-autoridades/']],
+      ['Miles sin estudiar', '2 353 de 7 640 personas de 3 a 24 años no asisten a un centro educativo: casi una de cada tres.', censo2025],
+    ],
+    ideas: [['Reubicación decidida por Juancito', 'Terreno seguro elegido con las familias, con agua, escuela y títulos antes de mudarse.', 'Avance del río cada año y dónde viven hoy los damnificados.'], ['Mapa de pueblos en riesgo', 'Medir la orilla después de cada creciente y avisar a tiempo.', 'Qué otras localidades pierden terreno.'], aguaPorLocalidad, ['Reglas claras para el bosque', 'Aplicar la misma ley a todos y publicar los permisos de cambio de uso.', 'Qué autorizaciones existen y cómo van las investigaciones.'], ['Volver a estudiar', 'Buscar casa por casa a quienes dejaron la escuela y ofrecer horarios y transporte posibles.', 'Por qué dejaron de ir y en qué localidades.']],
+  },
+  170202: {
+    nombre: 'Fitzcarrald',
+    intro: 'Fitzcarrald tiene poco más de 1 200 habitantes en 11 localidades, varias dentro del Parque Nacional del Manu. Una emergencia médica en Yomibato puede exigir más de una semana de viaje.',
+    dato: ['145', 'viviendas sin energía eléctrica, de un total de 353 · 2025'],
+    hallazgos: [
+      ['Una emergencia sin salida rápida', 'En agosto de 2024 murió un bebé en Yomibato, y su hermana fue evacuada en helicóptero días después. Por río, con poca agua, el viaje puede pasar de una semana.', yomibato],
+      ['Dos trabajadores de salud', 'En ese momento Yomibato, con más de 500 habitantes según la nota, no tenía médico: atendían un licenciado y un técnico en enfermería.', yomibato],
+      ['Un plan hasta 2040', 'En 2026 un taller en Boca Manu reunió a comunidades y autoridades para definir prioridades, con dos intérpretes matsigenkas.', planManu],
+      ['Vecinos en aislamiento', 'Los mashco piro viven en la zona y aparecen con regularidad junto al río Manu. El puesto Nomole, del Ministerio de Cultura y Fenamad, busca evitar conflictos.', ['La Nación · 3/11/2025', 'https://www.lanacion.com.ar/el-mundo/la-lucha-para-proteger-a-los-mashco-piro-la-tribu-aislada-en-la-amazonia-de-peru-nid03112025/']],
+      ['Una carretera discutida', 'En 2023 el Congreso impulsó una vía de Boca Manu a Boca Colorado. La SPDA advirtió riesgos para seis comunidades y para pueblos en aislamiento. No conocemos su estado actual.', ['Inforegión · 25/11/2023', 'https://inforegion.pe/madre-de-dios-carretera-afectara-pueblos-en-aislamiento-comunidades-nativas-y-areas-naturales-protegidas/']],
+    ],
+    ideas: [['Evacuación acordada de antemano', 'Un convenio escrito con salud y Fuerzas Armadas que diga quién autoriza el vuelo y en cuánto tiempo.', 'Cuántas emergencias hubo y cuánto tardó cada una.'], ['Nutrición infantil en las cabeceras', 'Controles y alimentos acordados con las familias matsigenkas, en su lengua.', 'Cuántos niños tienen bajo peso en cada comunidad.'], ['No contacto, sin excepciones', 'Personal, radio y vacunas al día para los puestos y las comunidades vecinas a los mashco piro.', 'Qué puestos funcionan y con cuántas personas.'], ['Luz y agua a pequeña escala', 'Sistemas solares y de agua que cada comunidad pueda mantener.', 'Reglas del parque y repuestos disponibles.'], ['Cumplir el plan de 2040', 'Publicar cada año qué prioridad de cada comunidad recibió presupuesto.', 'Versión aprobada del plan y sus proyectos.']],
+  },
+  160106: {
+    nombre: 'Mazán',
+    intro: 'En Mazán la malaria bajó mucho en 2026, pero las dragas se multiplicaron en su río. En enero, alimentos para más de 600 niños y adultos mayores seguían guardados sin repartir.',
+    dato: ['1 900', 'viviendas sin red de agua ni pilón · 2025'],
+    hallazgos: [
+      ['Alimentos que no llegaron', 'La Contraloría halló unas 2 000 latas de leche y 600 kilos de mezcla de cereales sin distribuir desde diciembre de 2025, en condiciones de almacenamiento inadecuadas.', contraloriaMazan],
+      ['Fallas en un colegio nuevo', 'En el inicial 334 Arriba Perú, con más de S/ 6 millones de inversión, encontró pisos dañados por humedad y polillas en las puertas.', contraloriaMazan],
+      ['Un centro de salud en un hotel', 'En 2023 el establecimiento funcionaba en un hospedaje municipal. Se anunció un proyecto de S/ 37 millones a cargo de la región; no hallamos su avance.', ['Congreso · 19/7/2023', 'https://comunicaciones.congreso.gob.pe/noticias/mesa-de-trabajo-analiza-problematicas-sociales-en-el-distrito-de-mazan-loreto']],
+      ['Más dragas en 2026', 'De las 72 detecciones satelitales de dragas en el río Mazán desde 2021, 55 son de 2026.', ['Conservación Amazónica · 21/9/2026', 'https://acca.org.pe/en/loreto-suma-263-nuevas-concesiones-mineras-en-2026-mientras-aumenta-la-presion-sobre-sus-rios/']],
+      ['Menos malaria', '159 casos hasta la semana 37 de 2026. En el mismo periodo de 2025 fueron 524.', geresa],
+      ['Concesión eléctrica', 'En marzo de 2026 el Estado otorgó una concesión rural para distribuir electricidad en el centro poblado Mazán.', ['Rubén Félix, con la RD 0034-2026-MINEM/DGE · 1/5/2026', 'https://rubenfelix.ing/2026/05/01/concesion-electrica-rural-esde-selva-mazan-loreto/']],
+    ],
+    ideas: [['Calendario del Vaso de Leche', 'Publicar entregas por comité y planificar los viajes según el nivel del río.', 'Si los 36 comités ya recibieron lo pendiente.'], ['Seguimiento al centro de salud', 'Expediente, terreno y cronograma a la vista, con visita pública cada tres meses.', 'En qué etapa está el proyecto anunciado en 2023.'], ['Vigilar el río Mazán', 'Aviso rápido de dragas a la autoridad, sin exponer a los vecinos.', 'Qué respuesta tuvieron las alertas de 2026.'], ['No bajar la guardia con la malaria', 'Mantener pruebas y promotores aunque haya menos casos.', 'Qué explica la bajada y si se detectan todos los casos.'], aguaPorLocalidad],
+  },
   250204: {
     nombre: 'Yurúa',
     intro: 'Yurúa, en la frontera con Brasil, tiene menos de dos mil habitantes y seis pueblos indígenas. Para llegar a Pucallpa se depende del avión, y una emergencia médica puede esperar días.',
