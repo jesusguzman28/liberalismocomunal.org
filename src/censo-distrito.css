@@ -1,0 +1,18 @@
+.censo-tabla-wrap{overflow-x:auto;background:#fffdf8;border:1px solid #c9c3b7}
+.censo-tabla{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.censo-tabla th,.censo-tabla td{padding:14px 18px;text-align:right;border-bottom:1px solid #e4ddcf;vertical-align:top}
+.censo-tabla th:first-child{text-align:left;min-width:190px}
+.censo-tabla thead th{font-size:12px;color:var(--muted)}
+.censo-tabla tbody tr:last-child>*{border-bottom:0}
+.censo-tabla td:nth-child(n+3){white-space:nowrap}
+.censo-tabla td span{display:block;font-size:12px;color:var(--muted)}
+.censo-barra{position:relative;height:8px;background:#e9e3d6;margin-top:10px}
+.censo-barra i{display:block;height:100%;background:#4f8371}
+.censo-barra em{position:absolute;top:-3px;width:2px;height:14px;background:#15312e}
+.censo-nota{font-size:13px;line-height:1.6;color:var(--muted);margin:14px 0 0}
+.censo-subtitulo{font:700 28px 'Alegreya',serif;margin:42px 0 18px}
+.territorial-research .research-priorities article p{font-size:14px;line-height:1.6;color:#40514e;margin:0 0 10px}
+.censo-localidades{margin-top:30px}
+.censo-localidades summary{cursor:pointer;font-weight:700;padding:12px 0}
+.censo-localidades .censo-tabla-wrap{max-height:460px;overflow:auto}
+@media(max-width:650px){.censo-tabla th,.censo-tabla td{padding:12px 9px}.censo-tabla{font-size:13px}.censo-tabla th:first-child{min-width:120px}}

@@ -7,6 +7,7 @@ import { districtPath } from '../src/district-url.js'
 import { lampaTitle, lampaDescription, lampaProjects } from '../src/data/lampa.js'
 import { puyuscaTitle, puyuscaDescription, puyuscaProjects } from '../src/data/puyusca.js'
 import { perfiles } from '../src/data/perfiles-editorial.js'
+import { brechas, formato } from '../src/censo-indicadores.js'
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)))
 const dist = join(root, 'dist')
@@ -37,11 +38,22 @@ editorial['050801'] = {
   heading: 'Pausa, Páucar del Sara Sara, Ayacucho', figure: '',
   body: path => pausaTopics.map(([id, title, text]) => `<article><h2><a href="${path}?problema=${id}">${escapeHtml(title)}</a></h2><p>${escapeHtml(text)}</p></article>`).join(''),
 }
+const provinciaDe = ubigeo => titleCase(places.find(place => place.ubigeo === ubigeo).provincia).replace('Maranon', 'Marañón').replace(' Del ', ' del ')
+const censo = {}
+// Tabla del Censo 2025 para el HTML de los distritos sin investigación propia.
+function tablaCenso(ubigeo) {
+  const dep = ubigeo.slice(0, 2)
+  censo[dep] ??= JSON.parse(readFileSync(join(root, 'public', 'datos', 'censo', `${dep}.json`), 'utf8'))
+  const datos = censo[dep].distritos[ubigeo]
+  if (!datos) return ''
+  const filas = brechas(datos.n, censo[dep].nacional).map(b => `<tr><th>${escapeHtml(b.titulo)}</th><td>${formato(b.cantidad)} de ${formato(b.total)} ${b.unidad}</td><td>${formato(b.aqui)} %</td><td>${formato(b.pais)} %</td></tr>`).join('')
+  return `<section><h2>Censo 2025</h2><p>${formato(datos.n.pob)} habitantes censados.</p><table><thead><tr><th>Carencia</th><th>Cantidad</th><th>Distrito</th><th>Perú</th></tr></thead><tbody>${filas}</tbody></table><p>Fuente: INEI, Censo 2025.</p></section>`
+}
 // Perfiles preliminares: el HTML estático lleva la misma evidencia que la página.
 for (const [ubigeo, perfil] of Object.entries(perfiles)) editorial[ubigeo] = {
   title: `${perfil.nombre}, Loreto: agua, salud y necesidades del distrito | Liberalismo Comunal`,
-  description: `Perfil preliminar de ${perfil.nombre}, Datem del Marañón, con datos del Censo 2025 y fuentes públicas: agua, saneamiento, electricidad, salud y localidades.`,
-  heading: `${perfil.nombre}, Datem del Marañón, Loreto`, figure: '',
+  description: `Perfil preliminar de ${perfil.nombre}, ${provinciaDe(ubigeo)}, con datos del Censo 2025 y fuentes públicas: agua, saneamiento, electricidad, salud y localidades.`,
+  heading: `${perfil.nombre}, ${provinciaDe(ubigeo)}, Loreto`, figure: '',
   body: () => `<p>${escapeHtml(perfil.intro)}</p><p>Perfil preliminar, sin consulta a las comunidades. Revisión del 23 de diciembre de 2026.</p><h2>Lo que sabemos</h2>${perfil.hallazgos.map(([title, text, [label, url]]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} <a href="${escapeHtml(url)}">${escapeHtml(label)}</a></p></article>`).join('')}<h2>Por dónde empezar</h2>${perfil.ideas.map(([title, text, before]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} Antes hay que saber: ${escapeHtml(before)}</p></article>`).join('')}`,
 }
 
@@ -74,6 +86,7 @@ for (const place of places) {
       .replace(/<link rel="canonical" href="[^"]*"\s*\/>/, `<link rel="canonical" href="${url}" />`)
       .replace(/<main>[\s\S]*?<\/main>/, `<main><h1>${published.heading}</h1><p>${description}</p>${published.figure}${projects}<p><a href="/mi-distrito/">Explorar otro distrito</a></p></main>`)
   }
+  if (!published) html = html.replace('</main>', `${tablaCenso(place.ubigeo)}</main>`)
   const output = join(dist, path, 'index.html')
   mkdirSync(dirname(output), { recursive: true })
   writeFileSync(output, html)

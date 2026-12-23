@@ -6,7 +6,7 @@ import json, os, re, sys
 txt, dep = sys.argv[1], sys.argv[2]
 N = r'(\d{1,3}(?: \d{3})*|-)'
 num = lambda s: 0 if s == '-' else int(s.replace(' ', ''))
-dist, lug, d = re.compile(r'\s*(\d{6})\s+DISTRITO\s+(.+?)\s{2,}' + N + r'\s'), re.compile(r'\s*(\d{4})\s{2,}(\S.*?)\s{2,}([A-ZÁÉÍÓÚ][a-záéíóú]+(?: [A-Z][a-z]+)*)\s+(\d{1,3}(?: \d{3})*)\s{2,}' + N + r'\s'), {}
+dist, lug, d = re.compile(r'\s*(\d{6})\s+DISTRITO\s+(.+?)\s{2,}' + N + r'\s'), re.compile(r'\s*(\d{4})\s+(\S.*?)\s+(Chala|Costa|Yunga marítima|Yunga fluvial|Quechua|Suni|Puna|Janca|Rupa Rupa|Omagua)\s+(\d{1,3}(?: \d{3})*)\s{2,}' + N + r'\s'), {}
 u = None
 for x in open(txt):
     if m := dist.match(x):

@@ -13,7 +13,35 @@ const vacunas = ['Vacunación por río con regreso asegurado', 'Un calendario po
 const luzIdea = ['Mapa de las comunidades que siguen sin luz', 'Cruzar la lista del proyecto nacional con las viviendas sin energía antes de pedir otra inversión.', 'Avance por localidad en la Dirección General de Electrificación Rural.']
 const banos = ['Baños decididos por cada comunidad', 'Acordar en asamblea la solución y el cuidado de cada baño, según el suelo y el espacio de cada familia.', 'Zonas inundables y altura del agua subterránea: un hoyo común puede contaminar.']
 
+const progreso = ['PNSR · 19/5/2025', 'https://www.gob.pe/institucion/pnsr/noticias/1170932-pnsr-invierte-mas-de-s-12-millones-en-sistema-de-agua-y-saneamiento-para-comunidad-nativa-de-progreso-en-loreto']
+
 export const perfiles = {
+  160305: {
+    nombre: 'Urarinas',
+    intro: 'Urarinas es uno de los distritos con más carencias del país según el Censo 2025. En 2026 fue además el centro del brote de tos ferina en Loreto, que golpeó a las comunidades del río Chambira.',
+    dato: ['202', 'casos de tos ferina · enero a setiembre 2026'],
+    hallazgos: [
+      ['Tos ferina', 'Urarinas registró 202 casos hasta la semana 37 de 2026, más de un tercio de los de Loreto. De las 16 muertes que notificó la región, entre confirmadas y probables, 11 fueron del distrito.', geresa],
+      ['La alerta de las federaciones', 'En abril de 2026, dos federaciones urarinas del Chambira denunciaron falta de respuesta y exigieron la emergencia sanitaria. Hablaron de decenas de muertes, una cifra mayor que la oficial.', ['El Búho · 30/4/2026', 'https://elbuho.pe/2026/04/pueblos-urarina-exigen-emergencia-sanitaria-ante-brote-de-tos-ferina-y-malaria-en-el-rio-chambira/']],
+      ['Emergencia por 90 días', 'El 14 de mayo de 2026 el Gobierno declaró la emergencia sanitaria en la provincia de Loreto. No hallamos si se prorrogó ni su informe final.', ['Presidencia · 14/5/2026', 'https://www.gob.pe/institucion/presidencia/noticias/1391435-gobierno-declara-emergencia-sanitaria-en-loreto-por-riesgo-de-tosferina']],
+      ['Brigadas desplegadas', 'En julio de 2026 el MINSA informó que doce brigadas atendían a las comunidades de la red Loreto-Nauta y que evaluaría la vacunación lograda. No hallamos ese resultado.', ['MINSA · 7/7/2026', 'https://www.gob.pe/institucion/minsa/noticias/1415946-loreto-minsa-supervisa-el-cumplimiento-de-metas-sanitarias-ante-emergencia-por-tos-ferina-en-comunidades-nativas']],
+      ['Malaria', '962 casos hasta la semana 37 de 2026. Los de falciparum bajaron de 740 a 260 frente al mismo periodo de 2025.', geresa],
+    ],
+    ideas: [vacunas, ['Publicar el balance de la emergencia', 'Que se conozca cuántos niños completaron sus vacunas, qué se gastó y qué comunidades faltan.', 'El informe que el decreto obliga a presentar al terminar la emergencia.'], ['Agua segura comunidad por comunidad', 'Comparar lluvia recogida en techos, pozo y filtro en casa.', 'De dónde toma agua cada comunidad y qué calidad tiene.'], banos, promotores],
+  },
+  160202: {
+    nombre: 'Balsapuerto',
+    intro: 'En Balsapuerto viven comunidades shawi. En una de ellas, Progreso, se inauguraron en 2025 sistemas de agua de lluvia y baños: una experiencia cercana que se puede evaluar antes de repetirla.',
+    dato: ['49', 'casos de tos ferina · enero a setiembre 2026'],
+    hallazgos: [
+      ['Una obra para aprender', 'En mayo de 2025 el PNSR inauguró en Progreso 134 baños de tipo compostera y 134 sistemas de agua de lluvia para 497 personas, con S/ 12,3 millones. Falta conocer cómo funcionan hoy.', progreso],
+      ['Tos ferina en aumento', '49 casos hasta la semana 37 de 2026, frente a 2 en el mismo periodo de 2025. El boletín cuenta tres fallecidos del distrito: dos confirmados y uno probable.', geresa],
+      ['Sequía de 2024', 'En noviembre de 2024 la municipalidad repartió ayuda en el distrito a las familias afectadas por la sequía. Un sistema de lluvia debe prever esos meses.', ['Municipalidad de Balsapuerto · 12/11/2024', 'https://www.gob.pe/institucion/munibalsapuerto/noticias/1061137-inicia-distribucion-de-ayuda-humanitaria-en-balsapuerto-para-comunidades-afectadas-por-la-sequia']],
+      ['Saneamiento anunciado en 2017', 'Ese año se destinaron S/ 37,9 millones a una obra de agua y saneamiento en el distrito. No hallamos su resultado.', ['Andina · 9/8/2017', 'https://andina.pe/agencia/noticia-loreto-destinan-s-379-millones-para-obra-saneamiento-balsapuerto-677950.aspx']],
+      ['Malaria', '74 casos hasta la semana 37 de 2026.', geresa],
+    ],
+    ideas: [['Evaluar Progreso antes de repetirlo', 'Preguntar a las familias qué usan, qué se dañó y cuánto cuesta mantenerlo.', 'La obra costó cerca de S/ 24 750 por habitante: hay que comparar opciones más económicas.'], ['Cuentas claras de la obra de 2017', 'Publicar qué comunidades recibieron agua y baños, y cuáles siguen esperando.', 'Liquidación y estado de cada sistema en el PNSR.'], vacunas, banos, ['Reserva de agua para la sequía', 'Tanques y fuentes de respaldo definidos con cada comunidad.', 'Qué comunidades se quedaron sin agua en 2024 y por cuánto tiempo.']],
+  },
   160706: {
     nombre: 'Andoas',
     intro: 'Andoas reúne 83 localidades en la cuenca del Pastaza y sus afluentes, muchas de pueblos indígenas. Ninguna pasaba de 825 habitantes en 2017: aquí una sola obra central no alcanza a todos.',

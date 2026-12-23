@@ -21,6 +21,8 @@ Herramienta del equipo, no se publica en la web. Etiqueta cada distrito y dice q
 
 - `PROGRAMA.md` y `datos/programa.csv`: orden de trabajo de los distritos por necesidad. Se regeneran con `node interno/programa.mjs`; con un ubigeo explica su puntaje.
 - `censo-descargar.mjs`: baja los cuadros del Censo 2025 a `datos/censo2025/`. `censo.mjs` los lee y arma el `num` de cualquier distrito.
+- `publicar-censo.mjs`: escribe `public/datos/censo/`, los datos que muestran todos los distritos en la web. `publicar-perfiles.mjs` hace lo mismo con los perfiles investigados.
+- `localidades-extraer.py`: lee el directorio de centros poblados 2017. Guarda 1 870 de 1 874 distritos; Chimbote, Ica, San Juan de Lurigancho e Iquitos quedan fuera porque su suma no cuadra.
 - Al empezar un distrito: agregar su perfil en `distritos.mjs` con `num: numerosDe('ubigeo')` y su ficha en `content/territorial/`. Pasa solo a «en investigación».
 
 ## Uso

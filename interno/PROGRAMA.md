@@ -30,9 +30,9 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | N.º | Ubigeo | Distrito | Puntaje | Hab. | Sin agua | Desagüe | Sin luz | No estudia | Firmeza | Estado |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 1 | 160706 | Andoas, Datem Del Marañon, Loreto | 97.6 | 17,756 | 74 % | 78 % | 74 % | 26 % | 6/6 | perfil publicado |
-| 2 | 160305 | Urarinas, Loreto, Loreto | 97.0 | 17,195 | 86 % | 54 % | 20 % | 32 % | 6/6 | pendiente |
+| 2 | 160305 | Urarinas, Loreto, Loreto | 97.0 | 17,195 | 86 % | 54 % | 20 % | 32 % | 6/6 | perfil publicado |
 | 3 | 250203 | Tahuania, Atalaya, Ucayali | 96.5 | 10,222 | 89 % | 49 % | 55 % | 30 % | 6/6 | pendiente |
-| 4 | 160202 | Balsapuerto, Alto Amazonas, Loreto | 91.2 | 24,734 | 89 % | 76 % | 52 % | 24 % | 6/6 | pendiente |
+| 4 | 160202 | Balsapuerto, Alto Amazonas, Loreto | 91.2 | 24,734 | 89 % | 76 % | 52 % | 24 % | 6/6 | perfil publicado |
 | 5 | 160702 | Cahuapanas, Datem Del Marañon, Loreto | 91.0 | 11,411 | 97 % | 93 % | 52 % | 27 % | 6/6 | perfil publicado |
 | 6 | 010403 | Rio Santiago, Condorcanqui, Amazonas | 90.9 | 22,216 | 64 % | 55 % | 56 % | 26 % | 6/6 | pendiente |
 | 7 | 160704 | Morona, Datem Del Marañon, Loreto | 89.5 | 10,374 | 86 % | 76 % | 60 % | 25 % | 6/6 | perfil publicado |
@@ -135,6 +135,8 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | N.º | Ubigeo | Distrito | Puntaje | Hab. | Sin agua | Desagüe | Sin luz | No estudia | Firmeza | Estado |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 1 | 160706 | Andoas, Datem Del Marañon, Loreto | 97.6 | 17,756 | 74 % | 78 % | 74 % | 26 % | 6/6 | perfil publicado |
+| 2 | 160305 | Urarinas, Loreto, Loreto | 97.0 | 17,195 | 86 % | 54 % | 20 % | 32 % | 6/6 | perfil publicado |
+| 4 | 160202 | Balsapuerto, Alto Amazonas, Loreto | 91.2 | 24,734 | 89 % | 76 % | 52 % | 24 % | 6/6 | perfil publicado |
 | 5 | 160702 | Cahuapanas, Datem Del Marañon, Loreto | 91.0 | 11,411 | 97 % | 93 % | 52 % | 27 % | 6/6 | perfil publicado |
 | 7 | 160704 | Morona, Datem Del Marañon, Loreto | 89.5 | 10,374 | 86 % | 76 % | 60 % | 25 % | 6/6 | perfil publicado |
 | 12 | 160705 | Pastaza, Datem Del Marañon, Loreto | 88.9 | 10,865 | 76 % | 67 % | 36 % | 26 % | 6/6 | perfil publicado |
