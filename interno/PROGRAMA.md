@@ -259,16 +259,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 218 | 210708 | Pucara, Lampa, Puno | 63.8 | 5,910 | 43 % | 40 % | 13 % | 18 % | 0/6 | perfil publicado |
 | 219 | 210106 | Chucuito, Puno, Puno | 63.7 | 7,099 | 32 % | 46 % | 5 % | 20 % | 0/6 | perfil publicado |
 | 220 | 060309 | Sorochuco, Celendin, Cajamarca | 63.7 | 8,022 | 38 % | 38 % | 9 % | 20 % | 0/6 | perfil publicado |
-| 221 | 210401 | Juli, Chucuito, Puno | 63.7 | 21,734 | 31 % | 42 % | 9 % | 17 % | 0/6 | pendiente |
-| 222 | 050410 | Uchuraccay, Huanta, Ayacucho | 63.7 | 4,630 | 35 % | 36 % | 13 % | 27 % | 0/6 | pendiente |
-| 223 | 050511 | Oronccoy, La Mar, Ayacucho | 63.6 | 1,190 | 49 % | 39 % | 21 % | 19 % | 0/6 | pendiente |
-| 224 | 140305 | Mochumi, Lambayeque, Lambayeque | 63.6 | 22,707 | 61 % | 33 % | 4 % | 23 % | 0/6 | pendiente |
-| 225 | 200301 | Huancabamba, Huancabamba, Piura | 63.6 | 29,321 | 42 % | 24 % | 14 % | 22 % | 0/6 | pendiente |
-| 226 | 211201 | Sandia, Sandia, Puno | 63.5 | 10,157 | 37 % | 34 % | 9 % | 24 % | 0/6 | pendiente |
-| 227 | 120303 | Pichanaqui, Chanchamayo, Junin | 63.5 | 41,666 | 48 % | 13 % | 9 % | 26 % | 0/6 | pendiente |
-| 228 | 100311 | Marias, Dos De Mayo, Huanuco | 63.4 | 6,336 | 34 % | 33 % | 10 % | 28 % | 0/6 | pendiente |
-| 229 | 210303 | Ayapata, Carabaya, Puno | 63.4 | 11,352 | 29 % | 32 % | 17 % | 25 % | 0/6 | pendiente |
-| 230 | 040603 | Cayarani, Condesuyos, Arequipa | 63.3 | 2,963 | 46 % | 35 % | 19 % | 24 % | 0/6 | pendiente |
+| 221 | 210401 | Juli, Chucuito, Puno | 63.7 | 21,734 | 31 % | 42 % | 9 % | 17 % | 0/6 | perfil publicado |
+| 222 | 050410 | Uchuraccay, Huanta, Ayacucho | 63.7 | 4,630 | 35 % | 36 % | 13 % | 27 % | 0/6 | perfil publicado |
+| 223 | 050511 | Oronccoy, La Mar, Ayacucho | 63.6 | 1,190 | 49 % | 39 % | 21 % | 19 % | 0/6 | perfil publicado |
+| 224 | 140305 | Mochumi, Lambayeque, Lambayeque | 63.6 | 22,707 | 61 % | 33 % | 4 % | 23 % | 0/6 | perfil publicado |
+| 225 | 200301 | Huancabamba, Huancabamba, Piura | 63.6 | 29,321 | 42 % | 24 % | 14 % | 22 % | 0/6 | perfil publicado |
+| 226 | 211201 | Sandia, Sandia, Puno | 63.5 | 10,157 | 37 % | 34 % | 9 % | 24 % | 0/6 | perfil publicado |
+| 227 | 120303 | Pichanaqui, Chanchamayo, Junin | 63.5 | 41,666 | 48 % | 13 % | 9 % | 26 % | 0/6 | perfil publicado |
+| 228 | 100311 | Marias, Dos De Mayo, Huanuco | 63.4 | 6,336 | 34 % | 33 % | 10 % | 28 % | 0/6 | perfil publicado |
+| 229 | 210303 | Ayapata, Carabaya, Puno | 63.4 | 11,352 | 29 % | 32 % | 17 % | 25 % | 0/6 | perfil publicado |
+| 230 | 040603 | Cayarani, Condesuyos, Arequipa | 63.3 | 2,963 | 46 % | 35 % | 19 % | 24 % | 0/6 | perfil publicado |
 | 231 | 211002 | Ananea, San Antonio De Putina, Puno | 63.2 | 6,913 | 70 % | 23 % | 9 % | 23 % | 0/6 | pendiente |
 | 232 | 210209 | Potoni, Azangaro, Puno | 63.2 | 4,087 | 50 % | 36 % | 32 % | 21 % | 0/6 | pendiente |
 | 233 | 210114 | Tiquillaca, Puno, Puno | 63.1 | 1,997 | 51 % | 37 % | 12 % | 21 % | 0/6 | pendiente |
@@ -669,6 +669,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 218 | 210708 | Pucara, Lampa, Puno | 63.8 | 5,910 | 43 % | 40 % | 13 % | 18 % | 0/6 | perfil publicado |
 | 219 | 210106 | Chucuito, Puno, Puno | 63.7 | 7,099 | 32 % | 46 % | 5 % | 20 % | 0/6 | perfil publicado |
 | 220 | 060309 | Sorochuco, Celendin, Cajamarca | 63.7 | 8,022 | 38 % | 38 % | 9 % | 20 % | 0/6 | perfil publicado |
+| 221 | 210401 | Juli, Chucuito, Puno | 63.7 | 21,734 | 31 % | 42 % | 9 % | 17 % | 0/6 | perfil publicado |
+| 222 | 050410 | Uchuraccay, Huanta, Ayacucho | 63.7 | 4,630 | 35 % | 36 % | 13 % | 27 % | 0/6 | perfil publicado |
+| 223 | 050511 | Oronccoy, La Mar, Ayacucho | 63.6 | 1,190 | 49 % | 39 % | 21 % | 19 % | 0/6 | perfil publicado |
+| 224 | 140305 | Mochumi, Lambayeque, Lambayeque | 63.6 | 22,707 | 61 % | 33 % | 4 % | 23 % | 0/6 | perfil publicado |
+| 225 | 200301 | Huancabamba, Huancabamba, Piura | 63.6 | 29,321 | 42 % | 24 % | 14 % | 22 % | 0/6 | perfil publicado |
+| 226 | 211201 | Sandia, Sandia, Puno | 63.5 | 10,157 | 37 % | 34 % | 9 % | 24 % | 0/6 | perfil publicado |
+| 227 | 120303 | Pichanaqui, Chanchamayo, Junin | 63.5 | 41,666 | 48 % | 13 % | 9 % | 26 % | 0/6 | perfil publicado |
+| 228 | 100311 | Marias, Dos De Mayo, Huanuco | 63.4 | 6,336 | 34 % | 33 % | 10 % | 28 % | 0/6 | perfil publicado |
+| 229 | 210303 | Ayapata, Carabaya, Puno | 63.4 | 11,352 | 29 % | 32 % | 17 % | 25 % | 0/6 | perfil publicado |
+| 230 | 040603 | Cayarani, Condesuyos, Arequipa | 63.3 | 2,963 | 46 % | 35 % | 19 % | 24 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
