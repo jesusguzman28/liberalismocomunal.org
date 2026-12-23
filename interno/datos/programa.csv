@@ -139,16 +139,16 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 138,101104,Huanuco,Yarowilca,Aparicio Pomares,69.0,4729,42.0,39.4,18.7,93.5,0.5,25.9,70.7,51.1,0,perfil publicado
 139,250303,Ucayali,Padre Abad,Curimana,69.0,12765,62.5,18.3,12.3,56.4,5.3,29.8,62.4,45.1,1,perfil publicado
 140,080807,Cusco,Espinar,Suyckutambo,68.7,2049,77.0,27.8,21.9,42.5,3.6,21.1,86.0,89.1,1,perfil publicado
-141,130907,La Libertad,Sanchez Carrion,Sarin,68.6,9815,19.1,41.7,18.3,94.2,1.7,33.1,50.7,61.2,1,pendiente
-142,060504,Cajamarca,Contumaza,Guzmango,68.6,2609,23.8,43.8,29.0,96.5,0.5,30.2,80.1,81.3,1,pendiente
-143,210602,Puno,Huancane,Cojata,68.6,3709,58.4,41.6,12.8,10.7,5.2,22.5,76.6,73.5,0,pendiente
-144,210403,Puno,Chucuito,Huacullani,68.5,6123,30.0,47.5,17.6,39.6,3.4,22.2,88.0,71.6,0,pendiente
-145,211004,Puno,San Antonio De Putina,Quilcapuncu,68.5,5915,41.9,40.0,23.7,9.0,4.7,26.1,58.1,75.1,0,pendiente
-146,200201,Piura,Ayabaca,Ayabaca,68.4,31822,23.3,42.5,10.9,83.9,1.8,22.4,76.4,46.7,1,pendiente
-147,060308,Cajamarca,Celendin,Oxamarca,68.4,5793,44.1,43.3,9.6,94.0,0.5,22.8,84.8,62.2,0,pendiente
-148,050619,Ayacucho,Lucanas,Sancos,68.4,5882,69.5,47.7,5.9,52.6,4.1,22.0,31.1,32.8,1,pendiente
-149,050613,Ayacucho,Lucanas,Otoca,68.3,2012,62.8,48.6,9.4,75.6,3.6,21.0,57.3,53.1,1,pendiente
-150,200304,Piura,Huancabamba,Huarmaca,68.2,38417,10.8,40.1,17.9,88.3,1.1,23.1,83.9,54.9,2,pendiente
+141,130907,La Libertad,Sanchez Carrion,Sarin,68.6,9815,19.1,41.7,18.3,94.2,1.7,33.1,50.7,61.2,1,perfil publicado
+142,060504,Cajamarca,Contumaza,Guzmango,68.6,2609,23.8,43.8,29.0,96.5,0.5,30.2,80.1,81.3,1,perfil publicado
+143,210602,Puno,Huancane,Cojata,68.6,3709,58.4,41.6,12.8,10.7,5.2,22.5,76.6,73.5,0,perfil publicado
+144,210403,Puno,Chucuito,Huacullani,68.5,6123,30.0,47.5,17.6,39.6,3.4,22.2,88.0,71.6,0,perfil publicado
+145,211004,Puno,San Antonio De Putina,Quilcapuncu,68.5,5915,41.9,40.0,23.7,9.0,4.7,26.1,58.1,75.1,0,perfil publicado
+146,200201,Piura,Ayabaca,Ayabaca,68.4,31822,23.3,42.5,10.9,83.9,1.8,22.4,76.4,46.7,1,perfil publicado
+147,060308,Cajamarca,Celendin,Oxamarca,68.4,5793,44.1,43.3,9.6,94.0,0.5,22.8,84.8,62.2,0,perfil publicado
+148,050619,Ayacucho,Lucanas,Sancos,68.4,5882,69.5,47.7,5.9,52.6,4.1,22.0,31.1,32.8,1,perfil publicado
+149,050613,Ayacucho,Lucanas,Otoca,68.3,2012,62.8,48.6,9.4,75.6,3.6,21.0,57.3,53.1,1,perfil publicado
+150,200304,Piura,Huancabamba,Huarmaca,68.2,38417,10.8,40.1,17.9,88.3,1.1,23.1,83.9,54.9,2,perfil publicado
 151,120504,Junin,Junin,Ulcumayo,68.2,5353,36.2,54.5,6.4,80.2,2.7,23.8,77.4,76.1,0,pendiente
 152,100103,Huanuco,Huanuco,Chinchao,68.1,14990,50.1,32.8,8.3,79.0,1.5,26.7,60.1,52.7,0,pendiente
 153,140205,Lambayeque,Ferreñafe,Pitipo,68.1,24508,51.9,31.9,6.7,61.3,2.8,23.9,54.8,61.9,1,pendiente

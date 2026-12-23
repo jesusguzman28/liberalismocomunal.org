@@ -174,16 +174,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 138 | 101104 | Aparicio Pomares, Yarowilca, Huanuco | 69.0 | 4,729 | 42 % | 39 % | 19 % | 26 % | 0/6 | perfil publicado |
 | 139 | 250303 | Curimana, Padre Abad, Ucayali | 69.0 | 12,765 | 62 % | 18 % | 12 % | 30 % | 1/6 | perfil publicado |
 | 140 | 080807 | Suyckutambo, Espinar, Cusco | 68.7 | 2,049 | 77 % | 28 % | 22 % | 21 % | 1/6 | perfil publicado |
-| 141 | 130907 | Sarin, Sanchez Carrion, La Libertad | 68.6 | 9,815 | 19 % | 42 % | 18 % | 33 % | 1/6 | pendiente |
-| 142 | 060504 | Guzmango, Contumaza, Cajamarca | 68.6 | 2,609 | 24 % | 44 % | 29 % | 30 % | 1/6 | pendiente |
-| 143 | 210602 | Cojata, Huancane, Puno | 68.6 | 3,709 | 58 % | 42 % | 13 % | 22 % | 0/6 | pendiente |
-| 144 | 210403 | Huacullani, Chucuito, Puno | 68.5 | 6,123 | 30 % | 48 % | 18 % | 22 % | 0/6 | pendiente |
-| 145 | 211004 | Quilcapuncu, San Antonio De Putina, Puno | 68.5 | 5,915 | 42 % | 40 % | 24 % | 26 % | 0/6 | pendiente |
-| 146 | 200201 | Ayabaca, Ayabaca, Piura | 68.4 | 31,822 | 23 % | 43 % | 11 % | 22 % | 1/6 | pendiente |
-| 147 | 060308 | Oxamarca, Celendin, Cajamarca | 68.4 | 5,793 | 44 % | 43 % | 10 % | 23 % | 0/6 | pendiente |
-| 148 | 050619 | Sancos, Lucanas, Ayacucho | 68.4 | 5,882 | 70 % | 48 % | 6 % | 22 % | 1/6 | pendiente |
-| 149 | 050613 | Otoca, Lucanas, Ayacucho | 68.3 | 2,012 | 63 % | 49 % | 9 % | 21 % | 1/6 | pendiente |
-| 150 | 200304 | Huarmaca, Huancabamba, Piura | 68.2 | 38,417 | 11 % | 40 % | 18 % | 23 % | 2/6 | pendiente |
+| 141 | 130907 | Sarin, Sanchez Carrion, La Libertad | 68.6 | 9,815 | 19 % | 42 % | 18 % | 33 % | 1/6 | perfil publicado |
+| 142 | 060504 | Guzmango, Contumaza, Cajamarca | 68.6 | 2,609 | 24 % | 44 % | 29 % | 30 % | 1/6 | perfil publicado |
+| 143 | 210602 | Cojata, Huancane, Puno | 68.6 | 3,709 | 58 % | 42 % | 13 % | 22 % | 0/6 | perfil publicado |
+| 144 | 210403 | Huacullani, Chucuito, Puno | 68.5 | 6,123 | 30 % | 48 % | 18 % | 22 % | 0/6 | perfil publicado |
+| 145 | 211004 | Quilcapuncu, San Antonio De Putina, Puno | 68.5 | 5,915 | 42 % | 40 % | 24 % | 26 % | 0/6 | perfil publicado |
+| 146 | 200201 | Ayabaca, Ayabaca, Piura | 68.4 | 31,822 | 23 % | 43 % | 11 % | 22 % | 1/6 | perfil publicado |
+| 147 | 060308 | Oxamarca, Celendin, Cajamarca | 68.4 | 5,793 | 44 % | 43 % | 10 % | 23 % | 0/6 | perfil publicado |
+| 148 | 050619 | Sancos, Lucanas, Ayacucho | 68.4 | 5,882 | 70 % | 48 % | 6 % | 22 % | 1/6 | perfil publicado |
+| 149 | 050613 | Otoca, Lucanas, Ayacucho | 68.3 | 2,012 | 63 % | 49 % | 9 % | 21 % | 1/6 | perfil publicado |
+| 150 | 200304 | Huarmaca, Huancabamba, Piura | 68.2 | 38,417 | 11 % | 40 % | 18 % | 23 % | 2/6 | perfil publicado |
 | 151 | 120504 | Ulcumayo, Junin, Junin | 68.2 | 5,353 | 36 % | 54 % | 6 % | 24 % | 0/6 | pendiente |
 | 152 | 100103 | Chinchao, Huanuco, Huanuco | 68.1 | 14,990 | 50 % | 33 % | 8 % | 27 % | 0/6 | pendiente |
 | 153 | 140205 | Pitipo, Ferreñafe, Lambayeque | 68.1 | 24,508 | 52 % | 32 % | 7 % | 24 % | 1/6 | pendiente |
@@ -379,6 +379,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 138 | 101104 | Aparicio Pomares, Yarowilca, Huanuco | 69.0 | 4,729 | 42 % | 39 % | 19 % | 26 % | 0/6 | perfil publicado |
 | 139 | 250303 | Curimana, Padre Abad, Ucayali | 69.0 | 12,765 | 62 % | 18 % | 12 % | 30 % | 1/6 | perfil publicado |
 | 140 | 080807 | Suyckutambo, Espinar, Cusco | 68.7 | 2,049 | 77 % | 28 % | 22 % | 21 % | 1/6 | perfil publicado |
+| 141 | 130907 | Sarin, Sanchez Carrion, La Libertad | 68.6 | 9,815 | 19 % | 42 % | 18 % | 33 % | 1/6 | perfil publicado |
+| 142 | 060504 | Guzmango, Contumaza, Cajamarca | 68.6 | 2,609 | 24 % | 44 % | 29 % | 30 % | 1/6 | perfil publicado |
+| 143 | 210602 | Cojata, Huancane, Puno | 68.6 | 3,709 | 58 % | 42 % | 13 % | 22 % | 0/6 | perfil publicado |
+| 144 | 210403 | Huacullani, Chucuito, Puno | 68.5 | 6,123 | 30 % | 48 % | 18 % | 22 % | 0/6 | perfil publicado |
+| 145 | 211004 | Quilcapuncu, San Antonio De Putina, Puno | 68.5 | 5,915 | 42 % | 40 % | 24 % | 26 % | 0/6 | perfil publicado |
+| 146 | 200201 | Ayabaca, Ayabaca, Piura | 68.4 | 31,822 | 23 % | 43 % | 11 % | 22 % | 1/6 | perfil publicado |
+| 147 | 060308 | Oxamarca, Celendin, Cajamarca | 68.4 | 5,793 | 44 % | 43 % | 10 % | 23 % | 0/6 | perfil publicado |
+| 148 | 050619 | Sancos, Lucanas, Ayacucho | 68.4 | 5,882 | 70 % | 48 % | 6 % | 22 % | 1/6 | perfil publicado |
+| 149 | 050613 | Otoca, Lucanas, Ayacucho | 68.3 | 2,012 | 63 % | 49 % | 9 % | 21 % | 1/6 | perfil publicado |
+| 150 | 200304 | Huarmaca, Huancabamba, Piura | 68.2 | 38,417 | 11 % | 40 % | 18 % | 23 % | 2/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
