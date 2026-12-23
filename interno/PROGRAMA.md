@@ -116,16 +116,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 85 | 210707 | Paratia, Lampa, Puno | 73.7 | 2,617 | 66 % | 43 % | 35 % | 24 % | 3/6 | perfil publicado |
 | 86 | 150606 | Ihuari, Huaral, Lima | 73.6 | 2,676 | 85 % | 62 % | 9 % | 23 % | 3/6 | perfil publicado |
 | 87 | 210501 | Ilave, El Collao, Puno | 73.6 | 48,622 | 60 % | 42 % | 10 % | 20 % | 4/6 | perfil publicado |
-| 88 | 210205 | Caminaca, Azangaro, Puno | 73.5 | 3,574 | 87 % | 52 % | 11 % | 24 % | 4/6 | pendiente |
-| 89 | 200114 | Tambo Grande, Piura, Piura | 73.4 | 136,350 | 52 % | 40 % | 5 % | 29 % | 5/6 | pendiente |
-| 90 | 100901 | Puerto Inca, Puerto Inca, Huanuco | 73.3 | 12,774 | 70 % | 24 % | 17 % | 27 % | 4/6 | pendiente |
-| 91 | 131104 | Sayapullo, Gran Chimu, La Libertad | 73.3 | 8,040 | 27 % | 44 % | 11 % | 32 % | 4/6 | pendiente |
-| 92 | 211005 | Sina, San Antonio De Putina, Puno | 73.3 | 2,117 | 63 % | 31 % | 17 % | 27 % | 4/6 | pendiente |
-| 93 | 200210 | Suyo, Ayabaca, Piura | 73.2 | 13,570 | 52 % | 54 % | 7 % | 25 % | 4/6 | pendiente |
-| 94 | 130908 | Sartimbamba, Sanchez Carrion, La Libertad | 73.0 | 14,135 | 22 % | 45 % | 17 % | 34 % | 4/6 | pendiente |
-| 95 | 210703 | Calapuja, Lampa, Puno | 73.0 | 2,318 | 69 % | 42 % | 13 % | 20 % | 4/6 | pendiente |
-| 96 | 210104 | Atuncolla, Puno, Puno | 72.8 | 5,094 | 80 % | 60 % | 10 % | 24 % | 3/6 | pendiente |
-| 97 | 211102 | Cabana, San Roman, Puno | 72.8 | 4,905 | 85 % | 45 % | 6 % | 22 % | 4/6 | pendiente |
+| 88 | 210205 | Caminaca, Azangaro, Puno | 73.5 | 3,574 | 87 % | 52 % | 11 % | 24 % | 4/6 | perfil publicado |
+| 89 | 200114 | Tambo Grande, Piura, Piura | 73.4 | 136,350 | 52 % | 40 % | 5 % | 29 % | 5/6 | perfil publicado |
+| 90 | 100901 | Puerto Inca, Puerto Inca, Huanuco | 73.3 | 12,774 | 70 % | 24 % | 17 % | 27 % | 4/6 | perfil publicado |
+| 91 | 131104 | Sayapullo, Gran Chimu, La Libertad | 73.3 | 8,040 | 27 % | 44 % | 11 % | 32 % | 4/6 | perfil publicado |
+| 92 | 211005 | Sina, San Antonio De Putina, Puno | 73.3 | 2,117 | 63 % | 31 % | 17 % | 27 % | 4/6 | perfil publicado |
+| 93 | 200210 | Suyo, Ayabaca, Piura | 73.2 | 13,570 | 52 % | 54 % | 7 % | 25 % | 4/6 | perfil publicado |
+| 94 | 130908 | Sartimbamba, Sanchez Carrion, La Libertad | 73.0 | 14,135 | 22 % | 45 % | 17 % | 34 % | 4/6 | perfil publicado |
+| 95 | 210703 | Calapuja, Lampa, Puno | 73.0 | 2,318 | 69 % | 42 % | 13 % | 20 % | 4/6 | perfil publicado |
+| 96 | 210104 | Atuncolla, Puno, Puno | 72.8 | 5,094 | 80 % | 60 % | 10 % | 24 % | 3/6 | perfil publicado |
+| 97 | 211102 | Cabana, San Roman, Puno | 72.8 | 4,905 | 85 % | 45 % | 6 % | 22 % | 4/6 | perfil publicado |
 | 98 | 250401 | Purus, Purus, Ucayali | 72.8 | 2,768 | 96 % | 41 % | 17 % | 21 % | 3/6 | pendiente |
 | 99 | 210102 | Acora, Puno, Puno | 72.7 | 23,470 | 44 % | 42 % | 12 % | 22 % | 4/6 | pendiente |
 | 100 | 210204 | Asillo, Azangaro, Puno | 72.7 | 15,050 | 68 % | 43 % | 8 % | 22 % | 3/6 | pendiente |
@@ -221,6 +221,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 85 | 210707 | Paratia, Lampa, Puno | 73.7 | 2,617 | 66 % | 43 % | 35 % | 24 % | 3/6 | perfil publicado |
 | 86 | 150606 | Ihuari, Huaral, Lima | 73.6 | 2,676 | 85 % | 62 % | 9 % | 23 % | 3/6 | perfil publicado |
 | 87 | 210501 | Ilave, El Collao, Puno | 73.6 | 48,622 | 60 % | 42 % | 10 % | 20 % | 4/6 | perfil publicado |
+| 88 | 210205 | Caminaca, Azangaro, Puno | 73.5 | 3,574 | 87 % | 52 % | 11 % | 24 % | 4/6 | perfil publicado |
+| 89 | 200114 | Tambo Grande, Piura, Piura | 73.4 | 136,350 | 52 % | 40 % | 5 % | 29 % | 5/6 | perfil publicado |
+| 90 | 100901 | Puerto Inca, Puerto Inca, Huanuco | 73.3 | 12,774 | 70 % | 24 % | 17 % | 27 % | 4/6 | perfil publicado |
+| 91 | 131104 | Sayapullo, Gran Chimu, La Libertad | 73.3 | 8,040 | 27 % | 44 % | 11 % | 32 % | 4/6 | perfil publicado |
+| 92 | 211005 | Sina, San Antonio De Putina, Puno | 73.3 | 2,117 | 63 % | 31 % | 17 % | 27 % | 4/6 | perfil publicado |
+| 93 | 200210 | Suyo, Ayabaca, Piura | 73.2 | 13,570 | 52 % | 54 % | 7 % | 25 % | 4/6 | perfil publicado |
+| 94 | 130908 | Sartimbamba, Sanchez Carrion, La Libertad | 73.0 | 14,135 | 22 % | 45 % | 17 % | 34 % | 4/6 | perfil publicado |
+| 95 | 210703 | Calapuja, Lampa, Puno | 73.0 | 2,318 | 69 % | 42 % | 13 % | 20 % | 4/6 | perfil publicado |
+| 96 | 210104 | Atuncolla, Puno, Puno | 72.8 | 5,094 | 80 % | 60 % | 10 % | 24 % | 3/6 | perfil publicado |
+| 97 | 211102 | Cabana, San Roman, Puno | 72.8 | 4,905 | 85 % | 45 % | 6 % | 22 % | 4/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
