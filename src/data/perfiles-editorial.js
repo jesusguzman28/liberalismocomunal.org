@@ -58,7 +58,74 @@ const vozSelva = 'https://radiolavozdelaselva.org/2026/'
 const radioUno = 'https://radiouno.pe/noticias/'
 const correoIca = 'https://diariocorreo.pe/edicion/ica/'
 
+const elTiempo = 'https://eltiempo.pe/local/'
+
 export const perfiles = {
+  210214: {
+    nombre: 'Santiago de Pupuja',
+    intro: 'Santiago de Pupuja es un distrito quechua de Azángaro, en tierra de ceramistas. Casi un tercio de su gente tiene 60 años o más y la mayoría de viviendas no tiene red de agua ni pilón.',
+    dato: ['1 369', 'personas de 60 años o más, de 4 576 habitantes · 2025'],
+    hallazgos: [
+      ['Pozos en lugar de red', '2 137 de 2 488 viviendas no tienen red ni pilón. De ellas, 1 146 usan pozo.', censo2025],
+      ['Fuego en octubre', 'El distrito figuró entre los afectados por los 13 incendios forestales que Puno registró en octubre de 2026.', ['Radio Onda Azul · 12/10/2026', oa + 'puno-registra-13-incendios-forestales-y-cinco-continuan-activos/']],
+      ['Cerámica que se enseña', 'En 2025 un maestro con 55 años de oficio enseñaba cerámica de la cultura Pucará en varias localidades, entre ellas Santiago de Pupuja.', ['Radio Onda Azul · 10/8/2025', oa + 'maestro-ceramista-con-55-anos-de-trayectoria-impulsa-la-cultura-pucara-mediante-arte-y-ensenanza/']],
+      ['Sin luz', '531 de 2 488 viviendas no tienen energía eléctrica.', censo2025],
+      ['Poca información pública', 'Encontramos muy pocas noticias de 2026 sobre sus servicios. Falta preguntar en cada comunidad.', directorioNacional],
+    ],
+    ideas: [['Pozos seguros', 'Tapa, cerco, análisis y cloro para los pozos familiares.', 'Calidad del agua en las 49 localidades.'], ['Cuidado de los mayores', 'Visitas de salud en quechua y transporte programado.', 'Quiénes viven solos.'], ['Taller y venta de cerámica', 'Horno compartido, aprendices pagados y venta directa.', 'Cuántos artesanos hay y qué necesitan.'], ['Pastos sin fuego', 'Brigada comunal y aviso por radio en los meses secos.', 'Dónde empezó el incendio de octubre.'], luzIdea],
+  },
+  210402: {
+    nombre: 'Desaguadero',
+    intro: 'Desaguadero es la ciudad aimara de la frontera con Bolivia. Mueve comercio todos los días, pero en 2026 sus barrios se quedaron sin agua más de una vez.',
+    dato: ['2 802', 'viviendas sin energía eléctrica, de un total de 8 338 · 2025'],
+    hallazgos: [
+      ['Una semana sin agua', 'En junio de 2026 una falla eléctrica dejó sin bombeo a la ciudad durante cerca de una semana.', ['Radio Onda Azul · 12/6/2026', oa + 'restablecen-paulatinamente-el-servicio-de-agua-potable-en-desaguadero-tras-una-semana-de-restriccion/']],
+      ['Cortada por una deuda', 'En julio hubo una nueva reunión por la suspensión del agua. Un dirigente la atribuyó a una deuda cercana al medio millón de soles.', ['Radio Onda Azul · 15/7/2026', oa + 'desaguadero-convoca-reunion-para-informar-sobre-la-situacion-del-servicio-de-agua-potable/']],
+      ['Agua de lluvia que se guarda', 'En junio de 2026 se inauguraron cinco reservorios para 71 familias de Unión Huallatiri, Collana y Totoruma.', ['Radio Onda Azul · 6/6/2026', oa + 'mas-de-70-familias-de-desaguadero-contaran-con-agua-para-cultivos-y-ganado-gracias-a-nueva-infraestructura/']],
+      ['Inseguridad en los barrios', 'En agosto de 2026 la Central de Barrios denunció locales nocturnos sin licencia y pidió más fiscalización.', ['Radio Onda Azul · 1/8/2026', oa + 'la-central-de-barrios-alerta-incremento-de-locales-nocturnos-y-actos-delictivos-en-desaguadero/']],
+      ['Un río de dos países', 'En abril de 2026 vecinos e instituciones de Perú y Bolivia limpiaron juntos el río y alertaron por la basura.', ['Radio Onda Azul · 27/4/2026', oa + 'alertan-por-contaminacion-en-zona-fronteriza-durante-campana-binacional-de-limpieza-del-rio-desaguadero/']],
+    ],
+    ideas: [['Cuentas claras del agua', 'Publicar deuda, cobros y pagos de luz de la empresa cada mes.', 'Quién debe y desde cuándo.'], ['Bombeo de respaldo', 'Generador y reserva para que una falla no deje sin agua a la ciudad.', 'Potencia necesaria y horas de reserva.'], ['Licencias a la vista', 'Mapa público de locales autorizados e inspecciones con vecinos.', 'Cuántos funcionan sin permiso.'], ['Limpieza binacional estable', 'Un calendario común de recojo y puntos de acopio con Bolivia.', 'De dónde viene la basura.'], ['Más reservorios', 'Repetir en otras comunidades lo que funcione en las tres primeras.', 'Resultados de la primera época seca.']],
+  },
+  210505: {
+    nombre: 'Conduriri',
+    intro: 'Conduriri es un distrito aimara y alpaquero de El Collao. En 2026 bajó el precio de la fibra, y en sus parcialidades hay quienes suben a un cerro para poder llamar.',
+    dato: ['3 339', 'personas que declararon haber aprendido a hablar en aimara · 2025'],
+    hallazgos: [
+      ['La fibra vale menos', 'En marzo de 2026 una cooperativa local alertó que la libra bajó de 24 a 22 soles y que también cayó el precio de la carne.', ['Radio Onda Azul · 24/3/2026', oa + 'alpaqueros-de-conduriri-alertan-caida-del-precio-de-la-fibra-y-piden-mayor-intervencion-del-estado/']],
+      ['Subir al cerro para llamar', 'En agosto de 2025 un poblador denunció la falta de telefonía e internet en parcialidades de Conduriri, Mazocruz y Capazo.', ['Radio Onda Azul · 2/8/2025', oa + 'exigen-acceso-urgente-a-telefonia-e-internet-en-zonas-rurales/']],
+      ['Ningún hogar con internet fijo', 'El Censo 2025 no registró ningún hogar con internet fijo.', censo2025],
+      ['Ocho kilómetros esperados', 'En julio de 2025 una delegación pidió asfaltar el tramo Untave–Sales Grande, difícil de transitar con lluvia.', ['Radio Onda Azul · 23/7/2025', oa + 'conduriri-exige-al-gobierno-regional-el-asfaltado-de-la-carretera-untave-sales-grande/']],
+      ['Miedo a la sequía', 'En diciembre de 2026 vecinos reclamaron que las autoridades salientes no dejaban planes. Pidieron pozos y tanques.', ['Radio Onda Azul · 9/12/2026', oa + 'ciudadanos-cuestionan-falta-de-prevencion-ante-posible-sequia-por-el-fenomeno-el-nino-en-puno/']],
+    ],
+    ideas: [['Vender la fibra clasificada', 'Acopio de la cooperativa, categorías y precio publicado.', 'Cuánto se paga hoy por cada calidad.'], ['Señal en las parcialidades', 'Antenas comunitarias o internet satelital en escuelas y postas.', 'Dónde hay luz y dónde no llega la señal.'], ['Plan para la sequía', 'Qochas, tanques y forraje antes de los meses secos.', 'Fuentes que resistieron el último año.'], luzIdea, aguaPorLocalidad],
+  },
+  200303: {
+    nombre: 'El Carmen de la Frontera',
+    intro: 'El Carmen de la Frontera guarda páramos y bosques de neblina en la sierra de Piura. Cada temporada de lluvias, varios de sus caseríos quedan aislados.',
+    dato: ['1 741', 'viviendas sin baño conectado, de un total de 4 289 · 2025'],
+    hallazgos: [
+      ['Caseríos aislados', 'En febrero de 2026 quedaron sin paso Hormigueros, Chaupe Alto, Chaupe Bajo, Cerro Negro y otros.', ['El Tiempo · 10/2/2026', elTiempo + 'piura-lluvias-dejan-882-damnificados-362-casas-inhabitables-y-pueblos-aislados/']],
+      ['Una escuela con riesgos', 'En noviembre de 2026 el órgano de control halló fallas en techos, paredes, drenaje y baños del colegio Virgen de las Mercedes.', ['El Tiempo · 19/12/2026', elTiempo + 'piura-alertan-falta-de-mantenimiento-de-colegios-de-la-frontera-ante-proximas-lluvias/']],
+      ['El puesto de Hormigueros', 'En abril de 2025 las lluvias lo dejaron en riesgo de colapso. No encontramos si fue reparado.', ['El Tiempo · 9/4/2025', elTiempo + 'piura-e-s-de-caserio-de-hormigueros-en-riesgo-de-colapso-por-lluvias-en-carmen-de-la-frontera/']],
+      ['Un no a la minería', 'En la consulta vecinal de 2007 votó en contra cerca del 95 % en tres distritos, incluido este. El proyecto Río Blanco sigue en agenda.', ['Red Muqui · 5/5/2026', 'https://muqui.org/del-voto-rural-al-territorio-comunidades-y-rondas-de-piura-defienden-el-agua-frente-a-la-presion-del-estado-y-el-avance-minero/']],
+      ['Minería ilegal en las alturas', 'En septiembre de 2026 un especialista advirtió que las lluvias pueden arrastrar sus residuos a los ríos.', ['El Tiempo · 29/9/2026', elTiempo + 'lluvias-podrian-arrastrar-contaminacion-de-la-mineria-ilegal-hacia-los-rios-de-piura/']],
+    ],
+    ideas: [['Prepararse para el aislamiento', 'Medicinas, alimentos y radio en cada caserío antes de enero.', 'Qué caseríos se cortan primero.'], ['Reparar escuela y puesto', 'Techos y drenaje primero, con fotos públicas del avance.', 'Estado actual de ambos locales.'], ['Respetar la consulta', 'Ninguna decisión minera sin información completa y acuerdo de las comunidades.', 'Qué piensan hoy los vecinos, a casi 20 años.'], ['Vigilar los ríos', 'Análisis de agua antes y después de las lluvias.', 'Puntos con residuos y laboratorio disponible.'], banos],
+  },
+  211206: {
+    nombre: 'Quiaca',
+    intro: 'Quiaca es un distrito quechua de Sandia que exporta granadilla a Alemania. En octubre de 2026 su alcalde murió en la carretera cuando viajaba a gestionar mejores caminos.',
+    dato: ['1 664', 'personas que declararon haber aprendido a hablar en quechua · 2025'],
+    hallazgos: [
+      ['Una carretera mortal', 'La camioneta del alcalde cayó a un barranco de unos 200 metros. Iba a Juliaca a pedir la mejora de las vías.', ['Radio Onda Azul · 17/10/2026', oa + 'alcalde-de-quiaca-pierde-la-vida-tras-caer-a-un-barranco-de-200-metros/']],
+      ['Granadilla para Europa', 'En 2026 los productores acordaron enviar dos toneladas cada quince días a Alemania. El distrito tiene más de 400 hectáreas de este cultivo.', ['Radio Onda Azul · 4/6/2026', oa + 'granadilla-punena-conquista-europa-exportaran-mas-de-dos-toneladas-cada-quince-dias/']],
+      ['Emergencias sin ambulancia segura', 'En abril de 2026 un concejal advirtió que en Sandia faltan ambulancias en buen estado y que el riesgo es mayor en zonas alejadas como Quiaca.', ['Radio Onda Azul · 22/4/2026', oa + 'denuncian-ambulancia-inoperativa-en-sandia-desde-2022-y-alertan-riesgo-sanitario/']],
+      ['Tierras disputadas en Untuca', 'En mayo de 2026 comuneros denunciaron un intento de quedarse con un predio de unas 900 hectáreas y cuestionaron a la fiscalía.', ['Radio Onda Azul · 21/5/2026', oa + 'comuneros-de-untuca-exigen-separacion-de-fiscal-por-presunta-parcializacion-en-investigacion/']],
+      ['Lluvias y derrumbes', 'En febrero de 2026 Quiaca estaba entre los distritos de Sandia en emergencia.', ['Radio Onda Azul · 13/2/2026', oa + 'derrumbes-y-vias-bloqueadas-mantienen-en-emergencia-a-distritos-de-la-provincia-de-sandia/']],
+    ],
+    ideas: [['Asegurar los barrancos', 'Guardavías y señales en los puntos críticos de la ruta a Juliaca.', 'Tramos con más accidentes y quién los administra.'], ['Granadilla con cadena corta', 'Centro de selección, frío y compra conjunta de cajas.', 'Precio en chacra y pérdidas en el camino.'], ['Traslado médico garantizado', 'Un vehículo operativo, combustible y chofer de turno.', 'Qué unidad existe en el distrito.'], ['Defensa legal de la tierra', 'Asesoría para revisar títulos y linderos con todas las partes.', 'Qué figura en Registros Públicos.'], aguaPorLocalidad],
+  },
   210210: {
     nombre: 'Samán',
     intro: 'Samán es un distrito quechua y ganadero a orillas del Ramis. El río se desborda, llega contaminado según las rondas, y casi ninguna vivienda tiene red de agua ni pilón.',

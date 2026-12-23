@@ -56,11 +56,11 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 55,160303,Loreto,Loreto,Tigre,77.5,7737,67.1,41.3,39.7,91.2,0.9,18.9,70.6,74.0,5,perfil publicado
 56,110208,Ica,Chincha,San Juan De Yanac,77.5,1110,75.0,56.3,33.6,88.3,4.6,22.1,81.0,54.6,5,perfil publicado
 57,210503,Puno,El Collao,Pilcuyo,77.5,10864,98.7,55.4,7.8,21.0,4.5,22.1,82.7,80.9,6,perfil publicado
-58,210214,Puno,Azangaro,Santiago De Pupuja,77.0,4576,85.9,60.0,21.3,15.0,3.6,21.1,91.5,77.6,6,pendiente
-59,210402,Puno,Chucuito,Desaguadero,77.0,13783,53.8,40.7,33.6,20.2,15.0,23.2,37.5,76.2,6,pendiente
-60,210505,Puno,El Collao,Conduriri,76.8,3818,52.5,48.7,27.5,39.5,3.0,30.1,75.4,88.2,6,pendiente
-61,200303,Piura,Huancabamba,El Carmen De La Frontera,76.7,12837,37.2,54.1,21.5,94.4,1.5,25.1,44.8,79.0,6,pendiente
-62,211206,Puno,Sandia,Quiaca,76.4,2032,57.8,45.8,11.2,63.7,8.8,27.8,63.2,69.1,5,pendiente
+58,210214,Puno,Azangaro,Santiago De Pupuja,77.0,4576,85.9,60.0,21.3,15.0,3.6,21.1,91.5,77.6,6,perfil publicado
+59,210402,Puno,Chucuito,Desaguadero,77.0,13783,53.8,40.7,33.6,20.2,15.0,23.2,37.5,76.2,6,perfil publicado
+60,210505,Puno,El Collao,Conduriri,76.8,3818,52.5,48.7,27.5,39.5,3.0,30.1,75.4,88.2,6,perfil publicado
+61,200303,Piura,Huancabamba,El Carmen De La Frontera,76.7,12837,37.2,54.1,21.5,94.4,1.5,25.1,44.8,79.0,6,perfil publicado
+62,211206,Puno,Sandia,Quiaca,76.4,2032,57.8,45.8,11.2,63.7,8.8,27.8,63.2,69.1,5,perfil publicado
 63,210605,Puno,Huancane,Pusi,76.1,6435,38.3,50.0,9.0,69.4,7.6,24.2,93.6,72.1,6,pendiente
 64,210202,Puno,Azangaro,Achaya,75.7,3739,91.8,47.8,11.7,3.2,3.9,27.7,95.1,75.5,5,pendiente
 65,170203,Madre De Dios,Manu,Madre De Dios,75.6,10499,68.3,39.0,11.3,31.3,9.8,25.7,50.0,38.1,5,pendiente
