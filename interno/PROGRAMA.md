@@ -81,11 +81,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 50 | 120203 | Andamarca, Concepcion, Junin | 78.5 | 4,155 | 72 % | 42 % | 14 % | 22 % | 6/6 | perfil publicado |
 | 51 | 130906 | Sanagoran, Sanchez Carrion, La Libertad | 78.5 | 14,952 | 37 % | 44 % | 23 % | 33 % | 6/6 | perfil publicado |
 | 52 | 210307 | Ituata, Carabaya, Puno | 78.4 | 6,307 | 58 % | 45 % | 14 % | 32 % | 6/6 | perfil publicado |
-| 53 | 210210 | Saman, Azangaro, Puno | 78.4 | 11,362 | 93 % | 57 % | 6 % | 28 % | 6/6 | pendiente |
-| 54 | 230107 | Palca, Tacna, Tacna | 77.6 | 1,161 | 75 % | 54 % | 33 % | 22 % | 5/6 | pendiente |
-| 55 | 160303 | Tigre, Loreto, Loreto | 77.5 | 7,737 | 67 % | 41 % | 40 % | 19 % | 5/6 | pendiente |
-| 56 | 110208 | San Juan De Yanac, Chincha, Ica | 77.5 | 1,110 | 75 % | 56 % | 34 % | 22 % | 5/6 | pendiente |
-| 57 | 210503 | Pilcuyo, El Collao, Puno | 77.5 | 10,864 | 99 % | 55 % | 8 % | 22 % | 6/6 | pendiente |
+| 53 | 210210 | Saman, Azangaro, Puno | 78.4 | 11,362 | 93 % | 57 % | 6 % | 28 % | 6/6 | perfil publicado |
+| 54 | 230107 | Palca, Tacna, Tacna | 77.6 | 1,161 | 75 % | 54 % | 33 % | 22 % | 5/6 | perfil publicado |
+| 55 | 160303 | Tigre, Loreto, Loreto | 77.5 | 7,737 | 67 % | 41 % | 40 % | 19 % | 5/6 | perfil publicado |
+| 56 | 110208 | San Juan De Yanac, Chincha, Ica | 77.5 | 1,110 | 75 % | 56 % | 34 % | 22 % | 5/6 | perfil publicado |
+| 57 | 210503 | Pilcuyo, El Collao, Puno | 77.5 | 10,864 | 99 % | 55 % | 8 % | 22 % | 6/6 | perfil publicado |
 | 58 | 210214 | Santiago De Pupuja, Azangaro, Puno | 77.0 | 4,576 | 86 % | 60 % | 21 % | 21 % | 6/6 | pendiente |
 | 59 | 210402 | Desaguadero, Chucuito, Puno | 77.0 | 13,783 | 54 % | 41 % | 34 % | 23 % | 6/6 | pendiente |
 | 60 | 210505 | Conduriri, El Collao, Puno | 76.8 | 3,818 | 52 % | 49 % | 28 % | 30 % | 6/6 | pendiente |
@@ -186,6 +186,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 50 | 120203 | Andamarca, Concepcion, Junin | 78.5 | 4,155 | 72 % | 42 % | 14 % | 22 % | 6/6 | perfil publicado |
 | 51 | 130906 | Sanagoran, Sanchez Carrion, La Libertad | 78.5 | 14,952 | 37 % | 44 % | 23 % | 33 % | 6/6 | perfil publicado |
 | 52 | 210307 | Ituata, Carabaya, Puno | 78.4 | 6,307 | 58 % | 45 % | 14 % | 32 % | 6/6 | perfil publicado |
+| 53 | 210210 | Saman, Azangaro, Puno | 78.4 | 11,362 | 93 % | 57 % | 6 % | 28 % | 6/6 | perfil publicado |
+| 54 | 230107 | Palca, Tacna, Tacna | 77.6 | 1,161 | 75 % | 54 % | 33 % | 22 % | 5/6 | perfil publicado |
+| 55 | 160303 | Tigre, Loreto, Loreto | 77.5 | 7,737 | 67 % | 41 % | 40 % | 19 % | 5/6 | perfil publicado |
+| 56 | 110208 | San Juan De Yanac, Chincha, Ica | 77.5 | 1,110 | 75 % | 56 % | 34 % | 22 % | 5/6 | perfil publicado |
+| 57 | 210503 | Pilcuyo, El Collao, Puno | 77.5 | 10,864 | 99 % | 55 % | 8 % | 22 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |

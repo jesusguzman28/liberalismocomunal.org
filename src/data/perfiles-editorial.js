@@ -55,7 +55,75 @@ const elBuho = 'https://elbuho.pe/'
 const jornada = 'https://jornada.com.pe/'
 const vozSelva = 'https://radiolavozdelaselva.org/2026/'
 
+const radioUno = 'https://radiouno.pe/noticias/'
+const correoIca = 'https://diariocorreo.pe/edicion/ica/'
+
 export const perfiles = {
+  210210: {
+    nombre: 'Samán',
+    intro: 'Samán es un distrito quechua y ganadero a orillas del Ramis. El río se desborda, llega contaminado según las rondas, y casi ninguna vivienda tiene red de agua ni pilón.',
+    dato: ['9 950', 'personas que declararon haber aprendido a hablar en quechua · 2025'],
+    hallazgos: [
+      ['Una defensa sin terminar', 'En agosto de 2026 la comunidad de Chucaripo pidió acabar los 300 a 400 metros que faltan de protección frente al Ramis.', ['Radio Onda Azul · 29/8/2026', oa + 'pobladores-de-chucaripo-exige-culminar-defensas-riberenas-del-rio-ramis-ante-riesgo-de-nuevos-desbordes/']],
+      ['Un río cuestionado', 'En junio de 2026 las rondas de Azángaro, con delegados de Samán, denunciaron que la contaminación del Ramis daña la salud, el ganado y los cultivos.', ['Radio Onda Azul · 26/6/2026', oa + 'mas-de-800-ronderos-campesinos-de-azangaro-exigen-acciones-urgentes-para-frenar-la-contaminacion-del-rio-ramis/']],
+      ['Ganaderos sin veterinario', 'En noviembre de 2026 los organizadores de la feria ganadera reclamaron que el municipio no tenía personal técnico para atenderlos.', ['Radio Onda Azul · 20/11/2026', oa + 'cuestionan-al-alcalde-de-saman-por-falta-de-apoyo-al-sector-agropecuario/']],
+      ['Agua de pozo', '4 680 de 5 037 viviendas no tienen red ni pilón. De ellas, 2 512 usan pozo.', censo2025],
+      ['Un templo que se levanta', 'En 2025 empezó la reconstrucción de las torres del templo San Agustín, dañadas por un sismo, con aportes de los fieles.', ['Radio Onda Azul · 24/7/2025', oa + 'inician-reconstruccion-de-torres-del-templo-san-agustin-en-saman-con-apoyo-de-la-comunidad/']],
+    ],
+    ideas: [['Cerrar el tramo de Chucaripo', 'Priorizar los últimos metros antes de las lluvias fuertes.', 'Costo, permisos y responsable de la obra.'], ['Saber qué trae el Ramis', 'Análisis periódicos de agua, publicados en quechua y por radio.', 'Quién mide hoy y qué encontró.'], ['Pozos seguros', 'Tapa, distancia a corrales, análisis y cloro para los pozos familiares.', 'Calidad del agua en cada comunidad.'], ['Un veterinario por campaña', 'Atención compartida entre comunidades, con calendario fijo.', 'Enfermedades y pérdidas más comunes.'], banos],
+  },
+  230107: {
+    nombre: 'Palca',
+    intro: 'Palca es la frontera alta de Tacna con Bolivia y Chile. En agosto de 2026 las nevadas dejaron a sus pueblos ganaderos cerca de una semana sin luz.',
+    dato: ['175', 'viviendas sin energía eléctrica, de un total de 525 · 2025'],
+    hallazgos: [
+      ['Nieve, viento y oscuridad', 'Alto Perú, Ancomarca y El Ayro perdieron la electricidad al caer los postes. También murieron alpacas y vacunos, según el alcalde.', ['Radio Uno · 24/8/2026', radioUno + '281185/vientos-y-nevadas-dejan-familias-sin-techo-y-ganado-afectado-en-palca/']],
+      ['Ayuda frenada por un registro', 'El Gobierno Regional dijo que no podía entregar ayuda porque el municipio no había completado la lista de familias afectadas.', ['Radio Uno · 24/8/2026', radioUno + '281238/inaccion-municipal-frena-entrega-de-ayuda-a-damnificados-en-tacna/']],
+      ['Caminos deteriorados', 'En junio de 2026 se reportó el mal estado de las carreteras hacia Ancomarca y Alto Perú.', ['Radio Uno · 7/6/2026', radioUno + '274689/elecciones-se-desarrollan-con-normalidad-en-palca-pese-al-mal-estado-de-carreteras/']],
+      ['Cuentas con la mina', 'En noviembre de 2026 el alcalde electo dijo que la minera Minsur tiene obligaciones sociales pendientes. La nota no recoge la respuesta de la empresa.', ['Radio Uno · 23/11/2026', radioUno + '288846/minsur-tiene-obligaciones-pendientes-en-el-aspecto-social-con-palca/']],
+      ['Baños que faltan', '244 de 525 viviendas no tienen baño conectado.', censo2025],
+    ],
+    ideas: [['Lista de familias siempre lista', 'Padrón de viviendas y ganado actualizado antes del invierno.', 'Quién lo maneja en cada pueblo.'], ['Refugio para el ganado', 'Cobertizos, forraje y botiquín en Alto Perú, Ancomarca y El Ayro.', 'Pérdidas reales de agosto.'], ['Luz y radio de respaldo', 'Paneles y baterías en postas, escuelas y radios comunitarias.', 'Qué equipos existen y cuáles funcionan.'], ['Compromisos mineros publicados', 'Lista de acuerdos, montos y fechas, revisada en asamblea.', 'Qué documentos firmó la empresa.'], aguaPorLocalidad],
+  },
+  160303: {
+    nombre: 'Tigre',
+    intro: 'El distrito de Tigre, con capital en Intuto, vive a lo largo del río del mismo nombre. En 2026 bajó la malaria, pero las dragas mineras llegaron hasta las cercanías de Intuto.',
+    dato: ['3 346', 'menores de 15 años, de 7 737 habitantes · 2025'],
+    hallazgos: [
+      ['Dragas cerca de Intuto', 'En mayo de 2026 la Marina y la fiscalía destruyeron tres dragas y detuvieron a cinco personas.', ['La Región · 28/5/2026', laRegion + 'destruyen-tres-dragas-ilegales-y-detienen-a-cinco-personas-durante-operativo-contra-mineria-ilegal-en-loreto/']],
+      ['Mercurio sin medir', 'En agosto de 2026 la Defensoría alertó que no había presupuesto para tomar muestras de mercurio a la población de la cuenca del Tigre.', ['Defensoría del Pueblo · agosto de 2026', 'https://www.defensoria.gob.pe/wp-content/uploads/2026/08/NP-470-2026-1.pdf']],
+      ['Menos malaria, aún mucha', '866 casos hasta la semana 37 de 2026. En el mismo periodo de 2025 fueron 1 953.', geresa],
+      ['Comunidades en protesta', 'En octubre de 2025 las comunidades del Bajo Tigre llevaban 48 días de protesta contra la minería ilegal. Las de Intuto y el Alto Tigre se sumaron, según sus dirigentes.', ['La Región · 10/10/2025', laRegion + 'comunidades-del-bajo-tigre-anuncian-radicalizacion-de-protesta-tras-48-dias-de-abandono-del-estado/']],
+      ['Noches sin luz', '700 de 1 764 viviendas no tienen energía eléctrica.', censo2025],
+    ],
+    ideas: [['Medir el mercurio', 'Muestras en personas, peces y agua, con resultados entregados a cada familia.', 'Qué laboratorio puede hacerlo y con qué fondos.'], promotores, ['Vigilancia del río', 'Reportes comunales reservados y respuesta con plazo de la Marina y la fiscalía.', 'Qué protección necesitan los vigilantes.'], ['Ingresos sin oro', 'Pesca manejada, aguaje y artesanía con compra asegurada.', 'Qué productos ya se venden en Nauta e Iquitos.'], aguaPorLocalidad],
+  },
+  110208: {
+    nombre: 'San Juan de Yanac',
+    intro: 'San Juan de Yanac es un distrito pequeño de la sierra de Chincha. Cuando un huaico corta su carretera, también queda detenido el paso hacia San Pedro de Huacarpana.',
+    dato: ['315', 'personas de 60 años o más, de 1 110 habitantes · 2025'],
+    hallazgos: [
+      ['Carretera destruida', 'En febrero de 2025 los huaicos cortaron la vía y dejaron a decenas de personas varadas.', ['Correo · 15/2/2025', correoIca + 'chincha-huaicos-destruyen-carretera-de-san-juan-de-yanac-y-alto-laran-noticia/']],
+      ['Una vía para dos pueblos', 'El Gobierno declaró en emergencia el distrito, junto con Chavín y San Pedro de Huacarpana. A este último se llega por la misma carretera.', ['Correo · 28/2/2025', correoIca + 'chincha-requieren-maquinarias-para-recuperar-las-vias-en-zonas-altas-noticia/']],
+      ['Agua y baños', '402 de 536 viviendas no tienen red de agua ni pilón, y 250 no tienen baño conectado.', censo2025],
+      ['Un tercio sin luz', '180 de 536 viviendas no tienen energía eléctrica.', censo2025],
+      ['Poca información pública', 'No encontramos noticias de 2026 sobre sus servicios u obras. Hace falta preguntar en cada anexo.', directorioNacional],
+    ],
+    ideas: [['Maquinaria antes de enero', 'Un equipo y combustible listos cerca de los puntos de huaico, compartidos con San Pedro.', 'Tramos que se cortan cada año.'], ['Reserva para días aislados', 'Agua, alimentos y medicinas en un local seguro.', 'Cuántos días duró el último corte.'], ['Agua por anexo', 'Revisar captaciones y tuberías con un operador capacitado.', 'Qué se dañó en 2025 y qué se reparó.'], luzIdea, ['Cuidado de los mayores', 'Visitas de salud y lista de quienes viven solos.', 'Quiénes no pueden salir si se corta la vía.']],
+  },
+  210503: {
+    nombre: 'Pilcuyo',
+    intro: 'Pilcuyo es un distrito aimara junto al Titicaca. Casi ninguna vivienda tiene red de agua ni pilón, y más de un tercio de su gente tiene 60 años o más.',
+    dato: ['3 967', 'personas de 60 años o más, de 10 864 habitantes · 2025'],
+    hallazgos: [
+      ['El agua, casi todo por hacer', '6 418 de 6 501 viviendas no tienen red ni pilón. En febrero de 2026 el municipio anunció que se destrababa un proyecto para más de 300 familias.', ['Radio Onda Azul · 26/2/2026', oa + 'autoridades-de-pilcuyo-logran-compromisos-para-mantenimiento-de-carreteras-y-proyecto-de-agua-tras-gestiones-en-lima/']],
+      ['Granizo en los cultivos', 'En febrero de 2026 el viento y la granizada destecharon 20 viviendas y dañaron más de 57 hectáreas.', ['Radio Onda Azul · 11/2/2026', oa + 'fuertes-vientos-y-granizada-dejan-20-viviendas-destechadas-y-mas-de-57-hectareas-de-cultivos-danados-en-pilcuyo/']],
+      ['Después, la sequía', 'En noviembre de 2026 Agro Rural validaba a los productores que recibirán alimento para ganado, medicinas veterinarias y riego.', ['Radio Onda Azul · 21/11/2026', oa + 'productores-de-pilcuyo-recibiran-kits-agricolas-y-veterinarios-para-enfrentar-la-escasez-de-agua/']],
+      ['Un mercado convertido en almacén', 'En noviembre de 2025 los comerciantes vendían afuera porque el municipio usaba el mercado central como depósito.', ['Radio Onda Azul · 15/11/2025', oa + 'comerciantes-de-pilcuyo-reclaman-apertura-del-mercado-central-y-atencion-a-necesidades-basicas-en-su-cuarto-aniversario/']],
+      ['La carretera reclamada', 'En febrero de 2026 autoridades y vecinos acordaron viajar a Lima para exigir el mantenimiento de la vía a Chasqui.', ['Radio Onda Azul · 5/2/2026', oa + 'autoridades-y-pobladores-de-pilcuyo-anuncian-viaje-a-lima-para-exigir-mantenimiento-de-carretera/']],
+    ],
+    ideas: [['Pozos seguros primero', 'Proteger y analizar los 3 251 pozos mientras avanza la red.', 'Cuáles tienen sales, metales o bacterias.'], ['Abrir el mercado', 'Retirar el almacén y acordar puestos, limpieza y cuotas con los comerciantes.', 'Qué falta para que funcione.'], ['Cuidado de los mayores', 'Visitas de salud en aimara y ayuda con trámites y transporte.', 'Quiénes viven solos.'], ['Avisos de granizo y helada', 'Mensajes de radio en aimara y semilla de reserva.', 'Qué parcelas se pierden con más frecuencia.'], banos],
+  },
   100804: {
     nombre: 'Umari',
     intro: 'Umari es un distrito quechua y agrícola de Pachitea. Uno de sus caseríos tiene arsénico en el agua, y el bosque que su gente protege desde 2011 fue abierto con maquinaria.',
