@@ -126,9 +126,114 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 95 | 210703 | Calapuja, Lampa, Puno | 73.0 | 2,318 | 69 % | 42 % | 13 % | 20 % | 4/6 | perfil publicado |
 | 96 | 210104 | Atuncolla, Puno, Puno | 72.8 | 5,094 | 80 % | 60 % | 10 % | 24 % | 3/6 | perfil publicado |
 | 97 | 211102 | Cabana, San Roman, Puno | 72.8 | 4,905 | 85 % | 45 % | 6 % | 22 % | 4/6 | perfil publicado |
-| 98 | 250401 | Purus, Purus, Ucayali | 72.8 | 2,768 | 96 % | 41 % | 17 % | 21 % | 3/6 | pendiente |
-| 99 | 210102 | Acora, Puno, Puno | 72.7 | 23,470 | 44 % | 42 % | 12 % | 22 % | 4/6 | pendiente |
-| 100 | 210204 | Asillo, Azangaro, Puno | 72.7 | 15,050 | 68 % | 43 % | 8 % | 22 % | 3/6 | pendiente |
+| 98 | 250401 | Purus, Purus, Ucayali | 72.8 | 2,768 | 96 % | 41 % | 17 % | 21 % | 3/6 | perfil publicado |
+| 99 | 210102 | Acora, Puno, Puno | 72.7 | 23,470 | 44 % | 42 % | 12 % | 22 % | 4/6 | perfil publicado |
+| 100 | 210204 | Asillo, Azangaro, Puno | 72.7 | 15,050 | 68 % | 43 % | 8 % | 22 % | 3/6 | perfil publicado |
+
+## Segunda ola: puestos 101 a 200
+
+| N.º | Ubigeo | Distrito | Puntaje | Hab. | Sin agua | Desagüe | Sin luz | No estudia | Firmeza | Estado |
+|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 101 | 100905 | Yuyapichis, Puerto Inca, Huanuco | 72.7 | 7,303 | 77 % | 22 % | 27 % | 26 % | 2/6 | pendiente |
+| 102 | 010205 | Imaza, Bagua, Amazonas | 72.4 | 44,459 | 49 % | 14 % | 24 % | 27 % | 3/6 | pendiente |
+| 103 | 211209 | Alto Inambari, Sandia, Puno | 72.4 | 7,879 | 56 % | 19 % | 19 % | 26 % | 3/6 | pendiente |
+| 104 | 160604 | Pampa Hermosa, Ucayali, Loreto | 72.2 | 7,588 | 63 % | 26 % | 13 % | 25 % | 2/6 | pendiente |
+| 105 | 200111 | Las Lomas, Piura, Piura | 72.1 | 30,313 | 56 % | 52 % | 5 % | 24 % | 3/6 | pendiente |
+| 106 | 190308 | Constitucion, Oxapampa, Pasco | 72.1 | 12,953 | 94 % | 32 % | 14 % | 24 % | 3/6 | pendiente |
+| 107 | 160401 | Ramon Castilla, Mariscal Ramon Castilla, Loreto | 72.0 | 27,093 | 86 % | 26 % | 12 % | 24 % | 2/6 | pendiente |
+| 108 | 210504 | Santa Rosa, El Collao, Puno | 72.0 | 4,948 | 45 % | 41 % | 23 % | 25 % | 1/6 | pendiente |
+| 109 | 210212 | San Jose, Azangaro, Puno | 72.0 | 4,810 | 60 % | 39 % | 21 % | 25 % | 1/6 | pendiente |
+| 110 | 131102 | Lucma, Gran Chimu, La Libertad | 71.9 | 4,544 | 38 % | 46 % | 13 % | 29 % | 2/6 | pendiente |
+| 111 | 150802 | Ambar, Huaura, Lima | 71.7 | 2,468 | 58 % | 61 % | 8 % | 25 % | 2/6 | pendiente |
+| 112 | 210108 | Huata, Puno, Puno | 71.6 | 3,480 | 63 % | 38 % | 16 % | 24 % | 2/6 | pendiente |
+| 113 | 210706 | Palca, Lampa, Puno | 71.6 | 2,171 | 69 % | 39 % | 31 % | 22 % | 2/6 | pendiente |
+| 114 | 210113 | San Antonio, Puno, Puno | 71.4 | 1,240 | 63 % | 47 % | 22 % | 30 % | 2/6 | pendiente |
+| 115 | 150611 | Sumbilca, Huaral, Lima | 71.1 | 959 | 67 % | 63 % | 4 % | 21 % | 2/6 | pendiente |
+| 116 | 120135 | Santo Domingo De Acobamba, Huancayo, Junin | 70.8 | 5,339 | 40 % | 43 % | 12 % | 23 % | 1/6 | pendiente |
+| 117 | 210701 | Lampa, Lampa, Puno | 70.7 | 12,613 | 57 % | 42 % | 16 % | 20 % | 2/6 | pendiente |
+| 118 | 040203 | Mariano Nicolas Valcarcel, Camana, Arequipa | 70.4 | 13,806 | 92 % | 39 % | 3 % | 32 % | 3/6 | pendiente |
+| 119 | 160504 | Emilio San Martin, Requena, Loreto | 70.3 | 5,697 | 83 % | 34 % | 6 % | 18 % | 0/6 | pendiente |
+| 120 | 020102 | Cochabamba, Huaraz, Ancash | 70.2 | 1,627 | 71 % | 45 % | 9 % | 23 % | 2/6 | pendiente |
+| 121 | 210702 | Cabanilla, Lampa, Puno | 70.1 | 6,609 | 73 % | 43 % | 9 % | 21 % | 1/6 | pendiente |
+| 122 | 210310 | Usicayos, Carabaya, Puno | 70.0 | 7,253 | 44 % | 42 % | 37 % | 29 % | 0/6 | pendiente |
+| 123 | 100106 | Quisqui, Huanuco, Huanuco | 69.9 | 3,917 | 55 % | 35 % | 17 % | 22 % | 0/6 | pendiente |
+| 124 | 100904 | Tournavista, Puerto Inca, Huanuco | 69.9 | 6,302 | 63 % | 22 % | 21 % | 26 % | 0/6 | pendiente |
+| 125 | 021804 | Macate, Santa, Ancash | 69.7 | 2,987 | 64 % | 44 % | 5 % | 25 % | 0/6 | pendiente |
+| 126 | 120113 | Cullhuas, Huancayo, Junin | 69.7 | 1,448 | 47 % | 56 % | 11 % | 25 % | 1/6 | pendiente |
+| 127 | 010402 | El Cenepa, Condorcanqui, Amazonas | 69.7 | 16,759 | 39 % | 12 % | 41 % | 29 % | 2/6 | pendiente |
+| 128 | 200208 | Sapillica, Ayabaca, Piura | 69.7 | 12,362 | 37 % | 58 % | 8 % | 26 % | 1/6 | pendiente |
+| 129 | 210203 | Arapa, Azangaro, Puno | 69.7 | 8,005 | 51 % | 47 % | 6 % | 21 % | 0/6 | pendiente |
+| 130 | 080914 | Megantoni, La Convencion, Cusco | 69.6 | 16,333 | 57 % | 17 % | 17 % | 29 % | 2/6 | pendiente |
+| 131 | 050607 | Huac-Huas, Lucanas, Ayacucho | 69.5 | 1,750 | 36 % | 54 % | 20 % | 23 % | 1/6 | pendiente |
+| 132 | 130905 | Marcabal, Sanchez Carrion, La Libertad | 69.5 | 11,573 | 33 % | 41 % | 13 % | 31 % | 0/6 | pendiente |
+| 133 | 022005 | Quillo, Yungay, Ancash | 69.3 | 11,980 | 38 % | 50 % | 5 % | 29 % | 0/6 | pendiente |
+| 134 | 160601 | Contamana, Ucayali, Loreto | 69.3 | 28,480 | 70 % | 30 % | 13 % | 19 % | 1/6 | pendiente |
+| 135 | 160505 | Maquia, Requena, Loreto | 69.2 | 7,686 | 67 % | 16 % | 19 % | 20 % | 1/6 | pendiente |
+| 136 | 130614 | Usquil, Otuzco, La Libertad | 69.2 | 27,856 | 20 % | 35 % | 9 % | 32 % | 3/6 | pendiente |
+| 137 | 050411 | Pucacolpa, Huanta, Ayacucho | 69.1 | 3,235 | 31 % | 46 % | 18 % | 30 % | 0/6 | pendiente |
+| 138 | 101104 | Aparicio Pomares, Yarowilca, Huanuco | 69.0 | 4,729 | 42 % | 39 % | 19 % | 26 % | 0/6 | pendiente |
+| 139 | 250303 | Curimana, Padre Abad, Ucayali | 69.0 | 12,765 | 62 % | 18 % | 12 % | 30 % | 1/6 | pendiente |
+| 140 | 080807 | Suyckutambo, Espinar, Cusco | 68.7 | 2,049 | 77 % | 28 % | 22 % | 21 % | 1/6 | pendiente |
+| 141 | 130907 | Sarin, Sanchez Carrion, La Libertad | 68.6 | 9,815 | 19 % | 42 % | 18 % | 33 % | 1/6 | pendiente |
+| 142 | 060504 | Guzmango, Contumaza, Cajamarca | 68.6 | 2,609 | 24 % | 44 % | 29 % | 30 % | 1/6 | pendiente |
+| 143 | 210602 | Cojata, Huancane, Puno | 68.6 | 3,709 | 58 % | 42 % | 13 % | 22 % | 0/6 | pendiente |
+| 144 | 210403 | Huacullani, Chucuito, Puno | 68.5 | 6,123 | 30 % | 48 % | 18 % | 22 % | 0/6 | pendiente |
+| 145 | 211004 | Quilcapuncu, San Antonio De Putina, Puno | 68.5 | 5,915 | 42 % | 40 % | 24 % | 26 % | 0/6 | pendiente |
+| 146 | 200201 | Ayabaca, Ayabaca, Piura | 68.4 | 31,822 | 23 % | 43 % | 11 % | 22 % | 1/6 | pendiente |
+| 147 | 060308 | Oxamarca, Celendin, Cajamarca | 68.4 | 5,793 | 44 % | 43 % | 10 % | 23 % | 0/6 | pendiente |
+| 148 | 050619 | Sancos, Lucanas, Ayacucho | 68.4 | 5,882 | 70 % | 48 % | 6 % | 22 % | 1/6 | pendiente |
+| 149 | 050613 | Otoca, Lucanas, Ayacucho | 68.3 | 2,012 | 63 % | 49 % | 9 % | 21 % | 1/6 | pendiente |
+| 150 | 200304 | Huarmaca, Huancabamba, Piura | 68.2 | 38,417 | 11 % | 40 % | 18 % | 23 % | 2/6 | pendiente |
+| 151 | 120504 | Ulcumayo, Junin, Junin | 68.2 | 5,353 | 36 % | 54 % | 6 % | 24 % | 0/6 | pendiente |
+| 152 | 100103 | Chinchao, Huanuco, Huanuco | 68.1 | 14,990 | 50 % | 33 % | 8 % | 27 % | 0/6 | pendiente |
+| 153 | 140205 | Pitipo, Ferreñafe, Lambayeque | 68.1 | 24,508 | 52 % | 32 % | 7 % | 24 % | 1/6 | pendiente |
+| 154 | 210710 | Vilavila, Lampa, Puno | 68.0 | 1,327 | 64 % | 34 % | 50 % | 24 % | 1/6 | pendiente |
+| 155 | 040504 | Callalli, Caylloma, Arequipa | 68.0 | 2,896 | 61 % | 31 % | 9 % | 23 % | 1/6 | pendiente |
+| 156 | 061103 | Calquis, San Miguel, Cajamarca | 68.0 | 3,937 | 50 % | 45 % | 8 % | 21 % | 0/6 | pendiente |
+| 157 | 130501 | Julcan, Julcan, La Libertad | 68.0 | 11,475 | 28 % | 45 % | 11 % | 25 % | 0/6 | pendiente |
+| 158 | 250202 | Sepahua, Atalaya, Ucayali | 67.9 | 9,253 | 50 % | 18 % | 32 % | 26 % | 1/6 | pendiente |
+| 159 | 021102 | Cochapeti, Huarmey, Ancash | 67.9 | 742 | 55 % | 50 % | 15 % | 25 % | 1/6 | pendiente |
+| 160 | 160603 | Padre Marquez, Ucayali, Loreto | 67.8 | 5,065 | 49 % | 22 % | 27 % | 23 % | 1/6 | pendiente |
+| 161 | 160802 | Rosa Panduro, Putumayo, Loreto | 67.8 | 478 | 100 % | 38 % | 41 % | 28 % | 1/6 | pendiente |
+| 162 | 080803 | Coporaque, Espinar, Cusco | 67.8 | 9,639 | 42 % | 32 % | 28 % | 22 % | 0/6 | pendiente |
+| 163 | 170102 | Inambari, Tambopata, Madre De Dios | 67.8 | 25,223 | 74 % | 15 % | 5 % | 28 % | 2/6 | pendiente |
+| 164 | 130503 | Carabamba, Julcan, La Libertad | 67.8 | 7,040 | 17 % | 49 % | 11 % | 30 % | 0/6 | pendiente |
+| 165 | 130602 | Agallpampa, Otuzco, La Libertad | 67.7 | 10,097 | 36 % | 37 % | 9 % | 28 % | 0/6 | pendiente |
+| 166 | 060304 | Huasmin, Celendin, Cajamarca | 67.7 | 10,837 | 23 % | 41 % | 10 % | 26 % | 0/6 | pendiente |
+| 167 | 210110 | Paucarcolla, Puno, Puno | 67.6 | 5,028 | 48 % | 55 % | 8 % | 25 % | 0/6 | pendiente |
+| 168 | 130807 | Ongon, Pataz, La Libertad | 67.4 | 1,130 | 79 % | 35 % | 8 % | 24 % | 1/6 | pendiente |
+| 169 | 100104 | Churubamba, Huanuco, Huanuco | 67.2 | 19,150 | 57 % | 17 % | 8 % | 30 % | 1/6 | pendiente |
+| 170 | 210215 | Tirapata, Azangaro, Puno | 67.1 | 2,847 | 57 % | 47 % | 15 % | 24 % | 0/6 | pendiente |
+| 171 | 151009 | Chocos, Yauyos, Lima | 67.1 | 730 | 63 % | 46 % | 12 % | 22 % | 1/6 | pendiente |
+| 172 | 040514 | San Antonio De Chuca, Caylloma, Arequipa | 66.7 | 1,700 | 59 % | 36 % | 10 % | 25 % | 0/6 | pendiente |
+| 173 | 160511 | Yaquerana, Requena, Loreto | 66.6 | 2,614 | 85 % | 12 % | 73 % | 24 % | 0/6 | pendiente |
+| 174 | 090613 | Santiago De Chocorvos, Huaytara, Huancavelica | 66.6 | 2,139 | 44 % | 56 % | 13 % | 18 % | 0/6 | pendiente |
+| 175 | 210112 | Plateria, Puno, Puno | 66.6 | 7,647 | 60 % | 28 % | 7 % | 20 % | 0/6 | pendiente |
+| 176 | 101005 | Rondos, Lauricocha, Huanuco | 66.4 | 3,540 | 39 % | 41 % | 18 % | 19 % | 0/6 | pendiente |
+| 177 | 100203 | Colpas, Ambo, Huanuco | 66.4 | 1,570 | 51 % | 62 % | 14 % | 19 % | 0/6 | pendiente |
+| 178 | 040111 | Mollebaya, Arequipa, Arequipa | 66.3 | 8,219 | 86 % | 41 % | 6 % | 18 % | 0/6 | pendiente |
+| 179 | 200204 | Lagunas, Ayabaca, Piura | 66.3 | 5,101 | 33 % | 71 % | 12 % | 23 % | 0/6 | pendiente |
+| 180 | 100113 | San Pablo De Pillao, Huanuco, Huanuco | 66.2 | 9,563 | 30 % | 41 % | 8 % | 30 % | 0/6 | pendiente |
+| 181 | 210111 | Pichacani, Puno, Puno | 66.2 | 5,604 | 42 % | 43 % | 18 % | 19 % | 0/6 | pendiente |
+| 182 | 040125 | Vitor, Arequipa, Arequipa | 66.1 | 6,262 | 49 % | 40 % | 16 % | 19 % | 0/6 | pendiente |
+| 183 | 040406 | Choco, Castilla, Arequipa | 66.0 | 1,439 | 52 % | 36 % | 7 % | 27 % | 0/6 | pendiente |
+| 184 | 060104 | Cospan, Cajamarca, Cajamarca | 65.9 | 6,543 | 16 % | 44 % | 15 % | 26 % | 0/6 | pendiente |
+| 185 | 080507 | Quehue, Canas, Cusco | 65.7 | 2,549 | 44 % | 48 % | 22 % | 24 % | 0/6 | pendiente |
+| 186 | 040511 | Lluta, Caylloma, Arequipa | 65.7 | 1,103 | 68 % | 50 % | 11 % | 15 % | 0/6 | pendiente |
+| 187 | 210807 | Orurillo, Melgar, Puno | 65.6 | 8,760 | 52 % | 45 % | 11 % | 21 % | 0/6 | pendiente |
+| 188 | 200110 | La Union, Piura, Piura | 65.6 | 48,307 | 31 % | 45 % | 8 % | 23 % | 1/6 | pendiente |
+| 189 | 230407 | Tarucachi, Tarata, Tacna | 65.4 | 366 | 70 % | 50 % | 24 % | 15 % | 1/6 | pendiente |
+| 190 | 140302 | Chochope, Lambayeque, Lambayeque | 65.4 | 1,920 | 91 % | 32 % | 9 % | 25 % | 0/6 | pendiente |
+| 191 | 160301 | Nauta, Loreto, Loreto | 65.4 | 36,619 | 78 % | 24 % | 11 % | 20 % | 1/6 | pendiente |
+| 192 | 040516 | Tapay, Caylloma, Arequipa | 65.3 | 1,128 | 49 % | 43 % | 14 % | 19 % | 0/6 | pendiente |
+| 193 | 211207 | San Juan Del Oro, Sandia, Puno | 65.2 | 3,962 | 56 % | 21 % | 19 % | 22 % | 0/6 | pendiente |
+| 194 | 040508 | Huanca, Caylloma, Arequipa | 65.2 | 1,302 | 64 % | 35 % | 15 % | 19 % | 0/6 | pendiente |
+| 195 | 140306 | Morrope, Lambayeque, Lambayeque | 65.2 | 61,271 | 29 % | 44 % | 4 % | 28 % | 1/6 | pendiente |
+| 196 | 200308 | Sondorillo, Huancabamba, Piura | 65.1 | 11,691 | 41 % | 23 % | 31 % | 22 % | 0/6 | pendiente |
+| 197 | 220202 | Alto Biavo, Bellavista, San Martin | 65.1 | 11,464 | 65 % | 18 % | 8 % | 25 % | 0/6 | pendiente |
+| 198 | 140304 | Jayanca, Lambayeque, Lambayeque | 65.1 | 26,036 | 52 % | 30 % | 6 % | 25 % | 0/6 | pendiente |
+| 199 | 100207 | San Rafael, Ambo, Huanuco | 65.0 | 9,569 | 29 % | 40 % | 6 % | 29 % | 0/6 | pendiente |
+| 200 | 210805 | Macari, Melgar, Puno | 64.9 | 8,024 | 47 % | 42 % | 18 % | 20 % | 0/6 | pendiente |
 
 ## Ya empezados
 
@@ -231,6 +336,9 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 95 | 210703 | Calapuja, Lampa, Puno | 73.0 | 2,318 | 69 % | 42 % | 13 % | 20 % | 4/6 | perfil publicado |
 | 96 | 210104 | Atuncolla, Puno, Puno | 72.8 | 5,094 | 80 % | 60 % | 10 % | 24 % | 3/6 | perfil publicado |
 | 97 | 211102 | Cabana, San Roman, Puno | 72.8 | 4,905 | 85 % | 45 % | 6 % | 22 % | 4/6 | perfil publicado |
+| 98 | 250401 | Purus, Purus, Ucayali | 72.8 | 2,768 | 96 % | 41 % | 17 % | 21 % | 3/6 | perfil publicado |
+| 99 | 210102 | Acora, Puno, Puno | 72.7 | 23,470 | 44 % | 42 % | 12 % | 22 % | 4/6 | perfil publicado |
+| 100 | 210204 | Asillo, Azangaro, Puno | 72.7 | 15,050 | 68 % | 43 % | 8 % | 22 % | 3/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |

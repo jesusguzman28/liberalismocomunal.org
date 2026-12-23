@@ -63,6 +63,45 @@ const elTiempo = 'https://eltiempo.pe/local/'
 const pachamama = 'https://pachamamaradio.org/'
 
 export const perfiles = {
+  250401: {
+    nombre: 'Purús',
+    intro: 'Purús es una provincia indígena en la frontera de Ucayali con Brasil. No tiene carretera ni río que la una con el resto del Perú: se llega por aire.',
+    dato: ['624', 'viviendas sin red de agua ni pilón, de un total de 647 · 2025'],
+    hallazgos: [
+      ['Ocho años de obra', 'En octubre de 2026 la federación indígena denunció ante la Fiscalía los retrasos del centro de salud. Comenzó en 2018 y ya supera los S/ 49 millones.', ['Inforegión · 16/10/2026', inforegion + 'comunidades-indigenas-de-purus-denuncian-ante-la-fiscalia-los-retrasos-de-un-centro-de-salud-que-lleva-ocho-anos-inconcluso-pese-a-superar-los-s-49-millones-de-inversion/']],
+      ['Sin poder volver a casa', 'En octubre de 2026 más de 300 personas estaban varadas en Pucallpa. Los dirigentes pidieron vuelos mensuales y medicinas.', ['Inforegión · 13/10/2026', inforegion + 'comunidades-nativas-de-purus-exigiran-a-la-pcm-atencion-medica-urgente-y-vuelos-humanitarios-para-mas-de-300-personas/']],
+      ['Un aeródromo deteriorado', 'En mayo de 2026 las organizaciones denunciaron más de tres años sin acciones concretas para repararlo.', ['Inforegión · 20/5/2026', inforegion + 'organizaciones-indigenas-de-purus-denuncian-abandono-estatal-por-crisis-en-aerodromo-de-puerto-esperanza/']],
+      ['Comunidades inundadas', 'En enero de 2026 los ríos dañaron viviendas y puestos de salud. AIDESEP pidió declarar la emergencia.', ['Inforegión · 5/1/2026', inforegion + 'exigen-declarar-en-emergencia-a-purus-por-inundaciones-en-comunidades-indigenas/']],
+      ['Lenguas vivas', '1 892 de 2 575 personas declararon haber aprendido a hablar en lenguas indígenas que el censo agrupa como «otras».', censo2025],
+    ],
+    ideas: [['Vuelos con calendario', 'Asientos reservados cada mes para pacientes, estudiantes y quienes regresan.', 'Cuántas personas esperan hoy y cuánto cuesta cada vuelo.'], ['Terminar el centro de salud', 'Fecha pública, avance mensual y vigilancia de FECONAPU.', 'Qué falta y por qué se detuvo.'], ['Medicinas sin quiebre', 'Reserva para tres meses y consulta médica a distancia.', 'Qué faltó en 2026.'], ['Casas sobre la crecida', 'Zonas altas acordadas con cada comunidad.', 'Hasta dónde llegó el agua.'], aguaPorLocalidad],
+  },
+  210102: {
+    nombre: 'Ácora',
+    intro: 'Ácora es un distrito aimara que va desde el Titicaca hasta la cordillera. Produce queso, ajo y quinua, y más de una cuarta parte de su gente tiene 60 años o más.',
+    dato: ['6 395', 'personas de 60 años o más, de 23 470 habitantes · 2025'],
+    hallazgos: [
+      ['La cordillera sin agua', 'En diciembre de 2026 un dirigente alertó sobre el riesgo de muerte de llamas y alpacas, y pidió proyectos de agua y pastos.', ['Radio Onda Azul · 20/12/2026', oa + 'acora-alertan-sobre-escasez-de-agua-y-riesgo-de-mortandad-de-camelidos-en-la-zona-cordillera/']],
+      ['3 000 litros de leche al día', 'Dos plantas procesan esa cantidad y producen más de 160 quesos diarios. Ya venden en Puno, Juliaca, Ilave y Tacna.', ['Pachamama Radio · 26/11/2026', pachamama + 'puno-acora-produce-mas-de-160-quesos-al-dia-y-busca-ingresar-a-mercados-internacionales/']],
+      ['Ajo que quiere ser más', 'Los productores de Tunco piden asistencia para elaborar derivados del ajo.', ['Radio Onda Azul · 22/12/2026', oa + 'productores-de-ajo-de-acora-buscan-asistencia-tecnica-para-transformar-su-produccion-y-conquistar-nuevos-mercados/']],
+      ['Agua, primera promesa', 'En octubre de 2026 el alcalde electo dijo que empezaría por el agua potable de la capital, con un diagnóstico.', ['Radio Onda Azul · 20/10/2026', oa + 'alcalde-electo-de-acora-aseguro-que-priorizara-el-abastecimiento-de-agua-potable-y-el-desarrollo-productivo/']],
+      ['Agua de pozo', '4 067 de 12 156 viviendas usan agua de pozo.', censo2025],
+    ],
+    ideas: [['Qochas en la cordillera', 'Guardar lluvia y cercar bofedales antes de la próxima seca.', 'Sectores donde ya mueren animales.'], ['Marca Queso de Ácora', 'Registro sanitario, frío y venta conjunta.', 'Qué falta para vender fuera de la región.'], ['Ajo con valor', 'Pasta, polvo y ajo negro hechos por la asociación.', 'Costo del equipo y comprador interesado.'], ['Cuidar a los mayores', 'Visitas en aimara, medicinas en casa y transporte.', 'Cuántos viven solos en la zona alta.'], aguaPorLocalidad],
+  },
+  210204: {
+    nombre: 'Asillo',
+    intro: 'Asillo es un distrito quechua y ganadero de Azángaro. Sus regantes lideran el reclamo por la contaminación del río Ramis.',
+    dato: ['4 815', 'viviendas sin red de agua ni pilón, de un total de 7 117 · 2025'],
+    hallazgos: [
+      ['El Ramis sigue turbio', 'En julio de 2026 los regantes anunciaron que volverían a protestar si no se actuaba contra la contaminación.', ['Radio Onda Azul · 8/7/2026', oa + 'regantes-de-asillo-advierten-que-retomaran-protestas-si-no-se-atiende-la-contaminacion-de-la-cuenca-ramis/']],
+      ['Riego detenido desde 2022', 'La obra de Jila San Gerónimo tiene cerca de 90 % de avance. Mientras tanto, los vecinos llevan su ganado al río contaminado.', ['Radio Onda Azul · 1/9/2026', oa + 'pobladores-de-asillo-exigen-reinicio-de-obra-de-irrigacion-paralizada-desde-el-ano-2022/']],
+      ['Un jardín a medias', 'La obra del colegio inicial de Progreso se paralizó en junio de 2026, con 58,92 % de avance, por falta de pagos y problemas de presupuesto.', ['Pachamama Radio · 5/11/2026', pachamama + 'azangaro-obra-de-inicial-en-asillo-sigue-paralizada-y-registra-5892-de-avance/']],
+      ['La bocatoma que esperan', 'En octubre más de 2 000 usuarios de agua exigieron dinero para construir la bocatoma de Inampo.', ['Radio Onda Azul · 6/10/2026', oa + 'mas-de-2-mil-usuarios-del-rio-ramis-exigen-presupuesto-para-construir-bocatoma-de-inampo/']],
+      ['Fuera de las aulas', '1 044 de 4 816 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Terminar el 10 % que falta', 'Cerrar la obra de Jila San Gerónimo antes de empezar otra.', 'Cuánto cuesta y qué la detuvo.'], ['Agua limpia para el ganado', 'Bebederos con agua de pozo analizada, lejos del río.', 'Dónde bebe hoy cada rebaño.'], ['Resultados del Ramis', 'Muestras cada mes con los regantes presentes.', 'Qué metales hay y en qué cantidad.'], ['Abrir el jardín de Progreso', 'Pagos al día y nueva fecha publicada.', 'Dónde estudian los niños mientras tanto.'], banos],
+  },
   210205: {
     nombre: 'Caminaca',
     intro: 'Caminaca es un distrito quechua de la cuenca del Ramis, en Azángaro. Sus vecinos conviven con las crecidas, la contaminación minera del río y los asaltos en la carretera.',

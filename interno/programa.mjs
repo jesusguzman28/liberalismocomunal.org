@@ -92,6 +92,11 @@ ${deptos.map(([d, x]) => `${d} ${x.length}`).join(' · ')}
 ${cab}
 ${filas.slice(0, 100).map(fila).join('\n')}
 
+## Segunda ola: puestos 101 a 200
+
+${cab}
+${filas.slice(100, 200).map(fila).join('\n')}
+
 ## Ya empezados
 
 ${cab}

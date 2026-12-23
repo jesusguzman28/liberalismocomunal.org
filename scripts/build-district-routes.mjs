@@ -41,7 +41,7 @@ editorial['050801'] = {
 const provinciaDe = ubigeo => titleCase(places.find(place => place.ubigeo === ubigeo).provincia).replace('Maranon', 'Marañón').replace(' Del ', ' del ')
 const departamentoDe = ubigeo => titleCase(places.find(place => place.ubigeo === ubigeo).departamento)
 const censo = {}
-// Tabla del Censo 2025 para el HTML de los distritos sin investigación propia.
+// Tabla del Censo 2025 para el HTML estático de los distritos.
 function tablaCenso(ubigeo) {
   const dep = ubigeo.slice(0, 2)
   censo[dep] ??= JSON.parse(readFileSync(join(root, 'public', 'datos', 'censo', `${dep}.json`), 'utf8'))
@@ -55,7 +55,7 @@ for (const [ubigeo, perfil] of Object.entries(perfiles)) editorial[ubigeo] = {
   title: `${perfil.nombre}, ${departamentoDe(ubigeo)}: agua, salud y necesidades del distrito | Liberalismo Comunal`,
   description: `Perfil preliminar de ${perfil.nombre}, ${provinciaDe(ubigeo)}, con datos del Censo 2025 y fuentes públicas: agua, saneamiento, electricidad, salud y localidades.`,
   heading: `${perfil.nombre}, ${provinciaDe(ubigeo)}, ${departamentoDe(ubigeo)}`, figure: '',
-  body: () => `<p>${escapeHtml(perfil.intro)}</p><p>Perfil preliminar, sin consulta a las comunidades. Revisión del 23 de diciembre de 2026.</p><h2>Lo que sabemos</h2>${perfil.hallazgos.map(([title, text, [label, url]]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} <a href="${escapeHtml(url)}">${escapeHtml(label)}</a></p></article>`).join('')}<h2>Por dónde empezar</h2>${perfil.ideas.map(([title, text, before]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} Antes hay que saber: ${escapeHtml(before)}</p></article>`).join('')}`,
+  body: () => `<p>${escapeHtml(perfil.intro)}</p><p>Perfil preliminar, sin consulta a las comunidades. Revisión del 23 de diciembre de 2026.</p>${tablaCenso(ubigeo)}<h2>Lo que sabemos</h2>${perfil.hallazgos.map(([title, text, [label, url]]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} <a href="${escapeHtml(url)}">${escapeHtml(label)}</a></p></article>`).join('')}<h2>Por dónde empezar</h2>${perfil.ideas.map(([title, text, before]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} Antes hay que saber: ${escapeHtml(before)}</p></article>`).join('')}`,
 }
 
 for (const place of places) {
