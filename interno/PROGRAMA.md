@@ -66,11 +66,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 35 | 160211 | Teniente Cesar Lopez Rojas, Alto Amazonas, Loreto | 80.8 | 6,601 | 70 % | 40 % | 19 % | 27 % | 6/6 | perfil publicado |
 | 36 | 210607 | Taraco, Huancane, Puno | 80.4 | 12,672 | 92 % | 55 % | 7 % | 20 % | 6/6 | perfil publicado |
 | 37 | 160803 | Teniente Manuel Clavero, Putumayo, Loreto | 80.3 | 2,578 | 88 % | 38 % | 49 % | 25 % | 6/6 | perfil publicado |
-| 38 | 190306 | Puerto Bermudez, Oxapampa, Pasco | 80.2 | 22,157 | 62 % | 24 % | 32 % | 28 % | 6/6 | pendiente |
-| 39 | 100801 | Panao, Pachitea, Huanuco | 80.0 | 20,069 | 55 % | 47 % | 9 % | 30 % | 6/6 | pendiente |
-| 40 | 250104 | Masisea, Coronel Portillo, Ucayali | 80.0 | 13,694 | 61 % | 28 % | 23 % | 23 % | 6/6 | pendiente |
-| 41 | 140310 | Salas, Lambayeque, Lambayeque | 79.4 | 15,481 | 74 % | 42 % | 14 % | 23 % | 6/6 | pendiente |
-| 42 | 140203 | Incahuasi, Ferreñafe, Lambayeque | 79.3 | 13,965 | 61 % | 52 % | 16 % | 15 % | 5/6 | pendiente |
+| 38 | 190306 | Puerto Bermudez, Oxapampa, Pasco | 80.2 | 22,157 | 62 % | 24 % | 32 % | 28 % | 6/6 | perfil publicado |
+| 39 | 100801 | Panao, Pachitea, Huanuco | 80.0 | 20,069 | 55 % | 47 % | 9 % | 30 % | 6/6 | perfil publicado |
+| 40 | 250104 | Masisea, Coronel Portillo, Ucayali | 80.0 | 13,694 | 61 % | 28 % | 23 % | 23 % | 6/6 | perfil publicado |
+| 41 | 140310 | Salas, Lambayeque, Lambayeque | 79.4 | 15,481 | 74 % | 42 % | 14 % | 23 % | 6/6 | perfil publicado |
+| 42 | 140203 | Incahuasi, Ferreñafe, Lambayeque | 79.3 | 13,965 | 61 % | 52 % | 16 % | 15 % | 5/6 | perfil publicado |
 | 43 | 110203 | Chavin, Chincha, Ica | 79.2 | 859 | 56 % | 46 % | 21 % | 30 % | 5/6 | pendiente |
 | 44 | 010401 | Nieva, Condorcanqui, Amazonas | 79.2 | 41,451 | 55 % | 14 % | 27 % | 31 % | 5/6 | pendiente |
 | 45 | 211210 | San Pedro De Putina Punco, Sandia, Puno | 79.0 | 8,809 | 71 % | 17 % | 26 % | 25 % | 6/6 | pendiente |
@@ -171,6 +171,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 35 | 160211 | Teniente Cesar Lopez Rojas, Alto Amazonas, Loreto | 80.8 | 6,601 | 70 % | 40 % | 19 % | 27 % | 6/6 | perfil publicado |
 | 36 | 210607 | Taraco, Huancane, Puno | 80.4 | 12,672 | 92 % | 55 % | 7 % | 20 % | 6/6 | perfil publicado |
 | 37 | 160803 | Teniente Manuel Clavero, Putumayo, Loreto | 80.3 | 2,578 | 88 % | 38 % | 49 % | 25 % | 6/6 | perfil publicado |
+| 38 | 190306 | Puerto Bermudez, Oxapampa, Pasco | 80.2 | 22,157 | 62 % | 24 % | 32 % | 28 % | 6/6 | perfil publicado |
+| 39 | 100801 | Panao, Pachitea, Huanuco | 80.0 | 20,069 | 55 % | 47 % | 9 % | 30 % | 6/6 | perfil publicado |
+| 40 | 250104 | Masisea, Coronel Portillo, Ucayali | 80.0 | 13,694 | 61 % | 28 % | 23 % | 23 % | 6/6 | perfil publicado |
+| 41 | 140310 | Salas, Lambayeque, Lambayeque | 79.4 | 15,481 | 74 % | 42 % | 14 % | 23 % | 6/6 | perfil publicado |
+| 42 | 140203 | Incahuasi, Ferreñafe, Lambayeque | 79.3 | 13,965 | 61 % | 52 % | 16 % | 15 % | 5/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |

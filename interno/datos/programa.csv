@@ -36,11 +36,11 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 35,160211,Loreto,Alto Amazonas,Teniente Cesar Lopez Rojas,80.8,6601,70.1,39.9,19.0,76.4,1.8,26.5,68.1,78.8,6,perfil publicado
 36,210607,Puno,Huancane,Taraco,80.4,12672,92.0,54.7,7.2,30.9,8.4,20.5,77.3,71.3,6,perfil publicado
 37,160803,Loreto,Putumayo,Teniente Manuel Clavero,80.3,2578,88.1,37.8,49.3,84.7,6.0,25.3,76.5,57.0,6,perfil publicado
-38,190306,Pasco,Oxapampa,Puerto Bermudez,80.2,22157,61.6,23.6,31.5,75.3,4.5,27.8,64.0,75.3,6,pendiente
-39,100801,Huanuco,Pachitea,Panao,80.0,20069,54.9,47.2,8.8,85.5,2.5,30.3,51.1,65.7,6,pendiente
-40,250104,Ucayali,Coronel Portillo,Masisea,80.0,13694,61.2,27.6,23.2,82.2,5.7,23.3,73.1,75.9,6,pendiente
-41,140310,Lambayeque,Lambayeque,Salas,79.4,15481,74.3,42.5,13.8,78.0,1.4,22.6,66.1,64.6,6,pendiente
-42,140203,Lambayeque,Ferreñafe,Incahuasi,79.3,13965,60.6,52.4,16.2,94.8,0.7,15.4,94.1,85.4,5,pendiente
+38,190306,Pasco,Oxapampa,Puerto Bermudez,80.2,22157,61.6,23.6,31.5,75.3,4.5,27.8,64.0,75.3,6,perfil publicado
+39,100801,Huanuco,Pachitea,Panao,80.0,20069,54.9,47.2,8.8,85.5,2.5,30.3,51.1,65.7,6,perfil publicado
+40,250104,Ucayali,Coronel Portillo,Masisea,80.0,13694,61.2,27.6,23.2,82.2,5.7,23.3,73.1,75.9,6,perfil publicado
+41,140310,Lambayeque,Lambayeque,Salas,79.4,15481,74.3,42.5,13.8,78.0,1.4,22.6,66.1,64.6,6,perfil publicado
+42,140203,Lambayeque,Ferreñafe,Incahuasi,79.3,13965,60.6,52.4,16.2,94.8,0.7,15.4,94.1,85.4,5,perfil publicado
 43,110203,Ica,Chincha,Chavin,79.2,859,56.3,46.4,21.2,86.1,7.2,30.0,81.8,60.2,5,pendiente
 44,010401,Amazonas,Condorcanqui,Nieva,79.2,41451,55.4,13.5,27.3,84.5,6.5,30.9,82.2,72.7,5,pendiente
 45,211210,Puno,Sandia,San Pedro De Putina Punco,79.0,8809,70.7,17.2,25.9,73.7,8.4,25.1,69.9,84.7,6,pendiente

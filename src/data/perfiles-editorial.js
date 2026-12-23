@@ -46,7 +46,75 @@ const shiwilu = ['Ministerio de Cultura · Pueblo shiwilu', 'https://bdpi.cultur
 const macronorte = 'https://macronorte.pe/2026/'
 const laRegion = 'https://diariolaregion.com/'
 
+const inforegion = 'https://inforegion.pe/'
+const diarioHuanuco = 'https://tudiariohuanuco.pe/actualidad/'
+
 export const perfiles = {
+  190306: {
+    nombre: 'Puerto Bermúdez',
+    intro: 'Puerto Bermúdez, en el valle del Pichis, tiene mujeres que ganan premios de chocolate en París y estudiantes que en 2025 cruzaban ríos con el agua a la cintura.',
+    dato: ['2 038', 'viviendas sin energía eléctrica, de un total de 6 466 · 2025'],
+    hallazgos: [
+      ['Chocolate premiado', 'Treinta productoras del valle del Pichis ganaron en julio de 2026 un “Gourmet de Oro” en París.', ['Inforegión · 9/7/2026', inforegion + 'productoras-de-puerto-bermudez-ganan-el-gourmet-de-oro-en-paris-y-posicionan-al-cacao-amazonico-de-pasco-ante-el-mundo/']],
+      ['Cruzar el río para estudiar', 'Al empezar las clases de 2025, estudiantes y docentes cruzaban ríos crecidos a pie. Además faltaban maestros.', ['Inforegión · 4/4/2025', inforegion + 'rios-desbordados-obligan-a-estudiantes-y-docentes-a-arriesgar-sus-vidas-para-llegar-a-clases-en-puerto-bermudez/']],
+      ['Un hospital a medias', 'El de Oxapampa, que atendería a toda la provincia, tenía 29 % de avance en septiembre de 2026 y llevaba dos años detenido.', ['Defensoría del Pueblo · Nota 568, 2026', 'https://www.defensoria.gob.pe/wp-content/uploads/2026/09/NP-568-2026.pdf']],
+      ['Bosque protegido y comunidades', 'El área protegida San Matías-San Carlos se superpone con territorios asháninkas y yaneshas. En 2026 se abrió una mesa para tratarlo.', ['Congreso · mesa de trabajo, 2026', 'https://comunicaciones.congreso.gob.pe/?p=470329']],
+      ['Una carretera en papeles', 'El expediente de la vía Villa Rica-Puerto Bermúdez terminaría en septiembre de 2027.', ['Energiminas · 29/10/2026', 'https://energiminas.com/?p=53153']],
+    ],
+    ideas: [['Cruces seguros a la escuela', 'Pasarelas o botes en los puntos peligrosos, antes de marzo.', 'Qué escuelas quedan aisladas con cada crecida.'], ['Más chocolate propio', 'Compartir la experiencia de las productoras con otras comunidades que cultivan cacao.', 'Qué necesitan ellas para crecer sin perder el control.'], aguaPorLocalidad, ['Acuerdo por el bosque', 'Reglas de uso escritas con las comunidades y beneficios que lleguen a ellas.', 'Qué restricciones afectan hoy su alimentación e ingresos.'], ['Emergencias mientras llega el hospital', 'Ambulancia, radio y personal estable en el centro de salud.', 'Cuánto tarda un traslado y cuántos se hacen al mes.']],
+  },
+  100801: {
+    nombre: 'Panao',
+    intro: 'Panao, capital andina y quechua de Pachitea, fue el distrito de Huánuco con más damnificados por el sismo de noviembre de 2026. Su carretera avanza con problemas y en Tipsa Alta se halló arsénico en el agua.',
+    dato: ['126', 'personas damnificadas por el sismo · noviembre de 2026'],
+    hallazgos: [
+      ['El sismo', 'Dejó 21 viviendas inhabitables en Panao, según el reporte del 21 de noviembre de 2026.', ['Tu Diario Huánuco, con datos de Indeci · 22/11/2026', diarioHuanuco + 'sismo-6-7-huanuco-damnificados-viviendas-inhabitables-distrito-por-distrito/']],
+      ['Arsénico en Tipsa Alta', 'La DIRESA informó en diciembre de 2026 que lo encontró en el agua de esa zona. Lo atribuye a la minería informal.', ['Tu Diario Huánuco · 10/12/2026', diarioHuanuco + 'salud-advierte-metales-pesados-en-agua-de-consumo-humano-en-ocho-localidades-de-huanuco/']],
+      ['Carretera en riesgo', 'Para los 42 kilómetros entre Rancho y Panao solo se había comprado el 9,26 % de los predios.', ['Tu Diario Huánuco, con informe de control · 15/12/2026', diarioHuanuco + 'obra-carretera-rancho-panao-riesgo-paralizarse/']],
+      ['Emergencia por falta de agua', 'En diciembre de 2026 Panao fue incluido entre los distritos en emergencia por déficit hídrico.', ['Tu Diario Huánuco · 16/12/2026', diarioHuanuco + '71-distritos-huanuco-declarados-emergencia-deficit-hidrico/']],
+      ['Un estadio de S/ 27,7 millones', 'Es el costo de terminar el estadio municipal. En el distrito, 3 363 viviendas no tienen red de agua ni pilón.', ['Tu Diario Huánuco · 20/11/2026', diarioHuanuco + 'realizan-nueva-convocatoria-para-saldo-de-obra-del-estadio-de-panao/']],
+    ],
+    ideas: [['Techo seguro para los damnificados', 'Lista pública de familias, ayuda recibida y fecha de reconstrucción.', 'Quiénes siguen fuera de su casa.'], ['Agua sin arsénico en Tipsa Alta', 'Fuente alternativa ya, y análisis repetido con resultados en quechua.', 'Cuánto arsénico hay y cuántas familias beben de ahí.'], ['Discutir las prioridades', 'Poner en una misma asamblea el costo del estadio y el del agua que falta.', 'Qué fondos se pueden mover y cuáles no.'], ['Guardar agua para la papa', 'Pequeños reservorios y protección de manantiales, por caserío.', 'Qué cultivos se perdieron con la sequía.'], aguaPorLocalidad],
+  },
+  250104: {
+    nombre: 'Masisea',
+    intro: 'Masisea es un distrito de ríos y lagos en Ucayali, con comunidades shipibas y asháninkas. En diciembre de 2026 la caída de un puente dejó aisladas a varias comunidades de la zona.',
+    dato: ['4 647', 'personas que declararon haber aprendido a hablar en shipibo-konibo · 2025'],
+    hallazgos: [
+      ['Diez comunidades aisladas', 'La crecida del río Shuyal derribó un puente en la vía que une Honoria con Masisea e Iparía. La cosecha no podía salir.', ['Inforegión · 10/12/2026', inforegion + 'crecida-del-rio-shuyal-provoca-colapso-de-puente-y-deja-aisladas-a-diez-comunidades-shipibo-konibo-entre-huanuco-y-ucayali/']],
+      ['Posta sin personal', 'Una ONG contó que la posta de Santa Elisa funcionó mucho tiempo sin personal ni vacunas.', ['Inforegión · 6/9/2026', inforegion + 'la-salud-empieza-donde-termina-el-mapa-ong-alerta-sobre-la-grave-crisis-sanitaria-en-comunidades-indigenas-de-ucayali/']],
+      ['Presión sobre el territorio', 'En octubre de 2026 un profesor shipibo denunció el avance de la coca, el narcotráfico y la tala en las comunidades.', ['Inforegión · 2/10/2026', inforegion + 'ucayali-comunidades-nativas-de-masisea-denuncian-expansion-de-coca-inseguridad-y-presion-sobre-sus-bosques/']],
+      ['Bosque perdido', 'El monitoreo satelital registró 929 hectáreas deforestadas en la colonia menonita de Masisea. La mayor parte ocurrió entre 2017 y 2019.', ['Inforegión, con datos de MAAP · 5/7/2024', inforegion + 'ucayali-deforestacion-amenaza-a-la-comunidad-shipibo-konibo-caimito/']],
+      ['Tierras inscritas', 'En abril de 2026 se inscribieron territorios de 20 comunidades de Ucayali, algunas de Masisea.', ['Inforegión · 22/4/2026', inforegion + 'ucayali-formalizan-territorios-de-20-comunidades-y-reordenan-bosques-de-produccion-permanente/']],
+    ],
+    ideas: [['Paso provisional y puente firme', 'Bote o puente temporal para enfermos, estudiantes y cosecha, con fecha para la obra.', 'Qué comunidades siguen aisladas.'], ['Postas con personal', 'Publicar quién atiende en cada posta, qué días y qué falta.', 'Situación actual de Santa Elisa.'], ['Cuidar el territorio', 'Apoyo legal y monitoreo comunal, sin exponer a quienes denuncian.', 'Qué comunidades aún no tienen título inscrito.'], aguaPorLocalidad, ['Servicios en shipibo', 'Personal o intérpretes pagados en salud, justicia y municipalidad.', 'Dónde falta hoy.']],
+  },
+  140310: {
+    nombre: 'Salas',
+    intro: 'Salas va del bosque seco a los caseríos de la sierra de Lambayeque. En algunos hay que caminar más de tres horas para llegar a Colaya. Cada temporada de lluvias pone a prueba los caminos.',
+    dato: ['1 925', 'viviendas que se abastecen de pozo, de un total de 5 208 · 2025'],
+    hallazgos: [
+      ['Tres horas a pie', 'En agosto de 2026 se abría una vía de 11 kilómetros entre Colaya, San José de Huanama y Laguna Huanama. Hasta entonces se caminaba.', ['Gobierno Regional de Lambayeque · 31/8/2026', 'https://www.gob.pe/institucion/regionlambayeque/noticias/1436411-aperturan-trocha-carrozable-que-beneficiara-a-mas-de-100-familias-en-salas']],
+      ['Ayuda vencida', 'En abril de 2026 la Contraloría informó de bienes vencidos y mascarillas sin registro en el almacén de emergencia de Salas.', ['La República · 13/4/2026', 'https://larepublica.pe/sociedad/2026/04/13/diez-municipios-de-lambayeque-sin-planes-ni-capacidad-para-atender-desastres-por-lluvias-alerta-contraloria-1234194']],
+      ['Limpieza de ríos', 'En diciembre de 2026 la ANA retiraba sedimentos de los ríos Motupe, La Leche y Salas por El Niño.', ['El Peruano · 12/12/2026', 'https://elperuano.pe/noticia/310875-comando-fen-intensifican-limpieza-de-los-rios-motupe-la-leche-y-salas-para-reducir-riesgos']],
+      ['Cocinar con leña', '4 154 de 5 323 hogares usan leña.', censo2025],
+      ['Uno de cada cuatro sin baño', '1 249 viviendas no tienen baño conectado.', censo2025],
+    ],
+    ideas: [['Terminar y cuidar la vía', 'Cunetas, pasos de agua y mantenimiento pagado a los propios caseríos.', 'Si la trocha resiste las lluvias.'], ['Almacén listo antes de la lluvia', 'Inventario público, sin productos vencidos, y un punto de ayuda en la sierra.', 'Qué se corrigió después de abril.'], ['Analizar los pozos', 'Medir la calidad del agua y proteger los pozos que se usan para beber.', 'Profundidad, uso y riesgo de cada pozo.'], ['Cocinas con menos humo', 'Cocinas mejoradas elegidas y probadas por las familias.', 'Qué modelos anteriores se abandonaron y por qué.'], banos],
+  },
+  140203: {
+    nombre: 'Incahuasi',
+    intro: 'Incahuasi es el gran distrito quechua de la sierra de Lambayeque. Cuando llueve, el camino a la costa se corta y con él la salida de los enfermos.',
+    dato: ['11 828', 'personas que declararon haber aprendido a hablar en quechua · 2025'],
+    hallazgos: [
+      ['Una madre entre dos ambulancias', 'En febrero de 2026 un cargador frontal pasó a una mujer con hemorragia posparto por una quebrada crecida. Ella y su bebé sobrevivieron.', ['Andina · 24/2/2026', 'https://andina.pe/agencia/noticia-lambayeque-salvan-vida-madre-y-recien-nacido-natural-incahuasi-ante-vias-danadas-1064385.aspx']],
+      ['El camino se vuelve a cortar', 'En diciembre de 2026 hubo que reabrir la ruta en Colán con maquinaria. Los trabajos durarían unos 15 días.', ['Andina · 4/12/2026', 'https://andina.pe/agencia/noticia-lambayeque-restablecen-transito-via-a-incahuasi-tras-emergencia-vial-sector-colan-1102602.aspx']],
+      ['Tambuñí aislado', 'En enero de 2026 las lluvias hundieron la vía al caserío.', ['El Comercio · 22/1/2026', 'https://elcomercio.pe/peru/lambayeque/ferrenafe-colapso-de-carretera-por-lluvias-deja-aislado-al-caserio-tambuni-en-incahuasi-ultimas-noticia/']],
+      ['Paneles que no cumplían', 'La Contraloría halló que en el jardín 375 de Machaycaj se pagó un sistema solar distinto al contratado.', ['Correo · 28/12/2025', 'https://diariocorreo.pe/edicion/lambayeque/contraloria-detecta-perjuicio-de-s-318-mil-en-obras-educativas-del-gore-lambayeque-noticia/']],
+      ['Cocinar con leña', '4 428 de 4 673 hogares usan leña.', censo2025],
+    ],
+    ideas: [['Casa de espera para gestantes', 'Lugar digno cerca de un hospital antes de las lluvias, con atención en quechua.', 'Si ya existe una y por qué algunas mujeres no la usan.'], ['Maquinaria antes de la emergencia', 'Equipo y combustible en los puntos críticos de la ruta desde diciembre.', 'Qué quebradas cortan el paso cada año.'], ['Que funcione la luz del jardín', 'Revisión en Machaycaj y reparación a cargo de quien corresponda.', 'Estado actual del sistema solar.'], ['Servicios en quechua', 'Personal que hable el quechua de la zona en salud y municipalidad.', 'En qué servicios faltan.'], aguaPorLocalidad],
+  },
   130504: {
     nombre: 'Huaso',
     intro: 'Huaso es un distrito andino y campesino de Julcán. La Contraloría halló en 2026 fallas en tres puentes y falta de preparación ante desastres. En enero de 2027 entra una nueva gestión municipal.',
