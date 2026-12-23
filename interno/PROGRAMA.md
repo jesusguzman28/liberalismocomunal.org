@@ -164,16 +164,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 128 | 200208 | Sapillica, Ayabaca, Piura | 69.7 | 12,362 | 37 % | 58 % | 8 % | 26 % | 1/6 | perfil publicado |
 | 129 | 210203 | Arapa, Azangaro, Puno | 69.7 | 8,005 | 51 % | 47 % | 6 % | 21 % | 0/6 | perfil publicado |
 | 130 | 080914 | Megantoni, La Convencion, Cusco | 69.6 | 16,333 | 57 % | 17 % | 17 % | 29 % | 2/6 | perfil publicado |
-| 131 | 050607 | Huac-Huas, Lucanas, Ayacucho | 69.5 | 1,750 | 36 % | 54 % | 20 % | 23 % | 1/6 | pendiente |
-| 132 | 130905 | Marcabal, Sanchez Carrion, La Libertad | 69.5 | 11,573 | 33 % | 41 % | 13 % | 31 % | 0/6 | pendiente |
-| 133 | 022005 | Quillo, Yungay, Ancash | 69.3 | 11,980 | 38 % | 50 % | 5 % | 29 % | 0/6 | pendiente |
-| 134 | 160601 | Contamana, Ucayali, Loreto | 69.3 | 28,480 | 70 % | 30 % | 13 % | 19 % | 1/6 | pendiente |
-| 135 | 160505 | Maquia, Requena, Loreto | 69.2 | 7,686 | 67 % | 16 % | 19 % | 20 % | 1/6 | pendiente |
-| 136 | 130614 | Usquil, Otuzco, La Libertad | 69.2 | 27,856 | 20 % | 35 % | 9 % | 32 % | 3/6 | pendiente |
-| 137 | 050411 | Pucacolpa, Huanta, Ayacucho | 69.1 | 3,235 | 31 % | 46 % | 18 % | 30 % | 0/6 | pendiente |
-| 138 | 101104 | Aparicio Pomares, Yarowilca, Huanuco | 69.0 | 4,729 | 42 % | 39 % | 19 % | 26 % | 0/6 | pendiente |
-| 139 | 250303 | Curimana, Padre Abad, Ucayali | 69.0 | 12,765 | 62 % | 18 % | 12 % | 30 % | 1/6 | pendiente |
-| 140 | 080807 | Suyckutambo, Espinar, Cusco | 68.7 | 2,049 | 77 % | 28 % | 22 % | 21 % | 1/6 | pendiente |
+| 131 | 050607 | Huac-Huas, Lucanas, Ayacucho | 69.5 | 1,750 | 36 % | 54 % | 20 % | 23 % | 1/6 | perfil publicado |
+| 132 | 130905 | Marcabal, Sanchez Carrion, La Libertad | 69.5 | 11,573 | 33 % | 41 % | 13 % | 31 % | 0/6 | perfil publicado |
+| 133 | 022005 | Quillo, Yungay, Ancash | 69.3 | 11,980 | 38 % | 50 % | 5 % | 29 % | 0/6 | perfil publicado |
+| 134 | 160601 | Contamana, Ucayali, Loreto | 69.3 | 28,480 | 70 % | 30 % | 13 % | 19 % | 1/6 | perfil publicado |
+| 135 | 160505 | Maquia, Requena, Loreto | 69.2 | 7,686 | 67 % | 16 % | 19 % | 20 % | 1/6 | perfil publicado |
+| 136 | 130614 | Usquil, Otuzco, La Libertad | 69.2 | 27,856 | 20 % | 35 % | 9 % | 32 % | 3/6 | perfil publicado |
+| 137 | 050411 | Pucacolpa, Huanta, Ayacucho | 69.1 | 3,235 | 31 % | 46 % | 18 % | 30 % | 0/6 | perfil publicado |
+| 138 | 101104 | Aparicio Pomares, Yarowilca, Huanuco | 69.0 | 4,729 | 42 % | 39 % | 19 % | 26 % | 0/6 | perfil publicado |
+| 139 | 250303 | Curimana, Padre Abad, Ucayali | 69.0 | 12,765 | 62 % | 18 % | 12 % | 30 % | 1/6 | perfil publicado |
+| 140 | 080807 | Suyckutambo, Espinar, Cusco | 68.7 | 2,049 | 77 % | 28 % | 22 % | 21 % | 1/6 | perfil publicado |
 | 141 | 130907 | Sarin, Sanchez Carrion, La Libertad | 68.6 | 9,815 | 19 % | 42 % | 18 % | 33 % | 1/6 | pendiente |
 | 142 | 060504 | Guzmango, Contumaza, Cajamarca | 68.6 | 2,609 | 24 % | 44 % | 29 % | 30 % | 1/6 | pendiente |
 | 143 | 210602 | Cojata, Huancane, Puno | 68.6 | 3,709 | 58 % | 42 % | 13 % | 22 % | 0/6 | pendiente |
@@ -369,6 +369,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 128 | 200208 | Sapillica, Ayabaca, Piura | 69.7 | 12,362 | 37 % | 58 % | 8 % | 26 % | 1/6 | perfil publicado |
 | 129 | 210203 | Arapa, Azangaro, Puno | 69.7 | 8,005 | 51 % | 47 % | 6 % | 21 % | 0/6 | perfil publicado |
 | 130 | 080914 | Megantoni, La Convencion, Cusco | 69.6 | 16,333 | 57 % | 17 % | 17 % | 29 % | 2/6 | perfil publicado |
+| 131 | 050607 | Huac-Huas, Lucanas, Ayacucho | 69.5 | 1,750 | 36 % | 54 % | 20 % | 23 % | 1/6 | perfil publicado |
+| 132 | 130905 | Marcabal, Sanchez Carrion, La Libertad | 69.5 | 11,573 | 33 % | 41 % | 13 % | 31 % | 0/6 | perfil publicado |
+| 133 | 022005 | Quillo, Yungay, Ancash | 69.3 | 11,980 | 38 % | 50 % | 5 % | 29 % | 0/6 | perfil publicado |
+| 134 | 160601 | Contamana, Ucayali, Loreto | 69.3 | 28,480 | 70 % | 30 % | 13 % | 19 % | 1/6 | perfil publicado |
+| 135 | 160505 | Maquia, Requena, Loreto | 69.2 | 7,686 | 67 % | 16 % | 19 % | 20 % | 1/6 | perfil publicado |
+| 136 | 130614 | Usquil, Otuzco, La Libertad | 69.2 | 27,856 | 20 % | 35 % | 9 % | 32 % | 3/6 | perfil publicado |
+| 137 | 050411 | Pucacolpa, Huanta, Ayacucho | 69.1 | 3,235 | 31 % | 46 % | 18 % | 30 % | 0/6 | perfil publicado |
+| 138 | 101104 | Aparicio Pomares, Yarowilca, Huanuco | 69.0 | 4,729 | 42 % | 39 % | 19 % | 26 % | 0/6 | perfil publicado |
+| 139 | 250303 | Curimana, Padre Abad, Ucayali | 69.0 | 12,765 | 62 % | 18 % | 12 % | 30 % | 1/6 | perfil publicado |
+| 140 | 080807 | Suyckutambo, Espinar, Cusco | 68.7 | 2,049 | 77 % | 28 % | 22 % | 21 % | 1/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |

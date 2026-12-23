@@ -129,16 +129,16 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 128,200208,Piura,Ayabaca,Sapillica,69.7,12362,37.4,58.4,7.7,87.4,1.0,26.0,78.6,38.4,1,perfil publicado
 129,210203,Puno,Azangaro,Arapa,69.7,8005,50.5,46.7,5.9,41.9,3.6,20.9,81.0,75.7,0,perfil publicado
 130,080914,Cusco,La Convencion,Megantoni,69.6,16333,56.7,16.7,17.1,78.1,2.5,29.1,49.1,68.5,2,perfil publicado
-131,050607,Ayacucho,Lucanas,Huac-Huas,69.5,1750,36.4,54.4,20.2,85.3,2.9,23.4,77.3,69.9,1,pendiente
-132,130905,La Libertad,Sanchez Carrion,Marcabal,69.5,11573,32.8,40.6,13.1,95.5,1.4,31.5,45.2,59.8,0,pendiente
-133,022005,Ancash,Yungay,Quillo,69.3,11980,38.3,49.7,5.2,92.6,0.6,29.3,58.2,51.5,0,pendiente
-134,160601,Loreto,Ucayali,Contamana,69.3,28480,69.9,29.8,12.9,62.8,2.6,19.0,32.4,42.0,1,pendiente
-135,160505,Loreto,Requena,Maquia,69.2,7686,67.4,16.0,18.6,84.4,2.1,19.6,86.3,84.0,1,pendiente
-136,130614,La Libertad,Otuzco,Usquil,69.2,27856,20.2,35.0,9.0,88.5,4.5,32.3,75.7,38.4,3,pendiente
-137,050411,Ayacucho,Huanta,Pucacolpa,69.1,3235,31.0,46.5,18.3,97.4,0.2,29.5,58.9,70.1,0,pendiente
-138,101104,Huanuco,Yarowilca,Aparicio Pomares,69.0,4729,42.0,39.4,18.7,93.5,0.5,25.9,70.7,51.1,0,pendiente
-139,250303,Ucayali,Padre Abad,Curimana,69.0,12765,62.5,18.3,12.3,56.4,5.3,29.8,62.4,45.1,1,pendiente
-140,080807,Cusco,Espinar,Suyckutambo,68.7,2049,77.0,27.8,21.9,42.5,3.6,21.1,86.0,89.1,1,pendiente
+131,050607,Ayacucho,Lucanas,Huac-Huas,69.5,1750,36.4,54.4,20.2,85.3,2.9,23.4,77.3,69.9,1,perfil publicado
+132,130905,La Libertad,Sanchez Carrion,Marcabal,69.5,11573,32.8,40.6,13.1,95.5,1.4,31.5,45.2,59.8,0,perfil publicado
+133,022005,Ancash,Yungay,Quillo,69.3,11980,38.3,49.7,5.2,92.6,0.6,29.3,58.2,51.5,0,perfil publicado
+134,160601,Loreto,Ucayali,Contamana,69.3,28480,69.9,29.8,12.9,62.8,2.6,19.0,32.4,42.0,1,perfil publicado
+135,160505,Loreto,Requena,Maquia,69.2,7686,67.4,16.0,18.6,84.4,2.1,19.6,86.3,84.0,1,perfil publicado
+136,130614,La Libertad,Otuzco,Usquil,69.2,27856,20.2,35.0,9.0,88.5,4.5,32.3,75.7,38.4,3,perfil publicado
+137,050411,Ayacucho,Huanta,Pucacolpa,69.1,3235,31.0,46.5,18.3,97.4,0.2,29.5,58.9,70.1,0,perfil publicado
+138,101104,Huanuco,Yarowilca,Aparicio Pomares,69.0,4729,42.0,39.4,18.7,93.5,0.5,25.9,70.7,51.1,0,perfil publicado
+139,250303,Ucayali,Padre Abad,Curimana,69.0,12765,62.5,18.3,12.3,56.4,5.3,29.8,62.4,45.1,1,perfil publicado
+140,080807,Cusco,Espinar,Suyckutambo,68.7,2049,77.0,27.8,21.9,42.5,3.6,21.1,86.0,89.1,1,perfil publicado
 141,130907,La Libertad,Sanchez Carrion,Sarin,68.6,9815,19.1,41.7,18.3,94.2,1.7,33.1,50.7,61.2,1,pendiente
 142,060504,Cajamarca,Contumaza,Guzmango,68.6,2609,23.8,43.8,29.0,96.5,0.5,30.2,80.1,81.3,1,pendiente
 143,210602,Puno,Huancane,Cojata,68.6,3709,58.4,41.6,12.8,10.7,5.2,22.5,76.6,73.5,0,pendiente
