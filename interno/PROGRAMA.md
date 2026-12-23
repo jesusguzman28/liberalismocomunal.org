@@ -289,16 +289,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 248 | 090103 | Acoria, Huancavelica, Huancavelica | 62.7 | 18,409 | 19 % | 39 % | 7 % | 26 % | 0/6 | perfil publicado |
 | 249 | 250106 | Nueva Requena, Coronel Portillo, Ucayali | 62.7 | 8,131 | 39 % | 26 % | 11 % | 29 % | 0/6 | perfil publicado |
 | 250 | 130606 | La Cuesta, Otuzco, La Libertad | 62.7 | 596 | 64 % | 37 % | 6 % | 25 % | 0/6 | perfil publicado |
-| 251 | 050609 | Leoncio Prado, Lucanas, Ayacucho | 62.6 | 1,560 | 54 % | 60 % | 6 % | 14 % | 0/6 | pendiente |
-| 252 | 170204 | Huepetuhe, Manu, Madre De Dios | 62.6 | 8,355 | 59 % | 29 % | 6 % | 23 % | 0/6 | pendiente |
-| 253 | 130613 | Sinsicap, Otuzco, La Libertad | 62.6 | 7,124 | 25 % | 42 % | 6 % | 28 % | 0/6 | pendiente |
-| 254 | 200410 | Yamango, Morropon, Piura | 62.4 | 8,099 | 53 % | 30 % | 5 % | 22 % | 0/6 | pendiente |
-| 255 | 120802 | Chacapalpa, Yauli, Junin | 62.3 | 792 | 85 % | 32 % | 13 % | 24 % | 0/6 | pendiente |
-| 256 | 150904 | Cochamarca, Oyon, Lima | 62.3 | 1,199 | 62 % | 36 % | 9 % | 29 % | 0/6 | pendiente |
-| 257 | 210601 | Huancane, Huancane, Puno | 62.3 | 18,760 | 24 % | 37 % | 7 % | 19 % | 0/6 | pendiente |
-| 258 | 150303 | Gorgor, Cajatambo, Lima | 62.2 | 1,667 | 58 % | 37 % | 9 % | 21 % | 0/6 | pendiente |
-| 259 | 050103 | Acos Vinchos, Huamanga, Ayacucho | 62.1 | 5,355 | 28 % | 43 % | 7 % | 28 % | 0/6 | pendiente |
-| 260 | 060312 | La Libertad De Pallan, Celendin, Cajamarca | 62.1 | 6,231 | 25 % | 33 % | 17 % | 23 % | 0/6 | pendiente |
+| 251 | 050609 | Leoncio Prado, Lucanas, Ayacucho | 62.6 | 1,560 | 54 % | 60 % | 6 % | 14 % | 0/6 | perfil publicado |
+| 252 | 170204 | Huepetuhe, Manu, Madre De Dios | 62.6 | 8,355 | 59 % | 29 % | 6 % | 23 % | 0/6 | perfil publicado |
+| 253 | 130613 | Sinsicap, Otuzco, La Libertad | 62.6 | 7,124 | 25 % | 42 % | 6 % | 28 % | 0/6 | perfil publicado |
+| 254 | 200410 | Yamango, Morropon, Piura | 62.4 | 8,099 | 53 % | 30 % | 5 % | 22 % | 0/6 | perfil publicado |
+| 255 | 120802 | Chacapalpa, Yauli, Junin | 62.3 | 792 | 85 % | 32 % | 13 % | 24 % | 0/6 | perfil publicado |
+| 256 | 150904 | Cochamarca, Oyon, Lima | 62.3 | 1,199 | 62 % | 36 % | 9 % | 29 % | 0/6 | perfil publicado |
+| 257 | 210601 | Huancane, Huancane, Puno | 62.3 | 18,760 | 24 % | 37 % | 7 % | 19 % | 0/6 | perfil publicado |
+| 258 | 150303 | Gorgor, Cajatambo, Lima | 62.2 | 1,667 | 58 % | 37 % | 9 % | 21 % | 0/6 | perfil publicado |
+| 259 | 050103 | Acos Vinchos, Huamanga, Ayacucho | 62.1 | 5,355 | 28 % | 43 % | 7 % | 28 % | 0/6 | perfil publicado |
+| 260 | 060312 | La Libertad De Pallan, Celendin, Cajamarca | 62.1 | 6,231 | 25 % | 33 % | 17 % | 23 % | 0/6 | perfil publicado |
 | 261 | 100202 | Cayna, Ambo, Huanuco | 62.1 | 2,456 | 34 % | 37 % | 12 % | 24 % | 0/6 | pendiente |
 | 262 | 210606 | Rosaspata, Huancane, Puno | 62.0 | 3,671 | 31 % | 34 % | 12 % | 25 % | 0/6 | pendiente |
 | 263 | 040128 | Yura, Arequipa, Arequipa | 62.0 | 59,296 | 51 % | 33 % | 4 % | 18 % | 0/6 | pendiente |
@@ -699,6 +699,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 248 | 090103 | Acoria, Huancavelica, Huancavelica | 62.7 | 18,409 | 19 % | 39 % | 7 % | 26 % | 0/6 | perfil publicado |
 | 249 | 250106 | Nueva Requena, Coronel Portillo, Ucayali | 62.7 | 8,131 | 39 % | 26 % | 11 % | 29 % | 0/6 | perfil publicado |
 | 250 | 130606 | La Cuesta, Otuzco, La Libertad | 62.7 | 596 | 64 % | 37 % | 6 % | 25 % | 0/6 | perfil publicado |
+| 251 | 050609 | Leoncio Prado, Lucanas, Ayacucho | 62.6 | 1,560 | 54 % | 60 % | 6 % | 14 % | 0/6 | perfil publicado |
+| 252 | 170204 | Huepetuhe, Manu, Madre De Dios | 62.6 | 8,355 | 59 % | 29 % | 6 % | 23 % | 0/6 | perfil publicado |
+| 253 | 130613 | Sinsicap, Otuzco, La Libertad | 62.6 | 7,124 | 25 % | 42 % | 6 % | 28 % | 0/6 | perfil publicado |
+| 254 | 200410 | Yamango, Morropon, Piura | 62.4 | 8,099 | 53 % | 30 % | 5 % | 22 % | 0/6 | perfil publicado |
+| 255 | 120802 | Chacapalpa, Yauli, Junin | 62.3 | 792 | 85 % | 32 % | 13 % | 24 % | 0/6 | perfil publicado |
+| 256 | 150904 | Cochamarca, Oyon, Lima | 62.3 | 1,199 | 62 % | 36 % | 9 % | 29 % | 0/6 | perfil publicado |
+| 257 | 210601 | Huancane, Huancane, Puno | 62.3 | 18,760 | 24 % | 37 % | 7 % | 19 % | 0/6 | perfil publicado |
+| 258 | 150303 | Gorgor, Cajatambo, Lima | 62.2 | 1,667 | 58 % | 37 % | 9 % | 21 % | 0/6 | perfil publicado |
+| 259 | 050103 | Acos Vinchos, Huamanga, Ayacucho | 62.1 | 5,355 | 28 % | 43 % | 7 % | 28 % | 0/6 | perfil publicado |
+| 260 | 060312 | La Libertad De Pallan, Celendin, Cajamarca | 62.1 | 6,231 | 25 % | 33 % | 17 % | 23 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
