@@ -204,16 +204,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 168 | 130807 | Ongon, Pataz, La Libertad | 67.4 | 1,130 | 79 % | 35 % | 8 % | 24 % | 1/6 | perfil publicado |
 | 169 | 100104 | Churubamba, Huanuco, Huanuco | 67.2 | 19,150 | 57 % | 17 % | 8 % | 30 % | 1/6 | perfil publicado |
 | 170 | 210215 | Tirapata, Azangaro, Puno | 67.1 | 2,847 | 57 % | 47 % | 15 % | 24 % | 0/6 | perfil publicado |
-| 171 | 151009 | Chocos, Yauyos, Lima | 67.1 | 730 | 63 % | 46 % | 12 % | 22 % | 1/6 | pendiente |
-| 172 | 040514 | San Antonio De Chuca, Caylloma, Arequipa | 66.7 | 1,700 | 59 % | 36 % | 10 % | 25 % | 0/6 | pendiente |
-| 173 | 160511 | Yaquerana, Requena, Loreto | 66.6 | 2,614 | 85 % | 12 % | 73 % | 24 % | 0/6 | pendiente |
-| 174 | 090613 | Santiago De Chocorvos, Huaytara, Huancavelica | 66.6 | 2,139 | 44 % | 56 % | 13 % | 18 % | 0/6 | pendiente |
-| 175 | 210112 | Plateria, Puno, Puno | 66.6 | 7,647 | 60 % | 28 % | 7 % | 20 % | 0/6 | pendiente |
-| 176 | 101005 | Rondos, Lauricocha, Huanuco | 66.4 | 3,540 | 39 % | 41 % | 18 % | 19 % | 0/6 | pendiente |
-| 177 | 100203 | Colpas, Ambo, Huanuco | 66.4 | 1,570 | 51 % | 62 % | 14 % | 19 % | 0/6 | pendiente |
-| 178 | 040111 | Mollebaya, Arequipa, Arequipa | 66.3 | 8,219 | 86 % | 41 % | 6 % | 18 % | 0/6 | pendiente |
-| 179 | 200204 | Lagunas, Ayabaca, Piura | 66.3 | 5,101 | 33 % | 71 % | 12 % | 23 % | 0/6 | pendiente |
-| 180 | 100113 | San Pablo De Pillao, Huanuco, Huanuco | 66.2 | 9,563 | 30 % | 41 % | 8 % | 30 % | 0/6 | pendiente |
+| 171 | 151009 | Chocos, Yauyos, Lima | 67.1 | 730 | 63 % | 46 % | 12 % | 22 % | 1/6 | perfil publicado |
+| 172 | 040514 | San Antonio De Chuca, Caylloma, Arequipa | 66.7 | 1,700 | 59 % | 36 % | 10 % | 25 % | 0/6 | perfil publicado |
+| 173 | 160511 | Yaquerana, Requena, Loreto | 66.6 | 2,614 | 85 % | 12 % | 73 % | 24 % | 0/6 | perfil publicado |
+| 174 | 090613 | Santiago De Chocorvos, Huaytara, Huancavelica | 66.6 | 2,139 | 44 % | 56 % | 13 % | 18 % | 0/6 | perfil publicado |
+| 175 | 210112 | Plateria, Puno, Puno | 66.6 | 7,647 | 60 % | 28 % | 7 % | 20 % | 0/6 | perfil publicado |
+| 176 | 101005 | Rondos, Lauricocha, Huanuco | 66.4 | 3,540 | 39 % | 41 % | 18 % | 19 % | 0/6 | perfil publicado |
+| 177 | 100203 | Colpas, Ambo, Huanuco | 66.4 | 1,570 | 51 % | 62 % | 14 % | 19 % | 0/6 | perfil publicado |
+| 178 | 040111 | Mollebaya, Arequipa, Arequipa | 66.3 | 8,219 | 86 % | 41 % | 6 % | 18 % | 0/6 | perfil publicado |
+| 179 | 200204 | Lagunas, Ayabaca, Piura | 66.3 | 5,101 | 33 % | 71 % | 12 % | 23 % | 0/6 | perfil publicado |
+| 180 | 100113 | San Pablo De Pillao, Huanuco, Huanuco | 66.2 | 9,563 | 30 % | 41 % | 8 % | 30 % | 0/6 | perfil publicado |
 | 181 | 210111 | Pichacani, Puno, Puno | 66.2 | 5,604 | 42 % | 43 % | 18 % | 19 % | 0/6 | pendiente |
 | 182 | 040125 | Vitor, Arequipa, Arequipa | 66.1 | 6,262 | 49 % | 40 % | 16 % | 19 % | 0/6 | pendiente |
 | 183 | 040406 | Choco, Castilla, Arequipa | 66.0 | 1,439 | 52 % | 36 % | 7 % | 27 % | 0/6 | pendiente |
@@ -409,6 +409,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 168 | 130807 | Ongon, Pataz, La Libertad | 67.4 | 1,130 | 79 % | 35 % | 8 % | 24 % | 1/6 | perfil publicado |
 | 169 | 100104 | Churubamba, Huanuco, Huanuco | 67.2 | 19,150 | 57 % | 17 % | 8 % | 30 % | 1/6 | perfil publicado |
 | 170 | 210215 | Tirapata, Azangaro, Puno | 67.1 | 2,847 | 57 % | 47 % | 15 % | 24 % | 0/6 | perfil publicado |
+| 171 | 151009 | Chocos, Yauyos, Lima | 67.1 | 730 | 63 % | 46 % | 12 % | 22 % | 1/6 | perfil publicado |
+| 172 | 040514 | San Antonio De Chuca, Caylloma, Arequipa | 66.7 | 1,700 | 59 % | 36 % | 10 % | 25 % | 0/6 | perfil publicado |
+| 173 | 160511 | Yaquerana, Requena, Loreto | 66.6 | 2,614 | 85 % | 12 % | 73 % | 24 % | 0/6 | perfil publicado |
+| 174 | 090613 | Santiago De Chocorvos, Huaytara, Huancavelica | 66.6 | 2,139 | 44 % | 56 % | 13 % | 18 % | 0/6 | perfil publicado |
+| 175 | 210112 | Plateria, Puno, Puno | 66.6 | 7,647 | 60 % | 28 % | 7 % | 20 % | 0/6 | perfil publicado |
+| 176 | 101005 | Rondos, Lauricocha, Huanuco | 66.4 | 3,540 | 39 % | 41 % | 18 % | 19 % | 0/6 | perfil publicado |
+| 177 | 100203 | Colpas, Ambo, Huanuco | 66.4 | 1,570 | 51 % | 62 % | 14 % | 19 % | 0/6 | perfil publicado |
+| 178 | 040111 | Mollebaya, Arequipa, Arequipa | 66.3 | 8,219 | 86 % | 41 % | 6 % | 18 % | 0/6 | perfil publicado |
+| 179 | 200204 | Lagunas, Ayabaca, Piura | 66.3 | 5,101 | 33 % | 71 % | 12 % | 23 % | 0/6 | perfil publicado |
+| 180 | 100113 | San Pablo De Pillao, Huanuco, Huanuco | 66.2 | 9,563 | 30 % | 41 % | 8 % | 30 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
