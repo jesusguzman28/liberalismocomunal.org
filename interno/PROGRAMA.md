@@ -96,11 +96,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 65 | 170203 | Madre De Dios, Manu, Madre De Dios | 75.6 | 10,499 | 68 % | 39 % | 11 % | 26 % | 5/6 | perfil publicado |
 | 66 | 160402 | Pebas, Mariscal Ramon Castilla, Loreto | 75.6 | 11,307 | 70 % | 37 % | 14 % | 20 % | 4/6 | perfil publicado |
 | 67 | 140308 | Olmos, Lambayeque, Lambayeque | 75.4 | 64,864 | 45 % | 41 % | 8 % | 31 % | 5/6 | perfil publicado |
-| 68 | 060202 | Cachachi, Cajabamba, Cajamarca | 75.4 | 26,580 | 23 % | 34 % | 19 % | 29 % | 4/6 | pendiente |
-| 69 | 210608 | Vilque Chico, Huancane, Puno | 75.1 | 8,152 | 35 % | 49 % | 11 % | 24 % | 6/6 | pendiente |
-| 70 | 160206 | Lagunas, Alto Amazonas, Loreto | 75.0 | 14,042 | 85 % | 36 % | 16 % | 21 % | 3/6 | pendiente |
-| 71 | 210213 | San Juan De Salinas, Azangaro, Puno | 74.7 | 2,686 | 85 % | 52 % | 15 % | 24 % | 4/6 | pendiente |
-| 72 | 100108 | San Pedro De Chaulan, Huanuco, Huanuco | 74.6 | 3,310 | 52 % | 40 % | 19 % | 28 % | 4/6 | pendiente |
+| 68 | 060202 | Cachachi, Cajabamba, Cajamarca | 75.4 | 26,580 | 23 % | 34 % | 19 % | 29 % | 4/6 | perfil publicado |
+| 69 | 210608 | Vilque Chico, Huancane, Puno | 75.1 | 8,152 | 35 % | 49 % | 11 % | 24 % | 6/6 | perfil publicado |
+| 70 | 160206 | Lagunas, Alto Amazonas, Loreto | 75.0 | 14,042 | 85 % | 36 % | 16 % | 21 % | 3/6 | perfil publicado |
+| 71 | 210213 | San Juan De Salinas, Azangaro, Puno | 74.7 | 2,686 | 85 % | 52 % | 15 % | 24 % | 4/6 | perfil publicado |
+| 72 | 100108 | San Pedro De Chaulan, Huanuco, Huanuco | 74.6 | 3,310 | 52 % | 40 % | 19 % | 28 % | 4/6 | perfil publicado |
 | 73 | 200202 | Frias, Ayabaca, Piura | 74.6 | 19,701 | 42 % | 38 % | 12 % | 23 % | 4/6 | pendiente |
 | 74 | 200604 | Lancones, Sullana, Piura | 74.5 | 14,293 | 39 % | 50 % | 10 % | 29 % | 5/6 | pendiente |
 | 75 | 160103 | Fernando Lores, Maynas, Loreto | 74.4 | 14,146 | 58 % | 41 % | 17 % | 20 % | 4/6 | pendiente |
@@ -201,6 +201,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 65 | 170203 | Madre De Dios, Manu, Madre De Dios | 75.6 | 10,499 | 68 % | 39 % | 11 % | 26 % | 5/6 | perfil publicado |
 | 66 | 160402 | Pebas, Mariscal Ramon Castilla, Loreto | 75.6 | 11,307 | 70 % | 37 % | 14 % | 20 % | 4/6 | perfil publicado |
 | 67 | 140308 | Olmos, Lambayeque, Lambayeque | 75.4 | 64,864 | 45 % | 41 % | 8 % | 31 % | 5/6 | perfil publicado |
+| 68 | 060202 | Cachachi, Cajabamba, Cajamarca | 75.4 | 26,580 | 23 % | 34 % | 19 % | 29 % | 4/6 | perfil publicado |
+| 69 | 210608 | Vilque Chico, Huancane, Puno | 75.1 | 8,152 | 35 % | 49 % | 11 % | 24 % | 6/6 | perfil publicado |
+| 70 | 160206 | Lagunas, Alto Amazonas, Loreto | 75.0 | 14,042 | 85 % | 36 % | 16 % | 21 % | 3/6 | perfil publicado |
+| 71 | 210213 | San Juan De Salinas, Azangaro, Puno | 74.7 | 2,686 | 85 % | 52 % | 15 % | 24 % | 4/6 | perfil publicado |
+| 72 | 100108 | San Pedro De Chaulan, Huanuco, Huanuco | 74.6 | 3,310 | 52 % | 40 % | 19 % | 28 % | 4/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |

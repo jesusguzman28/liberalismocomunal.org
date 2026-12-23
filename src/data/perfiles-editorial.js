@@ -60,7 +60,74 @@ const correoIca = 'https://diariocorreo.pe/edicion/ica/'
 
 const elTiempo = 'https://eltiempo.pe/local/'
 
+const pachamama = 'https://pachamamaradio.org/'
+
 export const perfiles = {
+  '060202': {
+    nombre: 'Cachachi',
+    intro: 'Cachachi es un distrito joven y rural de Cajabamba. En el cerro Algamarca la minería ilegal de oro crece, y en 2026 el Gobierno declaró el distrito en emergencia.',
+    dato: ['9 195', 'menores de 15 años, de 26 580 habitantes · 2025'],
+    hallazgos: [
+      ['En emergencia por seguridad', 'En agosto de 2026 se incluyó a Cachachi entre diez distritos de Cajamarca afectados por minería ilegal y crimen organizado.', ['Inforegión · 1/9/2026', inforegion + 'cajamarca-gobierno-declara-en-emergencia-10-distritos-por-el-avance-de-la-mineria-ilegal-crimen-organizado-y-hechos-de-violencia/']],
+      ['Algamarca, bajo presión', 'En octubre de 2026 un reportaje contó 12 campamentos en un sector del cerro. Trabajan cerca mineros legales, en formalización e ilegales.', ['Infobae · 12/10/2026', 'https://www.infobae.com/peru/2026/10/12/la-nueva-pataz-algamarca-y-el-riesgo-de-una-disputa-minera-por-el-control-del-territorio/']],
+      ['Agua para Tabacal', 'En agosto de 2026 el municipio publicó la convocatoria para mejorar el agua y el saneamiento de este centro poblado.', ['Municipalidad de Cachachi · 26/8/2026', 'https://www.gob.pe/institucion/municachachi/informes-publicaciones/8522360-convocatoria-para-ejecucion-de-la-obra-mejoramiento-y-ampliacion-del-servicio-de-agua-potable-y-saneamiento-del-c-p-tabacal-del-distrito-de-cachachi-provincia-de-cajabamba-departamento-de-cajamarca-cui-n-2493373']],
+      ['Fuera de las aulas', '3 515 de 12 079 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+      ['Noches sin luz', '1 396 de 7 314 viviendas no tienen energía eléctrica.', censo2025],
+    ],
+    ideas: [['Proteger el agua de Algamarca', 'Análisis de manantiales y quebradas, con resultados abiertos.', 'Qué fuentes están debajo de los socavones.'], ['Trabajo sin socavón', 'Riego, ganado y oficios para jóvenes, con compra asegurada.', 'Cuántos jóvenes trabajan hoy en la mina.'], ['Diálogo antes de la violencia', 'Mesa con comunidades, rondas, empresas y Estado.', 'Qué acuerdos existen y quién los incumple.'], ['Vigilar la obra de Tabacal', 'Comité de vecinos con copia del expediente.', 'Fecha de inicio y plazo real.'], ['Volver a la escuela', 'Transporte, alimentación y horarios para quienes trabajan.', 'En qué caseríos se abandona más.']],
+  },
+  210608: {
+    nombre: 'Vilque Chico',
+    intro: 'Vilque Chico es un distrito aimara de Huancané. En diciembre de 2026 celebró que su danza Mercedes Achachi es Patrimonio Cultural de la Nación.',
+    dato: ['2 881', 'personas de 60 años o más, de 8 152 habitantes · 2025'],
+    hallazgos: [
+      ['Una danza reconocida', 'La declaratoria llegó después de tres años de gestiones del distrito.', ['Radio Onda Azul · 20/12/2026', oa + 'tras-tres-anos-de-gestion-la-danza-mercedes-achachi-de-vilquechico-alcanza-reconocimiento-nacional/']],
+      ['La carretera, en papeles', 'En octubre de 2026 el expediente de los 15 kilómetros Chuqueguillo–Vilquechico iba en 45 %, sin presupuesto asegurado para la obra.', ['Radio Onda Azul · 14/10/2026', oa + 'huancane-exige-avances-en-dos-proyectos-viales-y-pide-garantizar-su-presupuesto/']],
+      ['Obras nuevas y ya gastadas', 'En marzo de 2026 los pobladores denunciaron fisuras en obras recién inauguradas y pidieron la intervención de la Contraloría.', ['Radio Onda Azul · 4/3/2026', oa + 'pobladores-de-vilquechico-denuncian-deterioro-en-obras-recien-inauguradas/']],
+      ['Presión sobre los mayores', 'En agosto de 2026 una vecina denunció que se pedía apoyo político a beneficiarios de Pensión 65. Es una denuncia, no un hecho probado.', ['Radio Onda Azul · 27/8/2026', oa + 'denuncian-presunta-presion-politica-a-adultos-mayores-beneficiarios-de-pension-65-en-vilquechico/']],
+      ['Baños que faltan', '1 743 de 4 752 viviendas no tienen baño conectado.', censo2025],
+    ],
+    ideas: [['Pensión 65 sin condiciones', 'Aviso en aimara de que nadie puede quitarla por el voto, y una línea de denuncia.', 'Quién visita hoy a los beneficiarios.'], ['Revisión pública de las obras', 'Recorrido con ingenieros y vecinos, y reclamo de garantías.', 'Contratos y fechas de recepción.'], ['Escuela de Mercedes Achachi', 'Danza, música y trajes enseñados por los mayores.', 'Cómo quieren cuidarla sus portadores.'], ['Seguimiento de la carretera', 'Publicar cada mes el avance del expediente.', 'Cuánto costará y quién lo financiará.'], banos],
+  },
+  160206: {
+    nombre: 'Lagunas',
+    intro: 'Lagunas es un pueblo de raíz kukama a orillas del Huallaga. En 2026 los casos de dengue se multiplicaron, y la mayoría de viviendas sigue sin red de agua ni pilón.',
+    dato: ['217', 'casos de dengue hasta la semana 37 de 2026; en el mismo periodo de 2025 fueron 86'],
+    hallazgos: [
+      ['Dengue en alza', 'Lagunas fue el tercer distrito de Loreto con más casos.', geresa],
+      ['Sin dinero para prevenir', 'En junio de 2025 una consejera regional encontró que los puestos de salud no recibían presupuesto para dengue y malaria.', ['La Región · 19/6/2025', laRegion + 'identifican-varias-situaciones-adversas-en-microrred-de-salud-de-lagunas-y-santa-cruz/']],
+      ['El río es peligroso', 'En febrero de 2026 una canoa naufragó cerca del puerto de Santa Gema. Un agricultor que volvía de su chacra desapareció.', ['La Voz de la Selva · 11/2/2026', vozSelva + '02/11/continua-busqueda-de-agricultor-desaparecido-tras-naufragio-en-lagunas/']],
+      ['Una carretera anunciada', 'En mayo de 2025 la región anunció la viabilidad de la vía Yurimaguas–Santa Cruz–Lagunas, de 129 kilómetros.', ['La Región · 5/5/2025', laRegion + 'gobierno-regional-de-loreto-inaugura-tres-obras-en-alto-amazonas-y-anuncia-carretera-que-conectara-yurimaguas-con-lagunas/']],
+      ['Agua sin red', '2 757 de 3 230 viviendas no tienen red pública ni pilón.', censo2025],
+    ],
+    ideas: [['Barrios sin zancudo', 'Tanques tapados y recojo de recipientes cada semana, con promotores pagados.', 'Barrios con más casos.'], ['Agua constante', 'Con agua de red hay menos baldes donde se cría el zancudo.', 'Qué sistema existe y por qué no alcanza.'], ['Viaje seguro en canoa', 'Chalecos, luces y atracadero protegido en Santa Gema.', 'Puntos y horas con más accidentes.'], ['Carretera con cuidado del bosque', 'Discutir ruta, tala y títulos antes de abrir la vía.', 'Estado del proyecto y opinión de las comunidades.'], aguaPorLocalidad],
+  },
+  210213: {
+    nombre: 'San Juan de Salinas',
+    intro: 'San Juan de Salinas es un distrito quechua junto a una laguna de sal. En 2026 una obra vial de dos kilómetros, prometida para abril, complicó hasta el ingreso a votar.',
+    dato: ['1 202', 'viviendas sin red de agua ni pilón, de un total de 1 417 · 2025'],
+    hallazgos: [
+      ['Dos kilómetros sin terminar', 'En julio de 2026 el asfaltado Pucará–Salinas seguía en 49 % de avance financiero. No encontramos un reporte posterior.', ['Pachamama Radio · 1/7/2026', pachamama + 'azangaro-asfaltado-en-pucara-salinas-sigue-en-49-y-genera-malestar/']],
+      ['Enfermeras de casa en casa', 'En mayo un vecino denunció que los mayores no podían llegar al centro de salud por la obra y que hubo caídas de estudiantes en moto.', ['Pachamama Radio · 1/5/2026', pachamama + 'azangaro-obra-vial-abandonada-al-40-aisla-distrito-san-juan-de-salinas/']],
+      ['Vaso de Leche sin cuentas', 'La Contraloría advirtió que el municipio no reportó gastos ni raciones del primer trimestre de 2026. El programa atiende a 255 personas.', ['Pachamama Radio · 27/7/2026', pachamama + 'azangaro-san-juan-de-salinas-deja-sin-reporte-al-vaso-de-leche-y-expone-a-255-beneficiarios/']],
+      ['Basura sin plan', 'En julio de 2026 la Contraloría halló cuatro fallas graves en el manejo de residuos y del botadero Primer Orurillo.', ['Pachamama Radio · 16/7/2026', pachamama + 'azangaro-san-juan-de-salinas-expone-4-fallas-graves-en-manejo-de-residuos-solidos/']],
+      ['Pozos en las casas', '639 de 1 417 viviendas usan agua de pozo.', censo2025],
+    ],
+    ideas: [['Terminar los dos kilómetros', 'Plazo nuevo, pasos seguros y avance publicado cada semana.', 'Estado de la obra en diciembre.'], ['Vaso de Leche transparente', 'Lista de raciones y compras pegada en cada comité.', 'Si el reporte ya fue entregado.'], ['Cerrar bien el botadero', 'Recojo programado, separación y un lugar autorizado.', 'Cuánta basura se genera y dónde termina.'], ['Pozos sin sal ni bacterias', 'Análisis de los pozos cercanos a la laguna.', 'Cuáles se usan para beber.'], banos],
+  },
+  100108: {
+    nombre: 'San Pedro de Chaulán',
+    intro: 'San Pedro de Chaulán es un distrito quechua de laderas altas, cerca de la ciudad de Huánuco. Sus 151 localidades dependen de caminos angostos.',
+    dato: ['2 567', 'personas que declararon haber aprendido a hablar en quechua · 2025'],
+    hallazgos: [
+      ['Un auto al abismo', 'En septiembre de 2026 una mujer murió y dos personas quedaron heridas al caer un auto por una pendiente de más de 500 metros.', ['Tu Diario · 21/9/2026', 'https://tudiariohuanuco.pe/policial/caida-de-auto-a-una-pendiente-de-500-metros-deja-un-muerto-y-dos-heridos-en-chaulan/']],
+      ['Un camino para 2027', 'La región programó S/ 1,67 millones para el camino Chogorragra–Cuchihuasi.', ['Tu Diario · 7/12/2026', diarioHuanuco + 'varios-proyectos-del-gorehco-comprometen-presupuesto-hasta-el-2029/']],
+      ['Emergencia por falta de agua', 'Chaulán figura entre los 71 distritos de Huánuco en emergencia por déficit hídrico.', ['Tu Diario · 16/12/2026', diarioHuanuco + '71-distritos-huanuco-declarados-emergencia-deficit-hidrico/']],
+      ['Agua que falta en casa', '640 de 1 220 viviendas no tienen red ni pilón.', censo2025],
+      ['Fuera de las aulas', '376 de 1 329 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Caminos con protección', 'Guardavías y plazoletas de cruce en los tramos sobre el abismo.', 'Lugares de accidentes, empezando por Chinchopata.'], ['Seguir la obra de 2027', 'Comité de vecinos y avance visible en cada centro poblado.', 'Si el dinero se confirma en el nuevo presupuesto.'], ['Sembrar agua', 'Zanjas, qochas y árboles nativos en las cabeceras.', 'Qué manantiales bajaron este año.'], ['Cocinas sin humo', 'Cocinas mejoradas con chimenea: 1 154 hogares usan leña.', 'Cuáles se instalaron antes y siguen en uso.'], aguaPorLocalidad],
+  },
   210309: {
     nombre: 'San Gabán',
     intro: 'San Gabán vive un duelo. La noche del 21 de diciembre de 2026 un huaico sepultó casas y vehículos en el sector Thiuni, un lugar que ya había sido golpeado en febrero.',
