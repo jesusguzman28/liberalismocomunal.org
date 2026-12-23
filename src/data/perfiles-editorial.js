@@ -28,7 +28,79 @@ const altoNapo = ['Evaluación del proyecto de Tarea e InteRed · mayo de 2025',
 const censo2025 = ['INEI · Censo 2025', 'https://censos2025.inei.gob.pe/resultados/descarga-de-datos/cuadros-estadisticos/cuadros-interactivos']
 const directorioNacional = ['INEI · Directorio de Centros Poblados 2017', 'https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1541/index.htm']
 
+const fronteraYurua = ['Mongabay Latam, en La Mula · 17/9/2026', 'https://mongabay-latam.lamula.pe/2026/09/17/comunidades-en-la-frontera-peru-brasil-enfrentan-la-drogadiccion-el-narco-y-las-invasiones-con-una-nueva-guardia-indigena/mongabaylatam/']
+const callaru = ['Caretas · 4/9/2026', 'https://caretas.pe/nacional/loreto-ticunas-de-la-triple-frontera-denuncian-amenazas-de-narcotraficantes-y-piden-presencia-del-estado/']
+const mamagpampa = ['Perú Construye, con informe de la Contraloría · 11/5/2026', 'https://peruconstruye.net/2026/05/11/lambayeque-obra-de-salud-paralizada-canaris/']
+const balanceZepita = ['Radio Onda Azul · 10/10/2026', 'https://radioondaazul.com/alcalde-de-zepita-reconoce-compromisos-incumplidos-y-deja-obras-clave-para-la-proxima-gestion/']
+
 export const perfiles = {
+  250204: {
+    nombre: 'Yurúa',
+    intro: 'Yurúa, en la frontera con Brasil, tiene menos de dos mil habitantes y seis pueblos indígenas. Para llegar a Pucallpa se depende del avión, y una emergencia médica puede esperar días.',
+    dato: ['252', 'viviendas sin energía eléctrica, de un total de 499 · 2025'],
+    hallazgos: [
+      ['Cuatro establecimientos de salud', 'El principal está en Puerto Breu, sin laboratorio y con dos médicos recién titulados que rotan al terminar su servicio. Los otros están en Sawawo, Dulce Gloria y Paititi.', fronteraYurua],
+      ['Traslados que tardan', 'Los pacientes graves deben ir en avión a Pucallpa y muchas veces esperan varios días. Cuando llueve, el barro cierra la pista.', fronteraYurua],
+      ['Tres horas de luz', 'En setiembre de 2026 se informó que Puerto Breu tenía electricidad solo de 6 a 9 de la noche.', fronteraYurua],
+      ['La carretera divide opiniones', 'Una ley de diciembre de 2025 habilitó la vía Nueva Italia - Puerto Breu. Una comisión de 28 territorios indígenas de Perú y Brasil había pedido no construirla y denunció narcotráfico en la ruta.', fronteraYurua],
+      ['Una alerta que resultó falsa', 'En agosto de 2026 se anunció el asesinato de un líder de Onconashari. Una comisión indígena fue hasta la zona y comprobó que estaba vivo. Las organizaciones mantienen su denuncia de amenazas.', ['La República · 26/8/2026', 'https://larepublica.pe/politica/2026/08/26/lider-asheninka-dado-por-muerto-reaparecio-en-su-comunidad-defensores-ambientales-hnews-1140880']],
+      ['Guardia indígena', 'Una asociación que reúne a 13 comunidades creó en noviembre de 2025 una guardia para cuidar su territorio.', fronteraYurua],
+    ],
+    ideas: [['Traslado médico con plazo', 'Un protocolo que fije cuántas horas puede tardar cada autorización y quién responde.', 'Cuántos traslados hubo este año y cuánto esperó cada paciente.'], ['Luz primero para la salud', 'Paneles y baterías en los cuatro establecimientos, y luego en escuelas y viviendas.', 'Qué equipos existen y quién los mantiene.'], ['Salud mental y consumo de drogas', 'Recuperar la plaza de psicología y formar promotores de cada pueblo, sin castigar a los jóvenes.', 'Cuántas familias piden ayuda, preguntado con reserva.'], ['Decidir la carretera con información', 'Consulta con las comunidades sobre sus efectos y sobre las alternativas aéreas y fluviales.', 'Estado real de la obra, estudio ambiental y controles previstos.'], aguaPorLocalidad],
+  },
+  160403: {
+    nombre: 'Yavarí',
+    intro: 'Yavarí está en la triple frontera con Brasil y Colombia. Los casos de malaria bajaron a la mitad en un año, pero siguen siendo muchos, y casi tres de cada cuatro viviendas no tienen red de agua ni pilón.',
+    dato: ['963', 'casos de malaria · enero a setiembre 2026'],
+    hallazgos: [
+      ['Malaria a la mitad, aún grave', '963 casos hasta la semana 37 de 2026, frente a 1 929 en el mismo periodo de 2025. El distrito sigue en riesgo muy alto.', geresa],
+      ['Ticunas piden protección', 'Pobladores de Bellavista Callarú denunciaron que grupos criminales los presionan para sembrar coca. El Ministerio Público recogió sus testimonios en junio de 2026.', callaru],
+      ['Quieren dejar la coca', 'Según el fiscal que los escuchó, los pobladores rechazan seguir con esos cultivos. Piden otras formas de ganarse la vida y ofrecieron terrenos para una presencia policial permanente.', callaru],
+      ['Centro de salud con paneles', 'En diciembre de 2023 se informó la instalación de paneles solares en el centro de salud de Islandia, que antes no podía atender de noche. No conocemos su estado actual.', ['Socios En Salud · 21/12/2023', 'https://sociosensalud.org.pe/en/noticias/iceland-health-center-now-has-electricity-supply-after-implementation-solar-panels']],
+      ['Un distrito que se dividió', 'En julio de 2025 se creó Santa Rosa de Loreto con territorio de Yavarí. Las comparaciones con años anteriores deben hacerse con cuidado.', ['El Peruano · Ley 32403, 3/7/2025', 'https://busquedas.elperuano.pe/dispositivo/NL/2415565-1']],
+    ],
+    ideas: [promotores, ['Ingresos distintos a la coca', 'Empezar con lo que cada comunidad ya produce y con comprador asegurado antes de sembrar.', 'Precios, transporte y qué familias quieren participar sin exponerse.'], ['Protección acordada', 'Presencia estable del Estado definida con las comunidades, con un canal seguro para denunciar.', 'Qué riesgos corre quien denuncia y qué medidas de protección ya existen.'], ['Agua para pueblos inundables', 'Plantas pequeñas o lluvia almacenada, elevadas sobre la crecida.', 'Altura de la inundación y calidad del agua en cada localidad.'], ['Revisar los paneles de Islandia', 'Comprobar baterías y dejar un presupuesto anual de mantenimiento.', 'Si hoy el centro atiende de noche.']],
+  },
+  140202: {
+    nombre: 'Cañaris',
+    intro: 'Cañaris, o Kañaris, es un distrito quechua de la sierra de Lambayeque. En Mamagpampa se pagó casi todo el presupuesto de un puesto de salud que quedó a menos de la mitad.',
+    dato: ['2 504', 'viviendas sin red de agua ni pilón · 2025'],
+    hallazgos: [
+      ['Un puesto pagado y sin terminar', 'La Contraloría informó que se desembolsó el 97,49 % de los S/ 5,8 millones, pero la obra avanzó 47,29 %. Está parada desde noviembre de 2023.', mamagpampa],
+      ['Equipos que no llegaron', 'También identificó cerca de S/ 1 millón pagado por equipamiento médico no entregado. El contrato se resolvió en febrero de 2025.', mamagpampa],
+      ['Atención en un local precario', 'Más de 1 100 personas de Mamagpampa se atienden en ambientes de adobe y material prefabricado.', mamagpampa],
+      ['Caminos en marcha', 'En setiembre de 2026 el proyecto Olmos Tinajones y la municipalidad firmaron un convenio para el camino Yerma - Faiquepampa.', ['PEOT · 21/9/2026', 'https://www.gob.pe/institucion/peot/noticias/1446849-peot-y-municipalidad-de-kanaris-firman-convenio-para-mejorar-la-transitabilidad-vial-en-tramo-yerma-faiquepampa']],
+      ['Deslizamientos que aíslan', 'Un análisis regional ubica a Cañaris, Incahuasi y Salas entre las zonas de Lambayeque con más deslizamientos repetidos.', ['GORE Lambayeque, Profonanpe y MINAM · 2026', 'https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/Riesgos%20clim%C3%A1ticos%20en%20Lambayeque%20hallazgos.pdf']],
+      ['Lengua quechua', '8 022 personas declararon haber aprendido a hablar en quechua.', censo2025],
+    ],
+    ideas: [['Terminar el puesto de Mamagpampa', 'Peritaje de lo construido, expediente del saldo y avance publicado cada mes.', 'Qué parte puede aprovecharse y cómo va la recuperación del dinero pagado.'], ['Vigilancia comunal de obras', 'Un comité elegido que revise avance y pagos antes de cada desembolso.', 'Qué otras obras están paradas en el distrito.'], aguaPorLocalidad, ['Caminos antes de las lluvias', 'Limpiar cunetas y vigilar los puntos de deslizamiento con cada comunidad.', 'Qué tramos se cortan cada año y a quién aíslan.'], ['Atención en quechua', 'Personal de salud que hable quechua o intérpretes locales pagados.', 'Cuántos trabajadores de salud lo hablan hoy.']],
+  },
+  211104: {
+    nombre: 'Caracoto',
+    intro: 'Caracoto está junto a Juliaca, y aun así 94 de cada 100 viviendas no tienen red de agua ni pilón. Sus pobladores viven en una cuenca contaminada por las aguas servidas de la ciudad.',
+    dato: ['3 966', 'viviendas sin red de agua ni pilón · 2025'],
+    hallazgos: [
+      ['Un fallo a favor de la población', 'En 2023 un juzgado de Juliaca ordenó dar agua apta a Coata, Huata, Capachica y Caracoto, y dejar de verter aguas servidas sin tratar. No hallamos cuánto se ha cumplido.', ['Servindi · 24/10/2023', 'https://servindi.org/actualidad-noticias/24/10/2023/fallo-exige-detener-contaminacion-en-cuenca-de-coata']],
+      ['Cisternas que dejaron de llegar', 'En marzo de 2021 los dirigentes denunciaron que el reparto de agua se cortó al terminar la emergencia. También señalaron metales pesados en los pozos.', ['La República · 6/3/2021', 'https://larepublica.pe/sociedad/2021/03/07/puno-afectados-por-contaminacion-del-rio-coata-ya-no-reciben-agua-de-cisternas-lrsd']],
+      ['Convenio de saneamiento', 'En julio de 2025 la municipalidad, la región y la empresa Calcesur firmaron un convenio de obras por impuestos. No hallamos si la obra empezó.', ['Radio Onda Azul · 18/7/2025', 'https://radioondaazul.com/caracoto-esperan-ejecucion-de-obra-de-saneamiento-basico-tras-firma-de-convenio/']],
+      ['Relleno sanitario suspendido', 'En 2022 el alcalde informó que el proyecto en San Francisco de Buena Vista se detuvo por el hallazgo de restos arqueológicos.', ['Radio Onda Azul · 10/6/2022', 'https://radioondaazul.com/debido-al-hallazgo-de-restos-arqueologicos-suspendieron-proyecto-de-relleno-sanitario-en-caracoto/']],
+      ['Límites con Juliaca', 'En abril de 2022 un regidor reclamó que la demarcación seguía detenida en el Gobierno Regional. No conocemos su estado actual.', ['Radio Onda Azul · 20/4/2022', 'https://radioondaazul.com/delimitacion-territorial-entre-juliaca-y-caracoto-paralizado-por-constante-cambio-de-gerentes-en-gore-puno/']],
+    ],
+    ideas: [['Tablero del fallo judicial', 'Una lista pública de cada orden, su responsable, su plazo y lo cumplido.', 'Si la sentencia está firme y qué informes hay en el juzgado.'], ['Agua segura mientras llega la red', 'Reparto estable y análisis de los pozos, con resultados entregados a cada familia.', 'Qué pozos tienen metales: hervir el agua no los elimina.'], ['Seguimiento al convenio de 2025', 'Publicar expediente, cronograma y qué barrios y comunidades incluye.', 'Si cubre las zonas rurales o solo la capital.'], ['Baños que no contaminen los pozos', 'Priorizar las viviendas donde el pozo de agua está cerca del pozo ciego.', 'Altura del agua subterránea y zonas que se inundan.'], ['Acuerdo de basura con Juliaca', 'Un sitio técnicamente apto, aceptado por la población y con control.', 'Qué alternativas se estudiaron después de 2022.']],
+  },
+  210407: {
+    nombre: 'Zepita',
+    intro: 'Zepita, distrito aimara junto al lago Titicaca, estrenó centro de salud en 2026. Su población recibe agua unas dos horas al día, según reconoció el propio alcalde.',
+    dato: ['5 289', 'viviendas sin baño, de un total de 12 784 · 2025'],
+    hallazgos: [
+      ['Dos horas de agua al día', 'El alcalde lo reconoció en octubre de 2026. El proyecto de agua y alcantarillado sigue pendiente por problemas de propiedad de los terrenos.', balanceZepita],
+      ['Nuevo centro de salud', 'Se inauguró a mediados de 2026. El de Camiraya Molino, que la red de salud considera prioritario, seguía en etapa de proyecto.', ['Radio Onda Azul · 1/8/2026', 'https://radioondaazul.com/tras-inauguracion-del-centro-de-salud-del-distrito-de-zepita-piden-acelerar-la-construccion-del-establecimiento-de-camiraya-molino/']],
+      ['Sicuyani: obra con contrato terminado', 'El Estado contrató agua y baños para dos sectores en 2017 y terminó el contrato en 2019 por incumplimientos. En enero de 2024 seguía tramitando lo que faltaba construir.', ['PNSR · RD 009-2024', 'https://cdn.www.gob.pe/uploads/document/file/5703006/5063107-resolucion-directoral-n-009-2024-r-r-r-r.pdf']],
+      ['Granizada de abril de 2026', 'Dañó cebada, avena y quinua en Vilacaya y San Pedro, e inundó el patio de una escuela.', ['Radio Onda Azul · 20/4/2026', 'https://radioondaazul.com/fuertes-granizadas-afectaron-cultivos-vias-y-una-institucion-educativa-en-el-distrito-de-zepita/']],
+      ['Un distrito que envejece', '4 979 de sus 21 577 habitantes tienen 60 años o más, y 18 838 personas declararon haber aprendido a hablar en aimara.', censo2025],
+    ],
+    ideas: [['Resolver primero los terrenos del agua', 'Publicar qué predios faltan sanear y acordar un plazo con sus dueños.', 'Estado del expediente de saldos y situación de cada predio.'], ['Más horas con la red actual', 'Buscar fugas y medir cuánta agua entra y cuánta se pierde.', 'Caudal de la fuente y barrios con menos horas.'], ['Terminar Sicuyani', 'Visita con la comunidad y calendario público del saldo de obra.', 'Si se terminó después de la resolución de 2024.'], ['Salud cerca de las personas mayores', 'Visitas en aimara a quienes viven solos o lejos del nuevo centro.', 'Dónde viven y quién los acompaña.'], ['Baños con mantenimiento', 'Empezar por las viviendas ocupadas todo el año y cercanas al lago.', 'Cuántas viviendas se usan solo por temporadas.']],
+  },
   160304: {
     nombre: 'Trompeteros',
     intro: 'Trompeteros vive junto al río Corrientes, en una zona petrolera donde hay comunidades achuar. Tiene una de las tasas de malaria más altas de Loreto, y solo 425 de sus 2 253 viviendas usan red pública o pilón.',
@@ -61,7 +133,7 @@ export const perfiles = {
     intro: 'Limbani es un distrito quechua de la provincia de Sandia, con 90 localidades entre la altura y la ceja de selva. Hallamos pocos documentos recientes sobre él: este perfil es un punto de partida, y necesita sobre todo voces locales.',
     dato: ['440', 'viviendas sin energía eléctrica · 2025'],
     hallazgos: [
-      ['Límites en disputa con Coasa', 'En marzo de 2024 la Defensoría registró un conflicto con el distrito vecino, con enfrentamientos y al menos una persona herida. Se acordó crear una mesa de diálogo.', ['Defensoría del Pueblo · Reporte 241, marzo de 2024', 'https://www.defensoria.gob.pe/wp-content/uploads/2024/04/ReporteConflictos_marzo2024.pdf']],
+      ['Límites en disputa con Coasa', 'La Defensoría informó que un enfrentamiento del 29 de noviembre de 2023 dejó una persona fallecida y varias heridas. En marzo de 2024 se acordó crear una mesa de diálogo.', ['Defensoría del Pueblo · Reporte 241, marzo de 2024', 'https://www.defensoria.gob.pe/wp-content/uploads/2024/04/ReporteConflictos_marzo2024.pdf']],
       ['Minería ilegal como trasfondo', 'En la reunión del 26 de marzo de 2024 las partes dijeron que la disputa tendría detrás la minería ilegal. Es una afirmación de los participantes.', ['Defensoría del Pueblo · Reporte 241, marzo de 2024', 'https://www.defensoria.gob.pe/wp-content/uploads/2024/04/ReporteConflictos_marzo2024.pdf']],
       ['Puentes por renovar', 'En 2025 el Gobierno Regional dio conformidad ambiental a la renovación de los puentes San Miguel, en Huancasayani Bellavista, y Chamacani I. No hallamos si las obras se hicieron.', ['SINIA · Resolución 052-2025', 'https://sinia.minam.gob.pe/normas/conformidad-fitsa-ioarr-renovacion-puente-ella-camino-vecinal-pu-578']],
       ['La provincia puede quedar aislada', 'En marzo de 2025 las lluvias cortaron la vía nacional a Sandia en Huayllabamba. Es un dato provincial.', ['La República · 5/3/2025', 'https://larepublica.pe/sociedad/2025/03/05/poblaciones-aisladas-tras-colapso-de-puentes-y-carreteras-por-intensas-lluvias-en-puno-409515']],

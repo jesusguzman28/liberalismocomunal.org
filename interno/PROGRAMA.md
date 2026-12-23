@@ -46,11 +46,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 15 | 211203 | Limbani, Sandia, Puno | 86.3 | 3,665 | 69 % | 48 % | 23 % | 33 % | 6/6 | perfil publicado |
 | 16 | 160105 | Las Amazonas, Maynas, Loreto | 85.2 | 7,130 | 89 % | 52 % | 19 % | 21 % | 6/6 | perfil publicado |
 | 17 | 160110 | Torres Causana, Maynas, Loreto | 85.1 | 5,660 | 86 % | 84 % | 33 % | 23 % | 6/6 | perfil publicado |
-| 18 | 250204 | Yurua, Atalaya, Ucayali | 84.8 | 1,792 | 85 % | 67 % | 51 % | 33 % | 6/6 | pendiente |
-| 19 | 160403 | Yavari, Mariscal Ramon Castilla, Loreto | 84.7 | 6,729 | 74 % | 28 % | 27 % | 28 % | 6/6 | pendiente |
-| 20 | 140202 | Cañaris, Ferreñafe, Lambayeque | 84.5 | 12,593 | 69 % | 52 % | 14 % | 23 % | 6/6 | pendiente |
-| 21 | 211104 | Caracoto, San Roman, Puno | 84.1 | 10,089 | 94 % | 52 % | 10 % | 27 % | 6/6 | pendiente |
-| 22 | 210407 | Zepita, Chucuito, Puno | 83.9 | 21,577 | 39 % | 57 % | 16 % | 26 % | 6/6 | pendiente |
+| 18 | 250204 | Yurua, Atalaya, Ucayali | 84.8 | 1,792 | 85 % | 67 % | 51 % | 33 % | 6/6 | perfil publicado |
+| 19 | 160403 | Yavari, Mariscal Ramon Castilla, Loreto | 84.7 | 6,729 | 74 % | 28 % | 27 % | 28 % | 6/6 | perfil publicado |
+| 20 | 140202 | Cañaris, Ferreñafe, Lambayeque | 84.5 | 12,593 | 69 % | 52 % | 14 % | 23 % | 6/6 | perfil publicado |
+| 21 | 211104 | Caracoto, San Roman, Puno | 84.1 | 10,089 | 94 % | 52 % | 10 % | 27 % | 6/6 | perfil publicado |
+| 22 | 210407 | Zepita, Chucuito, Puno | 83.9 | 21,577 | 39 % | 57 % | 16 % | 26 % | 6/6 | perfil publicado |
 | 23 | 160107 | Napo, Maynas, Loreto | 83.2 | 12,417 | 79 % | 59 % | 13 % | 20 % | 6/6 | pendiente |
 | 24 | 160210 | Santa Cruz, Alto Amazonas, Loreto | 83.2 | 4,661 | 93 % | 47 % | 48 % | 26 % | 6/6 | pendiente |
 | 25 | 160605 | Sarayacu, Ucayali, Loreto | 83.2 | 15,898 | 86 % | 14 % | 18 % | 31 % | 6/6 | pendiente |
@@ -151,6 +151,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 15 | 211203 | Limbani, Sandia, Puno | 86.3 | 3,665 | 69 % | 48 % | 23 % | 33 % | 6/6 | perfil publicado |
 | 16 | 160105 | Las Amazonas, Maynas, Loreto | 85.2 | 7,130 | 89 % | 52 % | 19 % | 21 % | 6/6 | perfil publicado |
 | 17 | 160110 | Torres Causana, Maynas, Loreto | 85.1 | 5,660 | 86 % | 84 % | 33 % | 23 % | 6/6 | perfil publicado |
+| 18 | 250204 | Yurua, Atalaya, Ucayali | 84.8 | 1,792 | 85 % | 67 % | 51 % | 33 % | 6/6 | perfil publicado |
+| 19 | 160403 | Yavari, Mariscal Ramon Castilla, Loreto | 84.7 | 6,729 | 74 % | 28 % | 27 % | 28 % | 6/6 | perfil publicado |
+| 20 | 140202 | Cañaris, Ferreñafe, Lambayeque | 84.5 | 12,593 | 69 % | 52 % | 14 % | 23 % | 6/6 | perfil publicado |
+| 21 | 211104 | Caracoto, San Roman, Puno | 84.1 | 10,089 | 94 % | 52 % | 10 % | 27 % | 6/6 | perfil publicado |
+| 22 | 210407 | Zepita, Chucuito, Puno | 83.9 | 21,577 | 39 % | 57 % | 16 % | 26 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |

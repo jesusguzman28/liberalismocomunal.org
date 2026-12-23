@@ -16,11 +16,11 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 15,211203,Puno,Sandia,Limbani,86.3,3665,68.6,48.0,23.3,63.1,10.2,32.9,51.9,79.4,6,perfil publicado
 16,160105,Loreto,Maynas,Las Amazonas,85.2,7130,88.6,52.5,19.0,86.6,3.7,21.5,83.4,73.1,6,perfil publicado
 17,160110,Loreto,Maynas,Torres Causana,85.1,5660,86.4,83.9,32.9,96.7,1.7,23.0,94.3,84.0,6,perfil publicado
-18,250204,Ucayali,Atalaya,Yurua,84.8,1792,85.2,67.3,50.5,90.6,5.1,32.8,79.0,68.7,6,pendiente
-19,160403,Loreto,Mariscal Ramon Castilla,Yavari,84.7,6729,73.5,27.5,26.9,81.1,12.4,27.6,78.4,79.5,6,pendiente
-20,140202,Lambayeque,Ferreñafe,Cañaris,84.5,12593,68.8,52.1,13.7,94.7,1.4,23.0,96.5,77.6,6,pendiente
-21,211104,Puno,San Roman,Caracoto,84.1,10089,94.2,52.0,9.8,28.6,10.1,26.6,82.6,70.5,6,pendiente
-22,210407,Puno,Chucuito,Zepita,83.9,21577,38.6,57.0,16.5,40.2,7.5,26.2,86.1,86.7,6,pendiente
+18,250204,Ucayali,Atalaya,Yurua,84.8,1792,85.2,67.3,50.5,90.6,5.1,32.8,79.0,68.7,6,perfil publicado
+19,160403,Loreto,Mariscal Ramon Castilla,Yavari,84.7,6729,73.5,27.5,26.9,81.1,12.4,27.6,78.4,79.5,6,perfil publicado
+20,140202,Lambayeque,Ferreñafe,Cañaris,84.5,12593,68.8,52.1,13.7,94.7,1.4,23.0,96.5,77.6,6,perfil publicado
+21,211104,Puno,San Roman,Caracoto,84.1,10089,94.2,52.0,9.8,28.6,10.1,26.6,82.6,70.5,6,perfil publicado
+22,210407,Puno,Chucuito,Zepita,83.9,21577,38.6,57.0,16.5,40.2,7.5,26.2,86.1,86.7,6,perfil publicado
 23,160107,Loreto,Maynas,Napo,83.2,12417,78.8,58.8,13.0,88.0,2.9,19.6,76.0,82.3,6,pendiente
 24,160210,Loreto,Alto Amazonas,Santa Cruz,83.2,4661,92.5,47.1,47.6,93.8,1.2,25.7,81.0,66.0,6,pendiente
 25,160605,Loreto,Ucayali,Sarayacu,83.2,15898,86.2,14.3,17.9,88.5,11.9,30.8,89.8,74.4,6,pendiente
