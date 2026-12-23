@@ -61,8 +61,139 @@ const correoIca = 'https://diariocorreo.pe/edicion/ica/'
 const elTiempo = 'https://eltiempo.pe/local/'
 
 const pachamama = 'https://pachamamaradio.org/'
+const reinaSelva = 'https://reinadelaselva.pe/'
 
 export const perfiles = {
+  100905: {
+    nombre: 'Yuyapichis',
+    intro: 'Yuyapichis es un distrito de selva en Puerto Inca, Huánuco. Allí conviven comunidades asháninkas, productores de cacao y Panguana, un centro de investigación de casi 60 años, hoy cercado por la minería ilegal.',
+    dato: ['1 643', 'viviendas sin red de agua ni pilón, de un total de 2 122 · 2025'],
+    hallazgos: [
+      ['Minería dentro de Panguana', 'En diciembre de 2026 las autoridades destruyeron cinco excavadoras y siete campamentos en el área de conservación, a orillas del río Yuyapichis.', ['Inforegión · 22/12/2026', inforegion + 'huanuco-destruyen-maquinaria-y-equipos-valorizados-en-mas-de-s-86-millones-utilizados-para-la-mineria-ilegal-en-acp-panguana/']],
+      ['Científicos evacuados', 'En octubre se informó que las amenazas de muerte obligaron a evacuar a investigadores y trabajadores. Se suspendió el trabajo de campo.', ['Inforegión · 21/10/2026', inforegion + 'la-mineria-ilegal-pone-en-peligro-casi-60-anos-de-investigacion-en-la-amazonia-peruana-y-obliga-a-evacuar-a-cientificos-y-trabajadores-de-panguana-por-amenazas-de-muerte/']],
+      ['Familias atacadas', 'En mayo de 2026 vecinos de Paujil denunciaron ataques y viviendas incendiadas. En setiembre la Defensoría abrió un módulo en Puerto Inca.', ['Inforegión · 30/9/2026', inforegion + 'tras-denuncias-de-ataques-y-avance-de-actividades-ilegales-defensoria-abre-modulo-en-puerto-inca-para-atender-a-comunidades-nativas/']],
+      ['Cacao que se prepara', 'Más de 300 agricultores de Yuyapichis y Codo del Pozuzo aprendieron a proteger sus cultivos de lluvias y sequías.', ['Tu Diario Huánuco · 20/12/2026', diarioHuanuco + 'puerto-inca-productores-yuyapichis-codo-del-pozuzo-devida-lluvias-sequias/']],
+      ['Fuera de las aulas', '851 de 3 261 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Agua analizada', 'Medir metales y bacterias en cada toma y publicar el resultado en la comunidad.', 'Qué fuentes usan las familias y cuáles están cerca de la minería.'], ['Denunciar sin exponerse', 'Un canal reservado con la Defensoría y la Fiscalía.', 'Qué protección piden quienes ya denunciaron.'], ['Cacao que compite con el oro', 'Secado, calidad y venta conjunta.', 'Cuánto gana hoy una familia con cada actividad.'], ['Panguana como escuela', 'Trabajo y prácticas para jóvenes del distrito cuando sea seguro volver.', 'Qué condiciones pone la reserva.'], aguaPorLocalidad],
+  },
+  '010205': {
+    nombre: 'Imaza',
+    intro: 'Imaza es un distrito mayoritariamente awajún de Bagua, a orillas del Marañón y del Chiriaco. De sus 44 459 habitantes, 19 382 tienen menos de 15 años.',
+    dato: ['2 578', 'viviendas sin energía eléctrica, de un total de 10 675 · 2025'],
+    hallazgos: [
+      ['El camino a la escuela', 'En marzo de 2026 los docentes denunciaron que viajan sin seguridad por ríos, quebradas y trochas para llegar a las comunidades.', ['Reina de la Selva · 16/3/2026', reinaSelva + 'amazonas-docentes-arriesgan-su-vida-para-llegar-a-escuelas-en-imaza-y-condorcanqui/']],
+      ['Un reservorio en riesgo', 'En junio de 2026 Vivienda entregó dos tanques para 940 vecinos de Chiriaco, porque un deslizamiento podía derribar el reservorio. Es una solución temporal.', ['Reina de la Selva · 10/6/2026', reinaSelva + 'amazonas-ministerio-de-vivienda-entrega-dos-tanques-de-almacenamiento-de-agua-en-imaza-ante-riesgo-de-lluvias-intensas/']],
+      ['Los jóvenes y las drogas', 'En octubre de 2025 el gobierno awajún reunió a las comunidades en Imacita por el aumento del consumo, que calificó de alarmante.', ['Inforegión · 13/10/2025', inforegion + 'comunidades-awajun-alertan-sobre-el-aumento-del-consumo-de-drogas-entre-sus-jovenes/']],
+      ['VIH con apoyo en su lengua', 'En octubre de 2025 el Minsa contaba con una brigada en las comunidades y técnicos indígenas en los centros de salud de Chiriaco e Imaza.', ['Reina de la Selva · 6/10/2025', reinaSelva + 'minsa-fortalece-acciones-para-mejorar-la-respuesta-al-vih-en-las-poblaciones-indigenas-en-bagua/']],
+      ['Defensa del territorio', 'En enero de 2026 el gobierno awajún informó que expulsó maquinaria de minería ilegal del Bajo Cenepa y de Imaza.', ['Vigilante Amazónico · 21/1/2026', 'https://vigilanteamazonico.pe/2026/01/21/gobierno-awajun-rechaza-intento-de-reconocimiento-de-supuesta-comunidad-nativa-vinculada-a-mineria-ilegal/']],
+    ],
+    ideas: [['Transporte para docentes', 'Botes con chalecos, radio y horarios fijos por cuenca.', 'Qué rutas son las más peligrosas.'], ['Reservorio nuevo para Chiriaco', 'Un lugar estable, elegido con estudio de suelo.', 'Si los tanques siguen en uso y qué proyecto existe.'], ['Jóvenes con espacio propio', 'Deporte, oficios y consejería en awajún, dirigidos por las comunidades.', 'Qué proponen los propios jóvenes.'], ['Tratamiento sin interrupción', 'Entrega reservada de medicinas para el VIH cerca de casa.', 'Cuántas personas dejaron el tratamiento y por qué.'], aguaPorLocalidad],
+  },
+  211209: {
+    nombre: 'Alto Inambari',
+    intro: 'Alto Inambari es un distrito cafetalero y quechua de la ceja de selva de Sandia. Su café gana medallas en París, pero la lluvia corta la carretera por donde sale.',
+    dato: ['2 333', 'viviendas sin red de agua ni pilón, de un total de 4 137 · 2025'],
+    hallazgos: [
+      ['Café premiado', 'Cuatro caficultores fueron reconocidos por las medallas que ganaron en el concurso AVPA París 2026.', ['Radio Onda Azul · 16/8/2026', oa + 'en-alto-inambari-reconocen-a-caficultores-que-obtuvieron-medallas-de-oro-y-plata-en-el-concurso-internacional-avpa-paris-2026/']],
+      ['Menos cosecha y más roya', 'En julio de 2026 una cooperativa informó que la lluvia redujo la producción y trajo nuevos brotes de roya. Pidió asistencia técnica.', ['Pachamama Radio · 27/7/2026', pachamama + 'lluvias-golpean-el-cafe-en-alto-inambari-y-ponen-en-alerta-a-sandia/']],
+      ['Casas y vías caídas', 'En febrero de 2026 los derrumbes tumbaron viviendas y dejaron comunidades casi aisladas.', ['Radio Onda Azul · 21/2/2026', oa + 'intensas-lluvias-causan-derrumbes-y-viviendas-colapsadas-en-alto-inambari-piden-intervencion-urgente-de-provias-nacional/']],
+      ['La carretera, otra vez', 'En marzo los transportistas exigieron atención inmediata para las vías destruidas por la lluvia.', ['Pachamama Radio · 30/3/2026', pachamama + 'lluvias-destruyen-carreteras-en-sandia-y-amenazan-produccion-de-caficultores-y-agricultores/']],
+      ['Asalto a plena mañana', 'En octubre de 2026 un asalto armado en Masiapo, la capital, dejó una persona herida de bala.', ['Pachamama Radio · 12/10/2026', pachamama + 'sandia-asalto-a-mano-armada-en-masiapo-deja-a-un-ciudadano-herido-de-bala/']],
+    ],
+    ideas: [['Técnicos contra la roya', 'Visitas a las chacras y plantas resistentes, junto con las cooperativas.', 'Cuántas hectáreas están afectadas.'], ['Secado bajo techo', 'Secadores solares para que la lluvia no baje la calidad.', 'Cuánto café se pierde cada campaña.'], ['Maquinaria antes de la lluvia', 'Equipo y combustible listos en los puntos de derrumbe.', 'Qué tramos se cortan cada año y quién los atiende.'], ['Venta directa del café premiado', 'Marca del distrito y compradores sin tantos intermediarios.', 'Qué volumen de esa calidad se puede sostener.'], aguaPorLocalidad],
+  },
+  160604: {
+    nombre: 'Pampa Hermosa',
+    intro: 'Pampa Hermosa es un distrito de Loreto en la provincia de Ucayali. Los pueblos del Alto Pauya sacan su cacao, café y arroz por una sola carretera, hacia San Martín.',
+    dato: ['1 188', 'viviendas sin red de agua ni pilón, de un total de 1 899 · 2025'],
+    hallazgos: [
+      ['Una sola salida', 'En junio de 2025 los alcaldes de la zona acordaron buscar un convenio para rehabilitar la vía que une el Alto Pauya con Shamboyacu, en San Martín.', ['Diario La Región · 30/6/2025', laRegion + 'alcaldes-se-unen-por-urgente-rehabilitacion-de-unica-via-que-conecta-a-pampa-hermosa-en-la-provincia-de-ucayali-con-la-region-san-martin/']],
+      ['Faltaba combustible', 'En setiembre de 2025 los pueblos aislados pidieron combustible al gobierno regional para terminar el arreglo. No hallamos cómo está hoy la vía.', ['Diario La Región · 4/9/2025', laRegion + 'pueblos-aislados-de-pampa-hermosa-piden-al-gobernador-de-loreto-apoyo-con-combustible-para-rehabilitar-carretera-del-alto-pauya/']],
+      ['Un bosque para aprovechar', 'En julio de 2026 el Serfor creó el Bosque Local Pampa Hermosa y encargó su administración a la municipalidad.', ['Andina · 21/7/2026', 'https://andina.pe/agencia/noticia-loreto-establecen-bosque-local-pampa-hermosa-para-impulsar-su-aprovechamiento-sostenible-1084470.aspx']],
+      ['Agua de pozo', '621 de 1 899 viviendas usan agua de pozo.', censo2025],
+      ['Fuera de las aulas', '887 de 3 514 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Mantener la vía todo el año', 'Un fondo compartido entre los municipios para máquinas y combustible.', 'Estado actual de cada tramo.'], ['Bosque con reglas claras', 'Cupos, vigilancia y cuentas públicas acordados con los caseríos.', 'Quiénes podrán aprovecharlo y cómo.'], ['Cosecha que no se malogra', 'Centro de acopio y secado para esperar cuando la vía se corta.', 'Cuánto cacao, café y arroz sale por temporada.'], ['Pozos protegidos', 'Tapa, distancia a los baños, cloro y análisis.', 'Cuántos pozos se inundan.'], ['Volver a estudiar', 'Buscar, casa por casa, a quienes dejaron el colegio.', 'En qué grado y por qué se van.']],
+  },
+  200111: {
+    nombre: 'Las Lomas',
+    intro: 'Las Lomas es un distrito agrícola de Piura con más de 30 000 habitantes. Muchas familias dependen de pozos y las lluvias dejan caseríos incomunicados.',
+    dato: ['5 660', 'viviendas que usan agua de pozo, de un total de 9 048 · 2025'],
+    hallazgos: [
+      ['Cuatro caseríos aislados', 'En noviembre de 2026 unas 200 familias quedaron incomunicadas por la lluvia. Perdieron cultivos y se interrumpieron las clases.', ['El Tiempo · 23/11/2026', elTiempo + 'piura-200-familias-de-cuatro-caserios-de-las-lomas-quedan-aisladas-por-lluvias-y-pierden-sus-cultivos/']],
+      ['Agua por terminar', 'En noviembre de 2026 el proyecto regional del sistema de agua de Las Lomas seguía con menos de 70 % de avance financiero.', ['El Tiempo · 25/11/2026', elTiempo + 'obras-que-no-terminara-la-gestion-de-luis-neyra/']],
+      ['Sin red', '5 037 de 9 048 viviendas no tienen red pública de agua ni pilón.', censo2025],
+      ['Sin baño', '1 862 viviendas no tienen baño conectado: usan el aire libre o el río.', censo2025],
+      ['Fuera de las aulas', '2 794 de 11 769 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Terminar el sistema de agua', 'Fecha, costo y avance publicados cada mes.', 'Qué falta y a qué caseríos llegará.'], ['Pozos seguros mientras tanto', 'Análisis, cloro y tapa sanitaria.', 'Cuáles tienen sales, metales o bacterias.'], ['Pasos que resistan la lluvia', 'Badenes y drenajes hacia Totoral Alto, Sombreros, Coyonas y Churrupampa.', 'Dónde se corta la vía cada año.'], ['Reservas en cada caserío', 'Alimentos, medicinas y radio antes de la temporada de lluvias.', 'Cuántos días quedan aislados.'], banos],
+  },
+  190308: {
+    nombre: 'Constitución',
+    intro: 'Constitución es un distrito de la selva baja de Oxapampa, en Pasco. Es joven, cacaotero y casi no tiene red de agua: falta en 94 de cada 100 viviendas.',
+    dato: ['3 895', 'viviendas sin red de agua ni pilón, de un total de 4 134 · 2025'],
+    hallazgos: [
+      ['El mejor cacao de Pasco', 'En octubre de 2026 la cooperativa Lorencillo ganó el primer concurso regional de calidad de grano.', ['Inforegión · 16/10/2026', inforegion + 'cooperativa-de-constitucion-gana-el-primer-concurso-regional-de-calidad-de-grano-de-cacao-de-pasco/']],
+      ['Agua dentro de las casas', 'En octubre de 2026 las lluvias inundaron viviendas en Constitución, Puerto Bermúdez y Palcazú.', ['El Comercio · 23/10/2026', 'https://elcomercio.pe/peru/oxapampa-intensas-lluvias-inundan-viviendas-y-causan-estragos-en-varios-distritos-pasco-ultimas-noticia/']],
+      ['Una ciudad sin bomberos', 'En febrero de 2026 un incendio afectó cuatro viviendas. No había compañía de bomberos ni un vehículo especializado, solo voluntarios.', ['Canal N · 12/2/2026', 'https://canaln.pe/actualidad/oxapampa-incendio-consume-viviendas-ciudad-constitucion-n490278']],
+      ['Lenguas del distrito', '712 personas declararon haber aprendido a hablar en asháninka y 651 en quechua.', censo2025],
+      ['Fuera de las aulas', '1 406 de 5 791 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Red de agua para la ciudad', 'Estudio de fuente, planta y redes por etapas.', 'Qué proyecto existe y en qué estado está.'], ['Primera respuesta al fuego', 'Motobomba, tanque y voluntarios entrenados.', 'Qué pide el Cuerpo de Bomberos para abrir una compañía.'], ['Más valor para el cacao', 'Fermentación, secado y venta conjunta con la cooperativa ganadora.', 'Cuántos productores alcanzan esa calidad.'], ['Zonas que se inundan', 'Mapa hecho con los vecinos, drenajes y rutas de salida.', 'Hasta dónde llegó el agua en octubre.'], banos],
+  },
+  160401: {
+    nombre: 'Ramón Castilla',
+    intro: 'Ramón Castilla es un distrito de Loreto en la frontera con Colombia y Brasil. Su capital es Caballococha, y en Cushillococha vive una gran comunidad ticuna.',
+    dato: ['5 019', 'viviendas sin red de agua ni pilón, de un total de 5 859 · 2025'],
+    hallazgos: [
+      ['Un hospital atrasado', 'En abril de 2026 la Contraloría informó que el nuevo hospital de Caballococha tenía 38 % de avance, además de fallas técnicas. Cuesta más de S/ 150 millones.', ['La Voz de la Selva · 22/4/2026', vozSelva + '04/22/contraloria-detecta-fabrica-de-chocolate-dentro-de-obra-de-hospital-en-caballococha/']],
+      ['Cortes de luz', 'En abril los vecinos salieron a protestar por los apagones constantes.', ['La Voz de la Selva · 23/4/2026', vozSelva + '04/23/caballococha-protesta-por-constantes-cortes-de-energia-electrica/']],
+      ['Malaria: menos casos, pero sigue', 'Hasta la semana 37 de 2026 hubo 547 casos. En el mismo periodo de 2025 fueron 1 144.', geresa],
+      ['Un puesto con mejor energía', 'En julio de 2026 se renovó la instalación eléctrica del puesto de salud de Cushillococha, que atiende a más de 7 000 personas.', ['Diario La Región · 16/7/2026', laRegion + 'electro-oriente-entrega-mejoras-al-sistema-electrico-interno-de-la-ipress-i-1-cushillococha-y-fortalece-la-atencion-de-salud-de-mas-de-7-mil-pobladores/']],
+      ['Productos de la frontera', 'En octubre de 2026 seis asociaciones vendieron cacao, chocolate, fariña y artesanía ticuna en la feria de Caballococha.', ['Diario La Región · 17/10/2026', laRegion + 'seis-asociaciones-de-productores-comercializan-productos-del-desarrollo-alternativo-en-caballococha/']],
+    ],
+    ideas: [['Vigilar el hospital', 'Avance mensual en castellano y ticuna, con un comité de vecinos.', 'Avance actual y nueva fecha de entrega.'], ['Luz que no se corte', 'Registro público de apagones y respaldo solar para salud y colegios.', 'Por qué falla el servicio.'], promotores, ['Marca de la frontera', 'Venta conjunta de chocolate, fariña y artesanía ticuna.', 'Qué permisos faltan para vender fuera.'], aguaPorLocalidad],
+  },
+  210504: {
+    nombre: 'Santa Rosa',
+    intro: 'Santa Rosa es un distrito aimara y ganadero de la zona alta de El Collao, en Puno. Su capital es Mazocruz. Un derrame de petróleo llegó en 2026 a su río.',
+    dato: ['726', 'viviendas sin energía eléctrica, de un total de 3 156 · 2025'],
+    hallazgos: [
+      ['Petróleo en el río', 'En noviembre de 2026, cerca de un mes después del derrame, el alcalde de Mazocruz calculó que los residuos habían avanzado unos 20 kilómetros. Se reportaban peces muertos.', ['Radio Onda Azul · 12/11/2026', oa + 'contaminacion-por-petroleo-persiste-en-rio-de-santa-rosa-y-preocupa-a-pobladores/']],
+      ['73 kilómetros detenidos', 'En setiembre de 2026 la carretera Checca–Mazocruz seguía paralizada. Su presupuesto supera los S/ 190 millones.', ['Radio Onda Azul · 24/9/2026', oa + 'hospital-de-huancane-registra-lento-avance-y-carretera-checca-mazocruz-continua-paralizada/']],
+      ['Un colegio de 50 años', 'La secundaria José María Arguedas pidió un nuevo local en su aniversario, porque varios ambientes ya cumplieron su ciclo.', ['Radio Onda Azul · 19/9/2026', oa + 'institucion-educativa-secundaria-jose-maria-arguedas-de-mazocruz-celebrara-50-anos-con-pedido-de-nueva-infraestructura/']],
+      ['Distrito aimara', '3 857 personas declararon haber aprendido a hablar en aimara.', censo2025],
+      ['Una población mayor', '1 285 de 4 948 habitantes tienen 60 años o más.', censo2025],
+    ],
+    ideas: [['Resultados del derrame', 'Análisis de agua, peces y pastos, explicados en aimara.', 'Qué midió la autoridad ambiental y dónde.'], ['Agua limpia para el ganado', 'Puntos de agua lejos del tramo contaminado.', 'Qué familias usan hoy el río.'], ['Reparar el daño', 'Acta de pérdidas y acompañamiento legal a los afectados.', 'Quién es responsable y qué ofreció.'], ['Retomar la carretera', 'Causa de la paralización y fecha de reinicio publicadas.', 'Qué resolvió la Contraloría.'], ['Luz en las estancias', 'Paneles solares para las viviendas alejadas.', 'Cuáles entran en un proyecto de red.']],
+  },
+  210212: {
+    nombre: 'San José',
+    intro: 'San José es un distrito quechua y ganadero de Azángaro. Sus rondas y vecinos reclaman que se termine el balneario de Putina Punco.',
+    dato: ['1 351', 'viviendas sin red de agua ni pilón, de un total de 2 251 · 2025'],
+    hallazgos: [
+      ['El balneario detenido', 'La obra comenzó hace unos cuatro años. En julio de 2026 debía reiniciarse, pero siguió paralizada por nuevas observaciones técnicas.', ['Radio Onda Azul · 28/7/2026', oa + 'denuncian-retraso-en-reinicio-del-balneario-de-putina-punco-y-advierten-presuntas-deficiencias/']],
+      ['Pistas y servicios', 'En setiembre los vecinos pidieron terminar las obras inconclusas, asfaltar las vías y mejorar los servicios básicos.', ['Radio Onda Azul · 22/9/2026', oa + 'pobladores-de-san-jose-alertan-por-obras-inconclusas-y-falta-de-servicios-basicos/']],
+      ['Granizo en Sollocota', 'En enero de 2026 una granizada de más de una hora dañó cultivos y viviendas.', ['Radio Onda Azul · 17/1/2026', oa + 'azangaro-intensa-granizada-causa-graves-danos-en-cultivos-y-viviendas-de-sollocota/']],
+      ['Patrimonio caído', 'La misma granizada derrumbó un galpón patrimonial en Sollocota.', ['Pachamama Radio · 18/1/2026', pachamama + 'granizada-provoca-derrumbe-de-galpon-patrimonial-y-severos-danos-en-sollocota/']],
+      ['Sin luz', '480 de 2 251 viviendas no tienen energía eléctrica.', censo2025],
+    ],
+    ideas: [['Cuentas claras del balneario', 'Costo, avance y defectos explicados en asamblea.', 'Qué dicen las observaciones técnicas.'], ['Baños termales con dueño claro', 'Un plan de gestión y tarifas antes de abrir.', 'Quién lo cuidará y cuánto cuesta mantenerlo.'], ['Techos contra el granizo', 'Refuerzo de viviendas y cobertizos en Sollocota.', 'Qué casas siguen dañadas.'], ['Rescatar el galpón', 'Proteger lo que queda y pedir asistencia a Cultura.', 'Qué parte se puede recuperar.'], aguaPorLocalidad],
+  },
+  131102: {
+    nombre: 'Lucma',
+    intro: 'Lucma es un distrito de Gran Chimú, en la sierra de La Libertad, con población repartida en más de 90 localidades. Las quebradas cortan sus vías y la minería informal cobra vidas.',
+    dato: ['464', 'viviendas sin baño conectado, de un total de 1 557 · 2025'],
+    hallazgos: [
+      ['Cuatro muertes en una mina', 'En diciembre de 2026 cuatro trabajadores murieron por gases tóxicos en una mina informal de oro en Recuaycito.', ['Macronorte · 12/12/2026', macronorte + '12/12/cuatro-trabajadores-mueren-tras-inhalar-gases-toxicos-en-mina-informal-en-gran-chimu/']],
+      ['Dos kilómetros destruidos', 'En diciembre un desborde arrasó la carretera en el sector de Simbrón y dejó pasajeros varados.', ['Macronorte · 1/12/2026', macronorte + '12/01/gran-chimu-desborde-de-rio-destruye-2-kilometros-de-carretera-y-deja-pasajeros-varados/']],
+      ['Dinero sin usar', 'Hasta octubre de 2026 la municipalidad había ejecutado 12,2 % de su presupuesto para proyectos, de S/ 13,8 millones.', ['Macronorte · 22/10/2026', macronorte + '10/22/gran-chimu-municipio-de-lucma-es-el-peor-en-ejecucion-presupuestal-en-lo-que-va-del-2026/']],
+      ['Un puente anunciado', 'En setiembre de 2025 el gobierno regional anunció el puente Chuquillanqui, de 100 metros y 21 meses de obra. No hallamos su avance.', ['Macronorte · 24/9/2025', 'https://macronorte.pe/2025/09/24/gore-construira-puente-chuquillanqui-que-conectara-a-gran-chimu-con-provincias-vecinas/']],
+      ['Fuera de las aulas', '487 de 1 693 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Ninguna muerte más por gas', 'Medidores, ventilación y capacitación en rescate.', 'Cuántas labores hay y quién trabaja en ellas.'], ['Vía segura en Simbrón', 'Badenes y defensas donde la quebrada cruza la carretera.', 'Qué arreglo se hizo después del desborde.'], ['Proyectos listos para gastar', 'Apoyo técnico para expedientes y compras.', 'Qué obras están detenidas y por qué.'], banos, aguaPorLocalidad],
+  },
   250401: {
     nombre: 'Purús',
     intro: 'Purús es una provincia indígena en la frontera de Ucayali con Brasil. No tiene carretera ni río que la una con el resto del Perú: se llega por aire.',
@@ -144,7 +275,7 @@ export const perfiles = {
   131104: {
     nombre: 'Sayapullo',
     intro: 'Sayapullo es un distrito andino de Gran Chimú, con agricultura y minería. Cada temporada de lluvias queda aislado, y en 2026 ocurrió otra vez.',
-    dato: ['1 065', 'personas de 3 a 24 años que no asisten a estudiar, de 3 314 · 2025'],
+    dato: ['702', 'viviendas sin baño conectado, de un total de 2 512 · 2025'],
     hallazgos: [
       ['Otra vez aislado', 'En diciembre de 2026 un huaico destruyó parte de la vía a Trujillo. Cinco personas atrapadas fueron rescatadas.', ['Macronorte · 5/12/2026', macronorte + '12/05/gran-chimu-huaico-destruye-carretera-y-deja-aislados-a-cospan-y-sayapullo/']],
       ['Una carretera contratada', 'En noviembre de 2026 se firmó el contrato para mejorar la vía hasta Sayapullo por S/ 123,8 millones. Incluye seis meses de estudios y 18 de obra.', ['Macronorte · 10/11/2026', macronorte + '11/10/se-firman-contratos-para-la-ejecucion-de-dos-carreteras-en-el-ande-financiadas-por-el-gore-la-libertad/']],
@@ -183,7 +314,7 @@ export const perfiles = {
   130908: {
     nombre: 'Sartimbamba',
     intro: 'Sartimbamba es un distrito rural y joven de Sánchez Carrión. Su población rechazó en asamblea un depósito de relaves mineros y pide puentes y laderas seguras.',
-    dato: ['2 173', 'personas de 3 a 24 años que no asisten a estudiar, de 6 400 · 2025'],
+    dato: ['1 398', 'viviendas sin baño conectado, de un total de 4 303 · 2025'],
     hallazgos: [
       ['La tierra se mueve en El Torno', 'En noviembre de 2026 los deslizamientos agrietaban casas y aulas de este caserío.', ['Macronorte · 11/11/2026', macronorte + '11/11/sartimbamba-deslizamientos-ponen-en-riesgo-a-familias-y-escolares-del-caserio-el-torno/']],
       ['Un no a los relaves', 'En 2024 la asamblea rechazó por unanimidad los relaves en las Pampas del Bombón. En 2026 un juez declaró improcedente la demanda de la minera.', ['Macronorte · 10/11/2026', macronorte + '11/10/duro-reves-judicial-para-minera-poderosa-sartimbamba-sigue-en-alerta-por-las-pampas-del-bombon/']],
@@ -274,7 +405,7 @@ export const perfiles = {
   '061007': {
     nombre: 'José Sabogal',
     intro: 'José Sabogal es un distrito rural de San Marcos que baja hasta los bosques secos del Marañón. De esa área protegida depende el agua del distrito.',
-    dato: ['1 723', 'personas de 3 a 24 años que no asisten a estudiar, de 5 982 · 2025'],
+    dato: ['887', 'viviendas sin energía eléctrica, de un total de 4 442 · 2025'],
     hallazgos: [
       ['Huaicos en San Isidro', 'En marzo de 2026 más de 100 familias fueron afectadas. Hubo casas inundadas, cimientos dañados y animales muertos.', ['RPP · 1/3/2026', 'https://rpp.pe/peru/cajamarca/cajamarca-mas-de-100-familias-afectadas-por-huaicos-debido-a-las-constantes-lluvias-en-la-region-noticia-1678143']],
       ['Minería en el área protegida', 'En agosto de 2026 la región enviaba personal a verificar una presunta minería ilegal en los Bosques Secos del Marañón.', ['Habla Cajamarca · 17/8/2026', 'https://hablacajamarca.com/mineria-ilegal-pone-en-riesgo-area-protegida-en-san-marcos/']],
@@ -300,7 +431,7 @@ export const perfiles = {
   210502: {
     nombre: 'Capazo',
     intro: 'Capazo es un distrito aimara y ganadero de altura, en la frontera con Bolivia y Tacna. Sus dirigentes reclaman por la ausencia del Estado.',
-    dato: ['1 940', 'habitantes repartidos en 42 localidades de frontera'],
+    dato: ['217', 'viviendas sin energía eléctrica, de un total de 1 111 · 2025'],
     hallazgos: [
       ['Cobertizos sin construir', 'En agosto de 2026 seguían pendientes 15 refugios para el ganado, aunque las familias habían comprado materiales en mayo.', ['Pachamama Radio · 25/8/2026', pachamama + 'el-collao-capazo-mantiene-15-cobertizos-paralizados-antes-de-las-lluvias/']],
       ['Un colegio con menos docentes', 'En abril de 2026 un dirigente denunció el retiro de profesores de la secundaria.', ['Pachamama Radio · 19/4/2026', pachamama + 'el-collao-frontera-de-capazo-sin-docentes-dirigente-denuncia-abandono-estatal/']],
@@ -313,7 +444,7 @@ export const perfiles = {
   100902: {
     nombre: 'Codo del Pozuzo',
     intro: 'Codo del Pozuzo es un distrito amazónico de Puerto Inca, con ganado, cacao y un bosque protegido. El narcotráfico abre pistas clandestinas en su territorio.',
-    dato: ['1 234', 'personas de 3 a 24 años que no asisten a estudiar, de 3 803 · 2025'],
+    dato: ['1 844', 'viviendas sin red de agua ni pilón, de un total de 2 701 · 2025'],
     hallazgos: [
       ['Dinero para cuidar el bosque', 'En diciembre de 2026 se anunció una inversión de US$ 375 000 para dos áreas protegidas: Codo del Pozuzo y Carpish.', ['Tu Diario · 11/12/2026', diarioHuanuco + 'paquete-pais-carpish-codo-del-pozuzo-bosques-huanuco-que-es-cuanto-dinero/']],
       ['Un huaico en la salida', 'A inicios de diciembre un huaico cortó la vía a Pozuzo, su salida hacia la selva central y Lima.', ['Tu Diario · 8/12/2026', diarioHuanuco + 'huaico-carretera-pozuzo-codo-del-pozuzo-pe-5na-que-se-sabe-viajeros-puerto-inca/']],

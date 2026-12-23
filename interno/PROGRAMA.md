@@ -134,16 +134,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 
 | N.º | Ubigeo | Distrito | Puntaje | Hab. | Sin agua | Desagüe | Sin luz | No estudia | Firmeza | Estado |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 101 | 100905 | Yuyapichis, Puerto Inca, Huanuco | 72.7 | 7,303 | 77 % | 22 % | 27 % | 26 % | 2/6 | pendiente |
-| 102 | 010205 | Imaza, Bagua, Amazonas | 72.4 | 44,459 | 49 % | 14 % | 24 % | 27 % | 3/6 | pendiente |
-| 103 | 211209 | Alto Inambari, Sandia, Puno | 72.4 | 7,879 | 56 % | 19 % | 19 % | 26 % | 3/6 | pendiente |
-| 104 | 160604 | Pampa Hermosa, Ucayali, Loreto | 72.2 | 7,588 | 63 % | 26 % | 13 % | 25 % | 2/6 | pendiente |
-| 105 | 200111 | Las Lomas, Piura, Piura | 72.1 | 30,313 | 56 % | 52 % | 5 % | 24 % | 3/6 | pendiente |
-| 106 | 190308 | Constitucion, Oxapampa, Pasco | 72.1 | 12,953 | 94 % | 32 % | 14 % | 24 % | 3/6 | pendiente |
-| 107 | 160401 | Ramon Castilla, Mariscal Ramon Castilla, Loreto | 72.0 | 27,093 | 86 % | 26 % | 12 % | 24 % | 2/6 | pendiente |
-| 108 | 210504 | Santa Rosa, El Collao, Puno | 72.0 | 4,948 | 45 % | 41 % | 23 % | 25 % | 1/6 | pendiente |
-| 109 | 210212 | San Jose, Azangaro, Puno | 72.0 | 4,810 | 60 % | 39 % | 21 % | 25 % | 1/6 | pendiente |
-| 110 | 131102 | Lucma, Gran Chimu, La Libertad | 71.9 | 4,544 | 38 % | 46 % | 13 % | 29 % | 2/6 | pendiente |
+| 101 | 100905 | Yuyapichis, Puerto Inca, Huanuco | 72.7 | 7,303 | 77 % | 22 % | 27 % | 26 % | 2/6 | perfil publicado |
+| 102 | 010205 | Imaza, Bagua, Amazonas | 72.4 | 44,459 | 49 % | 14 % | 24 % | 27 % | 3/6 | perfil publicado |
+| 103 | 211209 | Alto Inambari, Sandia, Puno | 72.4 | 7,879 | 56 % | 19 % | 19 % | 26 % | 3/6 | perfil publicado |
+| 104 | 160604 | Pampa Hermosa, Ucayali, Loreto | 72.2 | 7,588 | 63 % | 26 % | 13 % | 25 % | 2/6 | perfil publicado |
+| 105 | 200111 | Las Lomas, Piura, Piura | 72.1 | 30,313 | 56 % | 52 % | 5 % | 24 % | 3/6 | perfil publicado |
+| 106 | 190308 | Constitucion, Oxapampa, Pasco | 72.1 | 12,953 | 94 % | 32 % | 14 % | 24 % | 3/6 | perfil publicado |
+| 107 | 160401 | Ramon Castilla, Mariscal Ramon Castilla, Loreto | 72.0 | 27,093 | 86 % | 26 % | 12 % | 24 % | 2/6 | perfil publicado |
+| 108 | 210504 | Santa Rosa, El Collao, Puno | 72.0 | 4,948 | 45 % | 41 % | 23 % | 25 % | 1/6 | perfil publicado |
+| 109 | 210212 | San Jose, Azangaro, Puno | 72.0 | 4,810 | 60 % | 39 % | 21 % | 25 % | 1/6 | perfil publicado |
+| 110 | 131102 | Lucma, Gran Chimu, La Libertad | 71.9 | 4,544 | 38 % | 46 % | 13 % | 29 % | 2/6 | perfil publicado |
 | 111 | 150802 | Ambar, Huaura, Lima | 71.7 | 2,468 | 58 % | 61 % | 8 % | 25 % | 2/6 | pendiente |
 | 112 | 210108 | Huata, Puno, Puno | 71.6 | 3,480 | 63 % | 38 % | 16 % | 24 % | 2/6 | pendiente |
 | 113 | 210706 | Palca, Lampa, Puno | 71.6 | 2,171 | 69 % | 39 % | 31 % | 22 % | 2/6 | pendiente |
@@ -339,6 +339,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 98 | 250401 | Purus, Purus, Ucayali | 72.8 | 2,768 | 96 % | 41 % | 17 % | 21 % | 3/6 | perfil publicado |
 | 99 | 210102 | Acora, Puno, Puno | 72.7 | 23,470 | 44 % | 42 % | 12 % | 22 % | 4/6 | perfil publicado |
 | 100 | 210204 | Asillo, Azangaro, Puno | 72.7 | 15,050 | 68 % | 43 % | 8 % | 22 % | 3/6 | perfil publicado |
+| 101 | 100905 | Yuyapichis, Puerto Inca, Huanuco | 72.7 | 7,303 | 77 % | 22 % | 27 % | 26 % | 2/6 | perfil publicado |
+| 102 | 010205 | Imaza, Bagua, Amazonas | 72.4 | 44,459 | 49 % | 14 % | 24 % | 27 % | 3/6 | perfil publicado |
+| 103 | 211209 | Alto Inambari, Sandia, Puno | 72.4 | 7,879 | 56 % | 19 % | 19 % | 26 % | 3/6 | perfil publicado |
+| 104 | 160604 | Pampa Hermosa, Ucayali, Loreto | 72.2 | 7,588 | 63 % | 26 % | 13 % | 25 % | 2/6 | perfil publicado |
+| 105 | 200111 | Las Lomas, Piura, Piura | 72.1 | 30,313 | 56 % | 52 % | 5 % | 24 % | 3/6 | perfil publicado |
+| 106 | 190308 | Constitucion, Oxapampa, Pasco | 72.1 | 12,953 | 94 % | 32 % | 14 % | 24 % | 3/6 | perfil publicado |
+| 107 | 160401 | Ramon Castilla, Mariscal Ramon Castilla, Loreto | 72.0 | 27,093 | 86 % | 26 % | 12 % | 24 % | 2/6 | perfil publicado |
+| 108 | 210504 | Santa Rosa, El Collao, Puno | 72.0 | 4,948 | 45 % | 41 % | 23 % | 25 % | 1/6 | perfil publicado |
+| 109 | 210212 | San Jose, Azangaro, Puno | 72.0 | 4,810 | 60 % | 39 % | 21 % | 25 % | 1/6 | perfil publicado |
+| 110 | 131102 | Lucma, Gran Chimu, La Libertad | 71.9 | 4,544 | 38 % | 46 % | 13 % | 29 % | 2/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
