@@ -1,0 +1,7 @@
+.perfil-page .lampa-hero h1{font-size:clamp(54px,8vw,104px);overflow-wrap:anywhere}
+.perfil-aviso{background:#fffdf8;border:1px solid #d2cbbf;padding:26px}
+.perfil-aviso b{font:700 22px 'Alegreya',serif}
+.perfil-aviso p{font-size:14px;line-height:1.65;margin:10px 0 0}
+.perfil-antes{margin-top:8px!important}
+.perfil-hermanos{margin-top:18px}
+@media(max-width:650px){.perfil-page .lampa-hero h1{font-size:clamp(46px,14vw,70px)}}

@@ -21,7 +21,7 @@ export const familias = {
     titulo: 'Piso altitudinal (Pulgar Vidal). Se calculan solos desde alt_min/alt_max',
     fuente: 'Directorio Nacional de Centros Poblados (altitud por localidad)',
     tags: {
-      'alt:costa': 'Alguna localidad por debajo de 500 m s. n. m.',
+      'alt:baja': 'Alguna localidad por debajo de 500 m s. n. m. (costa o selva baja)',
       'alt:yunga': 'Alguna localidad entre 500 y 2 300 m',
       'alt:quechua': 'Alguna localidad entre 2 300 y 3 500 m',
       'alt:suni': 'Alguna localidad entre 3 500 y 4 000 m',
@@ -285,6 +285,11 @@ export const familias = {
       'salud:alcohol-problema': 'Consumo problemático de alcohol documentado (denuncias, plan local, centro de salud)',
       'salud:dci-alta': 'Desnutrición crónica infantil sobre 20 %',
       'salud:embarazo-adolescente-alto': 'Proporción de nacidos de madres adolescentes por encima del promedio regional',
+      'salud:malaria-alta': 'Malaria con riesgo alto o muy alto en la sala situacional regional (T.I.A.), o entre los distritos que concentran los casos',
+      'salud:malaria-tratamiento-incompleto': 'La red de salud reporta pacientes que no terminan el tratamiento',
+      'salud:desabastecimiento': 'Falta de medicinas esenciales denunciada por la red de salud o una entidad de control',
+      'salud:tos-ferina': 'Casos confirmados de tos ferina en los últimos dos años',
+      'salud:vacunacion-baja': 'Menos de 80 % de menores de un año con esquema completo',
       'salud:solo-puesto': 'Solo establecimientos del primer nivel I-1 o I-2',
       'salud:essalud-en-provincia': 'Hay atención de EsSalud dentro de la provincia',
       'salud:essalud-fuera': 'El asegurado debe salir de la provincia',
@@ -400,6 +405,7 @@ export const familias = {
       'cubre:segregacion-meta': 'La municipalidad cumple la meta de segregación del Programa de Incentivos',
       'cubre:saneamiento': 'Proyecto de saneamiento rural en ejecución que llega a los mismos anexos',
       'cubre:alerta-temprana': 'Sistema de alerta temprana instalado y operativo',
+      'cubre:malaria': 'Intervención de malaria con promotores, pruebas y medicinas llegando a todas las comunidades',
       'cubre:anemia': 'Programa con visitas domiciliarias de anemia que llega a todos los anexos',
       'cubre:internet': 'PRONATEL u operador llevando internet a los anexos',
       'cubre:electrificacion': 'Electrificación rural en ejecución para los anexos',
@@ -436,7 +442,7 @@ export const nivelTI = (tags) => {
 // Pisos altitudinales que cubre un rango de altitudes
 export function pisos(altMin, altMax) {
   if (altMin == null || altMax == null) return []
-  const rangos = [['alt:costa', -Infinity, 500], ['alt:yunga', 500, 2300], ['alt:quechua', 2300, 3500], ['alt:suni', 3500, 4000], ['alt:puna', 4000, Infinity]]
+  const rangos = [['alt:baja', -Infinity, 500], ['alt:yunga', 500, 2300], ['alt:quechua', 2300, 3500], ['alt:suni', 3500, 4000], ['alt:puna', 4000, Infinity]]
   return rangos.filter(([, a, b]) => altMin < b && altMax >= a).map(([t]) => t)
 }
 

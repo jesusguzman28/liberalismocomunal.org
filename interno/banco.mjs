@@ -79,6 +79,7 @@ export const ajustesPorRasgo = {
 import { bancoSeguridad } from './banco-seguridad.mjs'
 import { bancoLimpieza } from './banco-limpieza.mjs'
 import { bancoAgua } from './banco-agua.mjs'
+import { bancoSalud } from './banco-salud.mjs'
 
 export const banco = [
   // ---------------- Residuos y agua
@@ -502,4 +503,5 @@ export const banco = [
   ...bancoSeguridad,
   ...bancoLimpieza,
   ...bancoAgua,
+  ...bancoSalud,
 ]

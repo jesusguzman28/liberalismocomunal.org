@@ -9,7 +9,84 @@
 //   ev:   evidencia por etiqueta: dónde (localidades), año y fuente.
 //   Lo que no esté en ningún lado queda DESCONOCIDO.
 
+import { numerosDe } from './censo.mjs'
+
+const NO_DATEM = ['agua:mar', 'region:costa', 'region:sierra', 'acceso:capital-provincia', 'ambito:vraem-directo', 'ambito:vraem-influencia']
+
 export const distritos = {
+  andoas: {
+    nombre: 'Andoas (Datem del Marañón, Loreto)',
+    ubigeo: '160706',
+    alt_min: 145, alt_max: 246,
+    num: { ...numerosDe('160706'), centros_poblados: 83 }, // sin pob2017: el censo de 2017 dejó comunidades fuera
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'ambito:frontera', 'ambiente:contaminacion-agua', 'salud:malaria-alta', 'salud:malaria-tratamiento-incompleto', 'salud:desabastecimiento', 'salud:tos-ferina'],
+    no: NO_DATEM,
+    ev: {
+      'ambiente:contaminacion-agua': { donde: ['Nuevo Porvenir', 'Nuevo Andoas', 'Los Jardines', 'Alianza Topal', 'Andoas Viejo', 'Capahuari Urko', 'Pañayacu', 'Nueva Vista', 'Huagramona', 'Naranjal Pastaza', 'Nueva Vida'], año: 2024, fuente: 'OEFA y PUINAMUDT; estado actual sin confirmar' },
+      'lengua:amazonica': { año: 2025, fuente: 'Censo 2025, cuadro 1083' },
+      'ambito:frontera': { año: 2025, fuente: 'Nombre del proyecto DGER, vía Energiminas; contrastar con la norma vigente' },
+      'salud:malaria-alta': { año: 2026, fuente: 'GERESA Loreto, sala situacional SE 37: 3 880 casos' },
+      'salud:malaria-tratamiento-incompleto': { año: 2026, fuente: 'RISDM, vía Radio La Voz de la Selva, 2/6/2026' },
+      'salud:desabastecimiento': { año: 2026, fuente: 'RISDM, vía Radio La Voz de la Selva, 2/6/2026' },
+      'salud:tos-ferina': { año: 2025, fuente: 'GERESA Loreto, sala situacional SE 37: 20 confirmados en 2025' },
+    },
+  },
+
+  pastaza: {
+    nombre: 'Pastaza (Datem del Marañón, Loreto)',
+    ubigeo: '160705',
+    alt_min: 115, alt_max: 174,
+    num: { ...numerosDe('160705'), centros_poblados: 47 }, // sin pob2017: el censo de 2017 dejó comunidades fuera
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'salud:malaria-alta', 'salud:malaria-tratamiento-incompleto', 'salud:desabastecimiento', 'salud:tos-ferina'],
+    no: NO_DATEM,
+    ev: {
+      'salud:malaria-alta': { año: 2026, fuente: 'GERESA Loreto, sala situacional SE 37: 2 421 casos' },
+      'salud:malaria-tratamiento-incompleto': { año: 2026, fuente: 'RISDM, vía Radio La Voz de la Selva, 2/6/2026' },
+      'salud:desabastecimiento': { año: 2026, fuente: 'RISDM, vía Radio La Voz de la Selva, 2/6/2026' },
+      'salud:tos-ferina': { año: 2025, fuente: 'GERESA Loreto, sala situacional SE 37: 9 confirmados en 2025' },
+    },
+  },
+
+  morona: {
+    nombre: 'Morona (Datem del Marañón, Loreto)',
+    ubigeo: '160704',
+    alt_min: 129, alt_max: 208,
+    num: { ...numerosDe('160704'), centros_poblados: 51 }, // sin pob2017: el censo de 2017 dejó comunidades fuera
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'ambito:frontera', 'ambiente:contaminacion-agua', 'salud:malaria-alta', 'salud:desabastecimiento', 'acceso:fluvial'],
+    no: NO_DATEM,
+    ev: {
+      'ambiente:contaminacion-agua': { donde: ['Puerto Alegría', 'Puerto América', 'Mayuriaga'], año: 2016, fuente: 'OEFA, vía Actualidad Ambiental; estado actual sin confirmar' },
+      'ambito:frontera': { donde: ['Yankuntich'], año: 2023, fuente: 'MINSA, vía Actualidad Ambiental' },
+      'salud:malaria-alta': { año: 2026, fuente: 'GERESA Loreto, sala situacional SE 37: 328 casos' },
+      'salud:desabastecimiento': { donde: ['Shoroya Nuevo'], año: 2023, fuente: 'Nación Chapra, vía Actualidad Ambiental' },
+      'acceso:fluvial': { donde: ['Yankuntich'], año: 2023, fuente: 'MINSA: tres días por río desde San Lorenzo' },
+    },
+  },
+
+  cahuapanas: {
+    nombre: 'Cahuapanas (Datem del Marañón, Loreto)',
+    ubigeo: '160702',
+    alt_min: 128, alt_max: 319,
+    num: { ...numerosDe('160702'), centros_poblados: 51 }, // sin pob2017: el censo de 2017 dejó comunidades fuera
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'salud:tos-ferina'],
+    no: NO_DATEM,
+    ev: {
+      'salud:tos-ferina': { año: 2025, fuente: 'GERESA Loreto, sala situacional SE 37: 1 confirmado en 2025' },
+    },
+  },
+
+  manseriche: {
+    nombre: 'Manseriche (Datem del Marañón, Loreto)',
+    ubigeo: '160703',
+    alt_min: 137, alt_max: 290,
+    num: { ...numerosDe('160703'), centros_poblados: 42 }, // sin pob2017: el censo de 2017 dejó comunidades fuera
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'cubre:agua-proyecto?'],
+    no: NO_DATEM,
+    ev: {
+      'cubre:agua-proyecto': { año: 2023, fuente: 'PNSR anunció 1 023 módulos de lluvia; confirmar entrega' },
+    },
+  },
+
   puyusca: {
     nombre: 'Puyusca (Parinacochas, Ayacucho)',
     ubigeo: '050706',
@@ -48,7 +125,7 @@ export const distritos = {
     ubigeo: '050804',
     alt_min: 1892, alt_max: 3914,
     num: {
-      pob: 2415, pob60: 541, pob0_14: 529, pob3: 2340, quechua: 1685, aimara: 0, // el cuadro 1083 solo reporta quechua y castellano pob2017: 1953,
+      pob: 2415, pob60: 541, pob0_14: 529, pob3: 2340, quechua: 1685, aimara: 6, pob2017: 1953,
       centros_poblados: 32,
       hogares: 907, hog_quema: 322, hog_internet_movil: 395, hog_internet_fijo: 12, hog_celular: 844,
       viviendas: 883, viv_agua_red: 809, viv_sin_desague_red: 421,
@@ -57,7 +134,7 @@ export const distritos = {
       'region:sierra', 'org:comunidades-campesinas',
       'eco:agricultura', 'eco:cuy', 'eco:ganaderia-leche?', 'riego:canales', 'riego:obra-en-curso',
       'cultura:fiesta-patronal', 'cultura:patrimonio-edificado',
-      'peligro:heladas', 'residuos:botadero',
+      'peligro:heladas', 'peligro:lluvias', 'residuos:botadero',
       'salud:essalud-fuera', 'educacion:superior-en-provincia',
     ],
     no: [
@@ -68,6 +145,7 @@ export const distritos = {
       'riego:canales': { donde: ['Sacraca'], fuente: 'PRIDER 2024, prensa 2025 y 2026' },
       'cultura:fiesta-patronal': { donde: ['Lampa'], fuente: 'Qero Qayle, Señor de Lampa' },
       'peligro:heladas': { año: 2025, fuente: 'Cuna Más, heladas 2025' },
+      'peligro:lluvias': { donde: ['Nahuapampa', 'Colcabamba'], año: 2026, fuente: 'INDECI reportes 2079 (2024) y 1411 (2026)' },
       'residuos:botadero': { donde: ['Yuraq Yuraq', 'Pelotanapampa'], año: 2026, fuente: 'OEFA' },
       'eco:ganaderia-leche': { fuente: 'Solo un registro audiovisual de experiencia láctea: indicio' },
       'salud:essalud-fuera': { fuente: 'CAP I más cercano en Coracora (otra provincia)' },

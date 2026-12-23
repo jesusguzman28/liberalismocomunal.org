@@ -1,0 +1,1890 @@
+puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz,cocina,seguro,estudio,basura,internet,firmeza_de_6,estado
+1,160706,Loreto,Datem Del Marañon,Andoas,97.6,17756,74.4,77.6,73.8,94.0,6.6,26.3,89.7,92.9,6,perfil publicado
+2,160305,Loreto,Loreto,Urarinas,97.0,17195,86.0,54.0,19.6,89.2,12.4,32.4,86.8,60.1,6,pendiente
+3,250203,Ucayali,Atalaya,Tahuania,96.5,10222,89.1,48.6,54.9,89.4,9.6,29.6,81.1,88.4,6,pendiente
+4,160202,Loreto,Alto Amazonas,Balsapuerto,91.2,24734,89.0,76.3,51.9,96.3,1.6,24.0,94.3,94.2,6,pendiente
+5,160702,Loreto,Datem Del Marañon,Cahuapanas,91.0,11411,96.9,93.0,51.8,99.1,2.2,26.8,100.0,96.0,6,perfil publicado
+6,010403,Amazonas,Condorcanqui,Rio Santiago,90.9,22216,64.5,54.5,55.6,93.4,2.1,25.6,90.4,92.4,6,pendiente
+7,160704,Loreto,Datem Del Marañon,Morona,89.5,10374,85.7,76.0,60.5,96.8,2.4,24.9,83.6,91.4,6,perfil publicado
+8,200206,Piura,Ayabaca,Pacaipampa,89.2,24110,64.1,60.6,18.0,92.8,2.6,25.1,89.6,71.7,6,pendiente
+9,250103,Ucayali,Coronel Portillo,Iparia,89.1,14060,62.4,40.6,27.1,91.2,5.4,24.4,86.9,90.6,6,pendiente
+10,210405,Puno,Chucuito,Pisacoma,89.0,7836,52.7,47.3,43.0,76.3,26.4,35.1,76.6,85.8,6,pendiente
+11,160304,Loreto,Loreto,Trompeteros,88.9,10619,81.1,55.3,38.1,90.7,3.6,25.7,74.9,67.5,6,pendiente
+12,160705,Loreto,Datem Del Marañon,Pastaza,88.9,10865,75.6,67.1,35.7,92.9,1.5,25.6,85.2,84.8,6,perfil publicado
+13,160703,Loreto,Datem Del Marañon,Manseriche,87.2,14105,96.0,41.3,35.0,77.0,3.8,28.5,60.9,70.6,6,perfil publicado
+14,210404,Puno,Chucuito,Kelluyo,87.2,9948,60.2,53.2,30.6,45.9,8.5,27.1,74.2,72.3,6,pendiente
+15,211203,Puno,Sandia,Limbani,86.3,3665,68.6,48.0,23.3,63.1,10.2,32.9,51.9,79.4,6,pendiente
+16,160105,Loreto,Maynas,Las Amazonas,85.2,7130,88.6,52.5,19.0,86.6,3.7,21.5,83.4,73.1,6,pendiente
+17,160110,Loreto,Maynas,Torres Causana,85.1,5660,86.4,83.9,32.9,96.7,1.7,23.0,94.3,84.0,6,pendiente
+18,250204,Ucayali,Atalaya,Yurua,84.8,1792,85.2,67.3,50.5,90.6,5.1,32.8,79.0,68.7,6,pendiente
+19,160403,Loreto,Mariscal Ramon Castilla,Yavari,84.7,6729,73.5,27.5,26.9,81.1,12.4,27.6,78.4,79.5,6,pendiente
+20,140202,Lambayeque,Ferreñafe,Cañaris,84.5,12593,68.8,52.1,13.7,94.7,1.4,23.0,96.5,77.6,6,pendiente
+21,211104,Puno,San Roman,Caracoto,84.1,10089,94.2,52.0,9.8,28.6,10.1,26.6,82.6,70.5,6,pendiente
+22,210407,Puno,Chucuito,Zepita,83.9,21577,38.6,57.0,16.5,40.2,7.5,26.2,86.1,86.7,6,pendiente
+23,160107,Loreto,Maynas,Napo,83.2,12417,78.8,58.8,13.0,88.0,2.9,19.6,76.0,82.3,6,pendiente
+24,160210,Loreto,Alto Amazonas,Santa Cruz,83.2,4661,92.5,47.1,47.6,93.8,1.2,25.7,81.0,66.0,6,pendiente
+25,160605,Loreto,Ucayali,Sarayacu,83.2,15898,86.2,14.3,17.9,88.5,11.9,30.8,89.8,74.4,6,pendiente
+26,170202,Madre De Dios,Manu,Fitzcarrald,82.8,1218,79.9,63.3,41.1,89.9,4.5,26.3,81.7,89.6,5,pendiente
+27,160106,Loreto,Maynas,Mazan,82.6,11733,67.8,51.5,19.9,79.9,2.2,22.5,59.3,63.8,6,pendiente
+28,160404,Loreto,Mariscal Ramon Castilla,San Pablo,82.1,13497,77.9,35.5,11.5,74.1,14.1,25.6,68.4,45.9,6,pendiente
+29,120608,Junin,Satipo,Rio Tambo,81.9,38569,65.1,25.0,29.9,85.1,3.1,28.2,75.1,68.8,6,pendiente
+30,210103,Puno,Puno,Amantani,81.4,3387,83.5,47.3,5.3,97.1,4.0,35.1,77.0,87.9,6,pendiente
+31,160205,Loreto,Alto Amazonas,Jeberos,81.2,5290,97.1,42.2,31.5,96.0,2.1,26.0,51.9,70.4,6,pendiente
+32,210107,Puno,Puno,Coata,81.2,8468,77.6,49.8,16.5,31.3,4.3,24.0,86.7,64.4,6,pendiente
+33,130504,La Libertad,Julcan,Huaso,81.1,5661,50.1,57.9,20.8,95.8,1.8,30.1,85.5,66.2,6,pendiente
+34,250201,Ucayali,Atalaya,Raymondi,81.1,37583,57.4,24.0,30.9,67.8,7.3,30.2,65.2,59.8,6,pendiente
+35,160211,Loreto,Alto Amazonas,Teniente Cesar Lopez Rojas,80.8,6601,70.1,39.9,19.0,76.4,1.8,26.5,68.1,78.8,6,pendiente
+36,210607,Puno,Huancane,Taraco,80.4,12672,92.0,54.7,7.2,30.9,8.4,20.5,77.3,71.3,6,pendiente
+37,160803,Loreto,Putumayo,Teniente Manuel Clavero,80.3,2578,88.1,37.8,49.3,84.7,6.0,25.3,76.5,57.0,6,pendiente
+38,190306,Pasco,Oxapampa,Puerto Bermudez,80.2,22157,61.6,23.6,31.5,75.3,4.5,27.8,64.0,75.3,6,pendiente
+39,100801,Huanuco,Pachitea,Panao,80.0,20069,54.9,47.2,8.8,85.5,2.5,30.3,51.1,65.7,6,pendiente
+40,250104,Ucayali,Coronel Portillo,Masisea,80.0,13694,61.2,27.6,23.2,82.2,5.7,23.3,73.1,75.9,6,pendiente
+41,140310,Lambayeque,Lambayeque,Salas,79.4,15481,74.3,42.5,13.8,78.0,1.4,22.6,66.1,64.6,6,pendiente
+42,140203,Lambayeque,Ferreñafe,Incahuasi,79.3,13965,60.6,52.4,16.2,94.8,0.7,15.4,94.1,85.4,5,pendiente
+43,110203,Ica,Chincha,Chavin,79.2,859,56.3,46.4,21.2,86.1,7.2,30.0,81.8,60.2,5,pendiente
+44,010401,Amazonas,Condorcanqui,Nieva,79.2,41451,55.4,13.5,27.3,84.5,6.5,30.9,82.2,72.7,5,pendiente
+45,211210,Puno,Sandia,San Pedro De Putina Punco,79.0,8809,70.7,17.2,25.9,73.7,8.4,25.1,69.9,84.7,6,pendiente
+46,040517,Arequipa,Caylloma,Tisco,79.0,2838,62.8,44.0,33.9,65.4,4.8,21.5,97.4,91.3,6,pendiente
+47,211205,Puno,Sandia,Phara,78.8,4104,51.7,40.7,16.6,65.3,10.0,27.8,56.7,82.6,6,pendiente
+48,100804,Huanuco,Pachitea,Umari,78.7,10966,51.0,50.8,11.9,91.0,0.9,28.1,64.1,82.8,6,pendiente
+49,160701,Loreto,Datem Del Marañon,Barranca,78.6,21751,91.5,38.7,20.3,63.8,2.1,24.0,34.1,50.3,6,pendiente
+50,120203,Junin,Concepcion,Andamarca,78.5,4155,72.1,42.4,13.6,92.2,3.1,22.4,75.8,75.4,6,pendiente
+51,130906,La Libertad,Sanchez Carrion,Sanagoran,78.5,14952,37.2,44.2,23.2,93.4,2.4,33.0,56.2,61.2,6,pendiente
+52,210307,Puno,Carabaya,Ituata,78.4,6307,57.7,44.6,13.9,48.5,5.6,32.2,66.3,66.1,6,pendiente
+53,210210,Puno,Azangaro,Saman,78.4,11362,92.9,57.5,6.0,15.6,3.6,27.6,89.3,76.4,6,pendiente
+54,230107,Tacna,Tacna,Palca,77.6,1161,75.4,54.4,33.3,95.7,3.7,21.6,69.5,73.0,5,pendiente
+55,160303,Loreto,Loreto,Tigre,77.5,7737,67.1,41.3,39.7,91.2,0.9,18.9,70.6,74.0,5,pendiente
+56,110208,Ica,Chincha,San Juan De Yanac,77.5,1110,75.0,56.3,33.6,88.3,4.6,22.1,81.0,54.6,5,pendiente
+57,210503,Puno,El Collao,Pilcuyo,77.5,10864,98.7,55.4,7.8,21.0,4.5,22.1,82.7,80.9,6,pendiente
+58,210214,Puno,Azangaro,Santiago De Pupuja,77.0,4576,85.9,60.0,21.3,15.0,3.6,21.1,91.5,77.6,6,pendiente
+59,210402,Puno,Chucuito,Desaguadero,77.0,13783,53.8,40.7,33.6,20.2,15.0,23.2,37.5,76.2,6,pendiente
+60,210505,Puno,El Collao,Conduriri,76.8,3818,52.5,48.7,27.5,39.5,3.0,30.1,75.4,88.2,6,pendiente
+61,200303,Piura,Huancabamba,El Carmen De La Frontera,76.7,12837,37.2,54.1,21.5,94.4,1.5,25.1,44.8,79.0,6,pendiente
+62,211206,Puno,Sandia,Quiaca,76.4,2032,57.8,45.8,11.2,63.7,8.8,27.8,63.2,69.1,5,pendiente
+63,210605,Puno,Huancane,Pusi,76.1,6435,38.3,50.0,9.0,69.4,7.6,24.2,93.6,72.1,6,pendiente
+64,210202,Puno,Azangaro,Achaya,75.7,3739,91.8,47.8,11.7,3.2,3.9,27.7,95.1,75.5,5,pendiente
+65,170203,Madre De Dios,Manu,Madre De Dios,75.6,10499,68.3,39.0,11.3,31.3,9.8,25.7,50.0,38.1,5,pendiente
+66,160402,Loreto,Mariscal Ramon Castilla,Pebas,75.6,11307,69.8,36.7,13.8,75.5,3.5,20.2,62.6,57.7,4,pendiente
+67,140308,Lambayeque,Lambayeque,Olmos,75.4,64864,45.0,41.3,8.5,50.4,4.9,30.7,65.1,53.2,5,pendiente
+68,060202,Cajamarca,Cajabamba,Cachachi,75.4,26580,23.4,34.5,19.1,89.4,3.4,29.1,73.7,70.3,4,pendiente
+69,210608,Puno,Huancane,Vilque Chico,75.1,8152,35.2,49.2,10.6,62.8,5.9,24.3,94.0,79.6,6,pendiente
+70,160206,Loreto,Alto Amazonas,Lagunas,75.0,14042,85.4,36.3,15.8,76.3,1.2,21.0,68.0,51.7,3,pendiente
+71,210213,Puno,Azangaro,San Juan De Salinas,74.7,2686,84.8,51.6,15.5,22.2,2.9,24.5,94.7,80.1,4,pendiente
+72,100108,Huanuco,Huanuco,San Pedro De Chaulan,74.6,3310,52.5,40.4,18.6,93.4,0.4,28.3,76.4,79.6,4,pendiente
+73,200202,Piura,Ayabaca,Frias,74.6,19701,41.9,38.3,12.4,89.1,2.2,22.6,80.4,79.6,4,pendiente
+74,200604,Piura,Sullana,Lancones,74.5,14293,39.2,49.8,10.2,52.9,3.2,29.1,81.0,61.0,5,pendiente
+75,160103,Loreto,Maynas,Fernando Lores,74.4,14146,58.3,40.6,17.4,69.5,2.8,20.1,58.3,53.3,4,pendiente
+76,210901,Puno,Moho,Moho,74.2,11575,18.0,45.4,14.8,63.7,7.5,25.4,64.3,83.5,4,pendiente
+77,100702,Huanuco,Marañon,Cholon,74.2,6901,71.8,45.3,6.0,79.0,1.3,24.1,84.4,41.4,4,pendiente
+78,210704,Puno,Lampa,Nicasio,74.2,2510,82.3,58.5,14.7,10.9,5.1,21.1,94.0,85.5,4,pendiente
+79,160804,Loreto,Putumayo,Yaguas,74.1,1369,95.1,35.4,37.4,86.3,4.2,22.7,87.5,58.2,4,pendiente
+80,230111,Tacna,Tacna,La Yarada Los Palos,74.0,13996,97.2,35.2,8.4,69.0,10.4,23.4,26.5,26.6,4,pendiente
+81,061007,Cajamarca,San Marcos,Jose Sabogal,73.9,14500,31.9,35.2,20.0,94.1,1.5,28.8,79.0,62.8,4,pendiente
+82,150716,Lima,Huarochiri,San Antonio,73.8,954,51.4,53.8,18.4,80.8,3.7,28.6,85.3,64.7,4,pendiente
+83,210502,Puno,El Collao,Capazo,73.8,1940,28.8,49.0,19.5,72.9,6.5,25.2,86.8,86.4,4,pendiente
+84,100902,Huanuco,Puerto Inca,Codo Del Pozuzo,73.7,8917,68.3,25.3,14.0,63.0,5.1,32.4,53.3,58.1,4,pendiente
+85,210707,Puno,Lampa,Paratia,73.7,2617,65.6,43.3,35.3,38.8,3.4,23.9,60.9,78.8,3,pendiente
+86,150606,Lima,Huaral,Ihuari,73.6,2676,85.2,61.7,9.1,86.3,1.7,23.3,93.8,48.9,3,pendiente
+87,210501,Puno,El Collao,Ilave,73.6,48622,59.7,41.8,10.4,23.6,4.7,20.5,50.5,70.0,4,pendiente
+88,210205,Puno,Azangaro,Caminaca,73.5,3574,87.2,52.1,11.2,2.0,4.2,24.0,91.5,74.2,4,pendiente
+89,200114,Piura,Piura,Tambo Grande,73.4,136350,51.5,39.8,5.1,56.5,3.4,29.2,58.6,52.4,5,pendiente
+90,100901,Huanuco,Puerto Inca,Puerto Inca,73.3,12774,70.1,24.1,16.6,66.5,4.0,27.4,39.1,53.2,4,pendiente
+91,131104,La Libertad,Gran Chimu,Sayapullo,73.3,8040,26.6,44.3,11.3,77.6,5.8,32.1,88.1,53.5,4,pendiente
+92,211005,Puno,San Antonio De Putina,Sina,73.3,2117,63.4,31.4,16.8,48.3,7.7,27.2,62.9,77.4,4,pendiente
+93,200210,Piura,Ayabaca,Suyo,73.2,13570,52.5,53.9,7.3,58.8,3.6,24.7,58.9,52.2,4,pendiente
+94,130908,La Libertad,Sanchez Carrion,Sartimbamba,73.0,14135,21.7,45.1,16.9,92.1,2.3,34.0,69.1,51.6,4,pendiente
+95,210703,Puno,Lampa,Calapuja,73.0,2318,68.6,42.5,13.2,16.2,8.4,19.8,88.0,78.8,4,pendiente
+96,210104,Puno,Puno,Atuncolla,72.8,5094,80.4,60.2,10.2,21.2,2.7,24.3,91.7,55.8,3,pendiente
+97,211102,Puno,San Roman,Cabana,72.8,4905,84.7,44.6,6.2,17.7,7.2,22.4,80.1,50.3,4,pendiente
+98,250401,Ucayali,Purus,Purus,72.8,2768,96.4,41.0,17.3,86.4,1.1,21.0,65.1,68.5,3,pendiente
+99,210102,Puno,Puno,Acora,72.7,23470,44.1,42.4,11.5,51.6,3.3,22.1,66.8,68.2,4,pendiente
+100,210204,Puno,Azangaro,Asillo,72.7,15050,67.7,43.1,8.4,7.6,3.2,21.7,68.0,81.9,3,pendiente
+101,100905,Huanuco,Puerto Inca,Yuyapichis,72.7,7303,77.4,21.8,26.8,70.1,3.8,26.1,53.7,59.8,2,pendiente
+102,010205,Amazonas,Bagua,Imaza,72.4,44459,49.0,13.8,24.1,87.1,3.1,26.8,68.7,71.1,3,pendiente
+103,211209,Puno,Sandia,Alto Inambari,72.4,7879,56.4,18.5,19.4,70.3,5.6,26.0,63.6,86.0,3,pendiente
+104,160604,Loreto,Ucayali,Pampa Hermosa,72.2,7588,62.6,25.8,12.7,86.0,3.3,25.2,78.4,66.8,2,pendiente
+105,200111,Piura,Piura,Las Lomas,72.1,30313,55.7,51.9,4.6,56.0,3.4,23.7,37.2,40.8,3,pendiente
+106,190308,Pasco,Oxapampa,Constitucion,72.1,12953,94.2,32.4,13.8,64.2,3.7,24.3,33.6,40.7,3,pendiente
+107,160401,Loreto,Mariscal Ramon Castilla,Ramon Castilla,72.0,27093,85.7,26.2,11.6,70.7,3.9,24.1,36.0,35.8,2,pendiente
+108,210504,Puno,El Collao,Santa Rosa,72.0,4948,44.9,41.3,23.0,54.6,3.1,25.1,69.3,74.9,1,pendiente
+109,210212,Puno,Azangaro,San Jose,72.0,4810,60.0,39.0,21.3,5.7,3.9,25.5,63.4,91.3,1,pendiente
+110,131102,La Libertad,Gran Chimu,Lucma,71.9,4544,38.0,46.3,13.4,83.4,1.5,28.8,87.1,60.2,2,pendiente
+111,150802,Lima,Huaura,Ambar,71.7,2468,57.7,60.9,8.5,76.2,4.0,25.2,74.8,53.7,2,pendiente
+112,210108,Puno,Puno,Huata,71.6,3480,63.4,38.4,15.7,11.3,5.5,23.9,82.3,77.1,2,pendiente
+113,210706,Puno,Lampa,Palca,71.6,2171,68.9,39.5,31.3,56.6,2.0,21.9,61.9,85.8,2,pendiente
+114,210113,Puno,Puno,San Antonio,71.4,1240,62.9,47.0,22.1,58.7,0.9,29.5,64.3,61.0,2,pendiente
+115,150611,Lima,Huaral,Sumbilca,71.1,959,66.9,63.2,4.2,85.9,5.0,21.5,92.2,76.7,2,pendiente
+116,120135,Junin,Huancayo,Santo Domingo De Acobamba,70.8,5339,39.6,43.0,11.6,94.3,1.9,23.4,82.2,79.0,1,pendiente
+117,210701,Puno,Lampa,Lampa,70.7,12613,56.7,42.3,16.4,16.1,3.8,19.5,57.8,70.9,2,pendiente
+118,040203,Arequipa,Camana,Mariano Nicolas Valcarcel,70.4,13806,91.8,39.4,2.7,10.5,13.3,31.8,19.0,36.4,3,pendiente
+119,160504,Loreto,Requena,Emilio San Martin,70.3,5697,83.0,33.5,6.3,94.4,2.2,17.9,76.4,88.3,0,pendiente
+120,020102,Ancash,Huaraz,Cochabamba,70.2,1627,70.5,45.0,9.3,88.7,1.3,23.3,68.5,62.9,2,pendiente
+121,210702,Puno,Lampa,Cabanilla,70.1,6609,72.8,42.6,8.8,19.5,3.2,20.8,82.6,61.8,1,pendiente
+122,210310,Puno,Carabaya,Usicayos,70.0,7253,44.0,42.0,37.0,48.7,1.3,29.5,41.7,68.7,0,pendiente
+123,100106,Huanuco,Huanuco,Quisqui,69.9,3917,55.4,34.6,17.3,93.6,0.9,21.9,80.2,71.9,0,pendiente
+124,100904,Huanuco,Puerto Inca,Tournavista,69.9,6302,63.1,22.0,20.6,74.7,4.1,26.1,51.7,48.7,0,pendiente
+125,021804,Ancash,Santa,Macate,69.7,2987,63.6,44.2,5.0,85.5,2.5,24.6,83.2,37.8,0,pendiente
+126,120113,Junin,Huancayo,Cullhuas,69.7,1448,47.4,55.6,10.7,98.1,1.8,25.0,99.7,78.8,1,pendiente
+127,010402,Amazonas,Condorcanqui,El Cenepa,69.7,16759,39.3,11.9,40.8,94.0,2.2,28.5,99.8,90.9,2,pendiente
+128,200208,Piura,Ayabaca,Sapillica,69.7,12362,37.4,58.4,7.7,87.4,1.0,26.0,78.6,38.4,1,pendiente
+129,210203,Puno,Azangaro,Arapa,69.7,8005,50.5,46.7,5.9,41.9,3.6,20.9,81.0,75.7,0,pendiente
+130,080914,Cusco,La Convencion,Megantoni,69.6,16333,56.7,16.7,17.1,78.1,2.5,29.1,49.1,68.5,2,pendiente
+131,050607,Ayacucho,Lucanas,Huac-Huas,69.5,1750,36.4,54.4,20.2,85.3,2.9,23.4,77.3,69.9,1,pendiente
+132,130905,La Libertad,Sanchez Carrion,Marcabal,69.5,11573,32.8,40.6,13.1,95.5,1.4,31.5,45.2,59.8,0,pendiente
+133,022005,Ancash,Yungay,Quillo,69.3,11980,38.3,49.7,5.2,92.6,0.6,29.3,58.2,51.5,0,pendiente
+134,160601,Loreto,Ucayali,Contamana,69.3,28480,69.9,29.8,12.9,62.8,2.6,19.0,32.4,42.0,1,pendiente
+135,160505,Loreto,Requena,Maquia,69.2,7686,67.4,16.0,18.6,84.4,2.1,19.6,86.3,84.0,1,pendiente
+136,130614,La Libertad,Otuzco,Usquil,69.2,27856,20.2,35.0,9.0,88.5,4.5,32.3,75.7,38.4,3,pendiente
+137,050411,Ayacucho,Huanta,Pucacolpa,69.1,3235,31.0,46.5,18.3,97.4,0.2,29.5,58.9,70.1,0,pendiente
+138,101104,Huanuco,Yarowilca,Aparicio Pomares,69.0,4729,42.0,39.4,18.7,93.5,0.5,25.9,70.7,51.1,0,pendiente
+139,250303,Ucayali,Padre Abad,Curimana,69.0,12765,62.5,18.3,12.3,56.4,5.3,29.8,62.4,45.1,1,pendiente
+140,080807,Cusco,Espinar,Suyckutambo,68.7,2049,77.0,27.8,21.9,42.5,3.6,21.1,86.0,89.1,1,pendiente
+141,130907,La Libertad,Sanchez Carrion,Sarin,68.6,9815,19.1,41.7,18.3,94.2,1.7,33.1,50.7,61.2,1,pendiente
+142,060504,Cajamarca,Contumaza,Guzmango,68.6,2609,23.8,43.8,29.0,96.5,0.5,30.2,80.1,81.3,1,pendiente
+143,210602,Puno,Huancane,Cojata,68.6,3709,58.4,41.6,12.8,10.7,5.2,22.5,76.6,73.5,0,pendiente
+144,210403,Puno,Chucuito,Huacullani,68.5,6123,30.0,47.5,17.6,39.6,3.4,22.2,88.0,71.6,0,pendiente
+145,211004,Puno,San Antonio De Putina,Quilcapuncu,68.5,5915,41.9,40.0,23.7,9.0,4.7,26.1,58.1,75.1,0,pendiente
+146,200201,Piura,Ayabaca,Ayabaca,68.4,31822,23.3,42.5,10.9,83.9,1.8,22.4,76.4,46.7,1,pendiente
+147,060308,Cajamarca,Celendin,Oxamarca,68.4,5793,44.1,43.3,9.6,94.0,0.5,22.8,84.8,62.2,0,pendiente
+148,050619,Ayacucho,Lucanas,Sancos,68.4,5882,69.5,47.7,5.9,52.6,4.1,22.0,31.1,32.8,1,pendiente
+149,050613,Ayacucho,Lucanas,Otoca,68.3,2012,62.8,48.6,9.4,75.6,3.6,21.0,57.3,53.1,1,pendiente
+150,200304,Piura,Huancabamba,Huarmaca,68.2,38417,10.8,40.1,17.9,88.3,1.1,23.1,83.9,54.9,2,pendiente
+151,120504,Junin,Junin,Ulcumayo,68.2,5353,36.2,54.5,6.4,80.2,2.7,23.8,77.4,76.1,0,pendiente
+152,100103,Huanuco,Huanuco,Chinchao,68.1,14990,50.1,32.8,8.3,79.0,1.5,26.7,60.1,52.7,0,pendiente
+153,140205,Lambayeque,Ferreñafe,Pitipo,68.1,24508,51.9,31.9,6.7,61.3,2.8,23.9,54.8,61.9,1,pendiente
+154,210710,Puno,Lampa,Vilavila,68.0,1327,63.7,34.5,50.4,52.3,3.0,24.1,63.9,92.3,1,pendiente
+155,040504,Arequipa,Caylloma,Callalli,68.0,2896,60.8,31.4,8.7,56.4,9.9,22.6,61.7,72.4,1,pendiente
+156,061103,Cajamarca,San Miguel,Calquis,68.0,3937,49.5,44.8,8.0,95.1,0.6,21.3,98.1,66.4,0,pendiente
+157,130501,La Libertad,Julcan,Julcan,68.0,11475,28.0,44.6,10.6,89.2,0.9,24.7,72.7,62.6,0,pendiente
+158,250202,Ucayali,Atalaya,Sepahua,67.9,9253,50.4,18.3,31.6,68.8,3.2,26.1,60.9,78.8,1,pendiente
+159,021102,Ancash,Huarmey,Cochapeti,67.9,742,55.5,50.4,15.2,91.3,1.8,24.8,67.6,65.5,1,pendiente
+160,160603,Loreto,Ucayali,Padre Marquez,67.8,5065,48.8,22.2,26.7,89.3,3.6,22.8,89.6,60.1,1,pendiente
+161,160802,Loreto,Putumayo,Rosa Panduro,67.8,478,100.0,37.5,41.4,91.4,1.7,28.1,43.8,62.5,1,pendiente
+162,080803,Cusco,Espinar,Coporaque,67.8,9639,41.9,32.1,28.3,18.4,4.0,22.2,82.1,85.5,0,pendiente
+163,170102,Madre De Dios,Tambopata,Inambari,67.8,25223,73.9,15.3,5.3,21.4,8.1,27.8,54.2,42.6,2,pendiente
+164,130503,La Libertad,Julcan,Carabamba,67.8,7040,16.8,48.9,11.0,93.6,1.5,29.9,82.5,62.4,0,pendiente
+165,130602,La Libertad,Otuzco,Agallpampa,67.7,10097,36.1,37.3,9.4,94.1,1.1,28.5,84.6,39.2,0,pendiente
+166,060304,Cajamarca,Celendin,Huasmin,67.7,10837,23.2,41.5,10.0,94.4,1.4,26.1,94.4,61.1,0,pendiente
+167,210110,Puno,Puno,Paucarcolla,67.6,5028,48.1,54.8,8.0,29.4,3.6,24.7,84.0,58.6,0,pendiente
+168,130807,La Libertad,Pataz,Ongon,67.4,1130,79.1,35.5,7.7,91.1,1.2,24.1,83.5,87.2,1,pendiente
+169,100104,Huanuco,Huanuco,Churubamba,67.2,19150,56.7,17.4,7.7,86.6,1.3,29.9,72.9,63.2,1,pendiente
+170,210215,Puno,Azangaro,Tirapata,67.1,2847,56.7,47.5,14.9,4.9,2.4,24.0,82.1,65.5,0,pendiente
+171,151009,Lima,Yauyos,Chocos,67.1,730,63.4,46.2,11.9,83.6,3.4,21.9,68.4,54.7,1,pendiente
+172,040514,Arequipa,Caylloma,San Antonio De Chuca,66.7,1700,58.8,35.5,9.8,71.6,5.2,24.9,62.7,62.6,0,pendiente
+173,160511,Loreto,Requena,Yaquerana,66.6,2614,85.1,12.0,73.0,97.5,1.1,24.3,81.9,96.5,0,pendiente
+174,090613,Huancavelica,Huaytara,Santiago De Chocorvos,66.6,2139,43.6,55.7,13.2,83.7,2.4,18.0,84.2,74.8,0,pendiente
+175,210112,Puno,Puno,Plateria,66.6,7647,60.4,28.2,7.2,74.8,3.1,20.0,79.2,74.6,0,pendiente
+176,101005,Huanuco,Lauricocha,Rondos,66.4,3540,39.3,40.8,18.0,91.9,0.6,19.2,72.1,85.8,0,pendiente
+177,100203,Huanuco,Ambo,Colpas,66.4,1570,50.8,61.6,14.1,95.0,0.4,18.7,69.7,93.3,0,pendiente
+178,040111,Arequipa,Arequipa,Mollebaya,66.3,8219,85.6,40.7,5.8,49.2,8.6,17.6,11.8,23.8,0,pendiente
+179,200204,Piura,Ayabaca,Lagunas,66.3,5101,32.9,71.1,12.4,93.9,0.9,23.2,91.8,35.8,0,pendiente
+180,100113,Huanuco,Huanuco,San Pablo De Pillao,66.2,9563,29.6,41.3,8.4,87.8,1.9,29.5,48.0,62.1,0,pendiente
+181,210111,Puno,Puno,Pichacani,66.2,5604,41.9,42.7,18.2,28.6,4.3,19.1,59.9,74.6,0,pendiente
+182,040125,Arequipa,Arequipa,Vitor,66.1,6262,49.2,40.4,16.4,42.0,5.9,19.4,33.1,49.3,0,pendiente
+183,040406,Arequipa,Castilla,Choco,66.0,1439,51.7,36.1,6.9,84.2,4.7,27.4,59.0,78.6,0,pendiente
+184,060104,Cajamarca,Cajamarca,Cospan,65.9,6543,15.9,44.3,14.7,87.4,1.7,26.0,82.9,57.9,0,pendiente
+185,080507,Cusco,Canas,Quehue,65.7,2549,43.8,47.6,21.6,20.5,0.2,24.2,91.7,78.4,0,pendiente
+186,040511,Arequipa,Caylloma,Lluta,65.7,1103,67.8,50.1,10.6,72.9,4.2,14.6,57.7,69.1,0,pendiente
+187,210807,Puno,Melgar,Orurillo,65.6,8760,51.7,44.9,10.9,9.1,2.5,21.1,80.5,54.1,0,pendiente
+188,200110,Piura,Piura,La Union,65.6,48307,31.5,44.6,8.5,51.6,3.5,23.0,26.0,45.1,1,pendiente
+189,230407,Tacna,Tarata,Tarucachi,65.4,366,69.6,50.3,23.8,87.0,4.4,15.1,18.8,82.1,1,pendiente
+190,140302,Lambayeque,Lambayeque,Chochope,65.4,1920,91.2,32.4,9.3,73.1,1.1,25.1,55.3,89.6,0,pendiente
+191,160301,Loreto,Loreto,Nauta,65.4,36619,77.5,24.0,10.9,64.8,1.4,19.6,27.6,42.8,1,pendiente
+192,040516,Arequipa,Caylloma,Tapay,65.3,1128,48.9,42.8,14.0,84.7,4.7,19.1,52.8,80.8,0,pendiente
+193,211207,Puno,Sandia,San Juan Del Oro,65.2,3962,56.3,21.0,19.1,60.3,5.4,22.4,58.0,67.7,0,pendiente
+194,040508,Arequipa,Caylloma,Huanca,65.2,1302,63.8,34.5,15.2,76.3,4.4,18.7,45.9,84.3,0,pendiente
+195,140306,Lambayeque,Lambayeque,Morrope,65.2,61271,28.9,44.2,4.1,60.4,1.9,27.6,51.7,31.5,1,pendiente
+196,200308,Piura,Huancabamba,Sondorillo,65.1,11691,41.4,22.7,30.7,97.0,1.0,22.3,43.9,84.2,0,pendiente
+197,220202,San Martin,Bellavista,Alto Biavo,65.1,11464,65.5,18.0,7.9,75.5,3.6,25.4,58.5,42.9,0,pendiente
+198,140304,Lambayeque,Lambayeque,Jayanca,65.1,26036,51.9,30.1,6.0,43.9,2.8,24.7,54.4,51.4,0,pendiente
+199,100207,Huanuco,Ambo,San Rafael,65.0,9569,29.4,39.9,6.0,84.5,1.0,29.0,61.4,72.8,0,pendiente
+200,210805,Puno,Melgar,Macari,64.9,8024,46.8,42.2,18.3,5.4,2.8,19.7,64.4,65.1,0,pendiente
+201,060703,Cajamarca,Hualgayoc,Hualgayoc,64.9,11907,25.8,41.3,8.3,91.8,1.7,20.1,80.8,70.0,0,pendiente
+202,050802,Ayacucho,Paucar Del Sara Sara,Colta,64.9,920,61.4,40.8,12.0,59.5,2.9,30.0,74.2,36.1,0,pendiente
+203,080806,Cusco,Espinar,Pichigua,64.8,2465,55.9,42.1,29.4,5.5,2.4,19.9,82.2,72.8,0,pendiente
+204,151019,Lima,Yauyos,Lincha,64.7,531,73.2,41.1,8.0,93.8,2.8,23.3,44.7,78.3,1,pendiente
+205,040305,Arequipa,Caraveli,Bella Union,64.7,5823,50.6,36.3,9.0,32.9,7.9,28.2,12.8,41.2,1,pendiente
+206,200307,Piura,Huancabamba,Sondor,64.7,8105,15.3,39.6,21.7,92.6,1.3,23.1,50.2,82.6,0,pendiente
+207,130502,La Libertad,Julcan,Calamarca,64.6,5284,10.4,37.8,25.4,94.7,1.2,31.6,80.2,63.9,0,pendiente
+208,160501,Loreto,Requena,Requena,64.6,28631,71.9,29.9,7.0,57.9,2.7,19.1,10.5,41.8,0,pendiente
+209,160509,Loreto,Requena,Tapiche,64.5,952,90.9,23.1,21.5,96.9,3.2,17.6,98.2,65.9,0,pendiente
+210,160302,Loreto,Loreto,Parinari,64.4,6068,59.8,19.0,21.4,87.8,1.6,18.4,82.4,55.0,0,pendiente
+211,210115,Puno,Puno,Vilque,64.4,3198,63.7,44.1,8.1,12.9,3.1,20.8,77.5,62.7,0,pendiente
+212,080802,Cusco,Espinar,Condoroma,64.3,928,62.5,31.4,32.4,47.5,6.9,19.9,67.7,53.0,0,pendiente
+213,050413,Ayacucho,Huanta,Putis,64.3,304,67.3,28.7,25.9,83.5,0.3,34.1,100.0,95.3,1,pendiente
+214,120609,Junin,Satipo,Vizcatan Del Ene,64.3,6227,58.0,24.6,7.7,76.8,2.9,30.0,40.2,63.7,0,pendiente
+215,100105,Huanuco,Huanuco,Margos,64.2,4921,46.0,36.4,9.1,90.2,0.6,22.5,64.8,77.8,0,pendiente
+216,151003,Lima,Yauyos,Ayauca,64.2,1054,51.5,42.1,8.5,78.4,9.3,17.1,64.9,64.0,0,pendiente
+217,090607,Huancavelica,Huaytara,Pilpichaca,64.0,3348,58.6,33.6,11.8,60.2,1.7,19.3,81.4,79.6,0,pendiente
+218,210708,Puno,Lampa,Pucara,63.8,5910,42.8,39.8,13.1,22.5,5.0,18.4,64.6,80.3,0,pendiente
+219,210106,Puno,Puno,Chucuito,63.7,7099,31.5,46.3,4.8,65.6,3.8,20.2,76.9,61.0,0,pendiente
+220,060309,Cajamarca,Celendin,Sorochuco,63.7,8022,37.6,38.5,8.7,93.9,1.7,20.0,80.5,46.9,0,pendiente
+221,210401,Puno,Chucuito,Juli,63.7,21734,30.5,41.7,9.3,50.8,4.5,16.7,52.6,60.3,0,pendiente
+222,050410,Ayacucho,Huanta,Uchuraccay,63.7,4630,35.0,36.0,12.8,94.1,0.1,27.2,39.4,87.4,0,pendiente
+223,050511,Ayacucho,La Mar,Oronccoy,63.6,1190,49.1,39.0,20.8,99.1,0.2,19.0,98.0,61.8,0,pendiente
+224,140305,Lambayeque,Lambayeque,Mochumi,63.6,22707,61.5,32.8,3.5,43.4,2.7,22.9,47.5,28.7,0,pendiente
+225,200301,Piura,Huancabamba,Huancabamba,63.6,29321,42.2,24.3,14.1,75.3,1.6,21.5,44.8,56.6,0,pendiente
+226,211201,Puno,Sandia,Sandia,63.5,10157,36.7,33.7,9.1,67.7,3.0,23.9,50.8,74.0,0,pendiente
+227,120303,Junin,Chanchamayo,Pichanaqui,63.5,41666,47.5,13.0,9.2,60.9,5.6,26.3,46.7,43.5,0,pendiente
+228,100311,Huanuco,Dos De Mayo,Marias,63.4,6336,34.2,33.2,9.6,91.5,1.1,27.7,49.3,79.9,0,pendiente
+229,210303,Puno,Carabaya,Ayapata,63.4,11352,29.3,32.3,17.3,51.2,4.9,25.3,34.2,53.6,0,pendiente
+230,040603,Arequipa,Condesuyos,Cayarani,63.3,2963,45.9,34.6,18.6,56.7,1.9,24.0,57.9,69.4,0,pendiente
+231,211002,Puno,San Antonio De Putina,Ananea,63.2,6913,70.3,23.5,8.7,5.1,17.1,23.1,34.8,61.1,0,pendiente
+232,210209,Puno,Azangaro,Potoni,63.2,4087,49.6,35.8,31.6,8.0,4.0,20.8,55.3,77.7,0,pendiente
+233,210114,Puno,Puno,Tiquillaca,63.1,1997,51.3,36.8,12.3,36.5,4.3,21.0,79.1,82.1,0,pendiente
+234,061303,Cajamarca,Santa Cruz,Catache,63.1,8292,27.3,43.2,10.0,81.8,0.6,21.3,78.9,63.5,0,pendiente
+235,080502,Cusco,Canas,Checca,63.1,5139,31.7,40.8,21.7,13.5,0.8,26.4,80.9,73.8,0,pendiente
+236,040507,Arequipa,Caylloma,Huambo,63.0,1435,46.9,32.5,6.8,74.5,6.2,29.9,36.6,86.7,0,pendiente
+237,210304,Puno,Carabaya,Coasa,63.0,7210,34.7,34.5,14.4,42.8,3.8,27.7,38.0,63.2,0,pendiente
+238,080705,Cusco,Chumbivilcas,Livitaca,63.0,12660,29.5,33.8,17.1,37.1,1.1,23.8,78.4,72.9,0,pendiente
+239,090603,Huancavelica,Huaytara,Cordova,63.0,834,34.7,47.5,15.0,89.7,3.7,18.5,77.1,77.7,0,pendiente
+240,100504,Huanuco,Huamalies,Jacas Grande,62.9,5081,34.1,39.6,12.9,93.5,0.3,20.1,85.0,59.5,0,pendiente
+241,120606,Junin,Satipo,Pangoa,62.9,67537,36.2,18.3,10.3,64.3,3.6,28.1,45.9,52.2,0,pendiente
+242,100802,Huanuco,Pachitea,Chaglla,62.8,12773,37.8,17.6,11.0,86.3,2.4,27.4,66.0,72.7,0,pendiente
+243,080915,Cusco,La Convencion,Kumpirushiato,62.8,6093,75.7,15.6,8.0,74.2,4.2,26.9,45.0,40.9,0,pendiente
+244,020104,Ancash,Huaraz,Huanchay,62.8,1430,33.8,55.9,8.0,86.7,1.6,23.3,88.0,80.7,0,pendiente
+245,210206,Puno,Azangaro,Chupa,62.8,7012,25.8,40.7,6.4,66.1,2.8,26.4,61.2,77.6,0,pendiente
+246,160502,Loreto,Requena,Alto Tapiche,62.7,1126,99.6,38.7,6.7,94.9,1.1,18.6,56.1,79.4,0,pendiente
+247,210604,Puno,Huancane,Inchupalla,62.7,3238,21.0,43.9,10.5,33.8,3.6,30.1,96.2,81.3,0,pendiente
+248,090103,Huancavelica,Huancavelica,Acoria,62.7,18409,19.4,39.4,7.1,90.1,0.4,26.1,70.2,49.0,0,pendiente
+249,250106,Ucayali,Coronel Portillo,Nueva Requena,62.7,8131,39.4,25.5,11.2,57.6,4.1,29.1,68.8,47.3,0,pendiente
+250,130606,La Libertad,Otuzco,La Cuesta,62.7,596,64.4,36.9,5.5,86.3,1.3,25.4,78.8,88.3,0,pendiente
+251,050609,Ayacucho,Lucanas,Leoncio Prado,62.6,1560,54.1,59.6,6.4,85.8,2.9,14.2,71.7,73.5,0,pendiente
+252,170204,Madre De Dios,Manu,Huepetuhe,62.6,8355,58.9,29.5,6.3,30.2,9.4,22.6,31.3,42.5,0,pendiente
+253,130613,La Libertad,Otuzco,Sinsicap,62.6,7124,25.5,41.9,6.5,92.5,1.3,27.9,53.2,54.5,0,pendiente
+254,200410,Piura,Morropon,Yamango,62.4,8099,53.4,29.6,5.3,83.1,1.4,21.8,58.0,71.2,0,pendiente
+255,120802,Junin,Yauli,Chacapalpa,62.3,792,85.3,32.4,13.4,59.5,3.9,24.2,55.2,52.1,0,pendiente
+256,150904,Lima,Oyon,Cochamarca,62.3,1199,62.1,36.1,8.5,88.4,1.3,29.3,45.0,51.3,0,pendiente
+257,210601,Puno,Huancane,Huancane,62.3,18760,24.0,37.2,6.8,61.2,4.2,19.0,71.1,68.5,0,pendiente
+258,150303,Lima,Cajatambo,Gorgor,62.2,1667,57.9,37.3,8.7,80.5,1.8,21.4,67.9,67.0,0,pendiente
+259,050103,Ayacucho,Huamanga,Acos Vinchos,62.1,5355,28.2,42.7,7.1,93.3,0.4,27.9,33.7,79.4,0,pendiente
+260,060312,Cajamarca,Celendin,La Libertad De Pallan,62.1,6231,25.2,32.9,16.7,91.8,1.0,23.0,89.2,54.7,0,pendiente
+261,100202,Huanuco,Ambo,Cayna,62.1,2456,34.4,36.7,12.2,91.8,0.8,23.7,75.7,92.8,0,pendiente
+262,210606,Puno,Huancane,Rosaspata,62.0,3671,31.1,34.0,12.3,58.2,2.8,25.2,89.9,79.3,0,pendiente
+263,040128,Arequipa,Arequipa,Yura,62.0,59296,51.1,33.1,4.0,24.3,8.6,18.5,23.4,26.1,0,pendiente
+264,120124,Junin,Huancayo,Pariahuanca,62.0,5490,12.0,53.4,5.0,94.2,3.1,21.7,78.6,79.3,0,pendiente
+265,250306,Ucayali,Padre Abad,Huipoca,61.9,4067,46.6,17.8,18.7,53.4,5.2,27.5,47.4,63.6,0,pendiente
+266,210105,Puno,Puno,Capachica,61.9,7928,34.8,19.4,12.8,81.5,4.6,24.8,54.9,80.3,0,pendiente
+267,210309,Puno,Carabaya,San Gaban,61.8,4012,39.0,28.8,24.4,59.6,6.4,22.4,26.7,55.0,0,pendiente
+268,080808,Cusco,Espinar,Alto Pichigua,61.7,1829,38.2,38.3,28.0,2.8,6.8,16.6,87.6,90.6,0,pendiente
+269,210902,Puno,Moho,Conima,61.7,3480,11.2,31.4,16.2,78.8,9.3,24.2,63.4,73.5,0,pendiente
+270,090411,Huancavelica,Castrovirreyna,Santa Ana,61.6,829,52.6,43.8,16.4,60.8,1.2,22.5,65.5,63.3,0,pendiente
+271,010503,Amazonas,Luya,Cocabamba,61.5,2010,39.1,40.5,9.3,93.1,1.1,23.1,82.0,59.7,0,pendiente
+272,140307,Lambayeque,Lambayeque,Motupe,61.4,39848,38.1,31.9,7.3,40.1,2.8,24.4,36.7,45.3,0,pendiente
+273,080804,Cusco,Espinar,Ocoruro,61.3,1503,52.0,31.7,18.4,21.3,5.7,20.9,83.6,59.8,0,pendiente
+274,130902,La Libertad,Sanchez Carrion,Chugay,61.3,20231,17.2,25.8,9.1,91.7,2.3,32.1,64.4,57.1,0,pendiente
+275,060111,Cajamarca,Cajamarca,Namora,61.2,10432,20.1,36.4,12.9,88.9,1.5,23.0,58.8,60.5,0,pendiente
+276,100606,Huanuco,Leoncio Prado,Mariano Damaso Beraun,61.2,11704,81.5,12.8,8.3,69.5,2.4,24.1,33.8,61.7,0,pendiente
+277,021802,Ancash,Santa,Caceres Del Peru,61.2,4834,43.9,36.8,6.1,71.3,2.3,24.9,68.9,40.2,0,pendiente
+278,060602,Cajamarca,Cutervo,Callayuc,61.2,9540,45.7,10.3,14.3,84.8,1.2,29.0,83.0,58.1,0,pendiente
+279,170201,Madre De Dios,Manu,Manu,61.1,2873,79.8,28.4,16.5,64.2,3.0,16.8,32.1,57.5,0,pendiente
+280,160606,Loreto,Ucayali,Vargas Guerra,61.1,7669,53.4,23.7,16.8,73.6,3.0,22.5,28.7,39.1,0,pendiente
+281,050114,Ayacucho,Huamanga,Vinchos,61.0,15836,24.7,28.9,11.6,93.8,0.5,24.6,55.9,67.8,0,pendiente
+282,130302,La Libertad,Bolivar,Bambamarca,60.9,3814,14.9,36.1,18.1,93.3,3.1,26.4,47.3,58.3,0,pendiente
+283,110209,Ica,Chincha,San Pedro De Huacarpana,60.9,1081,48.8,40.5,15.9,94.6,2.4,18.0,57.8,55.6,0,pendiente
+284,060303,Cajamarca,Celendin,Cortegana,60.9,6399,38.2,30.4,10.3,96.0,0.6,19.5,93.0,68.4,0,pendiente
+285,060607,Cajamarca,Cutervo,Querocotillo,60.9,12633,28.9,37.1,6.6,81.4,0.7,21.3,85.8,52.3,0,pendiente
+286,130611,La Libertad,Otuzco,Salpo,60.9,5557,23.1,36.2,7.4,87.6,2.0,28.6,82.6,44.1,0,pendiente
+287,050612,Ayacucho,Lucanas,Ocaña,60.9,2514,19.3,52.6,15.6,87.2,2.5,18.6,58.3,82.7,0,pendiente
+288,120607,Junin,Satipo,Rio Negro,60.8,22656,46.5,9.5,9.5,69.7,3.7,26.5,52.5,61.2,0,pendiente
+289,060605,Cajamarca,Cutervo,La Ramada,60.8,3343,52.8,36.0,3.7,84.8,0.3,25.1,82.4,40.0,0,pendiente
+290,040119,Arequipa,Arequipa,San Juan De Tarucani,60.7,2376,45.2,29.3,12.3,77.5,7.4,17.9,45.8,64.3,0,pendiente
+291,090208,Huancavelica,Acobamba,Rosario,60.7,5463,29.1,33.7,9.1,93.8,0.4,24.8,74.0,75.8,0,pendiente
+292,210308,Puno,Carabaya,Ollachea,60.7,7053,40.0,32.1,14.6,36.4,2.8,24.8,39.1,72.2,0,pendiente
+293,060106,Cajamarca,Cajamarca,Jesus,60.7,17249,20.3,37.6,10.1,82.9,1.3,24.2,49.3,47.1,0,pendiente
+294,100509,Huanuco,Huamalies,Puños,60.6,3930,27.3,36.7,12.4,93.2,0.2,22.8,76.2,77.3,0,pendiente
+295,160102,Loreto,Maynas,Alto Nanay,60.5,2973,60.9,29.2,7.6,77.6,1.6,26.7,35.7,56.3,0,pendiente
+296,211204,Puno,Sandia,Patambuco,60.5,3421,41.2,36.8,10.2,56.6,1.9,21.2,76.2,80.0,0,pendiente
+297,050705,Ayacucho,Parinacochas,Pullo,60.4,8855,46.1,43.5,3.4,37.3,3.7,25.6,17.5,40.0,0,pendiente
+298,210809,Puno,Melgar,Umachiri,60.4,4233,54.6,37.5,3.4,2.9,7.2,20.7,75.8,40.9,0,pendiente
+299,210406,Puno,Chucuito,Pomata,60.3,13712,15.5,41.8,5.0,46.2,5.5,20.7,63.2,71.0,0,pendiente
+300,030708,Apurimac,Grau,Progreso,60.3,3570,54.9,39.4,7.0,71.0,0.6,18.7,56.2,70.4,0,pendiente
+301,151032,Lima,Yauyos,Viñac,60.3,1271,37.4,42.9,8.9,89.5,3.6,16.8,77.9,80.9,0,pendiente
+302,040515,Arequipa,Caylloma,Sibayo,60.3,1223,48.1,22.5,28.9,69.5,3.6,32.9,37.2,79.7,0,pendiente
+303,090714,Huancavelica,Tayacaja,Salcabamba,60.3,4255,35.2,37.0,6.9,91.8,0.5,20.9,83.4,75.3,0,pendiente
+304,120426,Junin,Jauja,Pomacancha,60.2,1347,32.7,40.8,6.2,90.8,2.6,22.8,91.9,82.5,0,pendiente
+305,050205,Ayacucho,Cangallo,Paras,60.2,5514,29.4,32.2,16.2,93.3,0.4,21.6,60.6,73.4,0,pendiente
+306,100107,Huanuco,Huanuco,San Francisco De Cayran,60.1,5482,52.5,30.2,12.3,79.1,1.2,20.3,45.5,54.7,0,pendiente
+307,100903,Huanuco,Puerto Inca,Honoria,60.1,5433,44.0,14.4,23.1,78.2,2.7,25.0,56.2,63.6,0,pendiente
+308,211105,Puno,San Roman,San Miguel,60.1,69865,62.1,16.7,3.2,25.7,16.6,21.4,12.8,44.0,0,pendiente
+309,160104,Loreto,Maynas,Indiana,60.1,9458,48.2,24.2,13.4,70.6,2.2,19.7,59.9,53.0,0,pendiente
+310,100322,Huanuco,Dos De Mayo,Sillapata,60.1,1588,33.5,40.8,15.8,95.0,0.6,18.9,75.9,76.4,0,pendiente
+311,200605,Piura,Sullana,Marcavelica,59.9,32416,50.3,29.2,5.0,39.6,2.1,23.8,28.1,41.7,0,pendiente
+312,220203,San Martin,Bellavista,Bajo Biavo,59.9,18003,32.8,21.8,7.7,77.9,3.2,26.5,65.6,36.9,0,pendiente
+313,130903,La Libertad,Sanchez Carrion,Cochorco,59.9,10360,20.5,34.1,8.3,86.0,2.1,31.4,43.5,54.3,0,pendiente
+314,090507,Huancavelica,Churcampa,Paucarbamba,59.8,5275,31.3,45.7,3.7,89.1,0.6,23.3,44.6,67.3,0,pendiente
+315,021805,Ancash,Santa,Moro,59.8,10020,53.0,25.7,4.9,49.7,6.0,27.1,27.1,19.8,0,pendiente
+316,220504,San Martin,Lamas,Caynarachi,59.8,11755,53.1,20.7,8.4,60.6,3.0,29.0,34.2,34.6,0,pendiente
+317,040520,Arequipa,Caylloma,Majes,59.8,117522,41.4,26.0,5.3,19.0,7.6,23.1,20.3,37.6,0,pendiente
+318,090404,Huancavelica,Castrovirreyna,Capillas,59.7,1049,38.6,46.5,21.7,90.1,0.7,18.0,57.1,53.4,0,pendiente
+319,080703,Cusco,Chumbivilcas,Chamaca,59.6,7565,34.1,29.4,14.6,53.9,1.6,22.2,68.3,74.9,0,pendiente
+320,120907,Junin,Chupaca,San Juan De Jarpa,59.6,2293,10.9,46.7,10.2,92.6,2.3,23.7,97.4,63.4,0,pendiente
+321,131008,La Libertad,Santiago De Chuco,Sitabamba,59.6,3837,17.8,35.3,8.3,93.4,2.0,32.6,78.3,64.1,0,pendiente
+322,101106,Huanuco,Yarowilca,Obas,59.5,4434,34.8,33.7,12.2,94.7,1.5,19.7,51.7,77.0,0,pendiente
+323,040307,Arequipa,Caraveli,Chala,59.5,14394,77.7,29.3,5.8,11.1,10.7,19.8,2.8,13.0,0,pendiente
+324,200801,Piura,Sechura,Sechura,59.5,52602,39.8,30.5,4.8,27.8,9.6,21.8,5.8,31.1,0,pendiente
+325,120302,Junin,Chanchamayo,Perene,59.5,31625,42.7,13.9,6.6,63.2,4.0,23.3,53.9,58.2,0,pendiente
+326,050505,Ayacucho,La Mar,Chungui,59.4,3319,27.3,29.0,19.3,94.7,0.3,26.1,61.2,63.6,0,pendiente
+327,130803,La Libertad,Pataz,Chillia,59.3,13911,7.3,38.0,6.1,86.7,3.2,23.2,69.3,62.4,0,pendiente
+328,120909,Junin,Chupaca,Yanacancha,59.3,2312,32.0,35.5,8.9,77.8,4.0,20.6,90.7,68.2,0,pendiente
+329,090409,Huancavelica,Castrovirreyna,Mollepampa,59.3,794,47.0,41.4,21.2,82.9,1.1,13.3,81.1,73.2,0,pendiente
+330,150731,Lima,Huarochiri,Santo Domingo De Los Olleros,59.3,1862,54.0,32.6,5.7,63.7,3.8,26.0,36.9,70.5,0,pendiente
+331,210903,Puno,Moho,Huayrapata,59.2,2873,22.4,32.6,22.2,30.7,4.6,26.5,52.3,84.0,0,pendiente
+332,060412,Cajamarca,Chota,Miracosta,59.2,2754,37.1,37.3,7.3,88.7,0.6,19.9,89.0,81.5,0,pendiente
+333,080706,Cusco,Chumbivilcas,Llusco,59.2,4276,33.9,33.7,11.6,90.6,1.0,21.3,54.9,78.3,0,pendiente
+334,020804,Ancash,Casma,Yautan,59.2,9606,30.7,37.0,9.6,65.2,3.8,23.7,39.5,28.8,0,pendiente
+335,200305,Piura,Huancabamba,Lalaquiz,59.1,4425,10.3,42.7,12.1,92.6,1.2,25.5,58.5,67.4,0,pendiente
+336,030212,Apurimac,Andahuaylas,San Antonio De Cachi,59.0,2435,12.2,45.5,10.8,96.7,0.5,25.7,68.2,79.3,0,pendiente
+337,151005,Lima,Yauyos,Azangaro,59.0,400,42.5,47.7,9.8,81.1,2.3,26.2,60.4,64.8,0,pendiente
+338,110114,Ica,Ica,Yauca Del Rosario,58.9,1683,34.4,53.0,11.8,72.7,4.3,12.4,90.0,50.5,0,pendiente
+339,040115,Arequipa,Arequipa,Quequeña,58.9,6998,86.1,35.3,3.3,38.7,7.8,14.6,3.5,27.7,0,pendiente
+340,081209,Cusco,Quispicanchi,Marcapata,58.8,4624,29.4,27.4,13.3,71.0,2.6,25.8,56.9,75.9,0,pendiente
+341,050618,Ayacucho,Lucanas,San Pedro De Palco,58.8,1222,35.8,49.9,9.5,79.4,1.1,20.0,68.1,82.6,0,pendiente
+342,150604,Lima,Huaral,Aucallama,58.7,25220,45.6,33.9,3.2,38.3,4.1,26.5,12.0,10.6,0,pendiente
+343,100803,Huanuco,Pachitea,Molino,58.7,11845,26.7,25.4,9.1,84.6,1.1,28.8,40.6,73.6,0,pendiente
+344,120207,Junin,Concepcion,Heroinas Toledo,58.6,1054,34.4,33.0,5.5,92.0,4.7,27.6,78.4,56.7,0,pendiente
+345,050412,Ayacucho,Huanta,Chaca,58.6,3013,25.3,30.6,15.9,95.5,0.3,30.3,40.7,81.4,0,pendiente
+346,060307,Cajamarca,Celendin,Miguel Iglesias,58.6,3746,32.9,22.2,14.8,96.0,0.8,24.4,91.4,68.9,0,pendiente
+347,130301,La Libertad,Bolivar,Bolivar,58.5,3930,30.1,29.1,15.9,85.2,2.3,20.7,61.8,73.6,0,pendiente
+348,050406,Ayacucho,Huanta,Santillana,58.5,5047,25.0,27.4,10.1,93.7,0.2,33.6,65.6,81.1,0,pendiente
+349,211003,Puno,San Antonio De Putina,Pedro Vilca Apaza,58.5,2435,13.8,37.8,31.4,37.9,3.4,25.6,68.2,86.1,0,pendiente
+350,220907,San Martin,San Martin,Huimbayoc,58.4,5136,54.7,18.8,9.5,84.4,2.6,16.2,75.3,78.6,0,pendiente
+351,060203,Cajamarca,Cajabamba,Condebamba,58.2,15057,1.8,35.2,14.8,88.1,1.2,30.5,27.3,64.5,0,pendiente
+352,040108,Arequipa,Arequipa,La Joya,58.2,56379,47.4,23.2,3.6,29.7,9.8,19.6,19.7,32.6,0,pendiente
+353,160507,Loreto,Requena,Saquena,58.2,3329,64.5,19.1,7.1,84.3,2.9,17.6,73.5,65.6,0,pendiente
+354,060701,Cajamarca,Hualgayoc,Bambamarca,58.2,66442,16.2,36.3,4.5,77.3,1.8,20.1,63.7,42.8,0,pendiente
+355,090502,Huancavelica,Churcampa,Anco,58.1,5474,15.9,43.8,5.6,91.9,0.3,25.5,55.0,71.5,0,pendiente
+356,061110,Cajamarca,San Miguel,San Gregorio,58.1,2309,23.7,46.3,9.6,81.1,0.8,21.0,84.0,62.8,0,pendiente
+357,040518,Arequipa,Caylloma,Tuti,58.1,1014,41.1,24.9,27.0,55.4,3.9,28.2,38.3,90.0,0,pendiente
+358,040113,Arequipa,Arequipa,Pocsi,58.0,854,95.8,22.2,10.7,84.9,6.8,20.0,10.7,67.0,0,pendiente
+359,020802,Ancash,Casma,Buena Vista Alta,58.0,5233,42.3,43.0,4.7,69.8,2.0,23.7,38.2,23.9,0,pendiente
+360,090117,Huancavelica,Huancavelica,Yauli,57.9,21529,14.9,32.7,6.3,88.6,0.2,26.1,53.8,59.1,0,pendiente
+361,081204,Cusco,Quispicanchi,Ccarhuayo,57.9,3002,27.4,31.4,11.4,87.7,2.0,25.5,58.6,71.6,0,pendiente
+362,060105,Cajamarca,Cajamarca,Encañada,57.7,20849,15.2,27.4,9.0,93.7,1.8,21.6,80.9,46.2,0,pendiente
+363,090610,Huancavelica,Huaytara,San Antonio De Cusicancha,57.7,1256,40.2,46.4,10.1,91.1,0.6,14.8,80.3,69.4,0,pendiente
+364,090705,Huancavelica,Tayacaja,Colcabamba,57.6,11471,44.1,29.9,3.8,84.7,0.7,22.4,48.4,46.5,0,pendiente
+365,080503,Cusco,Canas,Kunturkanki,57.5,4479,34.6,41.1,14.2,17.3,1.2,21.6,71.6,66.8,0,pendiente
+366,060204,Cajamarca,Cajabamba,Sitacocha,57.5,8739,16.1,25.3,14.5,84.2,1.4,30.4,52.8,66.3,0,pendiente
+367,060810,Cajamarca,Jaen,San Felipe,57.4,4714,54.8,12.4,23.7,80.0,1.6,20.1,66.8,49.1,0,pendiente
+368,160801,Loreto,Putumayo,Putumayo,57.4,4032,56.7,27.8,18.0,52.3,2.9,21.1,20.1,33.6,0,pendiente
+369,150808,Lima,Huaura,Paccho,57.3,1388,49.1,36.9,3.5,80.2,3.5,20.2,67.3,60.5,0,pendiente
+370,010612,Amazonas,Rodriguez De Mendoza,Vista Alegre,57.2,3003,49.9,15.5,15.2,89.8,1.3,20.6,90.2,65.3,0,pendiente
+371,120604,Junin,Satipo,Mazamari,57.2,35210,36.3,10.7,10.8,61.4,3.3,26.9,36.5,45.9,0,pendiente
+372,230109,Tacna,Tacna,Sama,57.1,5773,69.2,24.4,5.8,34.7,7.6,20.8,7.8,22.2,0,pendiente
+373,060417,Cajamarca,Chota,Tacabamba,57.1,15059,15.7,29.1,7.7,83.2,1.3,22.7,69.7,76.1,0,pendiente
+374,120704,Junin,Tarma,Huasahuasi,57.0,9772,23.7,27.2,4.1,69.2,6.8,26.0,37.0,46.3,0,pendiente
+375,030503,Apurimac,Cotabambas,Coyllurqui,57.0,8644,18.3,32.3,8.5,82.4,1.1,25.3,55.3,73.3,0,pendiente
+376,160506,Loreto,Requena,Puinahua,57.0,7258,53.9,19.1,7.0,68.9,1.1,23.6,60.3,62.5,0,pendiente
+377,200409,Piura,Morropon,Santo Domingo,56.9,5803,58.5,25.4,1.2,79.0,1.3,21.5,64.5,52.7,0,pendiente
+378,101007,Huanuco,Lauricocha,San Miguel De Cauri,56.9,4436,42.5,31.8,13.5,75.9,0.9,17.0,52.7,72.2,0,pendiente
+379,210904,Puno,Moho,Tilali,56.9,2384,7.2,37.4,11.6,69.2,4.9,24.8,77.0,74.1,0,pendiente
+380,090305,Huancavelica,Angaraes,Chincho,56.8,1504,29.6,40.6,13.3,91.5,1.1,19.7,73.7,61.9,0,pendiente
+381,220802,San Martin,Rioja,Awajun,56.7,10575,23.4,19.8,9.5,72.4,9.4,29.7,25.5,30.1,0,pendiente
+382,211208,Puno,Sandia,Yanahuaya,56.7,1972,52.7,10.1,26.4,63.9,2.1,26.5,66.9,71.7,0,pendiente
+383,060904,Cajamarca,San Ignacio,La Coipa,56.7,21572,53.3,8.3,3.4,77.4,1.9,24.7,60.1,53.8,0,pendiente
+384,061105,Cajamarca,San Miguel,El Prado,56.6,1538,14.5,46.3,6.4,88.3,1.2,25.1,84.6,71.2,0,pendiente
+385,150124,Lima,Lima,Pucusana,56.6,17855,68.8,22.9,2.5,8.5,8.8,22.8,6.2,3.1,0,pendiente
+386,130303,La Libertad,Bolivar,Condormarca,56.5,2073,30.6,31.3,6.1,90.2,2.3,23.9,99.4,69.7,0,pendiente
+387,050109,Ayacucho,Huamanga,San Jose De Ticllas,56.5,1933,21.5,18.9,19.3,97.2,1.2,28.5,92.6,76.8,0,pendiente
+388,100403,Huanuco,Huacaybamba,Cochabamba,56.4,1659,20.3,26.9,15.5,96.4,2.0,27.8,68.0,76.4,0,pendiente
+389,130601,La Libertad,Otuzco,Otuzco,56.3,26698,16.1,33.3,6.8,69.0,2.6,23.7,47.1,32.2,0,pendiente
+390,120605,Junin,Satipo,Pampa Hermosa,56.3,5485,35.8,9.3,14.3,93.6,2.1,27.0,55.5,80.4,0,pendiente
+391,200109,Piura,Piura,La Arena,56.1,44422,10.2,39.8,6.0,55.1,1.4,24.9,25.3,46.8,0,pendiente
+392,050105,Ayacucho,Huamanga,Chiara,56.1,6792,13.6,36.2,10.1,91.9,1.6,22.6,60.6,55.5,0,pendiente
+393,211301,Puno,Yunguyo,Yunguyo,56.1,24152,5.4,35.7,3.3,40.0,9.7,21.7,49.7,50.8,0,pendiente
+394,040127,Arequipa,Arequipa,Yarabamba,56.0,3056,87.7,30.5,11.6,37.5,6.3,14.5,5.6,35.2,0,pendiente
+395,200207,Piura,Ayabaca,Paimas,56.0,10174,26.4,37.3,8.2,67.7,2.5,21.6,28.6,49.0,0,pendiente
+396,080505,Cusco,Canas,Layo,56.0,5577,7.0,52.5,17.0,39.4,2.1,17.5,74.6,71.0,0,pendiente
+397,080701,Cusco,Chumbivilcas,Santo Tomas,56.0,27541,19.4,25.5,12.8,65.3,2.2,20.4,38.4,65.9,0,pendiente
+398,030610,Apurimac,Chincheros,El Porvenir,56.0,1906,22.7,36.6,20.8,98.4,0.1,24.3,26.9,69.8,0,pendiente
+399,131001,La Libertad,Santiago De Chuco,Santiago De Chuco,56.0,22974,19.5,27.0,4.4,80.4,1.5,25.6,56.9,50.5,0,pendiente
+400,190304,Pasco,Oxapampa,Palcazu,56.0,7718,50.7,18.7,11.2,59.9,1.2,20.1,62.5,69.3,0,pendiente
+401,190305,Pasco,Oxapampa,Pozuzo,56.0,3520,48.3,21.4,9.6,56.0,2.0,29.6,64.1,46.4,0,pendiente
+402,090306,Huancavelica,Angaraes,Congalla,55.7,4990,12.8,33.1,15.3,92.3,0.6,22.9,58.4,71.8,0,pendiente
+403,211303,Puno,Yunguyo,Copani,55.7,4535,3.2,36.9,4.8,53.4,7.0,24.5,81.5,66.8,0,pendiente
+404,150721,Lima,Huarochiri,San Lorenzo De Quinti,55.6,1678,25.9,38.6,10.4,81.6,3.5,20.4,55.0,72.7,0,pendiente
+405,100701,Huanuco,Marañon,Huacrachuco,55.6,13039,25.3,28.5,9.6,89.9,0.6,19.7,66.5,52.9,0,pendiente
+406,151015,Lima,Yauyos,Huangascar,55.6,609,41.6,40.6,10.4,75.8,4.3,18.8,53.3,69.2,0,pendiente
+407,021206,Ancash,Huaylas,Pamparomas,55.6,8215,17.9,34.0,3.6,91.0,0.4,25.0,85.2,50.7,0,pendiente
+408,200403,Piura,Morropon,Chalaco,55.6,7318,34.8,26.1,3.7,83.8,1.4,21.3,80.0,65.2,0,pendiente
+409,140110,Lambayeque,Chiclayo,Oyotun,55.6,10366,41.0,31.2,5.6,55.1,2.0,22.0,48.2,41.6,0,pendiente
+410,060408,Cajamarca,Chota,Conchan,55.5,5560,18.2,35.1,5.4,90.9,1.1,21.6,85.7,66.5,0,pendiente
+411,100610,Huanuco,Leoncio Prado,Santo Domingo De Anda,55.5,2934,50.3,12.8,9.9,82.8,3.3,28.4,43.0,58.5,0,pendiente
+412,040106,Arequipa,Arequipa,Chiguata,55.5,4395,34.1,32.5,14.3,50.7,7.5,17.3,30.2,29.8,0,pendiente
+413,090611,Huancavelica,Huaytara,San Francisco De Sangayaico,55.5,741,47.8,37.5,10.2,82.9,2.6,19.3,72.7,46.8,0,pendiente
+414,150305,Lima,Cajatambo,Manas,55.4,882,53.5,38.4,5.8,70.8,2.4,22.3,49.6,57.7,0,pendiente
+415,120415,Junin,Jauja,Marco,55.4,1513,45.4,51.9,3.8,88.8,2.8,13.6,30.4,75.3,0,pendiente
+416,250302,Ucayali,Padre Abad,Irazola,55.4,13239,33.4,20.7,10.4,43.2,4.2,27.8,35.8,36.8,0,pendiente
+417,120602,Junin,Satipo,Coviriali,55.3,6010,63.4,9.2,9.9,75.5,2.4,23.4,32.3,59.7,0,pendiente
+418,151020,Lima,Yauyos,Madean,55.3,538,36.8,57.7,11.5,87.3,2.2,16.2,61.0,75.8,0,pendiente
+419,210208,Puno,Azangaro,Muñani,55.2,5661,29.7,29.5,21.3,6.6,2.3,21.4,59.4,83.0,0,pendiente
+420,080805,Cusco,Espinar,Pallpata,55.2,6085,32.3,25.4,21.8,36.7,4.7,15.9,44.3,76.1,0,pendiente
+421,060506,Cajamarca,Contumaza,Santa Cruz De Toledo,55.2,997,29.4,24.3,19.7,95.9,0.7,24.2,78.0,82.1,0,pendiente
+422,210305,Puno,Carabaya,Corani,55.2,4483,31.3,34.7,21.4,16.4,1.6,23.8,38.1,65.2,0,pendiente
+423,140119,Lambayeque,Chiclayo,Pucala,55.2,8966,72.2,16.3,6.0,35.8,2.1,23.8,34.9,43.3,0,pendiente
+424,050106,Ayacucho,Huamanga,Ocros,55.1,6773,20.5,28.9,12.3,89.0,0.8,21.8,54.0,75.4,0,pendiente
+425,080708,Cusco,Chumbivilcas,Velille,55.1,6930,36.0,25.0,18.6,39.8,2.6,18.6,50.9,65.3,0,pendiente
+426,030501,Apurimac,Cotabambas,Tambobamba,55.1,12249,16.1,30.5,14.8,81.0,0.8,19.5,35.7,80.0,0,pendiente
+427,140309,Lambayeque,Lambayeque,Pacora,55.0,10123,41.7,26.3,7.3,49.0,1.8,23.1,33.7,67.1,0,pendiente
+428,050304,Ayacucho,Huanca Sancos,Santiago De Lucanamarca,55.0,2074,22.6,34.2,19.2,89.5,0.2,16.9,71.5,84.3,0,pendiente
+429,120206,Junin,Concepcion,Comas,54.9,5098,25.2,33.7,6.4,86.4,2.6,21.2,58.8,55.4,0,pendiente
+430,090110,Huancavelica,Huancavelica,Manta,54.9,879,58.9,37.9,11.9,79.6,0.5,15.6,55.2,59.4,0,pendiente
+431,021708,Ancash,Recuay,Pararin,54.9,635,17.0,56.8,9.4,86.7,5.2,26.8,47.4,38.5,0,pendiente
+432,040805,Arequipa,La Union,Pampamarca,54.9,1816,41.8,26.6,11.3,89.5,2.9,17.1,58.8,82.3,0,pendiente
+433,220503,San Martin,Lamas,Barranquita,54.8,7595,47.6,20.3,6.2,67.9,1.3,24.1,40.9,67.7,0,pendiente
+434,150804,Lima,Huaura,Checras,54.8,1030,26.4,33.3,6.1,81.7,3.3,25.3,100.0,74.6,0,pendiente
+435,131007,La Libertad,Santiago De Chuco,Santa Cruz De Chuca,54.8,2731,27.3,33.1,14.5,96.9,0.7,22.4,61.8,40.5,0,pendiente
+436,090116,Huancavelica,Huancavelica,Vilca,54.8,1874,22.2,37.5,9.7,93.4,0.4,21.1,87.4,71.8,0,pendiente
+437,120209,Junin,Concepcion,Mariscal Castilla,54.8,1518,37.1,29.0,10.9,92.6,1.6,23.5,71.9,52.3,0,pendiente
+438,050113,Ayacucho,Huamanga,Tambillo,54.7,7877,33.5,19.7,8.3,84.9,1.4,25.3,46.3,68.8,0,pendiente
+439,151025,Lima,Yauyos,Quinocay,54.7,317,67.2,33.3,4.5,63.8,3.8,26.9,43.5,52.0,0,pendiente
+440,090702,Huancavelica,Tayacaja,Acostambo,54.7,2960,27.5,38.5,6.1,90.5,0.7,22.4,57.4,65.0,0,pendiente
+441,211305,Puno,Yunguyo,Ollaraya,54.7,2700,8.6,52.5,3.2,38.5,17.1,25.3,48.3,56.1,0,pendiente
+442,030218,Apurimac,Andahuaylas,Turpo,54.6,3549,39.2,31.6,5.2,95.9,0.5,18.5,51.5,90.8,0,pendiente
+443,210806,Puno,Melgar,Nuñoa,54.6,8313,43.8,30.0,10.0,6.3,2.0,21.7,52.8,67.2,0,pendiente
+444,200501,Piura,Paita,Paita,54.6,104854,41.0,23.3,5.0,8.7,7.5,22.2,4.7,21.7,0,pendiente
+445,010602,Amazonas,Rodriguez De Mendoza,Chirimoto,54.5,2690,41.1,19.2,7.0,74.1,1.9,24.2,100.0,77.9,0,pendiente
+446,211307,Puno,Yunguyo,Unicachi,54.5,1051,12.8,45.3,2.3,46.4,8.7,25.4,87.7,52.0,0,pendiente
+447,030714,Apurimac,Grau,Curasco,54.4,1314,21.6,45.8,12.6,96.3,0.5,16.3,67.9,77.8,0,pendiente
+448,150713,Lima,Huarochiri,Mariatana,54.4,1985,42.1,35.6,5.6,68.4,2.1,21.5,51.5,68.8,0,pendiente
+449,140311,Lambayeque,Lambayeque,San Jose,54.3,20433,72.4,20.5,2.7,19.3,4.0,22.2,12.7,13.4,0,pendiente
+450,100507,Huanuco,Huamalies,Monzon,54.2,12862,41.9,20.1,7.3,75.0,1.4,22.7,39.9,50.5,0,pendiente
+451,100321,Huanuco,Dos De Mayo,Shunqui,54.2,1502,14.9,28.8,25.5,95.5,0.6,23.3,73.5,84.8,0,pendiente
+452,180102,Moquegua,Mariscal Nieto,Carumas,54.2,1795,50.1,23.2,10.0,87.6,4.1,17.4,50.7,63.6,0,pendiente
+453,210201,Puno,Azangaro,Azangaro,54.2,30453,36.3,25.6,6.0,10.2,4.4,17.9,37.8,72.1,0,pendiente
+454,060302,Cajamarca,Celendin,Chumuch,54.1,2483,41.8,8.0,13.8,94.7,1.0,26.3,78.9,79.4,0,pendiente
+455,040608,Arequipa,Condesuyos,Yanaquihua,54.1,5985,48.5,21.7,3.5,38.3,12.8,24.3,17.6,41.6,0,pendiente
+456,100109,Huanuco,Huanuco,Santa Maria Del Valle,54.1,23506,29.2,10.5,7.4,78.7,1.3,29.0,63.1,46.3,0,pendiente
+457,211001,Puno,San Antonio De Putina,Putina,54.0,14249,29.8,25.0,12.1,11.1,4.7,22.0,29.5,73.6,0,pendiente
+458,090719,Huancavelica,Tayacaja,Quichuas,54.0,4544,29.0,36.9,3.5,86.7,0.4,24.5,67.6,35.6,0,pendiente
+459,140312,Lambayeque,Lambayeque,Tucume,54.0,24557,28.1,34.5,1.4,41.6,3.0,23.0,49.4,21.5,0,pendiente
+460,030208,Apurimac,Andahuaylas,Pacobamba,53.9,3797,21.0,39.1,5.4,96.7,0.7,19.4,59.8,77.7,0,pendiente
+461,101101,Huanuco,Yarowilca,Chavinillo,53.9,5448,18.7,26.6,14.5,89.7,0.8,25.6,34.8,69.9,0,pendiente
+462,080605,Cusco,Canchis,Pitumarca,53.9,7184,21.2,33.3,10.2,66.6,1.4,23.3,37.6,67.3,0,pendiente
+463,100112,Huanuco,Huanuco,Yacus,53.8,2297,31.2,32.1,7.0,94.3,0.4,25.6,53.5,64.6,0,pendiente
+464,030217,Apurimac,Andahuaylas,Tumay Huaraca,53.8,1540,20.8,37.6,20.9,95.6,0.6,14.6,59.6,94.8,0,pendiente
+465,090402,Huancavelica,Castrovirreyna,Arma,53.7,751,37.9,39.3,10.6,79.0,0.5,19.1,78.7,77.5,0,pendiente
+466,020510,Ancash,Bolognesi,Huayllacayan,53.7,800,28.0,39.8,11.9,87.6,1.8,18.0,70.8,87.3,0,pendiente
+467,040804,Arequipa,La Union,Huaynacotas,53.7,1698,33.6,24.8,19.1,86.3,2.5,17.7,45.0,94.3,0,pendiente
+468,131006,La Libertad,Santiago De Chuco,Quiruvilca,53.7,12266,22.1,22.0,7.2,51.3,3.7,28.6,64.1,36.0,0,pendiente
+469,160113,Loreto,Maynas,San Juan Bautista,53.6,150429,46.2,26.9,5.4,31.5,2.4,20.5,13.6,19.8,0,pendiente
+470,081210,Cusco,Quispicanchi,Ocongate,53.6,18479,16.7,29.2,5.6,73.5,2.2,24.0,27.1,63.7,0,pendiente
+471,160108,Loreto,Maynas,Punchana,53.6,80155,45.2,28.1,5.0,30.2,2.2,21.0,20.4,12.3,0,pendiente
+472,060419,Cajamarca,Chota,Chalamarca,53.6,9628,13.2,31.8,6.3,92.0,1.1,18.3,78.5,72.5,0,pendiente
+473,060611,Cajamarca,Cutervo,Santa Cruz,53.4,2649,47.9,11.0,12.4,83.2,0.5,28.6,85.5,40.0,0,pendiente
+474,120601,Junin,Satipo,Satipo,53.4,46400,37.6,11.4,5.1,51.1,4.8,23.6,24.9,39.1,0,pendiente
+475,030202,Apurimac,Andahuaylas,Andarapa,53.4,5371,5.1,45.6,5.1,95.5,0.6,18.2,58.3,86.9,0,pendiente
+476,160112,Loreto,Maynas,Belen,53.3,74546,34.8,27.4,6.1,33.2,2.7,21.8,23.6,23.0,0,pendiente
+477,150807,Lima,Huaura,Leoncio Prado,53.3,2004,30.9,34.4,2.3,71.1,4.3,23.9,59.7,56.5,0,pendiente
+478,100603,Huanuco,Leoncio Prado,Hermilio Valdizan,53.3,3437,57.5,5.9,9.6,82.3,0.6,24.1,84.0,64.9,0,pendiente
+479,020702,Ancash,Carlos Fermin Fitzcarrald,San Nicolas,53.2,2635,14.4,35.9,10.6,97.1,0.3,21.8,65.2,81.2,0,pendiente
+480,060809,Cajamarca,Jaen,Sallique,53.2,7058,31.6,15.9,13.1,84.8,0.7,22.4,78.8,54.4,0,pendiente
+481,250102,Ucayali,Coronel Portillo,Campoverde,53.1,22730,35.3,13.4,7.5,43.3,3.9,25.8,49.0,35.8,0,pendiente
+482,130904,La Libertad,Sanchez Carrion,Curgos,53.1,9380,11.1,21.6,12.8,91.5,1.1,29.2,43.6,60.2,0,pendiente
+483,150501,Lima,Cañete,San Vicente De Cañete,52.9,62450,42.4,24.7,5.4,25.1,6.0,17.3,18.3,7.0,0,pendiente
+484,210705,Puno,Lampa,Ocuviri,52.9,2061,51.7,18.4,13.5,21.3,4.2,20.2,65.4,95.5,0,pendiente
+485,200107,Piura,Piura,Cura Mori,52.9,21625,14.4,29.9,11.4,63.6,1.3,25.2,8.4,55.6,0,pendiente
+486,100605,Huanuco,Leoncio Prado,Luyando,52.9,11198,69.7,5.1,8.3,58.7,1.7,21.9,37.3,44.1,0,pendiente
+487,050102,Ayacucho,Huamanga,Acocro,52.9,10010,13.3,26.6,7.9,96.4,0.8,23.2,55.6,70.5,0,pendiente
+488,220602,San Martin,Mariscal Caceres,Campanilla,52.8,14390,30.8,14.5,8.5,67.0,3.3,25.6,41.3,48.6,0,pendiente
+489,081006,Cusco,Paruro,Omacha,52.8,5431,24.7,24.3,10.6,79.8,1.1,21.3,55.8,85.5,0,pendiente
+490,020801,Ancash,Casma,Casma,52.7,41411,36.6,20.1,5.5,37.9,5.8,23.2,13.1,3.9,0,pendiente
+491,250301,Ucayali,Padre Abad,Padre Abad,52.6,28169,37.9,17.8,7.6,35.4,4.5,24.1,20.3,26.6,0,pendiente
+492,210302,Puno,Carabaya,Ajoyani,52.6,2068,48.4,30.4,15.5,5.6,3.7,20.4,44.0,61.1,0,pendiente
+493,020109,Ancash,Huaraz,Pampas,52.6,1197,24.0,37.2,6.0,88.6,2.0,23.2,85.4,53.8,0,pendiente
+494,030210,Apurimac,Andahuaylas,Pampachiri,52.5,2919,23.5,41.8,9.0,90.0,0.8,17.0,50.0,62.3,0,pendiente
+495,130605,La Libertad,Otuzco,Huaranchal,52.4,5157,17.7,23.2,4.7,63.5,8.9,30.4,50.7,27.9,0,pendiente
+496,050506,Ayacucho,La Mar,Luis Carranza,52.3,1405,51.6,20.3,8.9,90.4,0.6,21.4,83.2,56.9,0,pendiente
+497,090615,Huancavelica,Huaytara,Santo Domingo De Capillas,52.3,643,51.0,37.1,11.0,83.0,2.6,16.1,45.7,51.4,0,pendiente
+498,220303,San Martin,El Dorado,San Martin,52.3,12300,23.5,11.8,7.9,79.2,2.8,25.8,67.0,58.6,0,pendiente
+499,101105,Huanuco,Yarowilca,Jacas Chico,52.2,856,25.0,21.8,24.7,91.4,0.6,24.9,74.9,87.8,0,pendiente
+500,210808,Puno,Melgar,Santa Rosa,52.2,6367,31.1,29.7,16.9,2.3,3.4,18.8,48.8,64.1,0,pendiente
+501,130806,La Libertad,Pataz,Huayo,52.2,3544,11.5,29.5,10.8,87.7,2.1,29.2,48.5,52.4,0,pendiente
+502,050111,Ayacucho,Huamanga,Santiago De Pischa,52.2,1748,34.3,27.3,16.8,89.1,1.0,20.8,42.4,62.6,0,pendiente
+503,100404,Huanuco,Huacaybamba,Pinra,52.2,5422,8.6,33.7,5.5,94.5,0.4,21.5,83.8,74.4,0,pendiente
+504,150905,Lima,Oyon,Navan,52.2,806,42.7,19.6,14.3,87.5,4.0,19.6,74.4,63.4,0,pendiente
+505,060803,Cajamarca,Jaen,Chontali,52.2,10071,47.1,9.3,4.0,75.2,1.6,23.0,65.4,65.7,0,pendiente
+506,081005,Cusco,Paruro,Huanoquite,52.1,5103,26.3,30.4,8.0,92.3,1.0,17.0,57.4,72.8,0,pendiente
+507,080902,Cusco,La Convencion,Echarate,52.1,23274,38.4,4.7,5.6,65.0,3.7,21.3,59.8,67.4,0,pendiente
+508,150718,Lima,Huarochiri,San Damian,52.1,1398,32.0,26.9,18.3,83.4,2.6,18.7,41.8,73.4,0,pendiente
+509,210603,Puno,Huancane,Huatasani,52.0,2172,19.8,31.2,16.3,32.5,3.5,23.1,58.1,80.6,0,pendiente
+510,060907,Cajamarca,San Ignacio,Tabaconas,51.9,20257,30.6,11.1,5.2,81.1,1.7,23.6,47.6,70.9,0,pendiente
+511,030207,Apurimac,Andahuaylas,Kishuara,51.9,5875,5.2,40.2,5.4,95.6,0.5,20.8,55.3,75.9,0,pendiente
+512,120214,Junin,Concepcion,San Jose De Quero,51.9,4334,15.2,34.4,3.8,84.3,3.1,21.7,66.6,55.5,0,pendiente
+513,050610,Ayacucho,Lucanas,Llauta,51.9,1178,14.2,38.7,11.9,76.6,1.3,22.0,86.4,71.5,0,pendiente
+514,050703,Ayacucho,Parinacochas,Coronel Castañeda,51.8,1238,29.4,26.6,15.4,90.0,1.5,23.7,63.3,54.5,0,pendiente
+515,230105,Tacna,Tacna,Inclan,51.8,3478,58.1,17.1,12.9,60.7,5.6,16.7,17.8,37.2,0,pendiente
+516,090413,Huancavelica,Castrovirreyna,Ticrapo,51.8,1711,28.7,38.0,23.5,73.3,1.5,13.3,40.0,69.9,0,pendiente
+517,090301,Huancavelica,Angaraes,Lircay,51.8,28517,14.3,30.1,6.7,63.8,0.8,22.1,38.9,50.8,0,pendiente
+518,021603,Ancash,Pomabamba,Parobamba,51.8,5446,2.7,32.8,11.6,95.9,1.1,17.7,84.4,75.9,0,pendiente
+519,020703,Ancash,Carlos Fermin Fitzcarrald,Yauya,51.7,3759,10.7,50.0,4.6,91.3,0.3,18.8,55.6,68.6,0,pendiente
+520,170104,Madre De Dios,Tambopata,Laberinto,51.7,9272,35.6,18.6,4.1,16.5,7.9,28.0,33.7,32.8,0,pendiente
+521,040512,Arequipa,Caylloma,Maca,51.7,979,51.3,15.4,10.0,89.0,6.5,20.3,9.6,85.1,0,pendiente
+522,100609,Huanuco,Leoncio Prado,Pueblo Nuevo,51.7,4406,48.4,15.2,5.6,69.9,3.4,24.0,43.9,50.3,0,pendiente
+523,110108,Ica,Ica,Salas,51.6,41187,27.1,21.4,6.2,31.9,4.1,28.6,5.7,17.7,0,pendiente
+524,061004,Cajamarca,San Marcos,Gregorio Pita,51.6,5277,18.1,26.8,7.4,95.1,0.7,20.6,83.3,66.3,0,pendiente
+525,130901,La Libertad,Sanchez Carrion,Huamachuco,51.5,76051,14.7,16.4,9.3,66.2,3.2,25.6,24.4,33.7,0,pendiente
+526,100323,Huanuco,Dos De Mayo,Yanas,51.5,1913,8.5,32.7,12.7,94.2,0.5,24.1,64.7,94.1,0,pendiente
+527,030105,Apurimac,Abancay,Huanipaca,51.5,3307,20.4,25.6,13.6,92.8,0.9,17.8,81.8,73.4,0,pendiente
+528,090311,Huancavelica,Angaraes,Santo Tomas De Pata,51.4,1594,21.8,27.4,16.9,91.0,0.5,25.4,46.1,67.8,0,pendiente
+529,160510,Loreto,Requena,Jenaro Herrera,51.4,3845,96.5,17.5,8.1,65.6,0.8,16.0,33.1,63.5,0,pendiente
+530,061113,Cajamarca,San Miguel,Union Agua Blanca,51.4,2955,17.3,36.6,6.6,80.8,0.8,22.2,65.1,70.4,0,pendiente
+531,100307,Huanuco,Dos De Mayo,Chuquis,51.3,3315,16.2,18.2,13.6,95.7,0.7,24.6,74.6,91.7,0,pendiente
+532,010704,Amazonas,Utcubamba,El Milagro,51.3,6341,32.8,21.1,8.0,60.7,2.0,24.5,63.8,45.1,0,pendiente
+533,221006,San Martin,Tocache,Santa Lucia,51.3,6005,54.0,20.4,2.9,56.8,3.7,23.5,33.5,25.1,0,pendiente
+534,061307,Cajamarca,Santa Cruz,Pulan,51.3,3298,34.0,28.4,5.4,90.3,0.6,15.5,88.5,74.4,0,pendiente
+535,040120,Arequipa,Arequipa,Santa Isabel De Siguas,51.3,946,31.5,29.6,4.3,68.6,4.5,24.6,89.1,52.2,0,pendiente
+536,080909,Cusco,La Convencion,Vilcabamba,51.3,8896,40.7,13.7,5.7,80.8,1.3,18.7,62.8,80.4,0,pendiente
+537,220911,San Martin,San Martin,Papaplaya,51.3,2548,26.9,18.9,19.6,77.3,2.2,25.3,46.3,46.0,0,pendiente
+538,050202,Ayacucho,Cangallo,Chuschi,51.1,10222,11.6,21.6,13.6,95.9,0.3,23.2,41.5,70.8,0,pendiente
+539,021104,Ancash,Huarmey,Huayan,51.1,713,44.5,28.5,9.3,82.9,1.8,24.5,41.8,66.9,0,pendiente
+540,040607,Arequipa,Condesuyos,Salamanca,51.1,466,74.7,19.1,9.7,85.7,2.6,17.2,41.9,85.3,0,pendiente
+541,030209,Apurimac,Andahuaylas,Pacucha,51.1,7708,1.7,48.1,3.7,96.0,0.8,16.9,31.6,86.0,0,pendiente
+542,190206,Pasco,Daniel Alcides Carrion,Santa Ana De Tusi,51.1,13017,41.1,22.2,8.9,62.4,0.5,14.0,45.7,76.8,0,pendiente
+543,151030,Lima,Yauyos,Tomas,51.1,502,68.5,26.8,6.8,88.8,2.8,17.3,33.9,62.7,0,pendiente
+544,100703,Huanuco,Marañon,San Buenaventura,51.0,2038,21.6,34.0,8.6,97.0,0.3,16.2,94.0,82.6,0,pendiente
+545,040403,Arequipa,Castilla,Ayo,51.0,561,37.1,24.1,17.3,62.8,4.6,27.3,36.3,51.5,0,pendiente
+546,090715,Huancavelica,Tayacaja,Salcahuasi,50.9,3044,14.1,36.3,5.2,89.4,0.5,19.8,81.0,78.6,0,pendiente
+547,030214,Apurimac,Andahuaylas,San Miguel De Chaccrampa,50.9,1678,5.7,41.9,11.8,98.8,0.2,20.9,56.0,84.1,0,pendiente
+548,211101,Puno,San Roman,Juliaca,50.9,209115,44.7,13.4,2.1,17.8,15.9,19.3,8.5,33.9,0,pendiente
+549,061001,Cajamarca,San Marcos,Pedro Galvez,50.9,20963,25.2,25.9,7.5,63.8,1.3,19.2,41.3,46.5,0,pendiente
+550,060805,Cajamarca,Jaen,Huabal,50.9,5831,43.8,7.0,5.9,77.4,1.1,26.3,71.9,64.8,0,pendiente
+551,250105,Ucayali,Coronel Portillo,Yarinacocha,50.9,126594,42.9,22.1,5.9,30.3,3.4,21.4,9.6,2.3,0,pendiente
+552,021604,Ancash,Pomabamba,Quinuabamba,50.9,1884,2.6,37.3,10.5,97.3,0.3,24.0,68.6,92.7,0,pendiente
+553,210709,Puno,Lampa,Santa Lucia,50.8,7353,35.7,25.3,6.9,15.5,5.5,20.0,37.3,66.5,0,pendiente
+554,100110,Huanuco,Huanuco,Yarumayo,50.8,2270,34.9,17.0,7.9,91.8,0.8,26.1,70.9,68.3,0,pendiente
+555,040114,Arequipa,Arequipa,Polobaya,50.8,1531,40.3,28.5,9.3,67.9,7.0,16.1,39.7,40.3,0,pendiente
+556,101108,Huanuco,Yarowilca,Choras,50.8,1965,31.8,27.1,13.1,97.2,0.8,17.2,47.2,94.2,0,pendiente
+557,140108,Lambayeque,Chiclayo,Monsefu,50.8,38639,41.0,18.7,2.1,19.2,7.3,21.7,10.0,10.4,0,pendiente
+558,080905,Cusco,La Convencion,Ocobamba,50.8,4365,51.1,5.4,8.1,85.4,2.4,18.3,64.7,86.2,0,pendiente
+559,021105,Ancash,Huarmey,Malvas,50.8,752,37.8,31.7,8.0,78.0,2.8,22.2,79.6,42.1,0,pendiente
+560,220604,San Martin,Mariscal Caceres,Pachiza,50.7,6771,34.5,11.8,6.3,70.1,2.1,26.8,80.4,41.8,0,pendiente
+561,090403,Huancavelica,Castrovirreyna,Aurahua,50.7,1263,36.1,29.4,19.6,90.8,0.6,12.2,59.2,67.9,0,pendiente
+562,020803,Ancash,Casma,Comandante Noel,50.6,2746,76.5,24.7,6.2,49.2,2.6,22.6,10.5,12.7,0,pendiente
+563,160201,Loreto,Alto Amazonas,Yurimaguas,50.6,100589,34.8,24.3,5.6,36.2,1.8,22.1,18.0,18.5,0,pendiente
+564,081103,Cusco,Paucartambo,Challabamba,50.6,8528,19.2,28.6,5.5,87.1,1.2,21.4,49.5,56.1,0,pendiente
+565,150109,Lima,Lima,Cieneguilla,50.5,45735,61.2,22.1,2.3,13.1,3.8,18.3,3.3,0.0,0,pendiente
+566,090612,Huancavelica,Huaytara,San Isidro,50.5,707,18.8,37.1,28.4,95.7,2.3,12.0,65.0,77.5,0,pendiente
+567,100205,Huanuco,Ambo,Huacar,50.5,7138,16.6,25.1,7.0,86.1,1.1,21.5,58.3,77.1,0,pendiente
+568,090202,Huancavelica,Acobamba,Andabamba,50.5,3665,12.9,28.1,8.8,94.6,0.2,28.6,53.8,56.8,0,pendiente
+569,101004,Huanuco,Lauricocha,Queropalca,50.5,633,44.7,31.1,18.3,72.5,1.1,14.5,49.2,95.8,0,pendiente
+570,100204,Huanuco,Ambo,Conchamarca,50.5,6277,48.1,17.3,6.7,68.5,2.1,18.8,40.7,61.9,0,pendiente
+571,010514,Amazonas,Luya,Pisuquia,50.5,5239,26.0,22.2,6.0,84.6,1.0,22.6,99.0,47.3,0,pendiente
+572,081007,Cusco,Paruro,Paccaritambo,50.5,1617,13.8,37.8,6.3,92.9,1.4,20.4,67.7,83.8,0,pendiente
+573,010106,Amazonas,Chachapoyas,Chuquibamba,50.4,2017,14.6,28.9,8.9,92.5,2.5,21.8,79.8,65.2,0,pendiente
+574,051106,Ayacucho,Vilcas Huaman,Independencia,50.3,1040,19.8,42.8,16.2,95.5,0.7,13.9,38.3,86.8,0,pendiente
+575,060416,Cajamarca,Chota,San Juan De Licupis,50.3,829,15.8,37.4,7.5,89.5,0.1,23.4,90.4,95.0,0,pendiente
+576,140204,Lambayeque,Ferreñafe,Manuel Antonio Mesones Muro,50.3,5349,34.6,28.7,7.0,55.7,1.5,21.0,49.3,52.0,0,pendiente
+577,220708,San Martin,Picota,Shamboyacu,50.3,8421,34.7,9.0,9.7,75.7,2.5,23.1,60.7,55.0,0,pendiente
+578,030414,Apurimac,Aymaraes,Tapairihua,50.2,2269,23.4,21.8,18.3,90.7,0.5,17.1,83.4,72.4,0,pendiente
+579,090602,Huancavelica,Huaytara,Ayavi,50.1,723,26.4,40.5,6.1,89.9,2.8,20.0,53.8,65.8,0,pendiente
+580,101103,Huanuco,Yarowilca,Chacabamba,50.0,948,30.8,33.6,4.6,95.9,0.4,21.2,70.8,83.0,0,pendiente
+581,010706,Amazonas,Utcubamba,Lonya Grande,50.0,10123,38.7,11.8,3.5,72.5,2.2,21.6,66.5,59.9,0,pendiente
+582,210211,Puno,Azangaro,San Anton,50.0,6770,25.0,21.2,13.6,7.3,5.5,20.7,39.7,85.5,0,pendiente
+583,050206,Ayacucho,Cangallo,Totos,50.0,3409,27.7,25.2,8.2,95.6,0.8,19.5,52.0,76.9,0,pendiente
+584,050608,Ayacucho,Lucanas,Laramate,50.0,1606,31.1,38.5,13.8,71.0,0.9,14.0,53.1,68.1,0,pendiente
+585,060409,Cajamarca,Chota,Huambos,50.0,7621,12.2,30.3,3.0,85.6,0.4,20.0,80.2,76.6,0,pendiente
+586,131103,La Libertad,Gran Chimu,Marmot,49.9,2341,13.5,35.7,10.0,67.5,2.4,23.5,56.6,56.3,0,pendiente
+587,110305,Ica,Nazca,Vista Alegre,49.9,29334,53.0,17.7,3.6,24.1,5.3,19.9,7.0,9.4,0,pendiente
+588,060410,Cajamarca,Chota,Lajas,49.9,10888,17.5,25.4,3.5,83.6,1.0,18.4,78.0,69.7,0,pendiente
+589,200306,Piura,Huancabamba,San Miguel De El Faique,49.9,10003,4.6,25.9,11.4,82.8,0.5,23.2,66.0,58.0,0,pendiente
+590,060501,Cajamarca,Contumaza,Contumaza,49.8,7805,28.3,24.8,8.7,62.1,0.8,23.1,54.6,42.5,0,pendiente
+591,180204,Moquegua,General Sanchez Cerro,Ichuña,49.8,3047,42.1,24.0,9.2,68.7,3.0,15.2,52.2,62.0,0,pendiente
+592,090113,Huancavelica,Huancavelica,Nuevo Occoro,49.8,1978,23.8,31.8,8.5,73.9,0.6,22.5,65.5,74.5,0,pendiente
+593,211103,Puno,San Roman,Cabanillas,49.8,4622,30.1,25.8,4.6,27.7,6.6,20.0,53.8,60.5,0,pendiente
+594,021509,Ancash,Pallasca,Pampas,49.8,4175,30.5,16.0,16.4,89.1,1.1,22.8,44.0,46.4,0,pendiente
+595,010609,Amazonas,Rodriguez De Mendoza,Omia,49.8,10528,26.0,11.1,8.0,73.3,2.2,23.2,52.5,79.0,0,pendiente
+596,150505,Lima,Cañete,Chilca,49.7,25405,38.6,16.0,4.3,20.9,8.6,22.4,6.8,21.9,0,pendiente
+597,101001,Huanuco,Lauricocha,Jesus,49.7,4314,26.5,21.7,19.7,80.7,1.1,12.4,54.6,77.2,0,pendiente
+598,131101,La Libertad,Gran Chimu,Cascas,49.7,14731,5.5,35.2,4.9,50.4,3.6,23.3,36.4,40.9,0,pendiente
+599,120503,Junin,Junin,Ondores,49.6,1430,57.8,34.7,9.2,14.6,1.5,16.9,59.4,55.8,0,pendiente
+600,131201,La Libertad,Viru,Viru,49.6,68691,18.3,17.6,2.6,36.2,4.9,28.8,15.6,27.9,0,pendiente
+601,021909,Ancash,Sihuas,San Juan,49.6,5936,19.8,20.8,6.3,96.9,0.2,20.4,89.3,71.6,0,pendiente
+602,090105,Huancavelica,Huancavelica,Cuenca,49.6,1199,44.9,24.5,7.0,90.7,0.6,19.1,69.8,71.3,0,pendiente
+603,150812,Lima,Huaura,Vegueta,49.5,33503,32.0,30.2,2.9,35.3,3.5,20.1,10.5,14.8,0,pendiente
+604,100607,Huanuco,Leoncio Prado,Pucayacu,49.5,4047,34.6,16.2,8.7,84.2,2.4,23.3,42.5,56.7,0,pendiente
+605,170103,Madre De Dios,Tambopata,Las Piedras,49.5,19183,32.8,21.8,5.2,25.4,5.6,20.8,22.4,35.8,0,pendiente
+606,130402,La Libertad,Chepen,Pacanga,49.4,29952,32.8,12.8,3.4,43.8,4.6,25.1,15.9,39.1,0,pendiente
+607,131003,La Libertad,Santiago De Chuco,Cachicadan,49.4,5749,12.8,23.5,9.6,82.8,2.8,24.1,51.7,50.4,0,pendiente
+608,090307,Huancavelica,Angaraes,Huanca-Huanca,49.4,1261,30.8,31.6,11.1,86.9,0.2,22.8,45.8,61.0,0,pendiente
+609,100313,Huanuco,Dos De Mayo,Pachas,49.4,5673,16.7,32.2,7.5,92.3,0.8,20.3,35.4,62.7,0,pendiente
+610,210803,Puno,Melgar,Cupi,49.4,2328,26.7,39.7,10.0,7.0,3.1,20.1,83.7,41.5,0,pendiente
+611,050514,Ayacucho,La Mar,Ninabamba,49.4,2149,39.7,19.5,16.8,87.1,0.2,25.9,23.1,36.5,0,pendiente
+612,060811,Cajamarca,Jaen,San Jose Del Alto,49.3,9133,39.3,11.4,6.9,74.8,1.7,22.2,71.2,34.1,0,pendiente
+613,040606,Arequipa,Condesuyos,Rio Grande,49.3,5059,41.5,27.0,2.2,19.5,6.5,24.4,21.7,30.3,0,pendiente
+614,030205,Apurimac,Andahuaylas,Huancaray,49.3,3530,16.5,26.2,7.6,95.7,0.6,22.1,54.3,90.4,0,pendiente
+615,180202,Moquegua,General Sanchez Cerro,Chojata,49.2,637,72.0,17.4,6.5,90.7,3.6,9.2,37.5,89.8,0,pendiente
+616,080404,Cusco,Calca,Lares,49.2,7078,16.7,26.6,10.8,88.0,0.9,19.1,29.7,78.1,0,pendiente
+617,061305,Cajamarca,Santa Cruz,La Esperanza,49.1,2041,21.9,39.0,4.6,85.8,0.8,17.0,91.7,52.9,0,pendiente
+618,220506,San Martin,Lamas,Pinto Recodo,49.0,9189,29.4,12.3,6.1,78.0,1.5,23.5,72.2,53.1,0,pendiente
+619,220605,San Martin,Mariscal Caceres,Pajarillo,49.0,6267,43.9,17.2,3.8,68.9,1.5,26.4,40.5,29.9,0,pendiente
+620,010202,Amazonas,Bagua,Aramango,49.0,9455,37.2,10.9,8.9,79.3,0.9,22.6,42.5,59.3,0,pendiente
+621,060103,Cajamarca,Cajamarca,Chetilla,48.9,3209,24.6,18.7,7.0,96.9,0.7,21.6,84.6,74.0,0,pendiente
+622,050302,Ayacucho,Huanca Sancos,Carapo,48.9,1776,20.5,25.0,19.1,94.6,0.5,21.0,25.7,84.5,0,pendiente
+623,061104,Cajamarca,San Miguel,Catilluc,48.9,2854,17.0,28.8,5.6,91.6,2.1,18.7,83.1,64.8,0,pendiente
+624,060601,Cajamarca,Cutervo,Cutervo,48.9,52791,12.5,24.4,5.4,61.0,0.9,18.9,50.8,44.2,0,pendiente
+625,040505,Arequipa,Caylloma,Caylloma,48.9,5420,28.5,20.7,7.7,32.6,4.7,25.2,32.1,62.9,0,pendiente
+626,020305,Ancash,Antonio Raymondi,Mirgas,48.8,3911,3.9,42.1,6.8,96.0,0.3,13.6,81.5,73.3,0,pendiente
+627,050704,Ayacucho,Parinacochas,Pacapausa,48.8,685,19.1,46.7,22.5,81.8,0.7,12.0,47.6,62.2,0,pendiente
+628,220205,San Martin,Bellavista,San Pablo,48.8,9978,18.7,26.0,6.4,72.8,1.4,21.0,68.4,35.3,0,pendiente
+629,200804,Piura,Sechura,Cristo Nos Valga,48.7,5510,15.2,39.0,9.3,55.3,1.5,26.1,12.1,32.4,0,pendiente
+630,200105,Piura,Piura,Catacaos,48.7,87152,19.3,21.8,4.2,39.9,3.2,20.5,41.7,29.1,0,pendiente
+631,130110,La Libertad,Trujillo,Simbal,48.7,4784,17.2,49.8,3.5,40.7,3.6,22.0,26.6,25.1,0,pendiente
+632,051012,Ayacucho,Victor Fajardo,Vilcanchos,48.7,2820,16.9,24.6,12.7,92.3,0.6,18.4,84.4,67.5,0,pendiente
+633,090725,Huancavelica,Tayacaja,Cochabamba,48.7,1000,20.7,31.0,19.5,93.7,0.1,23.7,42.5,43.9,0,pendiente
+634,090203,Huancavelica,Acobamba,Anta,48.7,4328,9.6,30.3,3.9,96.7,0.1,25.6,59.6,64.1,0,pendiente
+635,100506,Huanuco,Huamalies,Miraflores,48.6,3024,15.3,15.2,17.3,97.7,0.6,24.8,44.5,85.3,0,pendiente
+636,060505,Cajamarca,Contumaza,San Benito,48.6,3346,33.4,19.9,7.7,76.3,2.1,22.4,39.9,69.7,0,pendiente
+637,131004,La Libertad,Santiago De Chuco,Mollebamba,48.5,2012,4.3,33.4,14.1,91.7,1.2,22.7,44.3,74.7,0,pendiente
+638,150809,Lima,Huaura,Santa Leonor,48.5,725,54.2,20.2,1.4,68.7,3.4,22.4,80.2,59.5,0,pendiente
+639,180208,Moquegua,General Sanchez Cerro,Puquina,48.5,2069,78.4,15.3,6.2,83.1,1.9,10.5,28.0,71.8,0,pendiente
+640,200401,Piura,Morropon,Chulucanas,48.5,92063,24.1,18.3,3.2,37.9,2.6,21.1,27.8,55.2,0,pendiente
+641,151008,Lima,Yauyos,Catahuasi,48.4,1130,49.5,26.3,12.0,70.5,5.6,13.8,13.0,53.8,0,pendiente
+642,021203,Ancash,Huaylas,Huata,48.4,1258,27.6,32.3,2.5,80.6,0.3,24.2,76.9,71.1,0,pendiente
+643,060109,Cajamarca,Cajamarca,Magdalena,48.4,8262,15.8,26.5,8.8,70.0,1.4,22.7,43.5,51.1,0,pendiente
+644,101006,Huanuco,Lauricocha,San Francisco De Asis,48.4,1313,19.0,23.8,10.6,96.3,0.8,24.8,64.1,81.5,0,pendiente
+645,130801,La Libertad,Pataz,Tayabamba,48.3,15288,8.7,22.6,7.1,78.4,3.8,22.8,29.4,41.5,0,pendiente
+646,090608,Huancavelica,Huaytara,Querco,48.3,738,17.7,34.9,15.1,90.0,1.1,22.8,43.8,66.8,0,pendiente
+647,040806,Arequipa,La Union,Puyca,48.3,2473,27.3,20.2,15.0,85.3,1.9,14.7,59.1,98.2,0,pendiente
+648,120906,Junin,Chupaca,San Juan De Yscos,48.3,2949,25.3,34.5,3.4,84.0,3.0,15.2,89.8,26.0,0,pendiente
+649,180205,Moquegua,General Sanchez Cerro,La Capilla,48.2,598,66.4,32.4,4.0,59.9,1.8,10.7,46.8,76.9,0,pendiente
+650,040602,Arequipa,Condesuyos,Andaray,48.2,462,76.5,15.8,5.9,83.3,7.1,12.1,38.8,57.7,0,pendiente
+651,080504,Cusco,Canas,Langui,48.2,2249,9.0,31.0,19.5,45.4,1.9,18.2,75.4,77.9,0,pendiente
+652,050112,Ayacucho,Huamanga,Socos,48.2,6496,9.2,16.3,6.5,97.3,0.5,29.3,56.2,81.9,0,pendiente
+653,090606,Huancavelica,Huaytara,Ocoyo,48.2,829,25.1,26.5,10.2,73.2,3.9,23.0,62.1,66.5,0,pendiente
+654,100511,Huanuco,Huamalies,Tantamayo,48.2,1567,17.7,24.7,13.9,94.6,0.8,24.4,60.5,59.0,0,pendiente
+655,220402,San Martin,Huallaga,Alto Saposoa,48.2,5386,32.7,12.2,9.2,70.3,1.8,24.9,46.6,62.4,0,pendiente
+656,150730,Lima,Huarochiri,Santiago De Tuna,48.2,660,31.8,10.6,7.2,82.6,11.4,27.4,38.1,88.9,0,pendiente
+657,080604,Cusco,Canchis,Marangani,48.1,9173,8.0,26.2,5.4,76.0,3.6,18.8,48.1,73.1,0,pendiente
+658,060406,Cajamarca,Chota,Choropampa,48.1,2297,11.1,26.4,6.8,94.4,0.4,23.5,83.2,79.8,0,pendiente
+659,021409,Ancash,Ocros,San Pedro,48.1,597,39.3,28.4,14.4,71.4,1.8,18.4,53.4,73.1,0,pendiente
+660,060507,Cajamarca,Contumaza,Tantarica,48.1,2088,22.2,33.2,10.5,68.0,1.3,23.2,37.4,56.5,0,pendiente
+661,160508,Loreto,Requena,Soplin,47.9,586,66.9,15.8,1.5,91.0,1.4,22.2,77.1,50.7,0,pendiente
+662,200407,Piura,Morropon,San Juan De Bigote,47.9,7093,36.3,25.6,5.3,64.1,1.3,18.4,28.3,62.5,0,pendiente
+663,080704,Cusco,Chumbivilcas,Colquemarca,47.9,8498,5.6,21.4,10.8,81.0,1.8,23.7,42.7,70.1,0,pendiente
+664,131202,La Libertad,Viru,Chao,47.9,53023,13.6,13.1,3.5,35.0,5.8,32.8,13.3,31.2,0,pendiente
+665,100705,Huanuco,Marañon,Santa Rosa De Alto Yanajanca,47.9,3135,50.1,11.5,5.9,67.9,1.9,26.6,40.6,44.9,0,pendiente
+666,151011,Lima,Yauyos,Colonia,47.9,1202,26.3,34.5,4.7,69.8,3.9,18.9,77.0,44.5,0,pendiente
+667,080501,Cusco,Canas,Yanaoca,47.9,8364,15.4,31.5,9.9,59.0,1.4,18.4,33.8,66.3,0,pendiente
+668,150510,Lima,Cañete,Nuevo Imperial,47.9,32725,25.4,21.7,6.2,39.6,4.0,21.0,7.8,28.5,0,pendiente
+669,060804,Cajamarca,Jaen,Colasay,47.9,10423,27.7,7.0,8.5,73.3,1.9,23.6,76.3,47.9,0,pendiente
+670,020202,Ancash,Aija,Coris,47.8,1604,19.7,36.7,7.2,85.2,0.6,19.5,70.1,57.6,0,pendiente
+671,151006,Lima,Yauyos,Cacra,47.8,566,29.2,37.5,11.8,80.4,1.6,18.8,46.3,69.6,0,pendiente
+672,050616,Ayacucho,Lucanas,San Juan,47.8,487,9.7,54.6,13.8,85.8,2.9,19.0,21.1,81.9,0,pendiente
+673,110405,Ica,Palpa,Tibillo,47.8,553,21.1,29.0,11.5,72.5,1.8,26.7,57.8,89.2,0,pendiente
+674,180201,Moquegua,General Sanchez Cerro,Omate,47.8,3139,70.3,15.0,8.3,54.0,3.7,12.1,28.9,39.7,0,pendiente
+675,180103,Moquegua,Mariscal Nieto,Cuchumbaya,47.8,556,68.0,9.6,8.1,93.0,2.9,19.0,48.5,70.6,0,pendiente
+676,080606,Cusco,Canchis,San Pablo,47.8,4221,21.7,31.5,8.6,56.0,2.3,17.7,45.8,68.1,0,pendiente
+677,150102,Lima,Lima,Ancon,47.8,74099,47.6,25.2,0.9,5.8,3.3,19.6,5.8,0.0,0,pendiente
+678,210207,Puno,Azangaro,Jose Domingo Choquehuanca,47.7,4167,26.8,25.2,18.5,8.0,3.9,20.7,30.8,59.1,0,pendiente
+679,061204,Cajamarca,San Pablo,Tumbaden,47.7,3218,18.5,26.0,6.3,96.0,0.4,18.3,94.1,69.2,0,pendiente
+680,150612,Lima,Huaral,Veintisiete De Noviembre,47.7,457,54.6,19.9,7.1,85.0,3.1,23.4,15.4,88.3,0,pendiente
+681,220404,San Martin,Huallaga,Piscoyacu,47.7,5503,31.7,11.6,6.0,66.8,2.4,26.1,52.2,61.9,0,pendiente
+682,081101,Cusco,Paucartambo,Paucartambo,47.6,13220,15.4,20.7,5.5,77.5,2.2,21.3,42.6,59.3,0,pendiente
+683,120433,Junin,Jauja,Yauli,47.6,1105,11.5,43.0,7.7,91.3,3.9,17.6,31.9,62.6,0,pendiente
+684,140301,Lambayeque,Lambayeque,Lambayeque,47.6,87534,32.7,22.2,4.4,22.5,3.5,20.9,21.5,0.0,0,pendiente
+685,240303,Tumbes,Zarumilla,Matapalo,47.6,5305,25.0,38.2,5.4,31.1,2.3,23.6,19.0,41.4,0,pendiente
+686,210306,Puno,Carabaya,Crucero,47.5,7899,26.2,23.1,11.8,8.1,4.4,22.7,32.4,51.0,0,pendiente
+687,060411,Cajamarca,Chota,Llama,47.5,7166,5.9,25.1,8.3,73.2,1.6,20.8,62.2,80.8,0,pendiente
+688,050614,Ayacucho,Lucanas,Saisa,47.5,460,41.5,30.9,6.6,68.3,6.3,18.2,47.6,48.7,0,pendiente
+689,050617,Ayacucho,Lucanas,San Pedro,47.5,2302,19.1,35.4,10.6,93.9,0.9,15.4,24.6,86.3,0,pendiente
+690,130305,La Libertad,Bolivar,Uchumarca,47.5,2483,16.5,31.0,8.1,85.0,2.0,22.1,44.9,54.8,0,pendiente
+691,130802,La Libertad,Pataz,Buldibuyo,47.5,4305,6.9,35.2,1.4,75.5,2.9,24.4,49.0,52.9,0,pendiente
+692,090506,Huancavelica,Churcampa,Locroja,47.5,3207,6.2,31.4,11.3,95.4,0.3,22.1,54.4,59.6,0,pendiente
+693,101107,Huanuco,Yarowilca,Pampamarca,47.5,1516,19.1,28.7,9.5,92.6,1.1,19.5,79.6,63.1,0,pendiente
+694,090207,Huancavelica,Acobamba,Pomacocha,47.5,3016,8.8,32.7,5.9,92.0,0.4,22.3,64.9,68.3,0,pendiente
+695,200302,Piura,Huancabamba,Canchaque,47.4,8011,11.9,23.7,9.3,73.0,0.8,19.8,65.7,70.0,0,pendiente
+696,030304,Apurimac,Antabamba,Juan Espinoza Medrano,47.4,2759,31.8,30.2,17.7,81.3,0.5,13.1,30.2,51.1,0,pendiente
+697,090410,Huancavelica,Castrovirreyna,San Juan,47.3,649,24.5,38.9,16.1,72.2,1.4,12.5,76.3,64.5,0,pendiente
+698,200108,Piura,Piura,El Tallan,47.3,6515,7.5,41.8,9.4,70.9,0.8,24.5,5.4,26.7,0,pendiente
+699,130812,La Libertad,Pataz,Taurija,47.3,3096,17.0,22.8,7.5,89.2,1.6,19.6,66.1,84.1,0,pendiente
+700,060401,Cajamarca,Chota,Chota,47.3,53056,10.2,21.2,4.1,60.6,2.2,16.2,50.0,56.5,0,pendiente
+701,130805,La Libertad,Pataz,Huaylillas,47.3,1193,30.4,34.4,5.6,69.2,1.3,26.3,45.3,37.7,0,pendiente
+702,090614,Huancavelica,Huaytara,Santiago De Quirahuara,47.2,393,23.1,36.8,9.1,78.5,2.5,24.1,53.6,66.0,0,pendiente
+703,150710,Lima,Huarochiri,Lahuaytambo,47.2,812,22.2,23.1,4.0,84.0,6.2,23.2,48.5,90.6,0,pendiente
+704,200203,Piura,Ayabaca,Jilili,47.2,2625,9.3,30.5,2.8,82.8,2.1,23.5,80.9,61.3,0,pendiente
+705,061002,Cajamarca,San Marcos,Chancay,47.2,3064,20.5,25.4,7.2,84.9,0.6,23.8,53.4,62.0,0,pendiente
+706,250304,Ucayali,Padre Abad,Neshuya,47.2,12303,16.7,22.2,4.6,25.6,4.6,28.0,40.4,33.9,0,pendiente
+707,021208,Ancash,Huaylas,Santa Cruz,47.2,4721,13.1,22.8,4.7,87.8,0.7,28.1,39.4,71.4,0,pendiente
+708,040702,Arequipa,Islay,Cocachacra,47.1,10638,47.6,14.2,7.4,31.3,7.0,16.8,9.0,29.8,0,pendiente
+709,050508,Ayacucho,La Mar,Tambo,47.1,11382,18.8,16.4,13.2,88.9,0.6,21.6,25.7,54.1,0,pendiente
+710,020515,Ancash,Bolognesi,Ticllos,47.0,557,17.2,35.1,19.7,97.1,1.1,18.6,22.5,85.8,0,pendiente
+711,061201,Cajamarca,San Pablo,San Pablo,47.0,12643,6.4,31.7,5.1,77.9,0.4,18.1,65.3,54.2,0,pendiente
+712,090204,Huancavelica,Acobamba,Caja,47.0,1958,11.4,37.5,5.2,94.6,0.6,20.4,63.0,63.0,0,pendiente
+713,120106,Junin,Huancayo,Chicche,47.0,795,39.6,19.1,6.9,95.7,3.3,18.0,61.5,81.3,0,pendiente
+714,130813,La Libertad,Pataz,Urpay,47.0,2703,9.2,26.0,8.9,89.1,2.6,24.4,31.8,74.5,0,pendiente
+715,090510,Huancavelica,Churcampa,Pachamarca,47.0,1933,17.4,25.8,4.8,87.2,0.3,24.1,80.8,77.0,0,pendiente
+716,080707,Cusco,Chumbivilcas,Quiñota,46.9,4163,6.9,28.9,11.4,87.5,0.7,19.1,44.4,86.7,0,pendiente
+717,090616,Huancavelica,Huaytara,Tambo,46.9,549,18.8,31.3,11.8,90.5,1.5,20.2,71.8,85.0,0,pendiente
+718,150811,Lima,Huaura,Sayan,46.9,27107,25.7,23.7,1.7,31.3,5.2,22.1,11.1,22.8,0,pendiente
+719,150702,Lima,Huarochiri,Antioquia,46.9,1730,45.4,22.8,2.8,30.0,6.8,24.2,17.0,51.6,0,pendiente
+720,240301,Tumbes,Zarumilla,Zarumilla,46.9,24480,38.2,17.3,3.2,14.5,7.6,19.1,18.9,9.4,0,pendiente
+721,040308,Arequipa,Caraveli,Chaparra,46.8,4795,28.0,27.4,6.4,15.5,10.5,24.3,25.5,8.8,0,pendiente
+722,060503,Cajamarca,Contumaza,Cupisnique,46.8,1409,18.7,18.2,8.2,92.3,0.9,30.7,66.3,79.4,0,pendiente
+723,150711,Lima,Huarochiri,Langa,46.8,1433,59.3,16.5,3.9,52.6,3.3,23.3,37.6,48.3,0,pendiente
+724,150506,Lima,Cañete,Coayllo,46.7,980,42.4,24.2,9.2,49.5,5.2,21.0,40.4,44.4,0,pendiente
+725,110301,Ica,Nazca,Nazca,46.7,32904,46.0,12.7,3.2,18.6,8.1,18.2,9.6,1.5,0,pendiente
+726,200406,Piura,Morropon,Salitral,46.7,9910,14.0,32.0,5.5,59.6,1.6,20.3,43.0,44.9,0,pendiente
+727,090503,Huancavelica,Churcampa,Chinchihuasi,46.7,2344,17.9,34.4,5.4,90.0,0.4,22.6,57.4,42.1,0,pendiente
+728,081206,Cusco,Quispicanchi,Cusipata,46.7,4655,16.2,25.5,8.7,76.8,1.4,21.5,22.8,86.9,0,pendiente
+729,120126,Junin,Huancayo,Pucara,46.6,4897,11.2,34.5,5.5,78.4,2.4,18.9,38.4,54.2,0,pendiente
+730,080908,Cusco,La Convencion,Santa Teresa,46.6,6560,48.0,3.9,6.0,69.6,3.0,18.3,51.7,69.5,0,pendiente
+731,110205,Ica,Chincha,El Carmen,46.6,16528,45.9,20.0,3.9,37.4,4.3,19.8,5.9,9.8,0,pendiente
+732,021308,Ancash,Mariscal Luzuriaga,Musga,46.6,903,6.0,52.5,6.0,96.4,0.4,17.3,70.2,78.0,0,pendiente
+733,170303,Madre De Dios,Tahuamanu,Tahuamanu,46.6,4171,22.9,18.5,7.9,42.6,6.5,24.6,23.5,54.3,0,pendiente
+734,120707,Junin,Tarma,Palcamayo,46.6,3678,19.5,20.1,3.4,78.6,4.1,23.7,48.6,59.9,0,pendiente
+735,040604,Arequipa,Condesuyos,Chichas,46.6,471,82.9,14.4,4.5,83.0,2.1,15.6,66.5,79.9,0,pendiente
+736,120105,Junin,Huancayo,Chacapampa,46.5,934,9.2,33.8,6.2,82.5,3.6,19.4,95.8,70.9,0,pendiente
+737,021304,Ancash,Mariscal Luzuriaga,Fidel Olivas Escudero,46.5,1718,0.2,43.8,3.8,95.2,0.3,20.2,54.3,84.0,0,pendiente
+738,190112,Pasco,Pasco,Vicco,46.5,3600,62.3,16.3,6.6,32.6,3.6,18.4,15.2,51.6,0,pendiente
+739,090407,Huancavelica,Castrovirreyna,Huachos,46.5,1380,34.0,30.4,11.1,80.3,0.9,15.8,42.0,68.6,0,pendiente
+740,010702,Amazonas,Utcubamba,Cajaruro,46.5,23415,16.9,10.1,5.9,74.3,1.4,22.6,57.9,58.1,0,pendiente
+741,090717,Huancavelica,Tayacaja,Surcubamba,46.5,3838,12.8,31.1,5.6,88.2,0.3,23.2,44.4,59.8,0,pendiente
+742,080906,Cusco,La Convencion,Quellouno,46.5,11165,33.3,4.3,5.2,72.9,2.8,19.5,58.9,75.9,0,pendiente
+743,061101,Cajamarca,San Miguel,San Miguel,46.5,13363,16.7,20.7,5.0,74.7,0.7,19.1,62.5,63.4,0,pendiente
+744,130804,La Libertad,Pataz,Huancaspata,46.5,5916,8.6,17.6,4.9,87.5,2.5,23.8,79.6,58.2,0,pendiente
+745,150723,Lima,Huarochiri,San Mateo De Otao,46.4,1515,32.4,21.1,7.6,64.6,6.4,19.6,37.5,55.5,0,pendiente
+746,150126,Lima,Lima,Punta Hermosa,46.4,15638,45.7,18.9,3.1,16.2,7.5,19.4,8.2,0.0,0,pendiente
+747,060404,Cajamarca,Chota,Chiguirip,46.4,3955,8.9,24.6,4.6,90.3,0.7,20.9,83.1,80.9,0,pendiente
+748,101003,Huanuco,Lauricocha,Jivia,46.3,1004,18.6,28.8,13.3,95.8,0.7,19.8,77.7,53.3,0,pendiente
+749,150706,Lima,Huarochiri,Cuenca,46.3,657,27.4,23.7,8.6,51.3,4.6,38.5,47.2,66.8,0,pendiente
+750,130104,La Libertad,Trujillo,Huanchaco,46.3,89348,35.5,8.9,1.5,25.3,8.8,22.9,5.5,0.0,0,pendiente
+751,061111,Cajamarca,San Miguel,San Silvestre De Cochan,46.3,3653,15.3,22.4,8.8,92.0,1.0,18.2,86.4,60.2,0,pendiente
+752,061006,Cajamarca,San Marcos,Jose Manuel Quiroz,46.3,3523,7.1,23.2,8.5,89.6,0.8,21.2,90.6,71.8,0,pendiente
+753,040313,Arequipa,Caraveli,Yauca,46.3,3266,61.3,19.0,1.9,15.6,9.7,18.9,6.6,36.1,0,pendiente
+754,050611,Ayacucho,Lucanas,Lucanas,46.2,2745,23.3,30.4,8.0,84.3,0.9,17.8,38.7,68.4,0,pendiente
+755,150139,Lima,Lima,Santa Rosa,46.2,36108,54.8,23.0,1.5,13.4,2.5,18.7,1.9,0.0,0,pendiente
+756,021408,Ancash,Ocros,San Cristobal De Rajan,46.2,403,23.8,49.5,7.8,90.2,1.7,17.5,39.3,61.7,0,pendiente
+757,200601,Piura,Sullana,Sullana,46.2,193088,34.5,13.2,3.3,16.2,5.1,20.8,24.6,11.7,0,pendiente
+758,090302,Huancavelica,Angaraes,Anchonga,46.2,7701,4.5,25.8,5.4,91.3,0.1,27.3,58.3,32.3,0,pendiente
+759,061109,Cajamarca,San Miguel,Niepos,46.1,3127,15.5,24.1,5.2,87.3,1.0,22.1,80.5,59.4,0,pendiente
+760,120411,Junin,Jauja,Janjaillo,46.1,442,40.2,29.2,2.2,92.5,2.0,16.3,96.5,77.5,0,pendiente
+761,210802,Puno,Melgar,Antauta,46.0,4694,31.8,22.6,8.8,4.8,3.8,21.2,55.5,57.1,0,pendiente
+762,021307,Ancash,Mariscal Luzuriaga,Lucma,46.0,2660,3.2,43.3,4.8,92.7,0.1,19.7,41.3,67.5,0,pendiente
+763,081002,Cusco,Paruro,Accha,46.0,3295,5.5,27.0,9.0,90.6,2.2,20.0,49.2,77.8,0,pendiente
+764,010111,Amazonas,Chachapoyas,Levanto,45.9,783,69.0,17.0,2.1,87.5,2.3,19.1,37.2,46.2,0,pendiente
+765,010705,Amazonas,Utcubamba,Jamalca,45.9,6799,25.9,6.8,7.6,79.1,1.9,20.1,79.2,74.4,0,pendiente
+766,250107,Ucayali,Coronel Portillo,Manantay,45.8,101144,22.5,18.5,3.9,22.0,3.9,24.1,11.2,16.9,0,pendiente
+767,200205,Piura,Ayabaca,Montero,45.8,6079,21.7,23.0,4.1,80.7,1.4,23.5,32.2,53.7,0,pendiente
+768,140107,Lambayeque,Chiclayo,Lagunas,45.8,12466,35.7,18.3,5.9,33.1,2.5,22.1,17.4,51.2,0,pendiente
+769,120133,Junin,Huancayo,Sapallanga,45.8,34821,10.8,22.3,1.8,66.6,5.0,20.0,13.0,28.6,0,pendiente
+770,140303,Lambayeque,Lambayeque,Illimo,45.7,11100,31.8,29.8,2.9,38.3,1.3,21.2,45.7,13.6,0,pendiente
+771,050407,Ayacucho,Huanta,Sivia,45.7,13347,15.8,11.1,6.7,78.2,1.4,23.8,48.7,67.6,0,pendiente
+772,060812,Cajamarca,Jaen,Santa Rosa,45.7,10428,23.3,7.9,10.9,65.2,2.3,22.1,56.9,52.5,0,pendiente
+773,220805,San Martin,Rioja,Pardo Miguel,45.7,17142,13.0,15.4,5.0,74.1,3.3,25.8,37.5,25.0,0,pendiente
+774,100501,Huanuco,Huamalies,Llata,45.6,13653,13.8,22.4,9.9,81.7,0.8,18.3,34.0,51.2,0,pendiente
+775,040811,Arequipa,La Union,Toro,45.6,632,27.2,15.2,7.9,96.1,1.1,25.9,100.0,97.6,0,pendiente
+776,081305,Cusco,Urubamba,Maras,45.6,8321,18.8,29.4,3.6,77.4,3.6,16.4,8.6,59.3,0,pendiente
+777,120205,Junin,Concepcion,Cochas,45.6,1957,22.4,16.3,7.7,92.8,2.4,24.3,50.4,69.9,0,pendiente
+778,240105,Tumbes,Tumbes,San Jacinto,45.4,9731,44.9,34.4,2.9,28.3,1.5,16.2,12.2,24.4,0,pendiente
+779,030604,Apurimac,Chincheros,Huaccana,45.4,6091,7.7,31.7,11.6,86.3,0.6,16.7,37.3,56.1,0,pendiente
+780,061304,Cajamarca,Santa Cruz,Chancaybaños,45.4,3142,20.3,23.8,8.1,89.5,0.3,18.2,85.4,49.3,0,pendiente
+781,100201,Huanuco,Ambo,Ambo,45.4,25363,22.1,15.1,4.4,59.7,1.7,21.3,23.5,60.5,0,pendiente
+782,060807,Cajamarca,Jaen,Pomahuaca,45.4,9222,23.1,9.2,6.7,71.9,1.4,24.8,69.7,46.7,0,pendiente
+783,090119,Huancavelica,Huancavelica,Huando,45.4,5918,23.2,16.5,7.5,79.6,0.5,22.7,47.0,65.5,0,pendiente
+784,060802,Cajamarca,Jaen,Bellavista,45.4,16770,32.5,14.4,6.5,45.0,1.4,22.5,35.6,40.7,0,pendiente
+785,051104,Ayacucho,Vilcas Huaman,Concepcion,45.3,2194,10.7,22.8,11.2,95.3,0.5,20.6,65.6,82.1,0,pendiente
+786,200404,Piura,Morropon,La Matanza,45.3,17504,17.5,20.6,5.5,50.3,1.4,22.3,30.8,61.0,0,pendiente
+787,040802,Arequipa,La Union,Alca,45.2,1821,25.7,26.3,12.1,92.2,1.2,16.8,17.1,91.8,0,pendiente
+788,090405,Huancavelica,Castrovirreyna,Chupamarca,45.2,756,29.5,28.4,9.1,94.4,0.7,16.2,98.3,61.5,0,pendiente
+789,081306,Cusco,Urubamba,Ollantaytambo,45.2,10798,17.7,19.2,4.6,70.6,3.5,18.9,30.9,64.0,0,pendiente
+790,081205,Cusco,Quispicanchi,Ccatca,45.2,13760,4.9,28.2,3.2,88.2,0.7,22.3,19.9,61.0,0,pendiente
+791,210109,Puno,Puno,Mañazo,45.1,5207,23.5,26.9,9.0,18.0,4.2,17.9,45.2,61.0,0,pendiente
+792,120304,Junin,Chanchamayo,San Luis De Shuaro,45.1,4946,34.0,20.7,6.3,58.6,2.5,21.9,34.8,33.4,0,pendiente
+793,200805,Piura,Sechura,Vice,45.1,17664,12.2,18.1,8.5,18.0,4.5,26.2,14.9,54.9,0,pendiente
+794,110104,Ica,Ica,Ocucaje,45.1,7216,21.4,34.0,9.1,48.0,2.5,17.3,12.0,37.5,0,pendiente
+795,030404,Apurimac,Aymaraes,Chapimarca,45.0,2046,12.7,29.0,9.0,87.3,0.7,15.0,89.6,78.4,0,pendiente
+796,130808,La Libertad,Pataz,Parcoy,44.9,18865,11.8,13.3,2.2,39.3,8.6,32.5,15.8,26.2,0,pendiente
+797,060613,Cajamarca,Cutervo,Santo Tomas,44.9,7280,9.2,22.6,7.6,71.7,0.6,24.1,66.3,43.4,0,pendiente
+798,090102,Huancavelica,Huancavelica,Acobambilla,44.8,2177,10.6,27.0,10.6,90.6,0.6,18.4,83.1,59.1,0,pendiente
+799,080801,Cusco,Espinar,Espinar,44.8,38309,20.0,12.7,8.8,32.8,5.4,15.1,18.1,56.8,0,pendiente
+800,150123,Lima,Lima,Pachacamac,44.8,130016,40.5,18.6,0.9,9.3,4.7,18.7,10.7,0.0,0,pendiente
+801,131002,La Libertad,Santiago De Chuco,Angasmarca,44.8,4745,3.9,21.4,4.7,91.9,0.9,26.8,60.7,62.4,0,pendiente
+802,010103,Amazonas,Chachapoyas,Balsas,44.7,1428,57.8,11.6,5.9,73.6,1.5,21.5,56.7,40.2,0,pendiente
+803,051105,Ayacucho,Vilcas Huaman,Huambalpa,44.7,2049,19.7,22.0,6.6,96.3,0.6,22.9,44.7,79.9,0,pendiente
+804,021306,Ancash,Mariscal Luzuriaga,Llumpa,44.7,5598,2.6,34.1,4.6,95.1,0.2,19.7,35.6,70.0,0,pendiente
+805,050203,Ayacucho,Cangallo,Los Morochucos,44.7,10040,9.2,25.2,4.6,89.1,0.6,19.7,37.4,66.5,0,pendiente
+806,022004,Ancash,Yungay,Matacoto,44.7,1427,14.0,22.7,7.9,80.9,1.6,29.8,68.9,48.4,0,pendiente
+807,100604,Huanuco,Leoncio Prado,Jose Crespo Y Castillo,44.7,22545,29.6,7.8,5.1,59.7,3.1,22.4,26.8,37.9,0,pendiente
+808,150715,Lima,Huarochiri,San Andres De Tupicocha,44.6,1406,27.7,20.7,6.7,76.4,3.9,21.5,39.1,67.5,0,pendiente
+809,010109,Amazonas,Chachapoyas,La Jalca,44.6,4627,12.2,28.3,6.6,86.4,1.1,21.8,43.0,42.9,0,pendiente
+810,080702,Cusco,Chumbivilcas,Capacmarca,44.6,5118,14.7,21.5,9.2,84.6,0.5,21.7,33.6,70.6,0,pendiente
+811,030603,Apurimac,Chincheros,Cocharcas,44.5,2406,17.5,21.0,8.8,91.6,0.5,22.4,47.4,76.9,0,pendiente
+812,150709,Lima,Huarochiri,Huarochiri,44.5,2071,28.8,22.7,8.7,69.7,2.3,21.4,23.7,67.3,0,pendiente
+813,010518,Amazonas,Luya,San Jeronimo,44.5,726,27.4,24.9,6.9,89.8,1.2,20.4,83.0,63.2,0,pendiente
+814,040807,Arequipa,La Union,Quechualla,44.4,263,30.2,13.3,14.4,89.9,1.5,23.9,94.2,87.1,0,pendiente
+815,220204,San Martin,Bellavista,Huallaga,44.4,3081,21.4,13.1,5.1,72.7,2.2,27.6,61.3,61.0,0,pendiente
+816,220301,San Martin,El Dorado,San Jose De Sisa,44.4,16936,25.0,14.5,3.7,65.2,0.9,23.8,36.6,41.8,0,pendiente
+817,030505,Apurimac,Cotabambas,Mara,44.4,6423,8.7,24.2,5.5,90.5,0.7,22.8,25.4,74.9,0,pendiente
+818,190110,Pasco,Pasco,Ticlacayan,44.3,2894,35.2,19.1,8.5,68.8,1.5,19.5,47.5,50.3,0,pendiente
+819,120403,Junin,Jauja,Apata,44.3,5786,8.4,30.3,5.9,79.8,2.8,18.9,33.3,46.1,0,pendiente
+820,060403,Cajamarca,Chota,Chadin,44.3,3281,7.3,24.8,6.1,93.7,0.8,17.1,80.9,90.0,0,pendiente
+821,020508,Ancash,Bolognesi,Huallanca,44.2,6811,26.9,19.1,6.9,67.3,2.0,19.7,22.9,59.8,0,pendiente
+822,080603,Cusco,Canchis,Combapata,44.1,4206,41.0,23.2,5.2,72.4,1.0,15.0,26.2,61.0,0,pendiente
+823,050402,Ayacucho,Huanta,Ayahuanco,44.1,1748,18.9,22.7,6.3,91.4,0.1,25.2,33.7,93.2,0,pendiente
+824,120603,Junin,Satipo,Llaylla,44.1,5502,32.0,11.3,5.9,74.1,1.5,24.4,24.5,64.1,0,pendiente
+825,150119,Lima,Lima,Lurin,44.1,128697,28.3,14.2,0.8,2.9,7.7,22.2,2.0,0.0,0,pendiente
+826,090711,Huancavelica,Tayacaja,Pazos,44.1,4601,10.8,26.2,5.7,91.3,0.5,21.3,38.9,68.1,0,pendiente
+827,061202,Cajamarca,San Pablo,San Bernardino,44.0,3940,7.3,22.4,6.8,90.0,0.2,20.8,91.8,60.5,0,pendiente
+828,130108,La Libertad,Trujillo,Poroto,44.0,4394,11.3,28.4,7.4,56.2,4.5,21.4,25.0,44.1,0,pendiente
+829,060905,Cajamarca,San Ignacio,Namballe,44.0,10082,20.3,8.4,8.5,73.5,1.6,22.3,49.3,63.1,0,pendiente
+830,220905,San Martin,San Martin,Chipurana,44.0,2727,39.1,21.5,3.2,76.4,1.5,20.9,29.1,51.6,0,pendiente
+831,090609,Huancavelica,Huaytara,Quito-Arma,43.9,705,26.8,31.6,7.9,87.0,1.6,15.8,61.4,71.2,0,pendiente
+832,200606,Piura,Sullana,Miguel Checa,43.9,11015,37.4,17.4,5.9,33.7,2.1,23.2,15.3,34.0,0,pendiente
+833,040105,Arequipa,Arequipa,Characato,43.9,19824,76.9,9.8,1.1,15.8,5.7,14.4,1.1,3.5,0,pendiente
+834,120116,Junin,Huancayo,Huacrapuquio,43.9,1761,33.5,17.8,6.6,84.1,1.9,21.3,26.1,77.1,0,pendiente
+835,030506,Apurimac,Cotabambas,Challhuahuacho,43.8,15684,9.3,28.2,4.5,55.0,2.0,18.8,20.1,62.6,0,pendiente
+836,050602,Ayacucho,Lucanas,Aucara,43.8,2394,9.9,38.2,5.5,85.7,1.8,16.5,51.2,46.1,0,pendiente
+837,131005,La Libertad,Santiago De Chuco,Mollepata,43.8,2900,2.5,21.7,5.2,92.9,2.1,24.2,64.3,72.9,0,pendiente
+838,221001,San Martin,Tocache,Tocache,43.8,35946,38.0,11.0,2.3,41.1,3.2,21.0,20.7,11.0,0,pendiente
+839,101102,Huanuco,Yarowilca,Cahuac,43.8,1393,24.5,19.4,7.3,97.0,1.1,21.1,47.4,86.8,0,pendiente
+840,040410,Arequipa,Castilla,Pampacolca,43.8,2053,36.9,18.1,6.8,62.5,5.9,15.1,26.7,64.9,0,pendiente
+841,100503,Huanuco,Huamalies,Chavin De Pariarca,43.8,3824,10.3,30.8,5.0,95.0,0.4,20.2,50.3,47.5,0,pendiente
+842,061310,Cajamarca,Santa Cruz,Uticyacu,43.7,1153,33.9,32.2,2.3,82.6,1.0,14.8,87.5,43.1,0,pendiente
+843,090511,Huancavelica,Churcampa,Cosme,43.7,3718,23.6,21.4,4.7,92.6,0.8,24.1,47.2,27.4,0,pendiente
+844,100206,Huanuco,Ambo,San Francisco,43.7,1478,26.2,19.5,2.9,94.7,0.6,22.5,67.7,76.7,0,pendiente
+845,120708,Junin,Tarma,San Pedro De Cajas,43.6,2885,25.1,25.4,5.8,76.9,2.4,19.9,34.8,44.6,0,pendiente
+846,040519,Arequipa,Caylloma,Yanque,43.6,3309,31.1,17.0,16.1,56.4,2.0,16.7,28.0,65.9,0,pendiente
+847,021305,Ancash,Mariscal Luzuriaga,Llama,43.6,944,1.4,58.2,3.9,94.2,0.0,18.9,65.2,62.8,0,pendiente
+848,130604,La Libertad,Otuzco,Charat,43.6,3067,5.2,24.2,3.1,86.8,2.1,24.8,71.1,51.4,0,pendiente
+849,060902,Cajamarca,San Ignacio,Chirinos,43.6,16050,29.6,5.3,5.1,64.7,2.3,22.3,26.4,61.5,0,pendiente
+850,180203,Moquegua,General Sanchez Cerro,Coalaque,43.5,1078,77.7,16.0,4.3,67.5,2.3,9.6,43.9,49.4,0,pendiente
+851,040808,Arequipa,La Union,Sayla,43.5,397,9.1,27.0,9.6,80.5,1.5,28.0,71.1,94.7,0,pendiente
+852,081212,Cusco,Quispicanchi,Quiquijana,43.5,10003,10.0,21.3,6.3,81.0,1.2,18.9,44.7,61.7,0,pendiente
+853,040301,Arequipa,Caraveli,Caraveli,43.5,5965,39.8,19.9,3.7,24.0,6.0,22.6,5.9,19.4,0,pendiente
+854,060310,Cajamarca,Celendin,Sucre,43.5,5363,12.0,17.4,7.4,77.4,2.1,20.6,62.5,60.7,0,pendiente
+855,200408,Piura,Morropon,Santa Catalina De Mossa,43.5,3539,36.3,21.5,4.1,70.6,1.5,16.9,48.7,52.2,0,pendiente
+856,080304,Cusco,Anta,Chinchaypujio,43.4,3983,13.7,23.4,6.2,95.1,0.5,18.3,55.5,70.3,0,pendiente
+857,010121,Amazonas,Chachapoyas,Sonche,43.4,243,44.4,18.2,7.1,88.3,1.6,28.6,48.5,45.6,0,pendiente
+858,040309,Arequipa,Caraveli,Huanuhuanu,43.4,3903,34.6,19.0,4.4,23.2,8.1,23.8,14.9,17.5,0,pendiente
+859,180211,Moquegua,General Sanchez Cerro,Yunga,43.4,699,83.8,19.2,3.1,90.0,2.7,12.2,29.8,40.7,0,pendiente
+860,021503,Ancash,Pallasca,Conchucos,43.4,7290,16.7,23.3,3.6,90.4,0.9,20.0,42.8,42.2,0,pendiente
+861,100704,Huanuco,Marañon,La Morada,43.3,4486,23.9,13.3,7.2,58.6,3.7,22.8,33.8,63.6,0,pendiente
+862,030416,Apurimac,Aymaraes,Toraya,43.3,1382,6.1,42.2,4.7,88.8,0.6,17.2,52.1,73.5,0,pendiente
+863,021908,Ancash,Sihuas,Ragash,43.3,2124,17.2,15.3,8.8,96.7,0.6,22.2,70.0,74.1,0,pendiente
+864,060110,Cajamarca,Cajamarca,Matara,43.3,3701,1.1,19.5,10.0,86.5,1.9,23.8,53.2,65.6,0,pendiente
+865,030215,Apurimac,Andahuaylas,Santa Maria De Chicmo,43.3,8572,6.8,26.6,2.4,96.3,0.6,20.8,18.1,76.1,0,pendiente
+866,250307,Ucayali,Padre Abad,Boqueron,43.2,4685,37.3,10.7,4.9,45.0,4.2,26.2,24.2,36.2,0,pendiente
+867,060407,Cajamarca,Chota,Cochabamba,43.2,5525,34.1,7.0,6.4,80.9,0.8,19.0,66.1,65.5,0,pendiente
+868,021601,Ancash,Pomabamba,Pomabamba,43.2,14203,5.7,20.3,15.2,82.0,0.3,15.8,36.7,51.4,0,pendiente
+869,021207,Ancash,Huaylas,Pueblo Libre,43.2,5830,1.7,24.1,6.3,87.3,0.3,26.9,31.3,59.2,0,pendiente
+870,140114,Lambayeque,Chiclayo,Santa Rosa,43.1,13468,46.2,8.3,3.3,11.1,6.5,21.9,8.0,28.3,0,pendiente
+871,050803,Ayacucho,Paucar Del Sara Sara,Corculla,43.1,507,27.4,43.4,10.0,93.1,1.2,9.7,28.7,51.7,0,pendiente
+872,100601,Huanuco,Leoncio Prado,Rupa-Rupa,43.1,49306,35.7,16.3,2.3,31.9,3.2,18.6,8.0,8.7,0,pendiente
+873,090505,Huancavelica,Churcampa,La Merced,43.1,1026,22.5,29.8,6.9,85.4,3.1,19.0,26.0,63.8,0,pendiente
+874,050606,Ayacucho,Lucanas,Chipao,43.1,2478,23.0,28.4,8.2,81.0,1.5,15.3,46.0,53.3,0,pendiente
+875,060102,Cajamarca,Cajamarca,Asuncion,43.1,7251,3.6,16.6,8.5,91.8,0.8,18.8,79.9,64.3,0,pendiente
+876,120417,Junin,Jauja,Masma Chicche,43.0,664,3.3,45.6,5.2,92.7,1.4,21.3,39.4,63.9,0,pendiente
+877,130702,La Libertad,Pacasmayo,Guadalupe,43.0,45754,24.2,13.5,2.9,30.7,4.5,21.0,17.1,19.4,0,pendiente
+878,190208,Pasco,Daniel Alcides Carrion,Vilcabamba,43.0,1083,39.6,20.8,11.4,85.4,0.8,12.2,44.9,81.6,0,pendiente
+879,120431,Junin,Jauja,Sincos,43.0,3671,13.8,28.1,4.4,80.3,2.6,17.1,53.2,50.8,0,pendiente
+880,150608,Lima,Huaral,Pacaraos,43.0,623,54.5,16.1,5.8,73.5,2.6,14.6,87.7,50.8,0,pendiente
+881,060903,Cajamarca,San Ignacio,Huarango,42.9,18852,13.8,7.8,5.4,65.2,1.3,23.7,57.9,58.9,0,pendiente
+882,090724,Huancavelica,Tayacaja,Lambras,42.9,1667,16.2,27.6,6.1,86.7,1.1,22.0,67.3,41.1,0,pendiente
+883,240104,Tumbes,Tumbes,Pampas De Hospital,42.9,8128,31.1,31.9,4.3,24.8,1.8,18.3,21.4,32.4,0,pendiente
+884,030305,Apurimac,Antabamba,Oropesa,42.9,3076,13.5,24.4,9.4,80.6,0.5,19.7,53.8,63.9,0,pendiente
+885,090721,Huancavelica,Tayacaja,Roble,42.9,1268,17.8,20.2,11.8,91.5,0.0,31.4,35.4,51.0,0,pendiente
+886,150601,Lima,Huaral,Huaral,42.8,104986,29.0,12.3,1.1,22.6,6.1,20.1,5.6,4.2,0,pendiente
+887,240203,Tumbes,Contralmirante Villar,Canoas De Punta Sal,42.8,7517,39.4,18.8,4.0,17.3,4.9,24.2,5.4,18.1,0,pendiente
+888,040405,Arequipa,Castilla,Chilcaymarca,42.8,1191,51.9,13.7,9.8,68.1,3.9,18.1,24.4,40.8,0,pendiente
+889,020110,Ancash,Huaraz,Pariacoto,42.8,5062,14.5,19.0,8.2,68.4,1.3,24.8,34.5,56.4,0,pendiente
+890,090720,Huancavelica,Tayacaja,Andaymarca,42.7,2377,13.6,30.9,6.2,88.2,0.6,21.3,39.8,49.3,0,pendiente
+891,051107,Ayacucho,Vilcas Huaman,Saurama,42.7,1098,43.4,24.7,6.6,97.8,0.0,13.2,25.2,92.1,0,pendiente
+892,030408,Apurimac,Aymaraes,Justo Apu Sahuaraura,42.7,838,18.5,22.8,11.1,91.9,0.6,19.2,78.4,73.3,0,pendiente
+893,120702,Junin,Tarma,Acobamba,42.7,9981,15.6,16.7,1.6,64.0,5.0,20.7,33.5,46.7,0,pendiente
+894,100510,Huanuco,Huamalies,Singa,42.7,2471,1.1,30.4,6.3,97.6,0.3,17.8,63.8,86.5,0,pendiente
+895,200505,Piura,Paita,La Huaca,42.7,14376,30.0,19.4,10.2,23.1,1.5,20.4,6.5,46.8,0,pendiente
+896,180105,Moquegua,Mariscal Nieto,San Cristobal,42.7,1328,34.1,12.1,10.9,83.7,3.8,20.9,12.8,72.1,0,pendiente
+897,250305,Ucayali,Padre Abad,Alexander Von Humboldt,42.7,6308,10.7,17.2,8.2,28.7,5.7,28.7,22.4,38.3,0,pendiente
+898,160503,Loreto,Requena,Capelo,42.6,2509,12.3,28.7,5.4,81.5,1.6,22.8,39.8,49.5,0,pendiente
+899,010701,Amazonas,Utcubamba,Bagua Grande,42.6,52945,15.4,10.0,3.0,52.6,2.3,21.9,30.9,40.9,0,pendiente
+900,021301,Ancash,Mariscal Luzuriaga,Piscobamba,42.6,3291,3.7,45.3,3.2,89.0,0.8,12.8,40.1,57.9,0,pendiente
+901,120204,Junin,Concepcion,Chambara,42.6,2544,4.0,28.3,4.7,89.7,2.1,21.3,64.5,51.6,0,pendiente
+902,050201,Ayacucho,Cangallo,Cangallo,42.6,7576,12.2,28.7,5.4,76.5,0.8,14.2,49.7,60.2,0,pendiente
+903,230106,Tacna,Tacna,Pachia,42.5,2301,35.4,15.7,11.3,46.9,5.8,19.8,20.6,30.9,0,pendiente
+904,250101,Ucayali,Coronel Portillo,Calleria,42.5,156665,25.0,13.8,5.3,19.5,4.2,21.6,9.0,0.0,0,pendiente
+905,130809,La Libertad,Pataz,Pataz,42.5,7924,8.6,11.4,2.7,46.5,9.2,28.1,22.3,45.1,0,pendiente
+906,120104,Junin,Huancayo,Carhuacallanga,42.5,517,10.3,12.3,10.7,92.0,4.6,37.9,52.5,85.6,0,pendiente
+907,150607,Lima,Huaral,Lampian,42.4,545,47.3,29.8,4.3,77.3,2.4,17.9,18.2,55.2,0,pendiente
+908,150204,Lima,Barranca,Supe,42.4,26656,23.6,15.7,5.0,31.3,4.8,21.7,12.3,10.7,0,pendiente
+909,040503,Arequipa,Caylloma,Cabanaconde,42.4,3043,27.3,18.9,9.1,50.7,4.3,16.6,19.4,78.7,0,pendiente
+910,010203,Amazonas,Bagua,Copallin,42.3,4582,35.8,9.2,6.1,77.3,0.8,21.1,47.7,56.1,0,pendiente
+911,021406,Ancash,Ocros,Congas,42.3,749,11.6,22.2,14.2,82.8,2.9,23.4,32.3,77.3,0,pendiente
+912,220101,San Martin,Moyobamba,Moyobamba,42.3,87608,21.5,10.0,2.5,41.7,3.9,20.9,30.3,6.1,0,pendiente
+913,220502,San Martin,Lamas,Alonso De Alvarado,42.3,14707,12.2,7.3,4.8,74.6,1.3,24.8,47.0,65.6,0,pendiente
+914,021801,Ancash,Santa,Chimbote,42.3,222225,21.1,11.9,2.5,15.9,6.2,21.0,24.2,0.0,0,pendiente
+915,021809,Ancash,Santa,Nuevo Chimbote,42.3,184915,35.3,17.4,1.7,15.6,4.7,16.7,2.8,0.0,0,pendiente
+916,090112,Huancavelica,Huancavelica,Moya,42.2,1167,8.0,33.8,10.1,76.5,1.5,18.4,59.7,61.1,0,pendiente
+917,030504,Apurimac,Cotabambas,Haquira,42.2,8531,5.6,18.9,6.5,87.9,1.2,16.7,50.4,80.8,0,pendiente
+918,050108,Ayacucho,Huamanga,Quinua,42.2,5614,5.1,16.2,11.8,92.0,1.2,22.4,25.4,69.6,0,pendiente
+919,090722,Huancavelica,Tayacaja,Pichos,42.1,2066,30.1,17.0,5.1,91.4,0.6,20.2,51.6,64.8,0,pendiente
+920,030107,Apurimac,Abancay,Pichirhua,42.1,3192,18.8,23.2,5.6,83.5,1.2,14.6,90.2,51.2,0,pendiente
+921,050708,Ayacucho,Parinacochas,Upahuacho,42.1,1197,16.9,24.3,12.1,95.5,0.6,13.8,91.5,64.4,0,pendiente
+922,151010,Lima,Yauyos,Cochas,42.1,188,87.9,11.5,14.3,78.0,2.1,10.2,16.5,79.1,0,pendiente
+923,150503,Lima,Cañete,Calango,42.0,2319,20.1,31.8,6.4,30.9,6.7,19.7,7.2,38.6,0,pendiente
+924,151018,Lima,Yauyos,Laraos,42.0,569,81.3,13.9,2.8,88.4,4.4,11.8,23.6,47.9,0,pendiente
+925,060201,Cajamarca,Cajabamba,Cajabamba,42.0,35736,7.4,15.9,5.9,55.1,2.3,21.4,20.3,42.9,0,pendiente
+926,130205,La Libertad,Ascope,Paijan,41.9,28951,27.5,14.1,4.3,30.2,5.1,21.8,4.9,4.4,0,pendiente
+927,060107,Cajamarca,Cajamarca,Llacanora,41.9,6897,16.7,22.3,4.9,80.6,2.3,18.7,29.1,41.9,0,pendiente
+928,050403,Ayacucho,Huanta,Huamanguilla,41.9,4518,2.7,18.4,13.1,93.6,0.7,19.4,34.1,83.7,0,pendiente
+929,151001,Lima,Yauyos,Yauyos,41.9,1490,61.9,16.2,2.4,63.9,3.1,13.8,17.0,66.4,0,pendiente
+930,061203,Cajamarca,San Pablo,San Luis,41.9,870,2.9,40.2,5.4,83.9,0.3,20.0,72.0,67.4,0,pendiente
+931,081106,Cusco,Paucartambo,Kosñipata,41.8,7236,11.8,17.3,5.5,58.6,4.0,25.8,18.8,42.2,0,pendiente
+932,220705,San Martin,Picota,Pucacaca,41.8,3524,42.3,16.2,4.3,60.7,2.2,19.7,26.6,43.9,0,pendiente
+933,060606,Cajamarca,Cutervo,Pimpingos,41.8,5282,22.2,5.6,9.9,75.3,0.8,23.2,72.0,50.9,0,pendiente
+934,021902,Ancash,Sihuas,Acobamba,41.8,1633,3.6,22.5,14.6,98.4,1.3,20.7,29.5,96.4,0,pendiente
+935,050707,Ayacucho,Parinacochas,San Francisco De Ravacayco,41.8,569,26.4,26.9,5.5,81.1,0.9,22.3,64.6,65.7,0,pendiente
+936,140102,Lambayeque,Chiclayo,Chongoyape,41.8,20289,18.9,17.0,5.4,38.6,1.6,21.5,31.5,44.2,0,pendiente
+937,061106,Cajamarca,San Miguel,La Florida,41.8,1981,45.3,7.3,5.1,76.7,1.1,20.0,71.6,54.4,0,pendiente
+938,060906,Cajamarca,San Ignacio,San Jose De Lourdes,41.7,18458,17.1,5.3,2.0,59.3,1.5,25.3,66.7,50.2,0,pendiente
+939,021202,Ancash,Huaylas,Huallanca,41.7,957,31.0,17.1,6.1,75.4,0.9,25.9,56.8,60.6,0,pendiente
+940,151016,Lima,Yauyos,Huantan,41.7,599,64.3,15.5,0.9,81.4,4.8,9.9,14.4,76.7,0,pendiente
+941,100317,Huanuco,Dos De Mayo,Ripan,41.7,5360,11.7,22.5,8.5,76.3,0.8,19.1,42.8,58.8,0,pendiente
+942,150810,Lima,Huaura,Santa Maria,41.6,42231,35.0,16.7,1.9,22.9,4.6,17.3,6.1,2.0,0,pendiente
+943,110504,Ica,Pisco,Independencia,41.6,16493,14.8,25.2,5.2,32.5,3.7,20.8,16.5,19.7,0,pendiente
+944,060612,Cajamarca,Cutervo,Santo Domingo De La Capilla,41.5,4504,17.0,6.3,5.7,83.5,0.7,24.8,83.9,62.7,0,pendiente
+945,081003,Cusco,Paruro,Ccapi,41.5,3075,13.9,19.0,8.1,91.4,0.6,19.3,45.2,78.8,0,pendiente
+946,050515,Ayacucho,La Mar,Patibamba,41.5,2251,32.7,15.9,12.2,81.7,0.7,18.5,30.3,54.5,0,pendiente
+947,030206,Apurimac,Andahuaylas,Huayana,41.5,737,49.8,9.4,7.1,95.7,0.4,19.3,43.4,92.6,0,pendiente
+948,240302,Tumbes,Zarumilla,Aguas Verdes,41.5,18903,25.5,17.3,2.6,10.4,6.7,21.9,6.4,17.9,0,pendiente
+949,130401,La Libertad,Chepen,Chepen,41.5,50962,20.3,13.1,2.3,24.7,5.8,19.0,17.6,16.9,0,pendiente
+950,030301,Apurimac,Antabamba,Antabamba,41.4,3527,27.0,25.3,6.8,74.4,0.7,15.8,30.0,58.9,0,pendiente
+951,130304,La Libertad,Bolivar,Longotea,41.4,2744,15.8,23.8,12.0,71.2,2.1,19.0,31.0,48.6,0,pendiente
+952,010703,Amazonas,Utcubamba,Cumba,41.4,7739,22.7,8.1,6.4,76.4,0.9,22.6,59.1,45.9,0,pendiente
+953,150701,Lima,Huarochiri,Matucana,41.4,4433,31.3,18.5,13.1,33.0,2.5,17.5,23.0,51.6,0,pendiente
+954,090406,Huancavelica,Castrovirreyna,Cocas,41.4,670,22.2,30.3,13.4,87.3,0.3,15.6,53.0,63.8,0,pendiente
+955,020701,Ancash,Carlos Fermin Fitzcarrald,San Luis,41.4,8776,8.1,23.5,3.9,90.0,1.0,16.2,45.1,61.4,0,pendiente
+956,110202,Ica,Chincha,Alto Laran,41.4,10872,26.2,22.5,3.5,34.6,3.9,20.9,16.3,16.7,0,pendiente
+957,090704,Huancavelica,Tayacaja,Ahuaycha,41.4,4442,17.9,16.0,4.8,82.9,0.4,25.0,51.3,46.3,0,pendiente
+958,030702,Apurimac,Grau,Curpahuasi,41.3,2098,15.3,22.8,7.4,95.0,0.9,15.9,69.3,66.2,0,pendiente
+959,190105,Pasco,Pasco,Ninacaca,41.3,4090,31.9,16.1,13.0,31.4,1.8,17.7,41.4,59.0,0,pendiente
+960,140113,Lambayeque,Chiclayo,Reque,41.3,20578,31.8,18.9,3.8,19.7,3.5,20.1,15.5,13.3,0,pendiente
+961,080403,Cusco,Calca,Lamay,41.3,5278,16.1,17.1,6.4,71.4,1.4,19.3,58.5,60.8,0,pendiente
+962,130106,La Libertad,Trujillo,Laredo,41.2,51489,18.0,16.2,1.5,22.7,6.6,19.4,13.9,1.1,0,pendiente
+963,100602,Huanuco,Leoncio Prado,Daniel Alomias Robles,41.2,4976,33.2,5.7,5.5,69.2,1.2,25.7,39.9,49.6,0,pendiente
+964,130811,La Libertad,Pataz,Santiago De Challas,41.2,2056,7.5,21.4,10.7,92.7,1.9,19.5,41.9,71.6,0,pendiente
+965,180206,Moquegua,General Sanchez Cerro,Lloque,41.2,520,93.3,11.5,1.9,88.8,3.5,14.0,18.1,73.6,0,pendiente
+966,090206,Huancavelica,Acobamba,Paucara,41.2,12411,6.5,19.5,6.3,83.2,0.2,22.6,42.8,30.8,0,pendiente
+967,050405,Ayacucho,Huanta,Luricocha,41.2,7986,3.8,22.6,7.7,82.2,0.8,19.6,27.5,67.7,0,pendiente
+968,090401,Huancavelica,Castrovirreyna,Castrovirreyna,41.2,2888,18.3,33.2,7.6,69.0,1.0,15.9,40.2,38.9,0,pendiente
+969,220201,San Martin,Bellavista,Bellavista,41.2,20603,24.6,16.2,3.3,48.6,3.1,21.1,19.8,14.1,0,pendiente
+970,080602,Cusco,Canchis,Checacupe,41.1,4699,21.4,18.0,8.3,68.1,1.4,17.7,34.7,69.5,0,pendiente
+971,220511,San Martin,Lamas,Zapatero,41.1,6405,32.3,9.7,2.1,68.6,0.6,21.7,58.1,55.6,0,pendiente
+972,130306,La Libertad,Bolivar,Ucuncha,41.1,876,8.9,22.2,7.8,90.0,5.1,18.4,51.0,75.2,0,pendiente
+973,051108,Ayacucho,Vilcas Huaman,Vischongo,41.0,5016,16.3,17.6,6.3,93.4,0.6,19.9,33.4,62.9,0,pendiente
+974,040506,Arequipa,Caylloma,Coporaque,41.0,2172,25.4,22.8,10.3,58.4,2.5,19.2,7.5,69.7,0,pendiente
+975,120211,Junin,Concepcion,Mito,41.0,1741,60.5,14.4,4.2,74.6,3.0,14.8,11.0,40.5,0,pendiente
+976,020904,Ancash,Corongo,Cusca,41.0,3094,11.8,12.2,3.2,92.9,1.1,21.4,97.4,77.8,0,pendiente
+977,022001,Ancash,Yungay,Yungay,41.0,24497,5.0,20.7,4.1,66.4,2.0,23.3,14.8,24.5,0,pendiente
+978,030606,Apurimac,Chincheros,Ongoy,41.0,3141,3.6,32.0,8.5,87.7,0.5,18.3,44.3,47.7,0,pendiente
+979,220603,San Martin,Mariscal Caceres,Huicungo,41.0,9599,17.2,9.6,3.7,66.9,1.5,23.6,46.8,63.7,0,pendiente
+980,020103,Ancash,Huaraz,Colcabamba,40.9,383,39.5,19.2,2.9,71.7,3.1,26.1,45.1,57.8,0,pendiente
+981,230103,Tacna,Tacna,Calana,40.9,5527,19.8,17.0,11.6,41.0,7.8,15.8,24.0,18.1,0,pendiente
+982,050404,Ayacucho,Huanta,Iguain,40.9,3194,12.3,16.6,10.6,91.3,0.4,22.5,19.8,79.4,0,pendiente
+983,080206,Cusco,Acomayo,Rondocan,40.9,1838,16.3,17.7,4.8,93.4,1.4,17.6,72.0,86.7,0,pendiente
+984,010108,Amazonas,Chachapoyas,Huancas,40.8,1313,44.0,5.1,4.2,83.9,3.7,30.1,27.0,27.6,0,pendiente
+985,081104,Cusco,Paucartambo,Colquepata,40.8,7677,2.8,22.4,3.3,92.9,0.7,22.2,35.6,57.7,0,pendiente
+986,120112,Junin,Huancayo,Colca,40.8,1412,11.2,27.1,6.1,88.3,3.5,16.6,39.2,72.8,0,pendiente
+987,021209,Ancash,Huaylas,Santo Toribio,40.8,1217,16.8,33.8,1.5,91.6,0.7,20.5,32.6,66.1,0,pendiente
+988,200705,Piura,Talara,Los Organos,40.8,11581,44.2,13.2,4.4,8.3,5.0,21.1,2.0,20.3,0,pendiente
+989,050501,Ayacucho,La Mar,San Miguel,40.8,8172,11.8,20.9,9.4,77.8,0.8,18.2,26.9,50.0,0,pendiente
+990,120108,Junin,Huancayo,Chongos Alto,40.8,1429,29.0,13.1,7.0,82.0,2.5,24.0,9.9,80.9,0,pendiente
+991,151029,Lima,Yauyos,Tauripampa,40.7,292,30.6,13.4,12.7,85.5,1.7,34.4,29.0,73.9,0,pendiente
+992,060415,Cajamarca,Chota,Querocoto,40.7,7688,6.7,15.6,2.5,81.4,1.1,19.3,74.8,73.2,0,pendiente
+993,240102,Tumbes,Tumbes,Corrales,40.7,26094,40.5,15.9,2.3,16.4,3.1,17.8,11.8,19.5,0,pendiente
+994,090312,Huancavelica,Angaraes,Secclla,40.7,3141,7.5,22.5,10.8,84.0,0.2,22.0,29.4,66.0,0,pendiente
+995,170101,Madre De Dios,Tambopata,Tambopata,40.7,97288,18.8,15.6,1.4,8.8,6.1,20.2,8.3,4.6,0,pendiente
+996,220710,San Martin,Picota,Tres Unidos,40.7,4663,27.1,5.5,5.7,70.7,3.4,23.3,40.7,49.6,0,pendiente
+997,120121,Junin,Huancayo,Huayucachi,40.7,13015,17.0,14.9,3.0,64.2,5.2,17.1,14.8,47.8,0,pendiente
+998,200402,Piura,Morropon,Buenos Aires,40.6,9345,15.6,26.7,4.0,36.6,1.7,21.3,15.4,54.9,0,pendiente
+999,080408,Cusco,Calca,Yanatile,40.6,7204,23.3,8.7,4.9,78.6,1.5,17.2,52.7,75.4,0,pendiente
+1000,060806,Cajamarca,Jaen,Las Pirias,40.5,4255,30.7,4.4,3.8,68.8,1.3,22.6,84.9,50.5,0,pendiente
+1001,060402,Cajamarca,Chota,Anguia,40.5,2983,14.9,11.3,5.4,92.2,0.5,21.1,78.4,77.6,0,pendiente
+1002,151028,Lima,Yauyos,Tanta,40.5,345,50.0,11.8,11.0,81.2,1.7,22.2,13.0,98.6,0,pendiente
+1003,050806,Ayacucho,Paucar Del Sara Sara,Oyolo,40.4,767,24.4,25.6,12.0,80.3,0.8,21.7,27.4,55.1,0,pendiente
+1004,221002,San Martin,Tocache,Nuevo Progreso,40.4,13293,16.4,10.8,5.4,65.8,3.0,22.4,28.7,34.7,0,pendiente
+1005,060108,Cajamarca,Cajamarca,Los Baños Del Inca,40.4,61070,11.5,15.8,3.0,53.9,3.4,17.2,23.0,14.9,0,pendiente
+1006,030703,Apurimac,Grau,Gamarra,40.4,2880,1.9,18.1,4.2,91.2,0.1,21.9,85.9,82.3,0,pendiente
+1007,100502,Huanuco,Huamalies,Arancay,40.4,1228,6.7,22.1,5.6,95.4,1.0,21.3,79.7,74.9,0,pendiente
+1008,200405,Piura,Morropon,Morropon,40.4,17343,16.8,19.9,4.1,40.9,2.0,19.0,26.5,49.2,0,pendiente
+1009,050615,Ayacucho,Lucanas,San Cristobal,40.3,1358,9.5,30.9,11.4,95.7,0.9,15.8,37.5,61.9,0,pendiente
+1010,120709,Junin,Tarma,Tapo,40.3,5099,6.9,15.0,1.9,82.4,3.1,26.6,23.5,64.2,0,pendiente
+1011,150732,Lima,Huarochiri,Surco,40.3,1663,38.0,19.7,10.8,41.6,3.8,16.8,25.4,44.8,0,pendiente
+1012,060112,Cajamarca,Cajamarca,San Juan,40.3,4227,11.6,12.7,7.3,84.3,0.7,23.1,67.1,53.3,0,pendiente
+1013,220804,San Martin,Rioja,Nueva Cajamarca,40.2,51045,6.1,9.7,2.9,53.6,4.2,23.8,19.4,19.3,0,pendiente
+1014,221003,San Martin,Tocache,Polvora,40.1,12432,16.3,12.4,4.8,53.1,2.2,23.9,47.1,27.4,0,pendiente
+1015,021602,Ancash,Pomabamba,Huayllan,40.1,2732,1.7,36.8,2.9,94.5,0.2,18.8,38.0,54.6,0,pendiente
+1016,200104,Piura,Piura,Castilla,40.1,191177,25.1,13.6,2.7,19.9,4.2,18.6,12.0,0.0,0,pendiente
+1017,030611,Apurimac,Chincheros,Los Chankas,40.1,1543,19.9,14.2,8.3,89.5,1.5,25.4,43.3,49.3,0,pendiente
+1018,060901,Cajamarca,San Ignacio,San Ignacio,40.1,39508,20.0,6.6,1.9,49.8,1.9,20.7,40.8,42.9,0,pendiente
+1019,150127,Lima,Lima,Punta Negra,40.0,10528,38.5,19.2,2.6,13.7,6.3,19.0,3.4,0.0,0,pendiente
+1020,190106,Pasco,Pasco,Pallanchacra,40.0,1895,21.8,23.5,7.6,83.4,1.4,13.8,40.4,78.7,0,pendiente
+1021,090709,Huancavelica,Tayacaja,Huaribamba,40.0,3101,7.5,18.9,4.4,86.6,0.9,25.2,57.2,50.8,0,pendiente
+1022,110201,Ica,Chincha,Chincha Alta,40.0,79615,18.2,10.3,2.8,15.3,7.2,20.3,1.9,0.0,0,pendiente
+1023,080307,Cusco,Anta,Mollepata,39.9,3039,27.7,15.6,5.6,70.3,2.4,17.3,40.5,63.3,0,pendiente
+1024,030601,Apurimac,Chincheros,Chincheros,39.9,7274,4.5,21.2,9.3,81.5,0.9,19.8,21.1,59.6,0,pendiente
+1025,200504,Piura,Paita,Colan,39.9,16801,26.2,11.5,8.0,23.1,2.7,20.4,2.8,61.2,0,pendiente
+1026,050502,Ayacucho,La Mar,Anco,39.9,8679,5.9,21.0,5.4,82.3,0.7,22.1,21.2,54.1,0,pendiente
+1027,151031,Lima,Yauyos,Tupe,39.9,457,44.1,13.8,4.5,88.9,3.7,16.3,48.3,76.1,0,pendiente
+1028,120427,Junin,Jauja,Ricran,39.8,1039,5.8,27.6,3.8,93.0,2.6,19.1,63.0,71.2,0,pendiente
+1029,022002,Ancash,Yungay,Cascapara,39.8,1510,1.0,26.3,5.9,91.2,0.2,27.2,66.9,35.3,0,pendiente
+1030,030707,Apurimac,Grau,Pataypampa,39.7,840,15.5,21.1,8.6,97.0,0.2,17.9,93.8,72.3,0,pendiente
+1031,050702,Ayacucho,Parinacochas,Chumpi,39.7,1998,15.3,25.3,5.0,88.7,1.4,18.7,34.0,64.5,0,en investigación
+1032,140120,Lambayeque,Chiclayo,Tuman,39.6,29419,44.3,5.0,2.5,26.4,2.8,20.7,14.0,15.8,0,pendiente
+1033,090115,Huancavelica,Huancavelica,Pilchaca,39.6,675,24.8,17.4,15.6,92.9,2.2,14.6,40.6,74.5,0,pendiente
+1034,060413,Cajamarca,Chota,Paccha,39.6,4271,7.4,15.9,4.5,82.0,1.6,20.9,52.6,77.0,0,pendiente
+1035,061309,Cajamarca,Santa Cruz,Sexi,39.5,300,28.6,24.8,16.0,74.4,0.7,21.0,36.4,57.9,0,pendiente
+1036,170302,Madre De Dios,Tahuamanu,Iberia,39.5,5335,27.6,21.1,4.9,28.7,3.6,19.5,30.0,33.7,0,pendiente
+1037,030220,Apurimac,Andahuaylas,Jose Maria Arguedas,39.5,4554,1.9,28.2,3.7,94.1,0.3,23.9,5.5,60.5,0,pendiente
+1038,030502,Apurimac,Cotabambas,Cotabambas,39.5,3830,9.4,21.9,7.4,91.3,0.5,17.8,32.7,72.2,0,pendiente
+1039,020903,Ancash,Corongo,Bambas,39.5,404,9.1,47.7,3.8,95.0,1.5,19.1,28.1,51.1,0,pendiente
+1040,051007,Ayacucho,Victor Fajardo,Colca,39.5,1331,15.3,19.5,18.7,89.8,1.7,14.3,27.3,71.1,0,pendiente
+1041,140115,Lambayeque,Chiclayo,Saña,39.5,13387,23.2,16.0,5.7,33.1,1.2,23.8,27.6,27.5,0,pendiente
+1042,040809,Arequipa,La Union,Tauria,39.4,275,30.6,17.4,18.2,76.2,2.2,15.4,45.9,82.8,0,pendiente
+1043,230301,Tacna,Jorge Basadre,Locumba,39.4,2628,59.0,7.9,11.9,34.4,3.9,12.5,6.1,50.0,0,pendiente
+1044,120306,Junin,Chanchamayo,Vitoc,39.4,2169,20.9,13.6,7.2,72.9,2.7,20.4,62.6,47.9,0,pendiente
+1045,120120,Junin,Huancayo,Huasicancha,39.4,862,13.6,22.7,13.0,84.4,3.4,20.0,30.1,50.6,0,pendiente
+1046,150304,Lima,Cajatambo,Huancapon,39.4,859,27.3,17.4,4.2,92.6,3.0,14.3,66.7,79.4,0,pendiente
+1047,021302,Ancash,Mariscal Luzuriaga,Casca,39.4,3827,0.5,30.9,1.9,96.2,0.1,17.9,39.5,69.4,0,pendiente
+1048,101002,Huanuco,Lauricocha,Baños,39.3,1959,16.2,16.8,14.2,80.3,1.5,14.0,54.1,74.3,0,pendiente
+1049,090304,Huancavelica,Angaraes,Ccochaccasa,39.3,3693,20.8,21.9,2.6,73.3,0.6,21.0,57.1,34.3,0,pendiente
+1050,230403,Tacna,Tarata,Estique,39.3,174,8.4,11.4,10.8,66.7,5.7,27.3,100.0,64.3,0,pendiente
+1051,190303,Pasco,Oxapampa,Huancabamba,39.3,7072,16.0,10.1,2.6,65.2,2.2,27.1,42.9,38.0,0,pendiente
+1052,150605,Lima,Huaral,Chancay,39.3,67222,22.9,11.9,1.8,23.0,5.0,20.1,3.6,0.0,0,pendiente
+1053,021906,Ancash,Sihuas,Huayllabamba,39.2,3179,16.0,17.6,5.9,96.5,0.5,15.3,68.6,64.0,0,pendiente
+1054,040312,Arequipa,Caraveli,Quicacha,39.2,2378,17.9,27.7,4.6,40.9,5.7,22.7,10.4,22.1,0,pendiente
+1055,090201,Huancavelica,Acobamba,Acobamba,39.2,9345,7.3,28.5,3.5,71.6,0.5,17.9,35.9,37.7,0,pendiente
+1056,030103,Apurimac,Abancay,Circa,39.2,1913,7.3,16.7,10.8,92.6,0.7,15.2,90.6,79.1,0,pendiente
+1057,130206,La Libertad,Ascope,Razuri,39.2,9909,37.4,15.0,3.3,22.3,5.1,20.8,9.3,4.8,0,pendiente
+1058,080918,Cusco,La Convencion,Union Asháninka,39.1,7224,11.7,8.3,7.7,53.5,4.5,27.9,12.7,37.1,0,pendiente
+1059,100402,Huanuco,Huacaybamba,Canchabamba,39.1,2723,6.3,21.0,5.4,97.9,0.2,17.4,76.5,68.5,0,pendiente
+1060,120902,Junin,Chupaca,Ahuac,39.1,7866,12.9,21.3,2.6,70.4,3.9,17.0,29.9,35.1,0,pendiente
+1061,060603,Cajamarca,Cutervo,Choros,39.1,3087,26.0,7.0,10.6,71.8,0.5,21.7,61.4,51.3,0,pendiente
+1062,030307,Apurimac,Antabamba,Sabaino,39.1,1561,16.6,18.5,15.6,77.8,0.4,21.7,27.2,57.8,0,pendiente
+1063,021004,Ancash,Huari,Chavin De Huantar,39.1,8019,3.1,21.1,3.8,84.4,0.8,21.7,30.8,55.6,0,pendiente
+1064,021506,Ancash,Pallasca,Lacabamba,39.1,495,28.0,14.0,7.3,98.9,0.4,26.2,43.1,77.6,0,pendiente
+1065,100401,Huanuco,Huacaybamba,Huacaybamba,39.1,5328,8.8,14.3,10.6,88.5,1.6,16.4,41.2,65.5,0,pendiente
+1066,040304,Arequipa,Caraveli,Atiquipa,39.1,799,69.3,13.3,4.5,15.0,7.0,18.6,3.6,25.5,0,pendiente
+1067,100505,Huanuco,Huamalies,Jircan,39.1,1276,16.0,21.6,8.8,92.2,0.9,15.2,56.9,80.4,0,pendiente
+1068,050621,Ayacucho,Lucanas,Santa Lucia,39.0,1366,23.4,26.0,3.6,52.2,4.3,21.2,42.4,28.3,0,pendiente
+1069,030108,Apurimac,Abancay,San Pedro De Cachora,39.0,2161,8.1,24.8,6.8,90.3,0.6,18.0,42.9,75.2,0,pendiente
+1070,211306,Puno,Yunguyo,Tinicachi,39.0,513,8.4,22.7,6.5,43.9,9.7,27.8,38.6,50.2,0,pendiente
+1071,120809,Junin,Yauli,Suitucancha,39.0,1141,39.3,14.6,15.3,30.3,1.5,20.4,35.2,58.7,0,pendiente
+1072,050909,Ayacucho,Sucre,San Salvador De Quije,39.0,1066,14.3,16.7,7.5,95.1,0.3,20.8,77.9,73.7,0,pendiente
+1073,200607,Piura,Sullana,Querecotillo,39.0,27357,10.4,16.0,2.1,27.6,1.7,21.4,38.1,56.5,0,pendiente
+1074,151004,Lima,Yauyos,Ayaviri,38.9,417,89.5,6.3,3.0,84.2,2.6,20.6,5.0,64.4,0,pendiente
+1075,020606,Ancash,Carhuaz,Marcara,38.9,10008,2.3,19.6,5.4,84.1,0.8,23.8,13.1,47.9,0,pendiente
+1076,211304,Puno,Yunguyo,Cuturapi,38.9,1296,2.9,35.8,3.1,26.7,6.3,17.4,53.5,67.6,0,pendiente
+1077,220510,San Martin,Lamas,Tabalosos,38.9,15215,10.9,11.9,2.8,71.2,1.6,22.9,33.6,42.7,0,pendiente
+1078,030216,Apurimac,Andahuaylas,Talavera,38.9,20843,13.1,18.2,2.2,68.6,2.0,16.1,30.1,37.6,0,pendiente
+1079,050408,Ayacucho,Huanta,Llochegua,38.8,11398,13.1,5.2,2.5,71.4,1.4,22.4,49.2,78.1,0,pendiente
+1080,090408,Huancavelica,Castrovirreyna,Huamatambo,38.8,387,14.7,24.6,8.6,91.0,0.8,26.0,63.3,49.2,0,pendiente
+1081,080608,Cusco,Canchis,Tinta,38.8,4724,21.6,23.0,4.8,76.3,2.1,12.4,21.0,60.3,0,pendiente
+1082,230201,Tacna,Candarave,Candarave,38.7,1987,47.2,16.2,5.8,45.5,2.0,14.8,38.9,55.5,0,pendiente
+1083,120418,Junin,Jauja,Molinos,38.7,1343,6.5,23.2,3.8,91.5,2.3,20.3,56.2,71.2,0,pendiente
+1084,240101,Tumbes,Tumbes,Tumbes,38.7,111473,20.6,9.4,1.5,7.0,6.0,18.1,29.7,0.0,0,pendiente
+1085,230401,Tacna,Tarata,Tarata,38.7,2927,19.1,14.5,11.4,44.2,3.4,21.9,26.6,52.6,0,pendiente
+1086,061108,Cajamarca,San Miguel,Nanchoc,38.6,1281,18.6,18.1,8.8,65.8,0.6,22.3,63.5,64.7,0,pendiente
+1087,130705,La Libertad,Pacasmayo,San Jose,38.5,15000,14.0,20.0,3.9,38.4,2.5,20.5,11.8,44.7,0,pendiente
+1088,120119,Junin,Huancayo,Huancan,38.5,27640,19.4,9.4,1.2,54.7,5.0,19.2,2.8,30.1,0,pendiente
+1089,090707,Huancavelica,Tayacaja,Huachocolpa,38.5,2044,4.9,27.4,3.3,93.8,0.8,22.3,33.7,61.2,0,pendiente
+1090,120901,Junin,Chupaca,Chupaca,38.5,22152,5.1,24.9,1.7,52.0,5.3,16.3,7.1,17.9,0,pendiente
+1091,050509,Ayacucho,La Mar,Samugari,38.5,7797,15.8,7.6,8.9,77.0,1.7,19.3,26.7,68.1,0,pendiente
+1092,150508,Lima,Cañete,Lunahuana,38.4,4810,18.5,24.0,4.7,32.8,3.0,21.4,12.8,49.4,0,pendiente
+1093,120422,Junin,Jauja,Paca,38.4,921,13.8,31.0,3.2,88.0,3.5,19.0,19.3,56.4,0,pendiente
+1094,220104,San Martin,Moyobamba,Jepelacio,38.4,15297,14.3,8.4,4.6,76.0,1.4,21.5,34.9,39.4,0,pendiente
+1095,021505,Ancash,Pallasca,Huandoval,38.4,873,19.6,23.6,8.4,94.3,0.5,21.3,36.7,52.3,0,pendiente
+1096,220706,San Martin,Picota,San Cristobal,38.4,1441,30.4,18.0,2.7,70.8,1.5,26.5,31.4,34.9,0,pendiente
+1097,040510,Arequipa,Caylloma,Lari,38.3,1240,24.8,12.9,19.1,61.6,2.0,17.1,20.4,77.6,0,pendiente
+1098,050706,Ayacucho,Parinacochas,Puyusca,38.3,2368,13.4,23.7,6.7,78.6,1.6,17.0,58.2,43.0,0,publicado
+1099,061107,Cajamarca,San Miguel,Llapa,38.3,3982,4.1,18.5,6.1,87.0,0.4,18.1,69.4,68.2,0,pendiente
+1100,110101,Ica,Ica,Ica,38.3,167147,20.8,10.3,3.1,12.5,7.1,16.0,4.2,0.0,0,pendiente
+1101,120432,Junin,Jauja,Tunan Marca,38.3,1061,1.9,52.7,3.6,84.0,1.3,17.5,10.6,58.0,0,pendiente
+1102,050504,Ayacucho,La Mar,Chilcas,38.3,1613,7.7,15.8,19.0,96.1,0.2,17.4,55.5,53.4,0,pendiente
+1103,200803,Piura,Sechura,Bernal,38.2,7981,11.3,23.7,8.9,37.1,1.5,23.9,11.6,26.3,0,pendiente
+1104,221004,San Martin,Tocache,Shunte,38.2,1498,30.7,13.8,3.7,72.2,1.0,21.8,90.7,29.6,0,pendiente
+1105,030706,Apurimac,Grau,Micaela Bastidas,38.2,864,19.5,24.9,6.2,94.1,0.7,18.5,40.8,69.9,0,pendiente
+1106,120706,Junin,Tarma,Palca,38.2,5999,5.0,13.4,2.8,68.7,3.3,25.2,50.8,38.5,0,pendiente
+1107,021508,Ancash,Pallasca,Pallasca,38.1,2458,9.2,18.4,7.8,92.3,0.9,17.9,62.3,58.5,0,pendiente
+1108,210804,Puno,Melgar,Llalli,38.1,3111,26.9,23.6,9.4,5.1,1.7,19.5,42.4,48.6,0,pendiente
+1109,021904,Ancash,Sihuas,Cashapampa,38.1,2649,7.5,14.6,5.6,94.0,0.4,21.5,65.9,69.0,0,pendiente
+1110,220904,San Martin,San Martin,Chazuta,38.1,9674,17.8,6.1,4.9,77.8,0.6,20.1,46.0,66.3,0,pendiente
+1111,120111,Junin,Huancayo,Chupuro,38.1,2800,7.8,22.7,3.6,76.5,4.4,18.7,28.4,53.8,0,pendiente
+1112,200701,Piura,Talara,Pariñas,38.1,98411,20.0,9.2,4.5,3.0,4.9,19.8,10.2,4.1,0,pendiente
+1113,190109,Pasco,Pasco,Simon Bolivar,38.1,12129,70.5,10.0,1.4,28.5,1.2,12.1,9.0,11.8,0,pendiente
+1114,150602,Lima,Huaral,Atavillos Alto,38.1,572,54.9,11.1,6.8,78.3,1.6,8.5,50.1,73.9,0,pendiente
+1115,230303,Tacna,Jorge Basadre,Ite,38.0,2642,57.8,12.2,4.3,30.7,3.7,16.6,27.1,17.6,0,pendiente
+1116,200115,Piura,Piura,Veintiseis De Octubre,38.0,204411,21.0,14.3,2.3,13.0,4.6,18.2,2.3,0.0,0,pendiente
+1117,020107,Ancash,Huaraz,La Libertad,38.0,1060,6.8,10.0,10.0,93.6,0.4,26.9,73.7,71.7,0,pendiente
+1118,061308,Cajamarca,Santa Cruz,Saucepampa,37.9,1236,14.1,13.0,5.2,94.0,0.4,21.1,99.2,75.8,0,pendiente
+1119,150402,Lima,Canta,Arahuay,37.9,642,24.8,15.8,3.9,51.0,4.2,29.5,36.3,62.4,0,pendiente
+1120,120305,Junin,Chanchamayo,San Ramon,37.9,30834,18.5,10.2,4.6,34.5,3.3,19.5,16.7,32.2,0,pendiente
+1121,051101,Ayacucho,Vilcas Huaman,Vilcas Huaman,37.9,7717,3.3,23.7,3.1,89.6,0.6,17.1,21.5,71.2,0,pendiente
+1122,030607,Apurimac,Chincheros,Uranmarca,37.8,2701,11.2,23.6,9.8,91.0,0.8,14.7,38.4,54.6,0,pendiente
+1123,021504,Ancash,Pallasca,Huacaschuque,37.8,531,38.7,20.6,0.6,93.3,0.8,25.4,36.4,32.7,0,pendiente
+1124,200704,Piura,Talara,Lobitos,37.8,1494,99.6,12.1,6.5,14.0,5.9,15.3,2.5,12.5,0,pendiente
+1125,151033,Lima,Yauyos,Vitis,37.8,245,73.1,3.8,6.5,88.0,4.1,11.5,9.0,75.0,0,pendiente
+1126,021101,Ancash,Huarmey,Huarmey,37.8,31883,16.0,15.6,4.6,28.5,4.9,17.7,5.0,17.0,0,pendiente
+1127,220807,San Martin,Rioja,San Fernando,37.8,3369,26.4,5.8,3.2,63.6,2.9,23.6,25.6,76.2,0,pendiente
+1128,030106,Apurimac,Abancay,Lambrama,37.8,2454,15.2,17.2,6.6,89.3,0.4,13.5,83.0,67.2,0,pendiente
+1129,110302,Ica,Nazca,Changuillo,37.8,2899,8.9,37.1,7.8,54.2,2.7,15.0,9.8,39.4,0,pendiente
+1130,240304,Tumbes,Zarumilla,Papayal,37.8,7263,28.6,28.1,3.1,15.8,2.7,19.9,6.9,15.7,0,pendiente
+1131,021502,Ancash,Pallasca,Bolognesi,37.7,1169,10.1,16.4,3.3,91.3,1.5,28.8,55.3,52.2,0,pendiente
+1132,151002,Lima,Yauyos,Alis,37.7,281,77.6,18.7,2.8,84.3,1.8,14.0,23.1,31.5,0,pendiente
+1133,090109,Huancavelica,Huancavelica,Laria,37.7,887,15.8,29.4,10.1,82.3,1.0,14.5,37.6,69.9,0,pendiente
+1134,060604,Cajamarca,Cutervo,Cujillo,37.7,2249,29.2,9.4,6.1,72.8,0.3,21.4,69.7,48.2,0,pendiente
+1135,080305,Cusco,Anta,Huarocondo,37.7,4223,6.8,23.0,5.7,83.1,0.6,18.6,29.3,66.0,0,pendiente
+1136,060405,Cajamarca,Chota,Chimban,37.7,2242,25.8,7.6,5.3,86.2,0.6,19.9,55.8,77.2,0,pendiente
+1137,120402,Junin,Jauja,Acolla,37.6,5887,5.5,30.2,2.0,78.3,2.3,18.0,8.1,41.0,0,pendiente
+1138,240201,Tumbes,Contralmirante Villar,Zorritos,37.6,13675,34.4,15.4,3.4,12.7,4.0,19.2,6.4,20.2,0,pendiente
+1139,220105,San Martin,Moyobamba,Soritor,37.6,22182,14.3,6.1,3.9,60.7,2.4,21.8,30.4,36.3,0,pendiente
+1140,150603,Lima,Huaral,Atavillos Bajo,37.6,900,46.7,21.8,2.0,59.8,3.2,13.3,15.0,73.2,0,pendiente
+1141,110503,Ica,Pisco,Humay,37.6,7199,23.1,28.8,3.2,32.2,2.6,19.8,8.5,9.3,0,pendiente
+1142,021405,Ancash,Ocros,Cochas,37.6,1829,28.8,18.8,2.5,58.1,4.3,20.1,10.5,55.4,0,pendiente
+1143,040412,Arequipa,Castilla,Uñon,37.6,227,10.9,25.2,9.3,67.9,2.6,28.2,55.7,35.9,0,pendiente
+1144,040601,Arequipa,Condesuyos,Chuquibamba,37.5,3880,17.6,22.9,7.9,47.1,4.9,14.7,15.7,40.4,0,pendiente
+1145,030303,Apurimac,Antabamba,Huaquirca,37.5,1724,15.8,22.9,6.4,75.8,0.3,21.0,20.6,78.6,0,pendiente
+1146,020303,Ancash,Antonio Raymondi,Chaccho,37.5,995,7.6,32.1,3.9,95.1,0.6,14.6,63.7,72.6,0,pendiente
+1147,030203,Apurimac,Andahuaylas,Chiara,37.5,1238,6.3,18.6,7.2,93.5,1.1,26.6,22.8,72.7,0,pendiente
+1148,050107,Ayacucho,Huamanga,Pacaycasa,37.5,3361,5.3,27.7,4.5,82.2,0.8,22.8,13.0,45.9,0,pendiente
+1149,200603,Piura,Sullana,Ignacio Escudero,37.5,21972,10.1,12.9,2.6,24.2,2.0,25.3,26.1,49.7,0,pendiente
+1150,030213,Apurimac,Andahuaylas,San Jeronimo,37.5,24125,2.1,21.7,2.2,70.0,1.4,17.0,18.0,47.2,0,pendiente
+1151,060301,Cajamarca,Celendin,Celendin,37.4,31256,12.4,11.8,4.4,49.8,3.4,17.1,14.2,38.7,0,pendiente
+1152,130403,La Libertad,Chepen,Pueblo Nuevo,37.4,12929,15.5,14.6,3.0,36.4,3.1,20.7,26.0,46.9,0,pendiente
+1153,030605,Apurimac,Chincheros,Ocobamba,37.4,8247,2.9,13.4,4.8,90.3,0.3,19.3,55.5,63.6,0,pendiente
+1154,090309,Huancavelica,Angaraes,Julcamarca,37.4,1433,4.1,32.7,4.6,85.4,0.8,16.1,49.8,70.1,0,pendiente
+1155,061112,Cajamarca,San Miguel,Tongod,37.4,2892,10.1,18.3,6.7,85.7,0.6,18.2,60.4,56.5,0,pendiente
+1156,220803,San Martin,Rioja,Elias Soplin Vargas,37.3,23700,1.0,8.1,3.9,62.4,2.9,24.8,9.7,51.0,0,pendiente
+1157,051011,Ayacucho,Victor Fajardo,Sarhua,37.3,2800,6.5,12.3,13.3,93.6,0.5,18.3,38.1,79.8,0,pendiente
+1158,221005,San Martin,Tocache,Uchiza,37.3,17001,18.5,12.7,2.2,51.9,2.9,20.2,28.5,20.1,0,pendiente
+1159,030608,Apurimac,Chincheros,Ranracancha,37.3,4295,4.2,11.9,9.5,95.4,0.2,23.3,16.4,76.7,0,pendiente
+1160,140118,Lambayeque,Chiclayo,Pomalca,37.2,30374,23.2,15.8,1.9,15.5,3.1,21.8,16.6,4.2,0,pendiente
+1161,030104,Apurimac,Abancay,Curahuasi,37.2,18013,5.9,16.5,5.4,74.6,0.8,18.0,24.4,45.7,0,pendiente
+1162,200507,Piura,Paita,Vichayal,37.2,6538,31.4,14.9,4.4,17.5,1.6,24.5,4.3,53.0,0,pendiente
+1163,060311,Cajamarca,Celendin,Utco,37.2,1131,13.6,13.6,8.7,83.9,2.1,19.5,73.3,62.7,0,pendiente
+1164,020504,Ancash,Bolognesi,Aquia,37.0,1991,13.8,15.1,8.4,81.2,3.3,20.3,26.1,54.0,0,pendiente
+1165,220702,San Martin,Picota,Buenos Aires,37.0,2889,29.9,8.7,7.4,67.0,1.7,20.1,49.4,37.9,0,pendiente
+1166,021210,Ancash,Huaylas,Yuracmarca,37.0,2032,45.2,6.9,2.7,79.9,0.6,17.6,31.9,73.9,0,pendiente
+1167,060306,Cajamarca,Celendin,Jose Galvez,37.0,3169,9.6,24.6,6.8,73.6,1.4,18.3,26.8,52.1,0,pendiente
+1168,021907,Ancash,Sihuas,Quiches,37.0,2272,6.4,14.0,6.3,94.6,1.0,19.9,60.9,74.0,0,pendiente
+1169,220909,San Martin,San Martin,La Banda De Shilcayo,36.9,59552,31.3,5.6,2.8,34.0,2.1,20.5,9.5,0.0,0,pendiente
+1170,080306,Cusco,Anta,Limatambo,36.9,7788,9.6,11.2,2.8,80.4,1.5,19.8,45.1,61.7,0,pendiente
+1171,040404,Arequipa,Castilla,Chachas,36.8,1325,34.5,13.5,6.4,65.4,4.0,19.2,16.8,46.2,0,pendiente
+1172,080406,Cusco,Calca,San Salvador,36.8,4964,6.1,15.4,3.1,80.8,1.5,19.9,49.8,64.8,0,pendiente
+1173,081203,Cusco,Quispicanchi,Camanti,36.7,2487,17.7,19.4,6.4,56.5,3.8,17.7,22.3,57.7,0,pendiente
+1174,190103,Pasco,Pasco,Huariaca,36.7,6680,30.7,18.9,2.5,61.8,1.7,12.7,8.1,60.3,0,pendiente
+1175,130102,La Libertad,Trujillo,El Porvenir,36.7,109893,14.5,5.9,1.2,21.8,7.0,19.5,4.3,0.0,0,pendiente
+1176,220302,San Martin,El Dorado,Agua Blanca,36.6,2488,16.5,11.6,9.7,76.2,1.1,24.0,40.2,36.7,0,pendiente
+1177,150610,Lima,Huaral,Santa Cruz De Andamarca,36.6,866,53.8,7.8,2.8,50.4,2.8,20.2,30.2,65.2,0,pendiente
+1178,030413,Apurimac,Aymaraes,Soraya,36.6,749,23.8,25.3,6.1,78.3,0.5,11.2,77.3,64.0,0,pendiente
+1179,010312,Amazonas,Bongara,Yambrasbamba,36.6,5984,15.3,6.9,9.5,79.4,1.3,21.2,25.6,51.1,0,pendiente
+1180,120703,Junin,Tarma,Huaricolca,36.6,2280,10.0,20.0,2.9,82.2,2.6,21.7,19.8,63.9,0,pendiente
+1181,170301,Madre De Dios,Tahuamanu,Iñapari,36.6,1759,34.1,13.7,3.3,16.6,12.4,23.2,12.2,29.3,0,pendiente
+1182,151012,Lima,Yauyos,Hongos,36.6,290,10.3,33.8,11.1,85.8,3.8,17.2,13.3,50.0,0,pendiente
+1183,081009,Cusco,Paruro,Yaurisque,36.6,2412,12.8,16.0,4.7,87.8,1.5,20.0,44.0,59.9,0,pendiente
+1184,021511,Ancash,Pallasca,Tauca,36.5,2670,9.8,17.0,3.1,86.7,1.3,23.7,40.9,48.3,0,pendiente
+1185,210801,Puno,Melgar,Ayaviri,36.5,23354,15.9,10.8,6.5,5.6,5.0,17.1,21.0,44.4,0,pendiente
+1186,021705,Ancash,Recuay,Llacllin,36.5,886,10.8,34.8,9.5,84.1,1.2,18.0,18.0,36.6,0,pendiente
+1187,060608,Cajamarca,Cutervo,San Andres De Cutervo,36.5,3980,10.1,15.6,6.2,72.2,0.6,19.8,61.7,53.4,0,pendiente
+1188,030704,Apurimac,Grau,Huayllati,36.5,1464,12.0,17.5,3.2,92.8,0.1,19.8,63.0,80.1,0,pendiente
+1189,120908,Junin,Chupaca,Tres De Diciembre,36.5,4581,29.3,20.2,2.7,71.2,2.5,14.8,18.1,27.3,0,pendiente
+1190,040303,Arequipa,Caraveli,Atico,36.4,6050,27.4,15.3,3.0,8.1,7.5,21.9,5.5,9.9,0,pendiente
+1191,010513,Amazonas,Luya,Ocumal,36.4,3734,11.1,2.9,5.3,77.9,1.0,25.3,63.4,69.2,0,pendiente
+1192,020112,Ancash,Huaraz,Tarica,36.4,7318,18.9,13.3,5.5,75.5,0.8,20.6,18.2,38.8,0,pendiente
+1193,130105,La Libertad,Trujillo,La Esperanza,36.4,204924,12.2,7.4,0.8,19.2,7.4,19.0,1.8,0.0,0,pendiente
+1194,120903,Junin,Chupaca,Chongos Bajo,36.3,4331,20.1,22.5,1.8,77.3,3.3,14.7,17.3,34.2,0,pendiente
+1195,080405,Cusco,Calca,Pisac,36.3,9798,11.4,12.3,3.4,68.7,2.6,18.3,27.4,55.1,0,pendiente
+1196,020601,Ancash,Carhuaz,Carhuaz,36.2,16173,3.1,13.2,4.3,71.9,1.6,22.0,18.1,42.5,0,pendiente
+1197,230202,Tacna,Candarave,Cairani,36.2,693,82.2,5.0,5.3,39.7,3.0,18.8,19.7,46.7,0,pendiente
+1198,010105,Amazonas,Chachapoyas,Chiliquin,36.2,590,20.2,10.9,12.9,86.9,1.5,17.4,100.0,58.5,0,pendiente
+1199,110206,Ica,Chincha,Grocio Prado,36.2,33285,21.6,8.3,3.6,24.1,5.6,20.0,6.8,0.3,0,pendiente
+1200,160602,Loreto,Ucayali,Inahuaya,36.2,1636,10.9,16.1,6.6,77.4,1.9,20.7,49.2,67.2,0,pendiente
+1201,030201,Apurimac,Andahuaylas,Andahuaylas,36.1,47486,6.1,13.8,2.1,56.8,2.9,17.2,7.1,33.1,0,pendiente
+1202,080601,Cusco,Canchis,Sicuani,36.1,56552,7.2,13.0,2.9,45.5,3.2,14.1,17.8,41.7,0,pendiente
+1203,040414,Arequipa,Castilla,Viraco,36.1,1532,31.5,19.3,4.9,64.9,3.7,14.3,32.2,41.1,0,pendiente
+1204,040402,Arequipa,Castilla,Andagua,36.1,1191,24.9,17.1,2.7,88.4,2.5,19.3,18.6,67.8,0,pendiente
+1205,220906,San Martin,San Martin,El Porvenir,36.0,3036,29.8,10.8,5.4,72.4,2.1,19.6,32.7,32.0,0,pendiente
+1206,140111,Lambayeque,Chiclayo,Picsi,36.0,19951,30.4,8.2,3.0,14.5,4.3,22.1,17.8,0.0,0,pendiente
+1207,030406,Apurimac,Aymaraes,Cotaruse,36.0,3942,16.9,17.8,5.1,73.5,0.6,15.4,25.2,84.9,0,pendiente
+1208,220304,San Martin,El Dorado,Santa Rosa,36.0,7422,5.0,10.0,6.6,74.2,1.1,22.2,38.1,57.6,0,pendiente
+1209,150906,Lima,Oyon,Pachangara,35.9,2855,26.2,8.3,1.7,45.5,6.9,19.1,32.2,47.8,0,pendiente
+1210,051003,Ayacucho,Victor Fajardo,Apongo,35.9,731,12.3,21.0,5.2,88.6,1.2,19.4,50.1,97.1,0,pendiente
+1211,130608,La Libertad,Otuzco,Mache,35.9,2979,2.4,13.4,4.7,87.0,1.5,24.5,60.7,43.1,0,pendiente
+1212,020604,Ancash,Carhuaz,Anta,35.9,2708,3.8,18.7,5.9,78.7,0.3,24.2,42.9,55.0,0,pendiente
+1213,050513,Ayacucho,La Mar,Rio Magdalena,35.8,2026,18.9,8.9,5.4,81.6,1.2,24.1,53.6,45.5,0,pendiente
+1214,050409,Ayacucho,Huanta,Canayre,35.8,4825,4.9,11.2,5.4,68.6,0.7,27.3,30.4,62.8,0,pendiente
+1215,021011,Ancash,Huari,Ponto,35.8,2504,5.5,18.1,2.9,92.5,0.5,18.4,76.1,59.4,0,pendiente
+1216,040306,Arequipa,Caraveli,Cahuacho,35.7,762,14.1,13.5,6.2,82.9,2.5,25.4,45.1,61.3,0,pendiente
+1217,090723,Huancavelica,Tayacaja,Santiago De Tucuma,35.7,1363,8.1,14.5,10.6,93.4,0.6,17.5,62.3,74.8,0,pendiente
+1218,050401,Ayacucho,Huanta,Huanta,35.7,42856,4.5,11.7,2.8,58.9,1.7,18.1,11.7,49.7,0,pendiente
+1219,022007,Ancash,Yungay,Shupluy,35.7,1795,5.7,14.9,7.9,91.2,0.7,24.0,49.6,50.1,0,pendiente
+1220,220401,San Martin,Huallaga,Saposoa,35.7,14390,16.4,8.4,6.4,52.0,1.3,19.6,37.2,35.7,0,pendiente
+1221,080911,Cusco,La Convencion,Inkawasi,35.6,4453,20.3,4.3,3.8,85.4,0.6,21.4,37.6,73.1,0,pendiente
+1222,060801,Cajamarca,Jaen,Jaen,35.6,108414,15.8,4.6,3.1,20.3,3.2,20.0,14.3,21.6,0,pendiente
+1223,180207,Moquegua,General Sanchez Cerro,Matalaque,35.6,533,37.2,13.0,4.2,73.8,3.2,18.9,41.8,61.9,0,pendiente
+1224,190201,Pasco,Daniel Alcides Carrion,Yanahuanca,35.6,11961,24.8,13.6,4.2,59.2,1.0,12.6,26.6,52.3,0,pendiente
+1225,120213,Junin,Concepcion,Orcotuna,35.6,5864,14.7,15.6,2.5,69.9,3.3,20.6,6.7,40.8,0,pendiente
+1226,120419,Junin,Jauja,Monobamba,35.6,2166,12.2,11.6,5.1,72.6,2.8,22.8,42.4,59.4,0,pendiente
+1227,060305,Cajamarca,Celendin,Jorge Chavez,35.6,552,27.0,19.0,6.0,73.7,1.1,20.7,52.2,59.6,0,pendiente
+1228,230404,Tacna,Tarata,Estique-Pampa,35.5,154,14.8,15.6,18.0,75.3,4.5,19.4,7.8,71.4,0,pendiente
+1229,010508,Amazonas,Luya,Lonya Chico,35.5,773,0.0,22.8,3.1,89.3,0.3,27.2,64.4,58.1,0,pendiente
+1230,021103,Ancash,Huarmey,Culebras,35.5,2979,18.4,18.7,7.0,41.0,3.8,19.6,24.8,35.2,0,pendiente
+1231,120210,Junin,Concepcion,Matahuasi,35.5,6352,11.1,20.8,2.0,69.2,3.8,17.7,14.3,29.4,0,pendiente
+1232,050911,Ayacucho,Sucre,Soras,35.4,1033,24.9,19.8,9.0,82.0,0.7,13.9,24.8,84.3,0,pendiente
+1233,120904,Junin,Chupaca,Huachac,35.4,3846,3.9,22.2,3.3,70.8,4.7,17.7,17.7,44.8,0,pendiente
+1234,020111,Ancash,Huaraz,Pira,35.4,2910,5.6,14.6,5.9,94.7,0.5,20.8,39.7,67.6,0,pendiente
+1235,050510,Ayacucho,La Mar,Anchihuay,35.4,4483,24.2,7.4,8.7,80.9,0.6,21.4,16.1,40.3,0,pendiente
+1236,150512,Lima,Cañete,Quilmana,35.4,14991,23.3,15.1,3.1,28.1,3.3,20.1,5.2,18.9,0,pendiente
+1237,220903,San Martin,San Martin,Cacatachi,35.3,7890,47.5,2.2,3.3,43.2,1.6,21.3,26.3,5.9,0,pendiente
+1238,021707,Ancash,Recuay,Pampas Chico,35.3,719,19.0,16.7,5.3,87.0,0.7,24.8,51.2,49.5,0,pendiente
+1239,190107,Pasco,Pasco,Paucartambo,35.3,10728,14.1,11.3,3.6,63.8,2.5,16.3,20.0,63.5,0,pendiente
+1240,051008,Ayacucho,Victor Fajardo,Huamanquiquia,35.3,1242,12.1,21.6,11.1,96.4,0.2,18.2,13.7,66.5,0,pendiente
+1241,120905,Junin,Chupaca,Huamancaca Chico,35.3,13514,16.0,17.6,1.9,58.2,4.2,17.3,8.4,7.1,0,pendiente
+1242,020503,Ancash,Bolognesi,Antonio Raymondi,35.3,856,4.8,27.7,8.4,83.5,2.1,15.7,46.9,64.0,0,pendiente
+1243,080301,Cusco,Anta,Anta,35.3,23674,10.9,17.0,2.0,65.2,2.8,14.4,4.1,38.5,0,pendiente
+1244,211202,Puno,Sandia,Cuyocuyo,35.2,3816,14.9,21.4,4.2,40.2,2.2,16.3,29.3,76.5,0,pendiente
+1245,040207,Arequipa,Camana,Quilca,35.2,1102,31.1,23.2,2.6,22.8,7.1,19.7,6.5,30.5,0,pendiente
+1246,150143,Lima,Lima,Villa Maria Del Triunfo,35.2,454209,18.4,6.9,0.8,5.1,5.2,19.2,12.9,0.0,0,pendiente
+1247,010707,Amazonas,Utcubamba,Yamon,35.1,3044,19.7,4.9,6.1,76.5,0.8,21.2,77.0,42.5,0,pendiente
+1248,020108,Ancash,Huaraz,Olleros,35.1,2647,3.7,15.7,7.3,89.5,1.5,20.6,36.3,57.8,0,pendiente
+1249,050303,Ayacucho,Huanca Sancos,Sacsamarca,35.1,1181,19.4,18.2,13.4,88.2,0.3,10.2,31.7,73.5,0,pendiente
+1250,100316,Huanuco,Dos De Mayo,Quivilla,35.1,794,11.6,23.6,7.5,87.5,0.6,16.4,50.3,77.4,0,pendiente
+1251,022003,Ancash,Yungay,Mancos,35.1,7467,6.4,14.3,5.4,77.8,1.4,20.3,27.2,41.7,0,pendiente
+1252,030410,Apurimac,Aymaraes,Pocohuanca,35.0,1364,8.2,12.7,8.4,83.3,0.8,22.1,43.5,84.7,0,pendiente
+1253,080102,Cusco,Cusco,Ccorca,35.0,2302,3.1,12.7,7.0,92.5,1.1,23.4,23.7,78.5,0,pendiente
+1254,140117,Lambayeque,Chiclayo,Patapo,35.0,23176,14.4,10.2,3.1,25.8,2.1,22.4,28.2,31.8,0,pendiente
+1255,220405,San Martin,Huallaga,Sacanche,35.0,2920,9.4,11.5,6.0,51.0,1.9,26.1,48.2,52.6,0,pendiente
+1256,080402,Cusco,Calca,Coya,34.9,3629,19.3,15.4,4.0,71.8,1.3,18.9,36.8,41.1,0,pendiente
+1257,090108,Huancavelica,Huancavelica,Izcuchaca,34.9,894,76.5,8.2,2.1,72.4,1.2,11.6,16.5,48.2,0,pendiente
+1258,211302,Puno,Yunguyo,Anapia,34.8,1303,14.6,21.4,2.3,33.4,20.4,21.3,16.6,43.7,0,pendiente
+1259,110505,Ica,Pisco,Paracas,34.8,5705,22.9,12.3,6.5,15.4,7.1,22.7,2.8,0.0,0,pendiente
+1260,081201,Cusco,Quispicanchi,Urcos,34.8,10515,5.8,19.6,2.6,59.6,2.5,17.8,16.1,47.1,0,pendiente
+1261,120423,Junin,Jauja,Paccha,34.7,1376,5.3,12.9,7.7,90.9,3.2,19.4,41.8,70.4,0,pendiente
+1262,150302,Lima,Cajatambo,Copa,34.7,805,30.7,11.4,8.7,86.8,1.1,14.1,42.2,83.8,0,pendiente
+1263,060808,Cajamarca,Jaen,Pucara,34.7,6837,14.8,10.2,4.7,48.5,1.8,20.1,37.6,60.3,0,pendiente
+1264,060614,Cajamarca,Cutervo,Socota,34.7,8716,4.9,6.4,4.4,73.5,0.6,22.2,68.1,45.9,0,pendiente
+1265,150201,Lima,Barranca,Barranca,34.7,67456,10.6,7.0,1.6,15.9,7.2,19.4,2.0,1.7,0,pendiente
+1266,050204,Ayacucho,Cangallo,Maria Parado De Bellido,34.7,3268,2.8,16.1,2.4,94.1,0.3,22.6,34.1,70.1,0,pendiente
+1267,020907,Ancash,Corongo,Yupan,34.7,350,15.3,12.9,6.5,93.3,0.9,24.5,94.8,54.5,0,pendiente
+1268,020603,Ancash,Carhuaz,Amashca,34.7,1368,4.8,14.0,7.3,92.2,0.5,22.8,51.0,72.1,0,pendiente
+1269,150407,Lima,Canta,Santa Rosa De Quives,34.7,7422,9.5,16.9,3.5,35.1,5.9,20.9,11.5,21.3,0,pendiente
+1270,040104,Arequipa,Arequipa,Cerro Colorado,34.6,262059,5.4,12.1,0.5,14.0,9.7,15.9,2.6,0.0,0,pendiente
+1271,040310,Arequipa,Caraveli,Jaqui,34.6,2199,28.2,19.7,5.6,35.5,5.2,16.7,5.5,35.3,0,pendiente
+1272,110103,Ica,Ica,Los Aquijes,34.6,28375,10.6,15.5,3.2,24.1,4.2,18.9,6.8,19.5,0,pendiente
+1273,150507,Lima,Cañete,Imperial,34.6,38523,16.4,7.9,3.7,19.9,5.1,18.5,11.6,12.5,0,pendiente
+1274,230203,Tacna,Candarave,Camilaca,34.5,1408,34.5,12.7,6.2,55.2,4.2,16.5,14.1,53.2,0,pendiente
+1275,090106,Huancavelica,Huancavelica,Huachocolpa,34.5,2206,20.4,12.2,5.8,50.5,0.5,23.5,34.5,73.7,0,pendiente
+1276,150509,Lima,Cañete,Mala,34.5,31853,19.4,9.3,2.0,18.9,6.2,19.3,4.3,0.3,0,pendiente
+1277,150726,Lima,Huarochiri,Sangallaya,34.5,799,21.7,17.7,4.6,71.9,2.3,16.5,66.2,61.9,0,pendiente
+1278,080910,Cusco,La Convencion,Pichari,34.5,29157,8.3,6.8,4.0,42.6,2.4,23.5,9.1,35.7,0,pendiente
+1279,130810,La Libertad,Pataz,Pias,34.4,1689,4.6,8.1,3.7,69.3,5.4,24.4,51.4,55.3,0,pendiente
+1280,080302,Cusco,Anta,Ancahuasi,34.4,7103,4.0,22.1,2.0,88.1,1.2,15.1,17.9,58.4,0,pendiente
+1281,080204,Cusco,Acomayo,Mosoc Llacta,34.4,995,9.3,15.8,11.1,89.9,0.9,19.7,29.9,77.8,0,pendiente
+1282,180210,Moquegua,General Sanchez Cerro,Ubinas,34.3,1731,31.8,6.1,3.4,84.4,1.6,12.4,77.8,63.5,0,pendiente
+1283,020605,Ancash,Carhuaz,Ataquero,34.3,1475,9.2,13.7,5.9,88.4,0.1,24.7,45.6,57.7,0,pendiente
+1284,120804,Junin,Yauli,Marcapomacocha,34.3,787,25.4,20.0,7.5,17.4,3.3,21.9,46.6,52.0,0,pendiente
+1285,040509,Arequipa,Caylloma,Ichupampa,34.3,1008,21.7,19.6,7.3,60.9,2.2,19.5,22.0,60.1,0,pendiente
+1286,150106,Lima,Lima,Carabayllo,34.3,416086,14.4,10.2,0.7,4.9,5.1,17.8,7.2,0.0,0,pendiente
+1287,020509,Ancash,Bolognesi,Huasta,34.2,1506,12.9,10.9,7.6,92.2,1.8,18.6,48.0,62.7,0,pendiente
+1288,010306,Amazonas,Bongara,Florida,34.2,6229,10.0,12.3,7.2,71.2,2.6,17.1,20.6,48.2,0,pendiente
+1289,030602,Apurimac,Chincheros,Anco-Huallo,34.2,12292,3.3,15.5,5.6,79.3,1.2,16.0,13.1,56.4,0,pendiente
+1290,090718,Huancavelica,Tayacaja,Tintay Puncu,34.1,1803,9.9,20.4,6.1,93.1,0.3,22.4,22.0,40.3,0,pendiente
+1291,150118,Lima,Lima,Lurigancho,34.1,290674,17.1,8.2,1.1,3.4,4.8,19.0,1.2,0.0,0,pendiente
+1292,020505,Ancash,Bolognesi,Cajacay,34.1,1357,20.5,12.9,9.6,80.9,1.1,18.3,16.5,76.4,0,pendiente
+1293,010120,Amazonas,Chachapoyas,Soloco,34.1,1156,33.0,10.8,2.6,81.4,1.7,19.9,47.8,38.8,0,pendiente
+1294,020205,Ancash,Aija,Succha,34.0,634,4.6,19.7,8.9,92.1,1.1,19.5,59.0,71.0,0,pendiente
+1295,110402,Ica,Palpa,Llipata,34.0,2000,19.2,17.9,8.6,47.5,3.5,19.0,11.8,43.4,0,pendiente
+1296,210301,Puno,Carabaya,Macusani,34.0,15182,13.1,13.2,9.3,5.2,2.5,20.5,12.8,40.5,0,pendiente
+1297,150405,Lima,Canta,Lachaqui,34.0,706,14.7,20.2,6.6,72.4,3.4,17.3,30.5,75.1,0,pendiente
+1298,060609,Cajamarca,Cutervo,San Juan De Cutervo,34.0,2096,21.9,5.7,3.4,68.6,0.2,27.3,64.5,37.4,0,pendiente
+1299,010512,Amazonas,Luya,Ocalli,34.0,3982,21.2,4.4,2.5,75.1,1.8,22.1,18.7,72.5,0,pendiente
+1300,081105,Cusco,Paucartambo,Huancarani,34.0,6959,5.4,15.2,1.9,85.6,1.1,20.5,11.1,61.7,0,pendiente
+1301,051010,Ayacucho,Victor Fajardo,Huaya,34.0,2349,16.4,12.8,6.2,86.8,0.6,20.5,21.9,60.0,0,pendiente
+1302,080508,Cusco,Canas,Tupac Amaru,34.0,2123,4.9,13.6,9.0,82.1,0.6,17.5,66.6,66.2,0,pendiente
+1303,100608,Huanuco,Leoncio Prado,Castillo Grande,33.9,14575,29.7,12.5,3.5,38.9,1.8,17.9,15.6,7.9,0,pendiente
+1304,220505,San Martin,Lamas,Cuñumbuqui,33.9,4180,31.6,6.0,3.5,55.1,0.9,19.6,58.3,34.2,0,pendiente
+1305,110204,Ica,Chincha,Chincha Baja,33.9,16947,28.3,14.9,1.5,22.2,4.1,17.7,7.0,0.0,0,pendiente
+1306,190202,Pasco,Daniel Alcides Carrion,Chacayan,33.9,2094,20.6,14.9,6.5,82.7,0.4,14.0,29.7,82.7,0,pendiente
+1307,060702,Cajamarca,Hualgayoc,Chugur,33.8,2768,16.2,6.8,3.5,90.7,1.8,14.7,83.8,55.0,0,pendiente
+1308,030612,Apurimac,Chincheros,Ahuayro,33.8,1467,14.6,21.3,7.6,75.5,1.4,17.5,25.4,54.5,0,pendiente
+1309,010521,Amazonas,Luya,Santo Tomas,33.8,2858,15.6,14.5,4.6,85.3,1.2,18.6,30.3,48.6,0,pendiente
+1310,021905,Ancash,Sihuas,Chingalpo,33.7,856,12.4,13.5,4.7,96.3,0.4,23.6,47.3,72.7,0,pendiente
+1311,050809,Ayacucho,Paucar Del Sara Sara,San Jose De Ushua,33.7,260,2.0,25.2,8.9,87.6,0.8,21.3,39.0,91.4,0,pendiente
+1312,030415,Apurimac,Aymaraes,Tintay,33.7,2934,8.7,17.2,3.3,84.7,0.9,16.4,56.8,57.3,0,pendiente
+1313,010206,Amazonas,Bagua,La Peca,33.7,5969,9.7,8.0,4.8,75.8,1.0,20.1,38.6,61.4,0,pendiente
+1314,021201,Ancash,Huaylas,Caraz,33.6,28470,6.7,7.7,2.8,47.6,2.2,23.7,15.6,25.9,0,pendiente
+1315,230110,Tacna,Tacna,Coronel Gregorio Albarracin Lanchipa,33.6,116750,3.5,9.3,1.4,12.6,10.6,16.9,2.1,0.0,0,pendiente
+1316,040116,Arequipa,Arequipa,Sabandia,33.5,9476,38.5,14.6,1.4,20.4,5.5,14.1,3.2,1.2,0,pendiente
+1317,061311,Cajamarca,Santa Cruz,Yauyucan,33.5,2355,0.0,13.7,6.3,86.1,0.6,18.0,74.5,64.8,0,pendiente
+1318,050701,Ayacucho,Parinacochas,Coracora,33.5,12607,9.8,20.4,4.4,62.1,0.7,15.1,19.0,34.0,0,pendiente
+1319,100208,Huanuco,Ambo,Tomay Kichwa,33.5,3313,13.0,16.5,4.8,61.3,1.3,18.4,31.5,63.6,0,pendiente
+1320,120107,Junin,Huancayo,Chilca,33.5,97620,7.6,4.2,0.6,33.5,5.6,17.6,2.8,17.0,0,pendiente
+1321,021706,Ancash,Recuay,Marca,33.4,816,23.1,15.8,6.1,83.3,1.6,17.0,50.5,52.7,0,pendiente
+1322,050507,Ayacucho,La Mar,Santa Rosa,33.4,12022,7.0,5.2,4.0,67.5,2.0,20.7,24.8,58.3,0,pendiente
+1323,150903,Lima,Oyon,Caujul,33.4,631,10.3,13.9,6.3,68.4,3.8,20.3,99.2,44.5,0,pendiente
+1324,220508,San Martin,Lamas,San Roque De Cumbaza,33.4,1843,14.7,13.5,4.5,75.2,1.1,23.9,29.2,51.8,0,pendiente
+1325,020608,Ancash,Carhuaz,San Miguel De Aco,33.3,2331,0.7,17.5,4.9,96.9,0.3,23.1,19.3,63.7,0,pendiente
+1326,150115,Lima,Lima,La Victoria,33.3,171310,0.2,0.0,0.1,0.0,12.9,23.1,0.3,0.0,0,pendiente
+1327,021006,Ancash,Huari,Huacchis,33.3,1340,6.5,14.1,4.1,95.4,1.6,22.1,32.2,70.9,0,pendiente
+1328,030713,Apurimac,Grau,Virundo,33.2,849,12.3,13.1,8.0,85.4,0.2,14.8,96.8,86.7,0,pendiente
+1329,140109,Lambayeque,Chiclayo,Nueva Arica,33.2,2929,7.8,23.4,8.6,62.8,1.1,22.1,6.6,26.0,0,pendiente
+1330,040413,Arequipa,Castilla,Uraca,33.2,6907,15.8,13.7,2.3,25.1,7.3,17.0,4.7,36.3,0,pendiente
+1331,010110,Amazonas,Chachapoyas,Leimebamba,33.2,2986,16.3,13.8,4.9,65.2,1.5,19.7,31.7,50.3,0,pendiente
+1332,050503,Ayacucho,La Mar,Ayna,33.2,9570,12.3,7.7,7.5,58.0,1.4,22.4,17.8,32.1,0,pendiente
+1333,130109,La Libertad,Trujillo,Salaverry,33.1,28048,11.5,6.5,1.3,11.9,8.0,22.7,1.4,2.9,0,pendiente
+1334,140105,Lambayeque,Chiclayo,Jose Leonardo Ortiz,33.1,163191,5.5,3.2,0.7,8.9,7.4,21.1,1.9,0.8,0,pendiente
+1335,150125,Lima,Lima,Puente Piedra,33.1,378129,11.7,6.5,0.5,4.4,5.8,19.3,1.2,0.0,0,pendiente
+1336,190102,Pasco,Pasco,Huachon,33.1,4456,12.7,9.9,5.2,73.7,3.3,16.9,14.3,62.0,0,pendiente
+1337,040206,Arequipa,Camana,Ocoña,33.1,4158,24.8,14.3,4.0,26.0,5.7,16.5,8.4,38.9,0,pendiente
+1338,110502,Ica,Pisco,Huancano,33.1,1845,12.1,29.4,5.2,35.1,2.9,18.6,13.8,44.4,0,pendiente
+1339,010517,Amazonas,Luya,San Francisco Del Yeso,33.1,675,19.1,18.3,6.7,83.9,2.1,16.0,47.2,58.4,0,pendiente
+1340,240202,Tumbes,Contralmirante Villar,Casitas,33.1,2660,8.2,29.3,5.2,29.3,1.3,21.7,18.3,43.4,0,pendiente
+1341,220806,San Martin,Rioja,Posic,33.1,2503,9.7,9.6,9.4,59.9,4.2,25.0,12.3,27.9,0,pendiente
+1342,120406,Junin,Jauja,Curicaca,33.0,1223,14.5,23.8,2.7,69.6,3.0,18.8,35.1,33.1,0,pendiente
+1343,120301,Junin,Chanchamayo,Chanchamayo,33.0,29815,13.7,9.5,2.3,26.0,3.9,20.2,14.1,12.1,0,pendiente
+1344,080917,Cusco,La Convencion,Manitea,33.0,3668,16.6,8.7,11.5,67.3,1.2,18.4,17.2,53.8,0,pendiente
+1345,030411,Apurimac,Aymaraes,San Juan De Chacña,33.0,914,24.6,5.0,8.7,89.8,2.4,17.0,35.2,77.2,0,pendiente
+1346,060610,Cajamarca,Cutervo,San Luis De Lucma,33.0,2630,4.7,8.8,4.4,82.9,0.5,19.4,79.9,70.7,0,pendiente
+1347,090104,Huancavelica,Huancavelica,Conayca,32.9,704,15.0,23.2,3.1,76.6,0.9,24.0,27.1,53.6,0,pendiente
+1348,100101,Huanuco,Huanuco,Huanuco,32.9,90560,16.5,5.9,2.7,31.0,2.9,18.2,3.9,1.4,0,pendiente
+1349,090504,Huancavelica,Churcampa,El Carmen,32.9,2590,5.5,18.3,5.9,91.3,0.5,18.6,49.0,34.9,0,pendiente
+1350,110304,Ica,Nazca,Marcona,32.8,22865,26.2,10.7,0.6,6.6,5.7,18.0,7.8,0.0,0,pendiente
+1351,030609,Apurimac,Chincheros,Rocchacc,32.8,3624,2.7,18.2,5.2,88.0,0.2,19.6,23.7,56.9,0,pendiente
+1352,021014,Ancash,Huari,San Marcos,32.8,20188,6.7,6.0,3.6,80.2,1.5,18.8,17.9,39.0,0,pendiente
+1353,200101,Piura,Piura,Piura,32.8,153676,11.2,6.0,1.0,9.1,6.9,16.1,4.4,0.0,0,pendiente
+1354,040204,Arequipa,Camana,Mariscal Caceres,32.8,7645,9.1,10.8,5.4,34.2,7.0,19.6,9.4,18.8,0,pendiente
+1355,210101,Puno,Puno,Puno,32.7,119214,12.6,5.9,2.2,9.3,7.3,11.7,4.8,3.0,0,pendiente
+1356,110207,Ica,Chincha,Pueblo Nuevo,32.7,60109,14.4,5.0,3.4,12.2,5.7,19.3,3.1,0.0,0,pendiente
+1357,090605,Huancavelica,Huaytara,Laramarca,32.7,566,13.1,21.1,13.1,78.0,3.2,15.6,21.0,52.7,0,pendiente
+1358,120127,Junin,Huancayo,Quichuay,32.7,2182,1.8,22.4,2.0,69.6,2.9,21.0,17.4,57.9,0,pendiente
+1359,050804,Ayacucho,Paucar Del Sara Sara,Lampa,32.6,2415,8.4,25.0,2.6,82.7,1.0,15.9,24.1,55.1,0,publicado
+1360,040302,Arequipa,Caraveli,Acari,32.6,2923,17.2,15.6,2.0,14.1,8.7,22.9,7.8,23.0,0,pendiente
+1361,070103,Callao,Callao,Carmen De La Legua Reynoso,32.6,44418,18.7,0.1,0.1,0.0,9.2,19.5,0.8,0.0,0,pendiente
+1362,021007,Ancash,Huari,Huachis,32.6,3634,8.1,6.2,7.8,87.4,0.4,19.6,31.7,77.7,0,pendiente
+1363,150137,Lima,Lima,Santa Anita,32.5,210411,0.2,0.0,0.1,0.0,11.6,21.6,0.0,0.0,0,pendiente
+1364,090601,Huancavelica,Huaytara,Huaytara,32.5,2374,10.6,22.6,6.2,51.7,1.6,14.4,51.9,51.5,0,pendiente
+1365,081102,Cusco,Paucartambo,Caicay,32.5,2414,6.9,18.6,2.1,76.3,1.4,20.7,31.4,56.7,0,pendiente
+1366,090308,Huancavelica,Angaraes,Huayllay Grande,32.4,1117,4.3,14.0,5.5,91.8,0.8,26.7,21.4,66.1,0,pendiente
+1367,110403,Ica,Palpa,Rio Grande,32.3,3398,19.1,17.8,5.6,40.0,2.4,17.9,24.1,36.9,0,pendiente
+1368,190307,Pasco,Oxapampa,Villa Rica,32.3,14823,18.0,8.5,2.9,42.7,2.5,18.4,16.1,36.2,0,pendiente
+1369,150111,Lima,Lima,El Agustino,32.3,210467,1.1,0.4,0.2,0.1,10.6,21.3,1.5,0.0,0,pendiente
+1370,020511,Ancash,Bolognesi,La Primavera,32.3,311,11.9,21.8,4.0,89.7,1.9,21.6,39.3,57.0,0,pendiente
+1371,030204,Apurimac,Andahuaylas,Huancarama,32.3,5001,3.6,15.1,4.0,90.8,1.0,15.7,27.1,66.1,0,pendiente
+1372,120405,Junin,Jauja,Canchayllo,32.3,1754,15.4,15.2,4.1,57.4,3.6,19.7,21.6,54.4,0,pendiente
+1373,010523,Amazonas,Luya,Trita,32.2,1313,6.7,13.7,8.2,91.5,0.6,24.6,15.3,58.5,0,pendiente
+1374,060101,Cajamarca,Cajamarca,Cajamarca,32.2,232811,9.3,8.5,1.8,29.4,4.2,15.0,8.0,0.0,0,pendiente
+1375,080904,Cusco,La Convencion,Maranura,32.2,4810,10.8,4.5,2.8,66.1,2.8,18.4,43.5,74.4,0,pendiente
+1376,150504,Lima,Cañete,Cerro Azul,32.2,8239,17.7,16.7,2.7,19.4,4.6,19.7,5.7,18.5,0,pendiente
+1377,040502,Arequipa,Caylloma,Achoma,32.1,1279,23.0,11.7,7.0,64.7,2.6,19.6,21.8,52.6,0,pendiente
+1378,010605,Amazonas,Rodriguez De Mendoza,Limabamba,32.1,2694,11.1,13.6,4.1,70.2,0.7,17.5,46.7,73.0,0,pendiente
+1379,090703,Huancavelica,Tayacaja,Acraquia,32.1,3506,8.2,17.4,4.0,87.5,0.3,17.6,30.7,50.5,0,pendiente
+1380,090716,Huancavelica,Tayacaja,San Marcos De Rocchac,32.1,2235,6.3,10.6,3.4,91.0,0.7,19.1,49.9,78.4,0,pendiente
+1381,050901,Ayacucho,Sucre,Querobamba,32.1,2821,14.1,19.8,7.5,82.8,0.3,15.8,18.6,38.4,0,pendiente
+1382,080107,Cusco,Cusco,Saylla,32.1,8214,16.0,12.5,1.5,42.9,6.9,16.1,8.5,12.0,0,pendiente
+1383,140116,Lambayeque,Chiclayo,Cayalti,32.0,17567,22.4,11.7,2.8,16.5,1.6,20.3,16.6,24.6,0,pendiente
+1384,021709,Ancash,Recuay,Tapacocha,32.0,406,12.3,21.2,11.0,88.5,0.2,17.5,45.5,64.2,0,pendiente
+1385,090710,Huancavelica,Tayacaja,Ñahuimpuquio,32.0,1520,17.5,10.3,4.4,91.2,1.0,22.1,18.8,60.3,0,pendiente
+1386,061306,Cajamarca,Santa Cruz,Ninabamba,32.0,1918,17.9,7.4,2.3,81.9,0.8,17.4,81.8,57.0,0,pendiente
+1387,040408,Arequipa,Castilla,Machaguay,31.9,660,24.8,18.6,4.1,70.5,2.6,14.1,53.9,55.8,0,pendiente
+1388,021704,Ancash,Recuay,Huayllapampa,31.9,604,8.4,13.5,9.1,89.6,1.8,21.9,51.0,51.7,0,pendiente
+1389,070106,Callao,Callao,Ventanilla,31.9,345962,10.1,6.8,0.6,5.5,5.0,19.0,1.4,0.0,0,pendiente
+1390,230205,Tacna,Candarave,Huanuara,31.9,418,25.9,24.8,11.3,47.5,1.9,10.8,24.0,73.8,0,pendiente
+1391,150806,Lima,Huaura,Huaura,31.9,37262,11.2,11.9,1.2,20.5,4.9,17.4,9.4,8.1,0,pendiente
+1392,190108,Pasco,Pasco,San Francisco De Asis De Yarusyacan,31.9,3583,29.3,7.1,2.7,75.1,1.1,14.2,35.6,58.4,0,pendiente
+1393,120807,Junin,Yauli,Santa Barbara De Carhuacayan,31.9,997,27.7,17.0,6.9,27.3,3.1,19.7,33.9,42.7,0,pendiente
+1394,050104,Ayacucho,Huamanga,Carmen Alto,31.9,33190,20.7,7.0,1.8,49.0,2.2,15.6,4.8,26.7,0,pendiente
+1395,200806,Piura,Sechura,Rinconada Llicuar,31.8,3485,8.8,14.5,7.9,30.3,2.1,22.5,4.8,74.5,0,pendiente
+1396,061003,Cajamarca,San Marcos,Eduardo Villanueva,31.8,3259,4.0,18.5,4.4,65.3,1.6,21.8,22.6,44.0,0,pendiente
+1397,081004,Cusco,Paruro,Colcha,31.8,924,27.7,6.4,5.7,82.7,1.1,17.9,42.1,76.1,0,pendiente
+1398,080201,Cusco,Acomayo,Acomayo,31.7,4653,7.4,13.9,7.9,72.9,0.6,14.7,28.2,68.6,0,pendiente
+1399,120429,Junin,Jauja,San Pedro De Chunan,31.7,591,6.9,27.5,3.6,91.3,2.4,22.0,15.4,35.0,0,pendiente
+1400,020304,Ancash,Antonio Raymondi,Chingas,31.7,1686,5.2,19.7,2.4,79.4,2.1,15.8,49.0,66.4,0,pendiente
+1401,120212,Junin,Concepcion,Nueve De Julio,31.7,3815,3.2,18.1,5.0,74.3,4.3,16.7,13.7,30.4,0,pendiente
+1402,190204,Pasco,Daniel Alcides Carrion,Paucar,31.6,1736,16.1,17.5,5.5,88.1,1.4,13.4,19.3,67.7,0,pendiente
+1403,060418,Cajamarca,Chota,Tocmoche,31.6,779,10.3,14.1,4.2,84.7,0.1,19.1,65.5,88.4,0,pendiente
+1404,010117,Amazonas,Chachapoyas,Quinjalca,31.6,874,7.7,15.6,3.3,92.7,1.0,17.3,100.0,56.7,0,pendiente
+1405,131203,La Libertad,Viru,Guadalupito,31.6,7952,8.0,9.3,4.2,40.1,2.5,24.5,9.6,47.0,0,pendiente
+1406,030412,Apurimac,Aymaraes,Sañayca,31.6,1154,14.8,13.5,6.8,76.2,0.7,21.6,32.8,59.5,0,pendiente
+1407,060508,Cajamarca,Contumaza,Yonan,31.5,7242,6.5,27.8,3.9,39.8,0.8,15.8,23.5,30.3,0,pendiente
+1408,120701,Junin,Tarma,Tarma,31.5,50896,5.4,8.1,0.9,31.4,4.1,18.0,9.1,26.7,0,pendiente
+1409,150203,Lima,Barranca,Pativilca,31.5,17642,17.9,10.0,4.5,28.9,2.9,19.2,5.0,17.6,0,pendiente
+1410,130610,La Libertad,Otuzco,Paranday,31.5,498,21.3,6.4,3.2,92.1,1.8,24.3,66.5,47.8,0,pendiente
+1411,130202,La Libertad,Ascope,Chicama,31.5,17712,17.4,11.7,3.7,20.5,1.8,21.2,14.5,17.3,0,pendiente
+1412,080205,Cusco,Acomayo,Pomacanchi,31.5,6857,5.0,12.6,4.5,75.3,0.7,16.0,31.3,63.9,0,pendiente
+1413,081207,Cusco,Quispicanchi,Huaro,31.4,4555,7.4,17.5,3.7,62.8,2.3,16.9,20.9,49.6,0,pendiente
+1414,150801,Lima,Huaura,Huacho,31.4,66363,13.3,9.4,1.7,10.1,6.1,14.9,4.3,0.0,0,pendiente
+1415,110111,Ica,Ica,Santiago,31.4,31871,7.1,10.8,2.3,22.3,4.1,19.7,5.9,20.3,0,pendiente
+1416,150108,Lima,Lima,Chorrillos,31.4,359715,4.8,0.9,0.3,0.2,8.2,18.1,0.7,0.0,0,pendiente
+1417,130703,La Libertad,Pacasmayo,Jequetepeque,31.4,4746,17.1,21.5,2.0,29.5,1.4,21.4,3.9,40.3,0,pendiente
+1418,070101,Callao,Callao,Callao,31.3,455773,2.4,0.6,0.2,0.3,8.3,19.1,1.0,0.0,0,pendiente
+1419,021404,Ancash,Ocros,Carhuapampa,31.3,718,6.0,11.1,7.3,78.7,1.7,26.0,19.1,92.8,0,pendiente
+1420,150112,Lima,Lima,Independencia,31.3,214620,6.3,1.1,0.3,1.4,6.7,19.0,0.4,0.0,0,pendiente
+1421,150729,Lima,Huarochiri,Santiago De Anchucaya,31.2,533,18.0,13.8,10.7,70.9,2.1,20.0,20.3,70.1,0,pendiente
+1422,030701,Apurimac,Grau,Chuquibambilla,31.2,5220,13.1,13.0,3.9,72.8,0.8,13.0,36.6,64.7,0,pendiente
+1423,051004,Ayacucho,Victor Fajardo,Asquipata,31.2,386,5.6,14.9,4.1,92.9,2.3,22.2,52.3,73.6,0,pendiente
+1424,150101,Lima,Lima,Lima,31.2,292666,0.3,0.1,0.1,0.0,8.4,19.1,0.5,0.0,0,pendiente
+1425,021016,Ancash,Huari,Uco,31.2,1330,4.8,11.6,3.7,87.3,1.9,20.9,35.6,80.8,0,pendiente
+1426,040409,Arequipa,Castilla,Orcopampa,31.1,5196,15.1,8.2,9.3,44.4,5.1,11.7,20.9,39.8,0,pendiente
+1427,120705,Junin,Tarma,La Union,31.1,3348,16.3,16.8,1.7,72.6,2.6,17.6,13.9,31.3,0,pendiente
+1428,150133,Lima,Lima,San Juan De Miraflores,31.1,394812,2.0,1.0,0.3,0.5,8.1,18.8,1.3,0.0,0,pendiente
+1429,010519,Amazonas,Luya,San Juan De Lopecancha,31.0,447,9.4,10.6,3.8,88.2,1.1,31.3,80.2,35.8,0,pendiente
+1430,150135,Lima,Lima,San Martin De Porres,31.0,723830,0.6,0.2,0.1,0.2,8.3,18.8,0.5,0.0,0,pendiente
+1431,220102,San Martin,Moyobamba,Calzada,31.0,4938,23.1,9.5,2.4,57.7,2.1,21.2,20.2,16.2,0,pendiente
+1432,090114,Huancavelica,Huancavelica,Palca,31.0,2236,8.4,10.2,7.1,86.2,0.7,17.7,47.8,58.3,0,pendiente
+1433,021702,Ancash,Recuay,Catac,31.0,4463,15.2,15.6,5.5,72.9,0.9,17.1,21.1,25.9,0,pendiente
+1434,090509,Huancavelica,Churcampa,San Pedro De Coris,30.9,3055,8.3,22.3,3.8,80.0,0.4,16.8,30.9,30.9,0,pendiente
+1435,021806,Ancash,Santa,Nepeña,30.9,15354,14.8,9.9,6.2,31.1,2.4,22.0,3.7,6.4,0,pendiente
+1436,150103,Lima,Lima,Ate,30.9,668628,5.4,3.5,0.4,2.1,6.2,19.4,1.2,0.0,0,pendiente
+1437,110506,Ica,Pisco,San Andres,30.8,18817,11.6,7.2,1.8,11.1,6.7,22.9,4.4,0.0,0,pendiente
+1438,190203,Pasco,Daniel Alcides Carrion,Goyllarisquizga,30.8,1360,21.6,15.2,6.6,58.3,0.9,15.8,18.7,93.9,0,pendiente
+1439,051006,Ayacucho,Victor Fajardo,Cayara,30.8,1369,5.4,18.1,9.8,90.1,1.3,11.5,25.1,74.6,0,pendiente
+1440,020204,Ancash,Aija,La Merced,30.8,1519,7.5,15.9,3.6,89.6,0.3,20.3,51.8,46.4,0,pendiente
+1441,022006,Ancash,Yungay,Ranrahirca,30.8,3029,4.7,19.3,3.6,76.7,1.3,21.7,17.6,30.1,0,pendiente
+1442,021401,Ancash,Ocros,Ocros,30.8,1067,10.2,17.8,9.2,76.1,1.9,15.4,17.0,76.1,0,pendiente
+1443,010102,Amazonas,Chachapoyas,Asuncion,30.8,212,21.0,14.0,7.0,87.4,0.5,2.7,100.0,67.0,0,pendiente
+1444,120129,Junin,Huancayo,San Agustin,30.7,19990,11.2,11.8,1.1,46.9,4.5,15.9,7.0,11.6,0,pendiente
+1445,200706,Piura,Talara,Mancora,30.7,14398,14.3,4.7,2.6,9.0,10.9,23.1,2.6,2.1,0,pendiente
+1446,220601,San Martin,Mariscal Caceres,Juanjui,30.7,38280,5.6,7.0,1.9,32.6,2.0,22.1,10.9,29.2,0,pendiente
+1447,080607,Cusco,Canchis,San Pedro,30.7,2376,0.9,18.4,3.7,74.3,3.5,12.2,33.4,70.2,0,pendiente
+1448,110404,Ica,Palpa,Santa Cruz,30.6,1339,14.4,24.1,9.9,45.7,2.8,13.5,14.1,49.7,0,pendiente
+1449,080309,Cusco,Anta,Zurite,30.6,3554,2.5,22.8,1.4,81.3,2.2,14.3,23.4,47.2,0,pendiente
+1450,140106,Lambayeque,Chiclayo,La Victoria,30.6,103112,9.4,4.5,0.5,5.5,5.9,18.2,3.9,0.0,0,pendiente
+1451,061005,Cajamarca,San Marcos,Ichocan,30.5,1821,1.8,15.8,5.5,72.6,0.5,17.4,61.2,71.3,0,pendiente
+1452,010502,Amazonas,Luya,Camporredondo,30.5,7569,5.4,5.4,1.2,71.5,1.8,23.9,17.3,52.0,0,pendiente
+1453,151014,Lima,Yauyos,Huancaya,30.5,410,10.2,9.9,2.8,68.0,12.9,24.0,12.2,64.1,0,pendiente
+1454,230101,Tacna,Tacna,Tacna,30.4,110999,4.9,6.9,0.9,10.4,9.1,14.1,2.2,0.0,0,pendiente
+1455,120134,Junin,Huancayo,Sicaya,30.4,23499,7.4,8.7,2.5,50.0,3.7,18.0,5.8,18.4,0,pendiente
+1456,040124,Arequipa,Arequipa,Uchumayo,30.4,17182,20.0,12.5,2.0,21.2,5.7,13.5,10.0,4.1,0,pendiente
+1457,150128,Lima,Lima,Rimac,30.4,183297,4.0,1.1,0.3,0.7,5.7,20.2,4.3,0.0,0,pendiente
+1458,080903,Cusco,La Convencion,Huayopata,30.4,4385,12.3,4.4,2.2,65.8,3.4,14.9,42.9,74.0,0,pendiente
+1459,150516,Lima,Cañete,Zuñiga,30.4,1322,20.4,21.3,6.3,61.0,1.8,16.1,8.4,45.6,0,pendiente
+1460,021510,Ancash,Pallasca,Santa Rosa,30.4,1016,15.0,14.6,2.9,80.3,1.0,23.8,39.2,35.2,0,pendiente
+1461,150132,Lima,Lima,San Juan De Lurigancho,30.3,1124772,7.9,4.4,0.4,3.5,4.7,19.5,2.3,0.0,0,pendiente
+1462,050807,Ayacucho,Paucar Del Sara Sara,Pararca,30.3,478,0.8,33.9,3.2,86.0,0.4,20.3,17.2,59.2,0,pendiente
+1463,200506,Piura,Paita,Tamarindo,30.3,5243,18.3,8.5,4.8,20.1,2.5,22.7,7.4,56.5,0,pendiente
+1464,230406,Tacna,Tarata,Susapaya,30.3,452,19.3,21.7,10.4,56.8,1.8,17.3,15.4,65.6,0,pendiente
+1465,090205,Huancavelica,Acobamba,Marcas,30.3,1438,2.6,17.0,5.3,86.8,0.7,18.3,44.7,62.8,0,pendiente
+1466,120122,Junin,Huancayo,Ingenio,30.2,2747,17.5,8.5,3.9,77.2,3.6,16.9,17.5,38.6,0,pendiente
+1467,010309,Amazonas,Bongara,San Carlos,30.2,318,23.1,5.8,4.1,85.5,3.5,25.0,38.2,36.8,0,pendiente
+1468,150301,Lima,Cajatambo,Cajatambo,30.2,1835,21.2,10.9,3.1,71.9,1.7,16.8,34.7,56.4,0,pendiente
+1469,021005,Ancash,Huari,Huacachi,30.2,1859,2.5,8.1,2.8,93.2,1.0,20.4,63.1,67.1,0,pendiente
+1470,230102,Tacna,Tacna,Alto De La Alianza,30.2,28890,13.4,4.6,2.7,10.5,11.7,16.7,5.6,6.8,0,pendiente
+1471,150514,Lima,Cañete,San Luis,30.2,14269,15.7,10.8,2.8,27.1,3.2,18.7,5.6,27.1,0,pendiente
+1472,051002,Ayacucho,Victor Fajardo,Alcamenca,30.1,2063,6.5,8.2,9.8,95.1,0.5,16.7,43.5,57.3,0,pendiente
+1473,120424,Junin,Jauja,Pancan,30.1,2586,23.9,14.2,3.4,67.8,2.8,14.3,14.1,36.5,0,pendiente
+1474,030711,Apurimac,Grau,Turpay,30.1,695,15.2,21.1,11.5,85.4,0.7,11.3,26.9,53.6,0,pendiente
+1475,010604,Amazonas,Rodriguez De Mendoza,Huambo,30.1,2619,4.6,14.6,3.1,71.3,1.1,16.6,48.9,69.3,0,pendiente
+1476,220701,San Martin,Picota,Picota,30.0,11582,9.4,9.0,5.8,41.8,2.3,20.5,11.4,27.5,0,pendiente
+1477,040706,Arequipa,Islay,Punta De Bombon,30.0,6990,21.6,7.4,2.0,20.0,6.7,17.4,4.5,29.2,0,pendiente
+1478,090706,Huancavelica,Tayacaja,Daniel Hernandez,30.0,9808,8.0,8.6,3.8,72.2,0.4,18.9,16.9,49.1,0,pendiente
+1479,020609,Ancash,Carhuaz,Shilla,30.0,2662,1.6,9.0,6.1,92.9,0.3,21.8,22.7,66.0,0,pendiente
+1480,150142,Lima,Lima,Villa El Salvador,30.0,432599,3.2,0.9,0.2,0.2,6.1,19.1,1.8,0.0,0,pendiente
+1481,220707,San Martin,Picota,San Hilarion,29.9,4056,17.6,6.7,3.1,48.6,2.3,23.5,23.5,32.1,0,pendiente
+1482,022008,Ancash,Yungay,Yanama,29.9,4850,5.3,15.8,2.9,87.1,0.5,16.4,29.1,42.4,0,pendiente
+1483,050605,Ayacucho,Lucanas,Chaviña,29.9,1774,6.3,15.7,6.6,83.1,1.3,17.1,29.0,55.5,0,pendiente
+1484,050906,Ayacucho,Sucre,Morcolla,29.9,1145,20.7,16.4,4.8,90.4,1.0,10.2,34.8,52.2,0,pendiente
+1485,021910,Ancash,Sihuas,Sicsibamba,29.8,1359,3.1,20.3,2.3,92.9,0.6,14.8,46.7,75.2,0,pendiente
+1486,021808,Ancash,Santa,Santa,29.8,22099,5.9,9.6,2.1,28.0,4.9,20.6,8.3,4.6,0,pendiente
+1487,220103,San Martin,Moyobamba,Habana,29.7,2604,6.7,15.2,5.4,65.1,2.2,20.6,18.4,36.7,0,pendiente
+1488,150117,Lima,Lima,Los Olivos,29.7,343232,0.1,0.0,0.0,0.0,8.8,16.2,0.9,0.0,0,pendiente
+1489,230408,Tacna,Tarata,Ticaco,29.7,568,14.2,22.6,10.1,51.2,2.6,16.1,17.5,63.2,0,pendiente
+1490,080407,Cusco,Calca,Taray,29.7,4667,1.0,11.2,2.1,80.6,2.1,13.8,68.2,45.8,0,pendiente
+1491,220913,San Martin,San Martin,Sauce,29.6,7246,10.9,5.0,3.3,56.8,1.4,23.3,22.2,39.1,0,pendiente
+1492,050301,Ayacucho,Huanca Sancos,Sancos,29.6,3175,14.8,12.7,6.3,68.1,0.9,14.0,14.3,72.6,0,pendiente
+1493,120412,Junin,Jauja,Julcan,29.5,747,1.7,25.3,7.1,84.9,1.1,17.6,13.0,67.5,0,pendiente
+1494,150110,Lima,Lima,Comas,29.5,553297,5.6,2.0,0.3,1.7,5.7,18.0,1.1,0.0,0,pendiente
+1495,040109,Arequipa,Arequipa,Mariano Melgar,29.5,70931,3.3,5.2,0.7,7.0,9.6,18.0,1.1,0.0,0,pendiente
+1496,240103,Tumbes,Tumbes,La Cruz,29.5,10511,20.6,12.3,3.0,9.4,4.3,16.7,6.2,27.2,0,pendiente
+1497,010201,Amazonas,Bagua,Bagua,29.4,27426,11.4,6.8,2.4,40.3,1.8,18.6,13.5,24.7,0,pendiente
+1498,010308,Amazonas,Bongara,Recta,29.4,162,15.9,11.6,2.9,97.1,1.2,13.9,100.0,75.7,0,pendiente
+1499,120136,Junin,Huancayo,Viques,29.4,3335,16.3,8.7,2.5,68.4,3.4,18.7,24.1,26.2,0,pendiente
+1500,150722,Lima,Huarochiri,San Mateo,29.4,3667,23.1,9.0,5.6,36.7,2.0,18.9,18.9,42.0,0,pendiente
+1501,051103,Ayacucho,Vilcas Huaman,Carhuanca,29.4,1117,7.6,17.3,8.3,88.7,0.9,17.5,28.4,45.8,0,pendiente
+1502,030306,Apurimac,Antabamba,Pachaconas,29.4,1247,21.0,18.3,7.8,66.0,0.7,15.9,26.4,36.2,0,pendiente
+1503,151023,Lima,Yauyos,Putinza,29.3,442,15.3,21.0,10.9,64.9,4.8,12.3,11.9,48.1,0,pendiente
+1504,230108,Tacna,Tacna,Pocollay,29.3,22877,8.7,7.5,4.3,13.8,9.0,16.4,3.3,0.0,0,pendiente
+1505,220509,San Martin,Lamas,Shanao,29.3,2392,18.6,7.1,1.9,66.5,0.4,22.8,44.4,41.5,0,pendiente
+1506,150803,Lima,Huaura,Caleta De Carquin,29.2,8734,22.7,5.7,1.1,10.2,4.8,26.2,0.7,0.0,0,pendiente
+1507,100102,Huanuco,Huanuco,Amarilis,29.2,87400,13.0,3.4,2.9,31.3,2.5,16.7,9.7,1.0,0,pendiente
+1508,140101,Lambayeque,Chiclayo,Chiclayo,29.2,262915,6.2,2.8,0.5,4.5,5.9,16.0,7.8,0.0,0,pendiente
+1509,010507,Amazonas,Luya,Longuita,29.2,885,25.3,7.0,1.5,86.9,1.5,15.9,36.8,85.2,0,pendiente
+1510,081202,Cusco,Quispicanchi,Andahuaylillas,29.2,5769,5.6,18.0,2.7,63.1,2.3,15.0,8.7,46.7,0,pendiente
+1511,220709,San Martin,Picota,Tingo De Ponasa,29.1,3765,14.9,5.6,5.2,65.0,1.8,20.8,23.4,37.2,0,pendiente
+1512,040103,Arequipa,Arequipa,Cayma,29.1,106443,7.5,4.9,0.2,5.4,7.9,13.4,1.1,0.0,0,pendiente
+1513,081302,Cusco,Urubamba,Chinchero,29.1,12459,2.5,9.2,2.0,74.2,4.2,12.7,8.0,46.7,0,pendiente
+1514,110501,Ica,Pisco,Pisco,29.1,75110,4.0,5.1,1.4,7.5,6.7,18.3,1.5,0.0,0,pendiente
+1515,150717,Lima,Huarochiri,San Bartolome,29.0,1409,16.2,17.5,7.8,41.7,3.7,17.7,8.9,37.9,0,pendiente
+1516,010608,Amazonas,Rodriguez De Mendoza,Milpuc,29.0,470,20.0,14.6,4.6,71.9,2.1,20.5,28.6,58.2,0,pendiente
+1517,130101,La Libertad,Trujillo,Trujillo,29.0,298141,0.7,0.2,0.1,1.2,11.4,15.0,0.3,0.0,0,pendiente
+1518,150727,Lima,Huarochiri,Santa Cruz De Cocachacra,29.0,2602,30.1,13.9,2.1,23.6,3.3,20.6,2.0,24.8,0,pendiente
+1519,080203,Cusco,Acomayo,Acos,29.0,2004,6.7,13.2,5.6,82.6,1.0,15.7,34.9,64.4,0,pendiente
+1520,020901,Ancash,Corongo,Corongo,29.0,1535,8.3,14.1,4.9,83.6,0.5,19.0,19.3,71.7,0,pendiente
+1521,220206,San Martin,Bellavista,San Rafael,29.0,6506,5.6,5.8,3.0,61.7,2.6,23.7,16.9,32.2,0,pendiente
+1522,020301,Ancash,Antonio Raymondi,Llamellin,28.9,2922,8.7,14.6,2.6,80.4,1.0,15.0,37.9,53.7,0,pendiente
+1523,080506,Cusco,Canas,Pampamarca,28.9,1719,4.3,11.8,6.8,75.9,1.6,19.6,19.7,69.8,0,pendiente
+1524,040810,Arequipa,La Union,Tomepampa,28.9,679,36.4,5.7,5.7,87.4,0.3,8.3,36.8,77.5,0,pendiente
+1525,080103,Cusco,Cusco,Poroy,28.9,13091,17.3,5.8,2.1,42.8,4.9,14.4,5.4,29.2,0,pendiente
+1526,030409,Apurimac,Aymaraes,Lucre,28.9,1858,2.8,9.4,3.7,94.6,0.3,19.9,41.9,71.6,0,pendiente
+1527,240106,Tumbes,Tumbes,San Juan De La Virgen,28.8,5257,24.4,17.5,4.4,10.4,1.1,17.2,22.2,28.8,0,pendiente
+1528,021010,Ancash,Huari,Paucas,28.8,1434,10.0,8.0,4.9,94.9,0.5,20.3,31.9,64.3,0,pendiente
+1529,030219,Apurimac,Andahuaylas,Kaquiabamba,28.8,1437,4.4,16.8,2.7,98.8,0.3,14.7,35.8,88.1,0,pendiente
+1530,130103,La Libertad,Trujillo,Florencia De Mora,28.8,55651,3.0,0.7,0.5,13.1,8.1,19.2,3.0,0.0,0,pendiente
+1531,080912,Cusco,La Convencion,Villa Virgen,28.8,2258,19.8,9.7,2.5,57.6,0.4,22.5,29.8,46.3,0,pendiente
+1532,080401,Cusco,Calca,Calca,28.8,23652,6.0,7.0,2.8,45.0,2.8,18.3,12.1,24.6,0,pendiente
+1533,081208,Cusco,Quispicanchi,Lucre,28.8,5287,6.2,10.4,2.8,58.0,3.7,18.2,10.4,47.9,0,pendiente
+1534,090310,Huancavelica,Angaraes,San Antonio De Antaparco,28.8,930,8.5,10.0,10.7,88.2,0.1,19.9,41.3,51.6,0,pendiente
+1535,100301,Huanuco,Dos De Mayo,La Union,28.8,6434,8.6,6.4,10.0,64.2,1.1,14.0,19.6,60.7,0,pendiente
+1536,021002,Ancash,Huari,Anra,28.7,1393,3.6,13.9,4.8,90.8,1.1,22.1,17.0,53.8,0,pendiente
+1537,220801,San Martin,Rioja,Rioja,28.7,28289,7.7,5.9,1.7,39.9,2.5,19.8,9.3,23.8,0,pendiente
+1538,190301,Pasco,Oxapampa,Oxapampa,28.7,16023,15.1,8.1,1.4,27.9,3.9,18.5,12.8,12.9,0,pendiente
+1539,140112,Lambayeque,Chiclayo,Pimentel,28.7,59642,9.1,8.3,1.2,10.6,4.8,16.9,8.2,0.0,0,pendiente
+1540,150140,Lima,Lima,Santiago De Surco,28.7,386432,0.3,0.1,0.1,0.0,7.7,14.3,0.4,0.0,0,pendiente
+1541,120502,Junin,Junin,Carhuamayo,28.6,6617,11.8,13.1,3.6,39.4,2.2,17.7,13.1,41.9,0,pendiente
+1542,010515,Amazonas,Luya,Providencia,28.5,1467,18.7,7.2,3.6,76.2,1.1,21.7,37.3,40.0,0,pendiente
+1543,021204,Ancash,Huaylas,Huaylas,28.5,1251,5.3,11.0,2.1,83.8,1.4,21.0,28.9,79.9,0,pendiente
+1544,150134,Lima,Lima,San Luis,28.5,55447,0.0,0.0,0.1,0.0,12.7,20.4,0.1,0.0,0,pendiente
+1545,150902,Lima,Oyon,Andajes,28.4,587,6.7,20.1,13.4,77.3,2.2,11.0,25.0,56.6,0,pendiente
+1546,090107,Huancavelica,Huancavelica,Huayllahuara,28.4,518,5.9,24.4,3.5,92.3,1.0,13.0,49.8,72.2,0,pendiente
+1547,030405,Apurimac,Aymaraes,Colcabamba,28.4,769,3.6,20.3,6.0,86.0,0.1,16.6,43.9,67.2,0,pendiente
+1548,150141,Lima,Lima,Surquillo,28.4,111082,0.0,0.0,0.0,0.0,8.3,16.3,0.1,0.0,0,pendiente
+1549,030710,Apurimac,Grau,Santa Rosa,28.4,617,5.5,11.8,7.3,96.2,0.2,19.4,37.6,90.0,0,pendiente
+1550,150502,Lima,Cañete,Asia,28.4,10023,11.6,14.8,1.9,18.4,5.2,19.0,3.1,3.4,0,pendiente
+1551,110507,Ica,Pisco,San Clemente,28.4,28244,11.9,6.0,3.4,17.4,4.4,18.4,3.3,12.5,0,pendiente
+1552,040401,Arequipa,Castilla,Aplao,28.4,10019,9.8,15.1,5.1,31.5,4.3,13.0,7.7,24.0,0,pendiente
+1553,080104,Cusco,Cusco,San Jeronimo,28.4,67907,5.5,3.4,0.6,17.8,7.4,15.7,2.2,0.0,0,pendiente
+1554,040122,Arequipa,Arequipa,Socabaya,28.3,83525,8.0,4.4,0.4,6.2,7.6,13.9,0.9,0.0,0,pendiente
+1555,150136,Lima,Lima,San Miguel,28.3,179648,0.0,0.0,0.0,0.0,7.5,13.9,0.1,0.0,0,pendiente
+1556,021903,Ancash,Sihuas,Alfonso Ugarte,28.3,402,20.4,9.9,4.8,96.7,0.2,14.3,89.5,55.3,0,pendiente
+1557,021015,Ancash,Huari,San Pedro De Chana,28.3,2998,3.6,11.9,2.0,92.1,0.5,21.0,27.2,43.3,0,pendiente
+1558,130107,La Libertad,Trujillo,Moche,28.3,47581,14.4,4.1,1.0,13.9,5.1,18.3,2.3,0.0,0,pendiente
+1559,200602,Piura,Sullana,Bellavista,28.3,37864,10.7,2.1,1.4,6.1,3.6,22.0,2.8,26.7,0,pendiente
+1560,010520,Amazonas,Luya,Santa Catalina,28.3,2030,0.8,11.8,3.0,82.6,0.5,22.1,58.6,33.3,0,pendiente
+1561,051009,Ayacucho,Victor Fajardo,Huancaraylla,28.2,1594,8.0,9.1,10.7,93.4,1.1,16.2,11.6,63.2,0,pendiente
+1562,020905,Ancash,Corongo,La Pampa,28.2,998,21.5,15.1,3.3,76.5,1.8,15.3,18.0,57.5,0,pendiente
+1563,061301,Cajamarca,Santa Cruz,Santa Cruz,28.2,9286,8.9,13.0,2.6,53.6,0.5,13.4,38.2,50.5,0,pendiente
+1564,200702,Piura,Talara,El Alto,28.2,8650,23.2,7.5,7.1,3.8,3.4,19.8,0.3,13.1,0,pendiente
+1565,220305,San Martin,El Dorado,Shatoja,28.2,3049,1.9,7.2,5.1,69.5,1.3,22.1,46.1,44.0,0,pendiente
+1566,021008,Ancash,Huari,Huantar,28.2,2688,8.6,7.7,3.2,88.9,0.6,19.2,31.5,56.8,0,pendiente
+1567,190104,Pasco,Pasco,Huayllay,28.2,7003,19.9,10.0,9.0,28.4,2.3,12.6,18.7,32.8,0,pendiente
+1568,010310,Amazonas,Bongara,Shipasbamba,28.2,1475,15.2,6.9,6.5,77.9,0.5,20.9,42.3,40.9,0,pendiente
+1569,020105,Ancash,Huaraz,Independencia,28.1,83729,6.0,6.0,1.9,44.3,2.4,15.4,12.7,0.6,0,pendiente
+1570,180106,Moquegua,Mariscal Nieto,Torata,28.1,5865,15.6,8.7,3.8,38.4,3.6,14.4,48.2,20.1,0,pendiente
+1571,040801,Arequipa,La Union,Cotahuasi,28.1,3410,11.8,10.9,6.5,58.2,2.6,12.5,14.7,65.9,0,pendiente
+1572,021901,Ancash,Sihuas,Sihuas,28.1,5932,9.8,17.4,3.2,64.5,0.6,14.3,21.2,35.7,0,pendiente
+1573,230104,Tacna,Tacna,Ciudad Nueva,28.1,31674,6.4,2.9,2.5,7.7,12.6,17.9,4.7,9.4,0,pendiente
+1574,220808,San Martin,Rioja,Yorongos,28.0,2651,4.4,12.0,5.1,75.2,1.4,19.7,17.0,51.8,0,pendiente
+1575,021701,Ancash,Recuay,Recuay,28.0,4749,8.2,16.4,3.8,68.5,0.8,16.3,24.9,27.9,0,pendiente
+1576,051102,Ayacucho,Vilcas Huaman,Accomarca,28.0,1224,8.9,11.6,7.8,97.7,0.3,14.1,22.4,86.5,0,pendiente
+1577,151024,Lima,Yauyos,Quinches,28.0,486,7.5,10.1,4.2,84.6,5.1,17.2,59.3,45.8,0,pendiente
+1578,040112,Arequipa,Arequipa,Paucarpata,28.0,148064,2.3,2.2,0.6,6.0,8.2,13.9,1.9,0.0,0,pendiente
+1579,010522,Amazonas,Luya,Tingo,27.9,1368,17.2,7.6,3.1,71.9,1.5,17.4,41.5,66.5,0,pendiente
+1580,110508,Ica,Pisco,Tupac Amaru Inca,27.9,20765,10.2,5.8,5.1,15.1,4.6,19.3,3.2,11.4,0,pendiente
+1581,050908,Ayacucho,Sucre,San Pedro De Larcay,27.8,949,18.8,14.9,5.8,78.8,1.2,11.7,27.5,65.8,0,pendiente
+1582,010204,Amazonas,Bagua,El Parco,27.8,1210,1.4,5.5,10.1,77.2,0.4,21.0,48.7,73.8,0,pendiente
+1583,110303,Ica,Nazca,El Ingenio,27.8,4570,6.6,10.4,5.2,34.3,4.4,21.2,5.6,31.2,0,pendiente
+1584,040605,Arequipa,Condesuyos,Iray,27.8,723,12.1,16.6,1.6,57.1,5.5,13.9,42.3,57.4,0,pendiente
+1585,150105,Lima,Lima,Breña,27.8,96892,0.1,0.0,0.0,0.0,7.3,16.7,0.0,0.0,0,pendiente
+1586,120410,Junin,Jauja,Huertas,27.8,2425,3.0,13.7,1.1,78.8,4.0,14.9,41.6,37.9,0,pendiente
+1587,080901,Cusco,La Convencion,Santa Ana,27.7,39050,6.0,1.1,1.0,26.0,5.0,16.1,12.3,28.7,0,pendiente
+1588,040102,Arequipa,Arequipa,Alto Selva Alegre,27.7,100790,1.3,5.4,0.5,7.2,8.3,14.2,1.3,0.0,0,pendiente
+1589,150720,Lima,Huarochiri,San Juan De Tantaranche,27.7,546,10.1,9.3,6.6,76.2,3.5,21.8,2.7,79.7,0,pendiente
+1590,030211,Apurimac,Andahuaylas,Pomacocha,27.7,882,8.4,15.5,5.5,95.7,0.5,13.0,46.9,72.4,0,pendiente
+1591,110109,Ica,Ica,San Jose De Los Molinos,27.6,8921,10.8,15.1,2.8,25.4,2.4,19.5,14.0,14.3,0,pendiente
+1592,040703,Arequipa,Islay,Dean Valdivia,27.6,6818,9.8,3.2,3.6,30.6,7.2,16.8,4.0,42.5,0,pendiente
+1593,040110,Arequipa,Arequipa,Miraflores,27.6,72387,1.2,1.0,0.3,1.9,10.8,17.6,0.2,0.0,0,pendiente
+1594,050905,Ayacucho,Sucre,Huacaña,27.6,380,16.6,9.2,5.5,85.9,0.5,24.8,31.9,47.9,0,pendiente
+1595,040803,Arequipa,La Union,Charcana,27.6,589,12.7,11.0,10.2,85.3,0.0,15.0,36.3,99.2,0,pendiente
+1596,151027,Lima,Yauyos,San Pedro De Pilas,27.6,253,29.7,8.1,0.9,79.8,3.6,13.5,33.3,75.4,0,pendiente
+1597,120128,Junin,Huancayo,Quilcas,27.5,5068,5.3,11.0,2.4,69.6,3.0,17.3,13.2,37.4,0,pendiente
+1598,090501,Huancavelica,Churcampa,Churcampa,27.5,4793,3.9,16.5,4.2,66.5,0.4,15.5,23.2,48.0,0,pendiente
+1599,150707,Lima,Huarochiri,Huachupampa,27.4,667,11.1,6.3,5.1,61.3,4.2,25.4,18.5,53.9,0,pendiente
+1600,081001,Cusco,Paruro,Paruro,27.4,3504,3.6,11.4,5.4,72.8,1.3,13.0,41.5,63.5,0,pendiente
+1601,190302,Pasco,Oxapampa,Chontabamba,27.4,5498,17.7,5.5,3.7,40.4,2.7,19.1,20.2,32.8,0,pendiente
+1602,030102,Apurimac,Abancay,Chacoche,27.4,1301,3.4,21.7,5.6,84.3,1.0,15.1,33.5,37.8,0,pendiente
+1603,120416,Junin,Jauja,Masma,27.4,1235,2.3,19.5,4.0,88.8,1.5,15.4,15.9,68.4,0,pendiente
+1604,110401,Ica,Palpa,Palpa,27.4,8574,10.1,11.4,4.1,24.4,3.4,17.6,9.3,33.4,0,pendiente
+1605,220809,San Martin,Rioja,Yuracyacu,27.3,3993,3.1,14.7,1.8,58.5,2.4,18.5,12.4,51.7,0,pendiente
+1606,090604,Huancavelica,Huaytara,Huayacundo Arma,27.3,291,11.0,20.3,3.2,91.1,0.0,13.1,41.4,95.5,0,pendiente
+1607,130203,La Libertad,Ascope,Chocope,27.2,9806,15.6,11.0,2.9,13.0,3.9,19.6,16.9,0.0,0,pendiente
+1608,220501,San Martin,Lamas,Lamas,27.2,17694,5.6,8.4,3.3,47.8,1.1,18.3,22.0,23.0,0,pendiente
+1609,190205,Pasco,Daniel Alcides Carrion,San Pedro De Pillao,27.2,1208,23.1,10.4,7.4,78.7,0.1,12.7,24.2,63.0,0,pendiente
+1610,080106,Cusco,Cusco,Santiago,27.2,91039,6.9,2.5,0.6,15.9,6.0,14.6,5.0,0.8,0,pendiente
+1611,110102,Ica,Ica,La Tinguiña,27.2,48036,5.4,4.8,1.8,12.0,6.7,16.5,4.7,0.0,0,pendiente
+1612,120408,Junin,Jauja,Huamali,27.1,1770,4.7,16.4,2.1,77.5,3.7,16.3,17.0,40.2,0,pendiente
+1613,200608,Piura,Sullana,Salitral,27.1,7682,17.7,14.3,3.4,23.1,1.1,19.1,8.2,24.1,0,pendiente
+1614,021501,Ancash,Pallasca,Cabana,27.1,2549,6.0,17.2,2.4,81.7,0.5,16.6,25.2,43.5,0,pendiente
+1615,030403,Apurimac,Aymaraes,Caraybamba,27.1,1007,23.0,18.2,1.4,72.8,0.4,12.8,17.6,75.1,0,pendiente
+1616,061102,Cajamarca,San Miguel,Bolivar,27.1,1300,4.4,13.4,5.1,64.2,1.0,19.5,47.9,56.9,0,pendiente
+1617,020607,Ancash,Carhuaz,Pariahuanca,27.1,1482,0.0,11.1,3.4,84.7,0.3,20.5,45.8,60.8,0,pendiente
+1618,050808,Ayacucho,Paucar Del Sara Sara,San Javier De Alpabamba,27.1,470,9.3,22.5,7.0,76.3,1.7,14.9,43.4,38.2,0,pendiente
+1619,130704,La Libertad,Pacasmayo,Pacasmayo,27.0,34412,12.7,6.9,3.0,9.6,3.9,17.9,8.3,0.1,0,pendiente
+1620,010505,Amazonas,Luya,Conila,27.0,1707,1.7,12.1,3.0,90.2,0.7,20.7,46.8,36.3,0,pendiente
+1621,080202,Cusco,Acomayo,Acopia,27.0,2374,1.7,11.7,6.3,86.5,1.4,14.7,13.3,74.8,0,pendiente
+1622,081211,Cusco,Quispicanchi,Oropesa,27.0,12016,8.0,8.7,2.1,45.2,4.6,13.7,6.6,34.9,0,pendiente
+1623,020401,Ancash,Asuncion,Chacas,26.9,3968,0.4,5.2,1.5,84.3,1.2,19.5,38.6,58.0,0,pendiente
+1624,150609,Lima,Huaral,San Miguel De Acos,26.9,491,32.7,2.7,1.8,53.7,4.7,17.9,18.8,76.9,0,pendiente
+1625,021410,Ancash,Ocros,Santiago De Chilcas,26.9,312,8.5,18.1,5.0,96.0,0.3,21.0,18.7,53.3,0,pendiente
+1626,020106,Ancash,Huaraz,Jangas,26.9,4922,3.9,5.4,3.3,80.4,1.1,20.8,13.2,51.3,0,pendiente
+1627,100111,Huanuco,Huanuco,Pillco Marca,26.9,54596,15.4,2.6,1.5,32.4,2.7,15.8,4.3,7.9,0,pendiente
+1628,200802,Piura,Sechura,Bellavista De La Union,26.9,5332,6.6,12.3,9.8,26.5,1.3,20.4,2.2,41.0,0,pendiente
+1629,040123,Arequipa,Arequipa,Tiabaya,26.8,17500,20.1,1.8,0.5,19.3,7.1,14.4,3.7,4.9,0,pendiente
+1630,070104,Callao,Callao,La Perla,26.8,64707,0.0,0.0,0.1,0.0,8.9,17.2,0.0,0.0,0,pendiente
+1631,060414,Cajamarca,Chota,Pion,26.8,1292,5.1,9.0,2.4,71.0,0.1,20.8,51.1,80.3,0,pendiente
+1632,150901,Lima,Oyon,Oyon,26.8,8041,13.8,10.2,2.4,36.2,3.6,14.1,14.7,36.3,0,pendiente
+1633,120114,Junin,Huancayo,El Tambo,26.8,165953,1.2,2.4,0.3,17.0,5.9,13.7,3.1,0.0,0,pendiente
+1634,051005,Ayacucho,Victor Fajardo,Canaria,26.8,3584,8.3,11.5,4.8,76.9,0.7,12.5,17.2,68.7,0,pendiente
+1635,120425,Junin,Jauja,Parco,26.7,1122,7.7,13.0,3.0,78.2,3.2,15.9,26.0,61.1,0,pendiente
+1636,120413,Junin,Jauja,Leonor Ordoñez,26.7,1680,4.5,10.3,4.0,74.6,2.7,20.5,11.2,55.1,0,pendiente
+1637,120202,Junin,Concepcion,Aco,26.7,1715,3.9,16.4,2.0,82.4,1.2,19.1,12.4,55.2,0,pendiente
+1638,080907,Cusco,La Convencion,Quimbiri,26.7,15719,4.8,4.0,5.5,43.5,1.6,20.9,9.0,29.6,0,pendiente
+1639,130701,La Libertad,Pacasmayo,San Pedro De Lloc,26.6,20227,17.8,7.6,3.1,19.4,3.1,17.8,6.7,0.0,0,pendiente
+1640,020302,Ancash,Antonio Raymondi,Aczo,26.6,1832,1.4,11.5,3.7,87.3,0.8,13.8,67.2,57.8,0,pendiente
+1641,010304,Amazonas,Bongara,Corosha,26.6,704,7.7,13.1,4.0,85.1,0.7,22.1,41.0,45.8,0,pendiente
+1642,021003,Ancash,Huari,Cajay,26.6,2463,0.3,10.5,2.9,93.8,0.2,19.2,35.2,46.4,0,pendiente
+1643,010506,Amazonas,Luya,Inguilpata,26.6,392,7.7,10.1,5.4,91.8,0.5,21.6,46.2,61.4,0,pendiente
+1644,040208,Arequipa,Camana,Samuel Pastor,26.4,18198,5.6,6.3,1.8,16.5,6.8,16.6,2.1,19.6,0,pendiente
+1645,020402,Ancash,Asuncion,Acochaca,26.4,2447,2.6,5.3,3.0,90.6,0.4,17.4,65.4,55.5,0,pendiente
+1646,220507,San Martin,Lamas,Rumisapa,26.4,4614,3.3,9.4,2.0,60.0,1.1,21.2,46.7,26.0,0,pendiente
+1647,190207,Pasco,Daniel Alcides Carrion,Tapuc,26.4,1998,5.7,7.6,6.0,84.0,0.6,17.0,28.9,69.3,0,pendiente
+1648,020902,Ancash,Corongo,Aco,26.4,385,0.8,5.5,0.8,97.8,0.0,34.2,50.7,76.9,0,pendiente
+1649,021205,Ancash,Huaylas,Mato,26.3,1896,4.6,5.8,4.6,79.3,0.3,21.3,32.2,69.2,0,pendiente
+1650,010509,Amazonas,Luya,Luya,26.3,4330,1.4,9.8,2.9,73.0,1.5,17.6,22.2,53.2,0,pendiente
+1651,080105,Cusco,Cusco,San Sebastian,26.3,124106,4.6,2.4,0.9,14.6,5.7,14.3,2.8,0.0,0,pendiente
+1652,220910,San Martin,San Martin,Morales,26.3,41353,20.2,1.1,0.9,16.1,3.2,17.0,7.2,0.0,0,pendiente
+1653,021013,Ancash,Huari,Rapayan,26.3,1204,2.2,10.6,4.1,98.8,1.2,17.5,22.7,79.4,0,pendiente
+1654,021001,Ancash,Huari,Huari,26.3,10363,10.9,8.9,2.2,70.2,0.7,14.4,16.9,33.9,0,pendiente
+1655,020610,Ancash,Carhuaz,Tinco,26.2,3821,2.8,8.3,4.1,72.6,1.3,20.5,22.9,38.3,0,pendiente
+1656,081301,Cusco,Urubamba,Urubamba,26.2,22637,0.8,4.1,0.6,33.4,7.5,14.4,2.5,23.4,0,pendiente
+1657,120130,Junin,Huancayo,San Jeronimo De Tunan,26.1,14922,4.3,10.0,1.3,46.0,3.3,17.4,3.6,21.3,0,pendiente
+1658,081303,Cusco,Urubamba,Huayllabamba,26.1,5352,2.1,11.9,1.0,53.1,5.9,11.3,16.1,36.3,0,pendiente
+1659,020611,Ancash,Carhuaz,Yungar,26.0,3519,1.0,5.8,3.0,75.8,1.2,20.7,34.6,47.9,0,pendiente
+1660,010114,Amazonas,Chachapoyas,Molinopampa,26.0,2452,10.7,12.5,3.2,68.0,1.7,17.9,23.5,29.9,0,pendiente
+1661,130111,La Libertad,Trujillo,Victor Larco Herrera,26.0,78533,2.7,0.8,0.3,2.5,7.8,14.6,0.2,0.0,0,pendiente
+1662,150202,Lima,Barranca,Paramonga,25.9,19822,17.0,6.6,3.1,16.2,2.4,18.3,12.9,5.1,0,pendiente
+1663,120101,Junin,Huancayo,Huancayo,25.9,118552,1.7,1.8,0.4,15.8,6.4,13.8,0.8,0.0,0,pendiente
+1664,080916,Cusco,La Convencion,Cielo Punco,25.9,2319,9.6,2.6,12.7,69.5,1.4,20.9,7.6,30.5,0,pendiente
+1665,150404,Lima,Canta,Huaros,25.9,696,9.1,10.2,5.7,70.2,3.4,18.2,29.2,57.5,0,pendiente
+1666,140206,Lambayeque,Ferreñafe,Pueblo Nuevo,25.9,16226,12.9,7.4,2.6,15.3,2.4,17.7,9.6,35.9,0,pendiente
+1667,070102,Callao,Callao,Bellavista,25.9,77664,0.1,0.0,0.1,0.0,7.0,16.2,0.3,0.0,0,pendiente
+1668,021407,Ancash,Ocros,Llipa,25.9,257,0.0,16.0,7.0,90.5,3.5,20.0,18.1,28.6,0,pendiente
+1669,050902,Ayacucho,Sucre,Belen,25.8,331,3.1,6.5,11.2,97.6,0.3,25.0,32.5,43.4,0,pendiente
+1670,080308,Cusco,Anta,Pucyura,25.7,3050,9.7,13.2,3.4,73.0,2.1,12.9,13.2,47.1,0,pendiente
+1671,110106,Ica,Ica,Parcona,25.7,60047,4.3,2.8,1.1,9.0,6.4,16.9,1.2,0.0,0,pendiente
+1672,020201,Ancash,Aija,Aija,25.7,1556,9.9,10.3,3.9,79.4,0.9,18.5,33.9,42.1,0,pendiente
+1673,020101,Ancash,Huaraz,Huaraz,25.6,61561,5.1,6.0,1.3,34.7,3.3,15.2,7.7,0.0,0,pendiente
+1674,080913,Cusco,La Convencion,Villa Kintiarina,25.5,3068,4.7,6.2,3.7,63.1,3.0,22.9,10.8,30.1,0,pendiente
+1675,020512,Ancash,Bolognesi,Mangas,25.5,414,6.5,21.2,5.9,96.3,1.0,12.5,33.1,50.6,0,pendiente
+1676,220106,San Martin,Moyobamba,Yantalo,25.4,3057,7.5,7.6,3.2,61.2,0.9,22.0,31.9,31.8,0,pendiente
+1677,050903,Ayacucho,Sucre,Chalcos,25.4,658,5.3,21.0,4.5,91.7,0.3,14.8,37.7,50.0,0,pendiente
+1678,050904,Ayacucho,Sucre,Chilcayoc,25.3,785,2.5,16.7,3.9,86.3,0.4,21.4,16.9,57.7,0,pendiente
+1679,080207,Cusco,Acomayo,Sangarara,25.3,3251,4.0,9.1,5.5,77.9,1.4,15.0,5.2,69.6,0,pendiente
+1680,010504,Amazonas,Luya,Colcamar,25.3,1925,2.4,6.2,3.3,87.5,0.5,20.8,33.8,59.2,0,pendiente
+1681,040129,Arequipa,Arequipa,Jose Luis Bustamante Y Rivero,25.3,95888,0.3,0.1,0.1,0.4,7.6,11.8,0.1,0.0,0,pendiente
+1682,150511,Lima,Cañete,Pacaran,25.2,1573,10.2,11.0,6.3,41.7,2.6,18.8,14.1,56.2,0,pendiente
+1683,150714,Lima,Huarochiri,Ricardo Palma,25.1,5750,35.2,5.6,2.3,17.3,3.3,17.2,3.1,3.1,0,pendiente
+1684,100508,Huanuco,Huamalies,Punchao,25.1,1757,6.2,5.8,3.8,95.1,0.4,17.9,19.1,73.7,0,pendiente
+1685,150122,Lima,Lima,Miraflores,25.1,121203,0.0,0.0,0.0,0.0,6.9,11.2,0.0,0.0,0,pendiente
+1686,150114,Lima,Lima,La Molina,25.0,143899,0.2,0.0,0.0,0.0,6.4,11.9,0.0,0.0,0,pendiente
+1687,050601,Ayacucho,Lucanas,Puquio,24.9,12811,6.4,7.2,2.8,60.5,1.5,13.8,7.7,44.1,0,pendiente
+1688,080101,Cusco,Cusco,Cusco,24.9,96746,3.7,2.7,0.2,13.8,6.0,13.6,4.4,0.0,0,pendiente
+1689,010303,Amazonas,Bongara,Churuja,24.9,234,11.3,28.9,0.0,62.1,0.0,20.0,12.6,35.0,0,pendiente
+1690,090412,Huancavelica,Castrovirreyna,Tantara,24.8,595,14.6,15.8,5.1,82.5,0.7,14.9,35.8,48.2,0,pendiente
+1691,140201,Lambayeque,Ferreñafe,Ferreñafe,24.7,36242,10.3,5.0,2.1,11.0,2.7,17.6,1.2,22.8,0,pendiente
+1692,220902,San Martin,San Martin,Alberto Leveau,24.7,967,19.6,7.6,6.1,64.1,0.7,18.8,29.3,46.1,0,pendiente
+1693,030407,Apurimac,Aymaraes,Huayllo,24.6,508,0.5,8.6,5.4,81.3,0.6,23.1,54.0,57.1,0,pendiente
+1694,021803,Ancash,Santa,Coishco,24.6,17593,6.1,3.9,3.2,19.2,4.4,20.8,4.5,6.1,0,pendiente
+1695,061302,Cajamarca,Santa Cruz,Andabamba,24.5,1189,0.9,8.4,2.3,87.2,0.2,14.1,87.6,65.5,0,pendiente
+1696,110210,Ica,Chincha,Sunampe,24.5,41273,7.8,2.2,1.4,12.5,4.8,18.2,3.1,0.0,0,pendiente
+1697,021402,Ancash,Ocros,Acas,24.4,399,4.7,11.4,5.4,87.7,1.5,18.6,31.9,62.0,0,pendiente
+1698,020506,Ancash,Bolognesi,Canis,24.4,535,2.2,2.6,5.2,83.4,2.4,28.4,7.6,63.7,0,pendiente
+1699,150724,Lima,Huarochiri,San Pedro De Casta,24.4,1126,10.8,8.4,5.3,51.4,2.0,17.6,14.3,93.1,0,pendiente
+1700,020602,Ancash,Carhuaz,Acopampa,24.3,3060,2.0,6.8,5.0,68.9,1.2,21.4,18.7,38.5,0,pendiente
+1701,150104,Lima,Lima,Barranco,24.3,41076,0.0,0.0,0.0,0.0,7.6,16.5,0.0,0.0,0,pendiente
+1702,120501,Junin,Junin,Junin,24.3,11338,7.6,7.1,1.4,27.3,2.8,16.6,9.8,48.6,0,pendiente
+1703,200209,Piura,Ayabaca,Sicchez,24.3,1513,1.4,8.7,3.5,78.8,1.8,20.5,30.4,43.3,0,pendiente
+1704,220901,San Martin,San Martin,Tarapoto,24.2,78158,4.2,0.9,0.4,12.7,3.6,19.2,2.7,0.0,0,pendiente
+1705,021403,Ancash,Ocros,Cajamarquilla,24.2,134,1.9,17.6,3.7,87.0,2.2,16.2,1.9,81.5,0,pendiente
+1706,030705,Apurimac,Grau,Mamara,24.1,839,13.7,10.3,4.7,88.2,1.0,15.9,21.7,55.7,0,pendiente
+1707,051001,Ayacucho,Victor Fajardo,Huancapi,24.0,1674,8.2,11.5,6.2,78.2,0.4,10.8,9.2,78.4,0,pendiente
+1708,110211,Ica,Chincha,Tambo De Mora,23.9,6169,17.2,9.6,1.0,17.3,4.1,20.0,5.0,0.0,0,pendiente
+1709,010311,Amazonas,Bongara,Valera,23.9,1026,10.2,13.6,2.4,59.5,1.2,20.2,24.9,48.4,0,pendiente
+1710,230405,Tacna,Tarata,Sitajara,23.9,340,10.2,11.7,4.6,40.5,5.6,17.4,32.5,44.0,0,pendiente
+1711,010116,Amazonas,Chachapoyas,Olleros,23.8,392,23.3,5.3,4.4,83.0,1.3,17.9,37.6,37.0,0,pendiente
+1712,120404,Junin,Jauja,Ataura,23.8,1353,21.7,13.2,2.0,65.8,1.6,16.6,6.1,30.3,0,pendiente
+1713,230402,Tacna,Tarata,Heroes Albarracin Chucatamani,23.7,375,2.5,7.0,8.5,65.6,4.0,14.3,57.1,61.8,0,pendiente
+1714,151021,Lima,Yauyos,Miraflores,23.6,264,7.1,4.6,2.1,91.8,2.3,17.2,38.1,99.3,0,pendiente
+1715,021807,Ancash,Santa,Samanco,23.6,5086,16.2,8.8,3.0,26.9,3.1,18.0,3.3,20.8,0,pendiente
+1716,050101,Ayacucho,Huamanga,Ayacucho,23.6,96131,2.8,4.7,1.3,32.5,3.0,13.7,2.6,4.5,0,pendiente
+1717,120806,Junin,Yauli,Paccha,23.6,1655,18.4,12.6,5.6,25.3,2.2,14.8,22.0,48.7,0,pendiente
+1718,040411,Arequipa,Castilla,Tipan,23.5,490,22.0,6.3,7.3,57.1,2.4,17.6,25.1,44.9,0,pendiente
+1719,120215,Junin,Concepcion,Santa Rosa De Ocopa,23.5,2060,3.1,9.5,2.0,74.8,2.2,18.7,6.9,54.5,0,pendiente
+1720,040704,Arequipa,Islay,Islay,23.5,6038,20.2,9.8,1.7,16.2,4.4,17.2,3.6,0.0,0,pendiente
+1721,010302,Amazonas,Bongara,Chisquilla,23.5,362,8.6,11.9,7.2,84.3,0.8,15.6,38.6,52.1,0,pendiente
+1722,120407,Junin,Jauja,El Mantaro,23.5,2752,2.0,11.9,0.9,67.3,3.4,16.2,13.0,41.9,0,pendiente
+1723,010115,Amazonas,Chachapoyas,Montevideo,23.5,519,19.7,9.6,3.4,90.7,1.9,9.2,28.7,51.4,0,pendiente
+1724,120414,Junin,Jauja,Llocllapampa,23.4,1212,4.7,12.8,3.8,73.1,1.9,14.8,23.9,61.9,0,pendiente
+1725,030417,Apurimac,Aymaraes,Yanaca,23.4,1054,9.6,6.3,5.2,86.3,0.9,14.8,34.1,66.9,0,pendiente
+1726,010104,Amazonas,Chachapoyas,Cheto,23.4,601,21.4,11.6,1.5,76.9,0.8,15.7,41.8,44.4,0,pendiente
+1727,020306,Ancash,Antonio Raymondi,San Juan De Rontoy,23.4,954,2.1,3.8,1.4,95.0,0.1,19.0,50.0,86.8,0,pendiente
+1728,150116,Lima,Lima,Lince,23.4,66298,0.1,0.0,0.0,0.0,6.2,15.4,0.1,0.0,0,pendiente
+1729,160101,Loreto,Maynas,Iquitos,23.3,120060,7.3,4.4,1.4,6.5,2.4,16.2,3.5,0.0,0,pendiente
+1730,150205,Lima,Barranca,Supe Puerto,23.3,14448,8.8,5.8,2.2,23.3,2.8,21.3,4.5,3.4,0,pendiente
+1731,110112,Ica,Ica,Subtanjalla,23.3,34062,4.7,4.6,0.9,9.4,5.8,17.2,1.9,0.0,0,pendiente
+1732,020203,Ancash,Aija,Huacllan,23.3,275,11.8,12.7,9.1,89.3,0.7,13.1,16.1,58.9,0,pendiente
+1733,010307,Amazonas,Bongara,Jazan,23.2,7309,5.5,12.1,1.2,47.4,1.8,16.7,8.6,29.7,0,pendiente
+1734,150130,Lima,Lima,San Borja,23.2,121870,0.0,0.0,0.0,0.0,5.8,11.4,0.1,0.0,0,pendiente
+1735,110105,Ica,Ica,Pachacutec,23.1,8893,1.8,4.9,3.3,18.5,3.9,23.3,4.7,19.7,0,pendiente
+1736,030709,Apurimac,Grau,San Antonio,23.1,351,7.9,6.8,11.6,95.3,1.4,9.5,23.6,63.4,0,pendiente
+1737,150712,Lima,Huarochiri,Laraos,23.1,361,9.1,4.9,2.3,68.0,6.1,20.2,6.7,52.2,0,pendiente
+1738,120117,Junin,Huancayo,Hualhuas,23.0,8306,4.7,10.7,1.2,52.9,3.2,14.8,2.8,22.2,0,pendiente
+1739,151007,Lima,Yauyos,Carania,23.0,296,17.3,9.2,1.7,91.2,1.4,11.1,16.6,89.0,0,pendiente
+1740,150401,Lima,Canta,Canta,23.0,2966,15.6,6.6,4.6,32.3,3.4,16.3,12.0,36.7,0,pendiente
+1741,020502,Ancash,Bolognesi,Abelardo Pardo Lezameta,22.9,268,0.0,14.9,5.3,77.9,1.1,21.3,28.7,35.2,0,pendiente
+1742,130208,La Libertad,Ascope,Casa Grande,22.9,28765,10.4,4.2,2.6,13.4,2.5,18.9,7.9,0.0,0,pendiente
+1743,021303,Ancash,Mariscal Luzuriaga,Eleazar Guzman Barron,22.8,1149,0.5,6.0,5.9,93.5,0.0,19.4,15.6,67.4,0,pendiente
+1744,081304,Cusco,Urubamba,Machupicchu,22.7,4254,4.8,1.5,0.8,16.3,6.3,22.0,17.2,26.9,0,pendiente
+1745,040101,Arequipa,Arequipa,Arequipa,22.7,52930,0.1,0.1,0.0,0.2,9.4,12.8,0.2,0.0,0,pendiente
+1746,200502,Piura,Paita,Amotape,22.7,2512,17.8,7.9,4.6,21.7,1.4,20.0,3.8,51.8,0,pendiente
+1747,120125,Junin,Huancayo,Pilcomayo,22.6,25363,4.5,4.0,1.0,35.2,4.6,15.5,4.2,4.2,0,pendiente
+1748,120808,Junin,Yauli,Santa Rosa De Sacco,22.6,7733,24.9,8.0,1.2,17.1,3.1,13.8,2.3,19.7,0,pendiente
+1749,090101,Huancavelica,Huancavelica,Huancavelica,22.6,39165,6.5,9.8,3.3,29.4,0.9,13.1,5.8,11.4,0,pendiente
+1750,010516,Amazonas,Luya,San Cristobal,22.5,629,2.4,12.6,3.7,90.7,0.2,20.4,15.0,65.4,0,pendiente
+1751,050910,Ayacucho,Sucre,Santiago De Paucaray,22.5,579,5.8,8.0,4.7,91.2,0.5,21.0,32.6,48.7,0,pendiente
+1752,010510,Amazonas,Luya,Luya Viejo,22.5,369,5.3,9.3,2.7,93.9,0.0,22.4,11.3,65.2,0,pendiente
+1753,050512,Ayacucho,La Mar,Union Progreso,22.4,2544,8.8,5.4,5.4,78.3,1.2,18.3,6.8,30.6,0,pendiente
+1754,180101,Moquegua,Mariscal Nieto,Moquegua,22.4,45552,4.8,4.0,1.3,19.7,4.7,14.9,3.5,0.0,0,pendiente
+1755,120132,Junin,Huancayo,Saño,22.3,6941,4.4,7.2,1.6,57.1,3.3,15.6,5.9,26.5,0,pendiente
+1756,150406,Lima,Canta,San Buenaventura,22.2,495,12.1,9.4,7.1,67.9,1.8,16.2,13.0,64.6,0,pendiente
+1757,010610,Amazonas,Rodriguez De Mendoza,Santa Rosa,22.2,505,27.0,3.6,1.7,69.8,1.2,12.0,49.4,66.8,0,pendiente
+1758,090713,Huancavelica,Tayacaja,Quishuar,22.2,681,11.5,10.0,7.7,82.4,0.1,15.8,20.7,55.6,0,pendiente
+1759,070107,Callao,Callao,Mi Peru,22.2,51278,3.6,3.6,0.4,4.9,3.7,19.6,0.6,0.0,0,pendiente
+1760,050116,Ayacucho,Huamanga,Andres Avelino Caceres Dorregaray,22.1,29753,1.0,7.5,1.1,37.5,2.4,17.3,2.0,2.2,0,pendiente
+1761,021009,Ancash,Huari,Masin,22.0,1155,12.5,7.6,6.0,78.1,0.4,13.6,23.0,62.4,0,pendiente
+1762,040121,Arequipa,Arequipa,Santa Rita De Siguas,21.8,7182,5.8,3.5,0.8,9.0,6.2,20.9,1.8,21.2,0,pendiente
+1763,030401,Apurimac,Aymaraes,Chalhuanca,21.8,5205,9.8,12.2,1.8,51.2,1.0,13.4,19.4,28.9,0,pendiente
+1764,021703,Ancash,Recuay,Cotaparaco,21.7,463,14.6,14.0,1.9,84.2,1.5,17.9,13.9,24.2,0,pendiente
+1765,040501,Arequipa,Caylloma,Chivay,21.4,7224,4.1,3.5,2.1,17.7,2.7,20.2,3.7,59.6,0,pendiente
+1766,040705,Arequipa,Islay,Mejia,21.4,1728,26.2,9.3,2.8,15.0,7.1,11.8,5.5,0.0,0,pendiente
+1767,220403,San Martin,Huallaga,El Eslabon,21.4,1653,10.7,4.0,5.1,59.2,1.3,19.4,19.9,42.5,0,pendiente
+1768,030402,Apurimac,Aymaraes,Capaya,21.4,646,8.6,14.8,8.6,69.3,0.8,9.6,20.6,55.7,0,pendiente
+1769,090508,Huancavelica,Churcampa,San Miguel De Mayocc,21.3,914,2.7,14.5,3.4,58.1,1.5,17.8,39.0,39.9,0,pendiente
+1770,060615,Cajamarca,Cutervo,Toribio Casanova,21.3,1196,17.5,5.7,2.9,63.2,0.3,16.8,40.9,43.8,0,pendiente
+1771,150805,Lima,Huaura,Hualmay,21.3,29389,6.8,2.7,0.8,6.2,5.9,15.6,0.8,0.0,0,pendiente
+1772,040701,Arequipa,Islay,Mollendo,21.3,27663,6.7,6.0,1.3,6.4,5.3,14.6,0.7,0.0,0,pendiente
+1773,151026,Lima,Yauyos,San Joaquin,21.2,161,11.0,5.5,4.0,59.2,6.2,17.9,4.9,35.9,0,pendiente
+1774,050907,Ayacucho,Sucre,Paico,21.2,608,4.2,11.5,2.7,91.9,0.3,19.4,28.5,45.8,0,pendiente
+1775,040107,Arequipa,Arequipa,Jacobo Hunter,21.2,52070,2.6,1.8,0.7,6.1,6.4,13.5,1.8,0.0,0,pendiente
+1776,150120,Lima,Lima,Magdalena Del Mar,21.2,79482,0.0,0.0,0.0,0.0,5.7,13.2,0.0,0.0,0,pendiente
+1777,150719,Lima,Huarochiri,San Juan De Iris,20.8,473,10.6,3.9,3.9,92.0,2.7,16.9,3.2,60.4,0,pendiente
+1778,120201,Junin,Concepcion,Concepcion,20.8,16882,2.6,5.7,1.0,42.8,3.1,16.4,2.2,9.3,0,pendiente
+1779,010101,Amazonas,Chachapoyas,Chachapoyas,20.7,38529,11.0,4.9,0.9,25.1,2.0,15.0,3.1,0.0,0,pendiente
+1780,010305,Amazonas,Bongara,Cuispes,20.6,714,8.0,2.0,3.3,89.1,1.4,19.1,43.0,38.7,0,pendiente
+1781,120208,Junin,Concepcion,Manzanares,20.6,1569,6.7,8.4,3.4,78.9,2.2,16.2,10.4,30.9,0,pendiente
+1782,220703,San Martin,Picota,Caspisapa,20.6,2346,7.4,2.6,4.5,53.5,1.2,25.1,8.7,17.1,0,pendiente
+1783,150704,Lima,Huarochiri,Carampoma,20.4,536,5.0,3.0,7.6,57.3,3.7,17.3,3.9,81.8,0,pendiente
+1784,120428,Junin,Jauja,San Lorenzo,20.4,2913,2.2,9.4,2.0,67.6,2.4,16.2,8.6,32.3,0,pendiente
+1785,090701,Huancavelica,Tayacaja,Pampas,20.3,9657,4.3,5.5,1.4,49.9,1.0,16.8,13.9,28.5,0,pendiente
+1786,180104,Moquegua,Mariscal Nieto,Samegua,20.3,9603,11.3,5.4,1.8,23.1,4.3,16.1,3.8,2.3,0,pendiente
+1787,040205,Arequipa,Camana,Nicolas De Pierola,20.2,8656,5.9,6.3,2.1,18.4,5.4,15.2,7.9,9.7,0,pendiente
+1788,080303,Cusco,Anta,Cachimayo,20.2,2548,7.4,10.9,1.5,58.3,1.8,14.6,13.1,38.3,0,pendiente
+1789,040311,Arequipa,Caraveli,Lomas,20.2,2199,11.8,16.3,2.8,3.3,4.8,16.8,2.0,7.3,0,pendiente
+1790,140103,Lambayeque,Chiclayo,Eten,20.0,13968,8.8,5.4,1.2,6.1,2.8,17.8,4.3,24.0,0,pendiente
+1791,150705,Lima,Huarochiri,Chicla,20.0,1965,7.0,9.6,4.2,37.7,2.5,15.5,21.9,41.8,0,pendiente
+1792,120421,Junin,Jauja,Muquiyauyo,20.0,2419,4.4,5.0,2.0,75.1,3.3,15.4,1.7,41.1,0,pendiente
+1793,040118,Arequipa,Arequipa,San Juan De Siguas,20.0,497,9.3,14.6,6.9,48.2,2.8,14.8,17.0,32.1,0,pendiente
+1794,050810,Ayacucho,Paucar Del Sara Sara,Sara Sara,19.9,494,7.4,10.2,4.8,80.4,3.2,14.0,11.7,39.6,0,pendiente
+1795,180301,Moquegua,Ilo,Ilo,19.9,63816,0.6,1.4,0.3,6.4,4.3,15.7,0.6,0.0,0,pendiente
+1796,200703,Piura,Talara,La Brea,19.8,12911,10.9,4.5,3.5,1.9,2.7,17.6,2.8,15.4,0,pendiente
+1797,150113,Lima,Lima,Jesus Maria,19.8,97659,0.0,0.0,0.0,0.0,4.6,11.5,0.0,0.0,0,pendiente
+1798,040117,Arequipa,Arequipa,Sachaca,19.7,27993,4.5,2.6,0.3,12.4,6.4,12.3,0.4,0.0,0,pendiente
+1799,010607,Amazonas,Rodriguez De Mendoza,Mariscal Benavides,19.7,2025,10.5,2.8,4.7,50.2,1.1,18.7,14.7,47.8,0,pendiente
+1800,081008,Cusco,Paruro,Pillpinto,19.7,912,3.2,8.9,2.7,75.9,2.4,13.0,23.7,68.6,0,pendiente
+1801,020507,Ancash,Bolognesi,Colquioc,19.6,1645,7.0,10.1,3.9,57.8,1.9,13.9,13.7,49.0,0,pendiente
+1802,150131,Lima,Lima,San Isidro,19.5,69137,0.0,0.0,0.0,0.0,5.2,10.3,0.0,0.0,0,pendiente
+1803,151022,Lima,Yauyos,Omas,19.5,503,17.4,14.9,2.1,52.9,1.4,11.8,23.8,43.4,0,pendiente
+1804,020514,Ancash,Bolognesi,San Miguel De Corpanqui,19.5,504,2.3,9.8,2.3,81.3,2.0,15.3,25.7,60.4,0,pendiente
+1805,220914,San Martin,San Martin,Shapaja,19.4,1979,10.4,2.0,2.1,54.0,0.7,21.9,11.8,41.7,0,pendiente
+1806,030101,Apurimac,Abancay,Abancay,19.4,71077,2.4,3.6,0.6,34.1,2.1,13.5,7.0,0.0,0,pendiente
+1807,030302,Apurimac,Antabamba,El Oro,19.4,615,13.5,7.3,5.1,77.1,0.7,12.1,25.8,60.4,0,pendiente
+1808,010301,Amazonas,Bongara,Jumbilla,19.4,1479,7.1,11.1,0.2,64.6,1.2,17.8,21.2,29.6,0,pendiente
+1809,180209,Moquegua,General Sanchez Cerro,Quinistaquillas,19.4,463,4.9,5.3,8.6,51.2,4.3,14.8,17.3,54.0,0,pendiente
+1810,020513,Ancash,Bolognesi,Pacllon,19.4,786,9.2,8.9,6.1,88.6,0.5,10.5,7.7,61.4,0,pendiente
+1811,120801,Junin,Yauli,La Oroya,19.3,11084,11.5,9.8,0.9,12.2,2.7,13.2,2.5,26.5,0,pendiente
+1812,090303,Huancavelica,Angaraes,Callanmarca,19.2,665,3.9,13.6,2.5,80.6,1.2,17.6,12.7,39.6,0,pendiente
+1813,010511,Amazonas,Luya,Maria,19.2,673,5.6,7.0,2.0,75.7,1.0,21.7,20.3,43.4,0,pendiente
+1814,010112,Amazonas,Chachapoyas,Magdalena,19.2,903,12.7,3.6,5.8,73.2,0.7,14.9,33.2,48.9,0,pendiente
+1815,150121,Lima,Lima,Pueblo Libre,19.1,96532,0.0,0.0,0.0,0.0,4.3,11.2,0.2,0.0,0,pendiente
+1816,010606,Amazonas,Rodriguez De Mendoza,Longar,19.1,1546,1.7,6.5,3.0,69.7,0.9,17.4,17.1,59.5,0,pendiente
+1817,060502,Cajamarca,Contumaza,Chilete,19.0,2999,15.1,10.0,2.8,35.0,0.3,15.2,9.6,40.4,0,pendiente
+1818,150129,Lima,Lima,San Bartolo,18.9,6767,6.7,0.8,0.6,0.8,6.6,19.4,1.4,0.0,0,pendiente
+1819,021710,Ancash,Recuay,Ticapampa,18.8,2585,3.6,8.6,2.2,70.3,0.9,14.1,21.3,39.7,0,pendiente
+1820,150515,Lima,Cañete,Santa Cruz De Flores,18.7,3001,8.6,14.4,2.3,20.5,4.1,16.5,2.0,0.0,0,pendiente
+1821,080108,Cusco,Cusco,Wanchaq,18.7,52803,0.0,0.0,0.0,0.4,5.4,10.3,0.2,0.0,0,pendiente
+1822,010603,Amazonas,Rodriguez De Mendoza,Cochamal,18.7,608,6.4,1.9,3.4,75.5,0.5,19.9,24.5,64.0,0,pendiente
+1823,050801,Ayacucho,Paucar Del Sara Sara,Pausa,18.6,3900,1.6,8.9,2.4,52.0,1.3,14.3,17.1,42.3,0,publicado
+1824,150728,Lima,Huarochiri,Santa Eulalia,18.6,13013,9.1,2.6,0.8,12.8,3.3,17.5,1.5,17.3,0,pendiente
+1825,230302,Tacna,Jorge Basadre,Ilabaya,18.6,4070,22.2,8.1,3.2,23.5,1.8,12.0,13.1,9.4,0,pendiente
+1826,010118,Amazonas,Chachapoyas,San Francisco De Daguas,18.5,235,8.2,11.4,3.6,59.3,1.7,11.9,48.7,35.4,0,pendiente
+1827,130207,La Libertad,Ascope,Santiago De Cao,18.5,19543,9.4,3.0,1.0,9.6,3.2,17.5,6.7,0.0,0,pendiente
+1828,120803,Junin,Yauli,Huay-Huay,18.4,1213,11.5,7.9,6.9,51.6,1.4,17.0,18.7,17.4,0,pendiente
+1829,040201,Arequipa,Camana,Camana,18.4,12413,1.2,1.3,0.5,2.7,11.5,15.5,0.3,0.0,0,pendiente
+1830,010601,Amazonas,Rodriguez De Mendoza,San Nicolas,18.4,6302,5.5,4.3,1.4,33.4,3.1,16.3,9.6,26.4,0,pendiente
+1831,040202,Arequipa,Camana,Jose Maria Quimper,18.4,5954,2.7,10.6,1.7,18.2,4.7,15.1,1.6,13.2,0,pendiente
+1832,150513,Lima,Cañete,San Antonio,18.4,3845,19.6,6.1,3.5,14.6,3.2,17.2,2.7,0.0,0,pendiente
+1833,010611,Amazonas,Rodriguez De Mendoza,Totora,18.2,259,0.9,3.6,0.9,67.9,0.0,18.8,100.0,42.0,0,pendiente
+1834,120434,Junin,Jauja,Yauyos,18.2,8587,2.0,3.9,1.0,37.7,3.8,15.9,1.3,23.6,0,pendiente
+1835,050110,Ayacucho,Huamanga,San Juan Bautista,18.1,49964,0.9,0.9,0.3,25.8,2.8,14.1,0.8,6.0,0,pendiente
+1836,040126,Arequipa,Arequipa,Yanahuara,18.1,26640,0.5,0.2,0.0,0.3,6.6,12.0,0.3,0.0,0,pendiente
+1837,150403,Lima,Canta,Huamantanga,18.0,747,3.9,12.7,3.7,73.3,2.1,9.8,13.6,46.8,0,pendiente
+1838,230206,Tacna,Candarave,Quilahuani,18.0,585,22.8,3.0,3.0,44.6,2.1,16.0,24.4,42.1,0,pendiente
+1839,120401,Junin,Jauja,Jauja,17.9,15530,1.4,2.2,0.8,29.7,3.8,14.8,0.3,20.1,0,pendiente
+1840,151013,Lima,Yauyos,Huampara,17.9,183,8.8,5.5,6.6,69.1,1.1,5.9,20.2,66.0,0,pendiente
+1841,130201,La Libertad,Ascope,Ascope,17.9,6873,11.4,6.5,4.3,23.7,1.3,17.9,6.8,0.0,0,pendiente
+1842,190101,Pasco,Pasco,Chaupimarca,17.9,25068,9.6,4.8,0.5,24.8,2.2,13.4,2.9,4.7,0,pendiente
+1843,150703,Lima,Huarochiri,Callahuanca,17.8,785,8.7,10.1,3.7,20.9,2.0,19.9,9.3,63.3,0,pendiente
+1844,151017,Lima,Yauyos,Huañec,17.7,257,3.7,1.4,0.9,83.3,3.5,16.4,5.6,63.9,0,pendiente
+1845,020906,Ancash,Corongo,Yanac,17.7,599,0.9,3.3,1.3,84.8,0.7,17.3,40.0,65.7,0,pendiente
+1846,230204,Tacna,Candarave,Curibaya,17.5,196,36.3,2.2,1.1,39.2,1.0,14.3,24.5,34.3,0,pendiente
+1847,150107,Lima,Lima,Chaclacayo,17.4,44216,1.2,1.0,0.2,0.3,4.4,14.6,0.3,0.0,0,pendiente
+1848,010113,Amazonas,Chachapoyas,Mariscal Castilla,17.1,1424,4.3,4.4,3.3,67.8,1.7,15.6,34.7,29.6,0,pendiente
+1849,050115,Ayacucho,Huamanga,Jesus Nazareno,17.0,19996,4.5,3.6,0.8,33.6,3.0,12.9,3.6,10.8,0,pendiente
+1850,020501,Ancash,Bolognesi,Chiquian,16.9,3318,6.1,5.6,3.0,62.7,1.1,10.9,8.7,37.7,0,pendiente
+1851,190113,Pasco,Pasco,Yanacancha,16.8,23415,9.2,4.3,0.9,23.9,2.6,12.4,3.5,0.9,0,pendiente
+1852,030109,Apurimac,Abancay,Tamburco,16.8,12142,2.4,7.0,1.4,50.8,1.4,12.7,12.6,5.8,0,pendiente
+1853,120430,Junin,Jauja,Sausa,16.8,3865,3.8,5.8,2.4,48.8,2.6,14.8,1.0,31.2,0,pendiente
+1854,010107,Amazonas,Chachapoyas,Granada,16.8,417,0.0,2.4,2.6,83.8,0.2,17.2,36.6,57.6,0,pendiente
+1855,220908,San Martin,San Martin,Juan Guerra,16.7,5062,5.2,1.2,1.7,40.2,1.9,19.0,7.7,18.9,0,pendiente
+1856,040513,Arequipa,Caylloma,Madrigal,16.7,898,1.3,1.2,0.9,55.4,1.7,21.8,0.4,79.3,0,pendiente
+1857,090118,Huancavelica,Huancavelica,Ascension,16.7,13709,10.2,6.1,2.2,23.0,0.7,13.9,8.3,16.2,0,pendiente
+1858,010119,Amazonas,Chachapoyas,San Isidro De Maino,16.5,725,2.3,4.3,0.3,86.0,0.0,16.3,45.8,49.7,0,pendiente
+1859,110113,Ica,Ica,Tate,16.4,6197,1.9,4.7,1.8,17.4,2.8,19.2,2.8,28.3,0,pendiente
+1860,040407,Arequipa,Castilla,Huancarqui,16.3,1613,14.9,8.9,3.5,32.3,2.8,10.6,7.7,26.2,0,pendiente
+1861,050805,Ayacucho,Paucar Del Sara Sara,Marcabamba,16.2,627,3.5,9.0,1.4,62.0,1.0,16.8,23.3,53.0,0,pendiente
+1862,200503,Piura,Paita,Arenal,16.1,1182,16.8,4.5,5.1,24.1,0.9,16.6,1.2,63.8,0,pendiente
+1863,120420,Junin,Jauja,Muqui,16.1,1062,0.5,5.6,0.8,78.2,2.4,17.5,6.4,39.7,0,pendiente
+1864,150725,Lima,Huarochiri,San Pedro De Huancayre,16.0,262,7.9,1.8,1.2,82.5,2.3,16.3,8.4,41.6,0,pendiente
+1865,010501,Amazonas,Luya,Lamud,15.9,2395,5.7,8.3,2.0,59.8,0.9,13.4,9.4,39.9,0,pendiente
+1866,050603,Ayacucho,Lucanas,Cabana,15.9,1359,5.4,4.7,3.3,78.4,1.1,12.9,3.5,58.8,0,pendiente
+1867,150708,Lima,Huarochiri,Huanza,15.8,607,4.9,8.3,3.8,65.2,1.3,12.9,15.4,58.2,0,pendiente
+1868,220912,San Martin,San Martin,San Antonio,15.8,1973,7.2,1.7,2.7,55.9,1.4,17.6,16.4,25.9,0,pendiente
+1869,110107,Ica,Ica,Pueblo Nuevo,15.5,7695,2.6,9.9,2.5,21.5,2.0,14.0,4.3,17.7,0,pendiente
+1870,050604,Ayacucho,Lucanas,Carmen Salcedo,15.4,1206,3.7,4.6,3.5,78.6,0.7,12.6,14.7,58.5,0,pendiente
+1871,110110,Ica,Ica,San Juan Bautista,14.9,14890,5.0,4.3,1.3,14.3,3.1,15.5,3.8,0.0,0,pendiente
+1872,190111,Pasco,Pasco,Tinyahuarco,14.8,5776,17.3,3.5,1.0,31.2,2.2,13.6,3.2,4.5,0,pendiente
+1873,120409,Junin,Jauja,Huaripampa,13.5,1109,3.1,3.2,2.1,73.0,1.9,18.5,5.3,21.7,0,pendiente
+1874,050620,Ayacucho,Lucanas,Santa Ana De Huaycahuacho,13.3,637,0.6,6.8,2.9,79.1,1.1,13.5,0.9,43.9,0,pendiente
+1875,220406,San Martin,Huallaga,Tingo De Saposoa,12.8,863,5.6,1.3,3.0,44.5,0.7,21.2,13.0,27.3,0,pendiente
+1876,090111,Huancavelica,Huancavelica,Mariscal Caceres,11.7,312,0.0,15.0,1.5,54.9,0.6,12.9,6.8,21.1,0,pendiente
+1877,030712,Apurimac,Grau,Vilcabamba,11.6,1431,4.1,2.1,1.7,68.1,0.3,11.7,9.8,53.1,0,pendiente
+1878,021012,Ancash,Huari,Rahuapampa,11.4,649,4.3,4.1,0.5,79.4,0.3,14.5,17.5,25.4,0,pendiente
+1879,021507,Ancash,Pallasca,Llapo,11.3,462,1.3,1.9,1.3,89.0,0.0,11.2,2.3,49.4,0,pendiente
+1880,220704,San Martin,Picota,Pilluana,11.2,912,0.3,3.5,1.9,70.2,1.6,14.6,7.5,28.8,0,pendiente
+1881,081307,Cusco,Urubamba,Yucay,11.1,2979,2.5,0.7,0.0,31.9,3.6,10.4,2.7,32.9,0,pendiente
+1882,120810,Junin,Yauli,Yauli,10.9,2764,6.7,6.4,1.6,27.9,1.7,14.0,13.0,13.6,0,pendiente
+1883,180302,Moquegua,Ilo,El Algarrobal,9.5,5080,7.4,6.6,1.8,16.8,1.9,11.2,5.6,0.0,0,pendiente
+1884,130204,La Libertad,Ascope,Magdalena De Cao,9.3,2538,4.7,5.5,2.0,12.8,2.9,17.1,4.4,0.0,0,pendiente
+1885,120805,Junin,Yauli,Morococha,9.0,3022,5.5,3.6,0.4,21.3,2.3,17.5,6.2,0.0,0,pendiente
+1886,150138,Lima,Lima,Santa Maria Del Mar,8.4,973,2.5,0.0,0.3,0.0,6.6,15.6,0.0,0.0,0,pendiente
+1887,140104,Lambayeque,Chiclayo,Eten Puerto,7.1,2362,1.8,0.1,1.0,0.4,3.3,18.5,0.0,5.1,0,pendiente
+1888,070105,Callao,Callao,La Punta,6.4,3736,0.0,0.0,0.0,0.0,4.9,10.6,0.1,0.0,0,pendiente
+1889,180303,Moquegua,Ilo,Pacocha,2.0,4991,0.5,0.2,0.2,0.2,2.1,10.5,2.7,0.0,0,pendiente

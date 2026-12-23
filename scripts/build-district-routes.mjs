@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { districtPath } from '../src/district-url.js'
 import { lampaTitle, lampaDescription, lampaProjects } from '../src/data/lampa.js'
 import { puyuscaTitle, puyuscaDescription, puyuscaProjects } from '../src/data/puyusca.js'
+import { perfiles } from '../src/data/perfiles-editorial.js'
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)))
 const dist = join(root, 'dist')
@@ -19,6 +20,29 @@ const routes = new Set()
 const editorial = {
   '050804': { title: lampaTitle, description: lampaDescription, projects: lampaProjects, heading: 'Lampa, Páucar del Sara Sara, Ayacucho', figure: '<figure><img src="/plaza-lampa.jpg" alt="Fiesta Qero Qayles en la plaza de Lampa, 2017" width="1280" height="720"/><figcaption>Foto de <a href="https://commons.wikimedia.org/wiki/File:Qero_Qayles._Llegada_de_cargadores_a_la_Plaza_del_distrito_de_Lampa.jpg">Sebastian Velazco Motta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption></figure>' },
   '050706': { title: puyuscaTitle, description: puyuscaDescription, projects: puyuscaProjects, heading: 'Puyusca, Parinacochas, Ayacucho', figure: '<figure><img src="/laguna-parinacochas-incahuasi.jpg" alt="Volcán Sara Sara y laguna Parinacochas desde Incahuasi, 2002" width="858" height="576"/><figcaption>Foto de <a href="https://commons.wikimedia.org/wiki/File:Le_volcan_Sarasara_et_le_lac_Parinacochas._Vue_des_hauteurs_d%27Incawasi.jpg">Pierre-Olivier Combelles</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption></figure>' },
+}
+
+const pausaTopics = [
+  ['agua', 'Agua en Pausa: empezar por Renco', 'La Contraloría informó en abril de 2026 que una obra de agua y saneamiento en Renco no estaba funcionando. La primera tarea es comprobar su estado actual y la causa técnica.'],
+  ['residuos', 'Residuos: medir el sistema que Pausa ya tiene', 'Hay un plan municipal para valorizar residuos orgánicos y una infraestructura en Tantarpampa, anexo de Renco. La primera decisión es comprobar cuánto funciona hoy.'],
+  ['universidad', 'Que la universidad en Pausa abra caminos reales', 'La UGEL informó en diciembre de 2026 una oferta de 40 vacantes públicas de la filial de la UNSCH en Pausa: 20 en Economía y 20 en Ingeniería de Sistemas.'],
+  ['mineria', 'Minería en Pausa: derechos y datos a la vista', 'Una concesión, un instrumento ambiental y una operación efectiva son situaciones diferentes; la comunidad necesita ver esa diferencia.'],
+  ['essalud', '¿Por qué salir de Pausa para atenderse en EsSalud?', 'Pausa no figura con sede propia en el directorio consultado. En Coracora funciona un CAP I de EsSalud.'],
+  ['alcohol', 'Alcohol en Pausa: escuchar antes de etiquetar', 'La respuesta responsable empieza con datos actuales, atención voluntaria y confidencial.'],
+  ['convivencia', 'Hacer visible la ruta de apoyo en Pausa', 'El MIMP registra un Centro Emergencia Mujer en Pausa. Falta revisar si las personas de toda la provincia pueden llegar a él.'],
+]
+editorial['050801'] = {
+  title: 'Pausa, Ayacucho: problemas y soluciones municipales | Liberalismo Comunal',
+  description: 'Análisis territorial de Pausa, capital de Páucar del Sara Sara: agua en Renco, residuos, universidad, minería, EsSalud y convivencia, con fuentes públicas.',
+  heading: 'Pausa, Páucar del Sara Sara, Ayacucho', figure: '',
+  body: path => pausaTopics.map(([id, title, text]) => `<article><h2><a href="${path}?problema=${id}">${escapeHtml(title)}</a></h2><p>${escapeHtml(text)}</p></article>`).join(''),
+}
+// Perfiles preliminares: el HTML estático lleva la misma evidencia que la página.
+for (const [ubigeo, perfil] of Object.entries(perfiles)) editorial[ubigeo] = {
+  title: `${perfil.nombre}, Loreto: agua, salud y necesidades del distrito | Liberalismo Comunal`,
+  description: `Perfil preliminar de ${perfil.nombre}, Datem del Marañón, con datos del Censo 2025 y fuentes públicas: agua, saneamiento, electricidad, salud y localidades.`,
+  heading: `${perfil.nombre}, Datem del Marañón, Loreto`, figure: '',
+  body: () => `<p>${escapeHtml(perfil.intro)}</p><p>Perfil preliminar, sin consulta a las comunidades. Revisión del 23 de diciembre de 2026.</p><h2>Lo que sabemos</h2>${perfil.hallazgos.map(([title, text, [label, url]]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} <a href="${escapeHtml(url)}">${escapeHtml(label)}</a></p></article>`).join('')}<h2>Por dónde empezar</h2>${perfil.ideas.map(([title, text, before]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} Antes hay que saber: ${escapeHtml(before)}</p></article>`).join('')}`,
 }
 
 for (const place of places) {
@@ -45,7 +69,7 @@ for (const place of places) {
     .replace('<h1>Problemas y soluciones municipales por distrito</h1>', `<h1>Problemas y soluciones para ${escapeHtml(district)}, ${escapeHtml(province)}</h1>`)
     .replace('Selecciona departamento, provincia y distrito para explorar ocho áreas de trabajo y dieciséis soluciones municipales preliminares.', `En ${escapeHtml(district)}, ${escapeHtml(province)}, ${escapeHtml(department)}, puedes explorar ocho áreas de trabajo y dieciséis soluciones municipales preliminares.`)
   if (published) {
-    const projects = published.projects.map(project => `<article><h2><a href="${path}?problema=${project.id}">${escapeHtml(project.title)}</a></h2><p>${escapeHtml(project.summary)}</p><p>${escapeHtml(project.highlight)} · ${escapeHtml(project.highlightLabel)}</p></article>`).join('')
+    const projects = published.body ? published.body(path) : published.projects.map(project => `<article><h2><a href="${path}?problema=${project.id}">${escapeHtml(project.title)}</a></h2><p>${escapeHtml(project.summary)}</p><p>${escapeHtml(project.highlight)} · ${escapeHtml(project.highlightLabel)}</p></article>`).join('')
     html = html
       .replace(/<link rel="canonical" href="[^"]*"\s*\/>/, `<link rel="canonical" href="${url}" />`)
       .replace(/<main>[\s\S]*?<\/main>/, `<main><h1>${published.heading}</h1><p>${description}</p>${published.figure}${projects}<p><a href="/mi-distrito/">Explorar otro distrito</a></p></main>`)

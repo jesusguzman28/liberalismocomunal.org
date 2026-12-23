@@ -84,7 +84,7 @@ export const puyuscaExecution = {
   mayores: {
     decisionHeading: 'Que don Justino de Ccolloni no deje de controlar su presión.',
     outcome: (v, count, n) => `Programar controles para ${n(count)} adultos mayores y ${n(Math.ceil(v.essalud * v.trips / v.seats))} viajes coordinados a Coracora. Publicar controles cumplidos por localidad.`,
-    links: [['EsSalud · ¿dónde me atiendo?', 'https://www.gob.pe/47765-consultar-donde-atenderte-en-essalud'], ['MIMP · Centro Integral del Adulto Mayor', 'https://www.gob.pe/institucion/mimp']],
+    links: [['EsSalud · ¿dónde me atiendo?', 'https://www.gob.pe/47765-consultar-donde-atenderte-en-essalud'], ['MIMP · Centro Integral del Adulto Mayor', 'https://www.gob.pe/mimp']],
     deliveryStages: [0, 2, 2],
     modality: 'Programa social municipal coordinado con MINSA y EsSalud',
     kickoff: 'Encargar al área social, con el Centro de Salud de Incuyo, el registro voluntario de adultos mayores y solicitar a EsSalud Coracora la programación de citas agrupadas.',

@@ -7,6 +7,8 @@ import TerritorialResearch from './TerritorialResearch.jsx'
 import PausaPage from './PausaPage.jsx'
 import PuyuscaPage from './PuyuscaPage.jsx'
 import LampaPage from './LampaPage.jsx'
+import PerfilPage from './PerfilPage.jsx'
+import { perfiles } from './data/perfiles-editorial.js'
 import { researchStatus } from './data/territorial-research.js'
 import './mi-distrito.css'
 import './district-overview.css'
@@ -26,7 +28,7 @@ const researchedDistricts = ['050801', '050706', '050804']
 const initialProblem = problems.some(([id]) => id === params.get('problema')) ? params.get('problema') : 'all'
 
 export default function MiDistrito() {
-  return initialUbigeo === '050801' ? <PausaPage/> : initialUbigeo === '050706' ? <PuyuscaPage/> : initialUbigeo === '050804' ? <LampaPage/> : <MunicipalDistrict/>
+  return initialUbigeo === '050801' ? <PausaPage/> : initialUbigeo === '050706' ? <PuyuscaPage/> : initialUbigeo === '050804' ? <LampaPage/> : perfiles[initialUbigeo] ? <PerfilPage place={initialPlace}/> : <MunicipalDistrict/>
 }
 
 function MunicipalDistrict() {

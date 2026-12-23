@@ -1,3 +1,5 @@
+import { perfiles } from './perfiles-editorial.js'
+
 // Piloto territorial. Cada cifra procede de la tabla indicada; no representa una medición actual.
 export const territorialSources = {
   water: { label: 'INEI · Censos 2017, anexo II.1 (agua por red)', url: 'https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1538/Libro.pdf' },
@@ -13,7 +15,7 @@ export const territorialSources = {
   miningFormalization: { label: 'MINEM · Resolución 513-2025 sobre IGAFOM en Pausa', url: 'https://www.gob.pe/institucion/minem/normas-legales/7490468-513-2025-minem-dgaam' },
   miningConflict: { label: 'Defensoría del Pueblo · Conflicto Pomacocha–Luicho, 2014', url: 'https://www.defensoria.gob.pe/modules/Downloads/conflictos/2014/Reporte-Mensual-de-Conflictos-Sociales-N-127---Septiembre-2014.pdf' },
   cem: { label: 'MIMP · Directorio del CEM de Páucar del Sara Sara en Pausa', url: 'https://mimp.gob.pe/omep/pdf/resumen2/Resumen-Ayacucho.pdf' },
-  cemCases: { label: 'MIMP · Casos atendidos por el CEM, 2017', url: 'https://www.mimp.gob.pe/files/PAME/Tabla-de-indicadores-estrategicos2017.pdf' },
+  cemCases: { label: 'MIMP · Casos atendidos por el CEM, 2017 (documento retirado del portal; enlace a la entidad)', url: 'https://www.gob.pe/mimp' },
   localAlcohol: { label: 'EIA Mirmaca · Diagnóstico social histórico de Pausa', url: 'https://es.scribd.com/document/249315436/Eia-Mirmaca-2014-PLANO' },
   minsaAlcohol: { label: 'MINSA · Prevención y atención del consumo de alcohol', url: 'https://www.gob.pe/institucion/minsa/noticias/1422478-minsa-si-sospecha-que-su-hijo-adolescente-consume-alcohol-siga-estas-recomendaciones' },
   minsaMental: { label: 'MINSA · Programa de prevención en salud mental', url: 'https://www.minsa.gob.pe/presupuestales/doc2021/ANEXO2_9.pdf' },
@@ -75,5 +77,8 @@ export const pausaAnalysis = [
 // Distritos con análisis editorial publicado fuera de los perfiles estadísticos de Páucar del Sara Sara.
 export const publishedAnalyses = { '050706': '2026-12-19' }
 
-export const researchStatus = ubigeo => publishedAnalyses[ubigeo] ? 'analisis' : territorialResearch[ubigeo]?.status || 'pendiente'
+// Distritos con perfil preliminar publicado (evidencia documental, sin proyectos formulados).
+export const publishedProfiles = Object.fromEntries(Object.keys(perfiles).map(ubigeo => [ubigeo, '2026-12-23']))
+
+export const researchStatus = ubigeo => publishedAnalyses[ubigeo] ? 'analisis' : publishedProfiles[ubigeo] ? 'datos' : territorialResearch[ubigeo]?.status || 'pendiente'
 export const percent = (count, total) => Math.round(count / total * 1000) / 10

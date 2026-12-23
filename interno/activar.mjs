@@ -1,5 +1,6 @@
 // Cruza el perfil de un distrito con el banco de soluciones.
 //   node interno/activar.mjs puyusca          informe del distrito
+//   node interno/activar.mjs 160702           por ubigeo: cualquier distrito, solo con el Censo 2025 si no tiene perfil
 //   node interno/activar.mjs --todos          matriz distritos x soluciones
 //   node interno/activar.mjs --sol <id>       una solución en todos los distritos
 //   node interno/activar.mjs --etiquetas      vocabulario con fuentes
@@ -9,6 +10,7 @@
 import { etiquetas, familias, fuenteDe, nivelTI, derivadas, deducidas } from './etiquetas.mjs'
 import { distritos } from './distritos.mjs'
 import { banco, ajustesPorRasgo } from './banco.mjs'
+import { perfilCensal } from './censo.mjs'
 
 const Q = undefined // desconocido
 
@@ -72,7 +74,7 @@ function donde(p, tags) {
 }
 
 function informe(clave) {
-  const d = distritos[clave]
+  const d = distritos[clave] ?? Object.values(distritos).find((x) => x.ubigeo === clave) ?? (/^\d{6}$/.test(clave) ? perfilCensal(clave) : null)
   if (!d) { console.log(`No existe "${clave}". Distritos: ${Object.keys(distritos).join(', ')}`); process.exitCode = 1; return }
   const p = perfil(d)
   const res = banco.map((s) => ({ s, ...decide(s, p) }))

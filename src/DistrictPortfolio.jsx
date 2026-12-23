@@ -15,9 +15,9 @@ export function Sources({ ids, sources }) {
   return <ul className="lampa-source-links">{ids.map(id => <li key={id}><a href={sources[id][1]} target="_blank" rel="noreferrer">{sources[id][0]} <ArrowUpRight size={12}/></a></li>)}</ul>
 }
 
-export function Chart({ chart }) {
+export function Chart({ chart, format: show = format }) {
   const max = chart.max || Math.max(...chart.values.map(([, value]) => value))
-  return <figure className="lampa-chart"><figcaption><h3>{chart.title}</h3><p>{chart.label}</p></figcaption><div className="lampa-bars">{chart.values.map(([label, value]) => <div className="lampa-bar-row" key={label}><div className="lampa-bar-label"><span>{label}</span><strong>{format(value)} {chart.unit}{chart.share && ` · ${format(value / chart.share * 100)} %`}</strong></div><div className="lampa-bar-track" aria-hidden="true"><div style={{ width: `${value / max * 100}%` }}/></div></div>)}</div></figure>
+  return <figure className="lampa-chart"><figcaption><h3>{chart.title}</h3><p>{chart.label}</p></figcaption><div className="lampa-bars">{chart.values.map(([label, value]) => <div className="lampa-bar-row" key={label}><div className="lampa-bar-label"><span>{label}</span><strong>{show(value)} {chart.unit}{chart.share && ` · ${show(value / chart.share * 100)} %`}</strong></div><div className="lampa-bar-track" aria-hidden="true"><div style={{ width: `${value / max * 100}%` }}/></div></div>)}</div></figure>
 }
 
 function Impact({ scenario, count, onChange }) {

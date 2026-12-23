@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowUpRight, MapPin } from 'lucide-react'
 import departmentsMap from './data/peru-departments.json'
 import ubigeos from './data/ubigeos.json'
 import { districtPath } from './district-url.js'
-import { territorialResearch, researchStatus, publishedAnalyses } from './data/territorial-research.js'
+import { territorialResearch, researchStatus, publishedAnalyses, publishedProfiles } from './data/territorial-research.js'
 import './home-map.css'
 
 const titleCase = value => value.toLocaleLowerCase('es-PE').replace(/(^|[\s-])\p{L}/gu, match => match.toLocaleUpperCase('es-PE'))
@@ -97,7 +97,7 @@ export default function HomeMap() {
   const label = hovered?.name ? titleCase(hovered.name) : selectedDistrict ? districtName(selectedDistrict) : provinceName ? titleCase(provinceName) : selectedDepartment ? titleCase(selectedDepartment.name) : 'Selecciona un departamento'
   const mapHeading = province ? `DISTRITOS DE ${titleCase(provinceName).toLocaleUpperCase('es-PE')}` : department ? `PROVINCIAS DE ${titleCase(selectedDepartment.name).toLocaleUpperCase('es-PE')}` : 'EXPLORA EL PERÚ'
   const loading = Boolean((department && !provinceFeatures) || (province && !districtMaps[department]))
-  const mapStatus = code => level === 'district' ? researchStatus(code) : [...Object.keys(territorialResearch), ...Object.keys(publishedAnalyses)].some(ubigeo => ubigeo.startsWith(code)) ? 'avance' : 'pendiente'
+  const mapStatus = code => level === 'district' ? researchStatus(code) : [...Object.keys(territorialResearch), ...Object.keys(publishedAnalyses), ...Object.keys(publishedProfiles)].some(ubigeo => ubigeo.startsWith(code)) ? 'avance' : 'pendiente'
   const selectedStatus = researchStatus(district)
 
   function chooseDepartment(code) { setDepartment(code); setProvince(''); setDistrict(''); setHovered(null); setMapError('') }
@@ -129,7 +129,7 @@ export default function HomeMap() {
       <label>Departamento<select value={department} onChange={event => chooseDepartment(event.target.value)}><option value="">Selecciona uno</option>{departmentsMap.map(item => <option key={item.code} value={item.code}>{titleCase(item.name)}</option>)}</select></label>
       <label>Provincia<select value={province} disabled={!department} onChange={event => chooseProvince(event.target.value)}><option value="">Selecciona una</option>{provinces.map(([code, name]) => <option key={code} value={code}>{titleCase(name)}</option>)}</select></label>
       <label>Distrito<select value={district} disabled={!province} onChange={event => chooseDistrict(event.target.value)}><option value="">Selecciona uno</option>{districts.map(item => <option key={item.ubigeo} value={item.ubigeo}>{districtName(item)}</option>)}</select></label>
-      <div className="home-map-preview"><b>{selectedDistrict ? selectedStatus === 'analisis' ? 'Análisis territorial publicado' : selectedStatus === 'datos' ? 'Perfil con datos oficiales' : 'Análisis territorial pendiente' : 'Ayacucho: primer piloto territorial'}</b><span>{selectedDistrict ? selectedStatus === 'pendiente' ? 'Puedes explorar ideas iniciales; aún no hay diagnóstico propio.' : 'Datos de INEI con fuente y año visibles en la página.' : 'Pausa y Lampa tienen análisis propios; los demás distritos de Páucar del Sara Sara muestran datos territoriales.'}</span></div>
+      <div className="home-map-preview"><b>{selectedDistrict ? selectedStatus === 'analisis' ? 'Análisis territorial publicado' : selectedStatus === 'datos' ? 'Perfil con datos oficiales' : 'Análisis territorial pendiente' : 'Ayacucho: primer piloto territorial'}</b><span>{selectedDistrict ? selectedStatus === 'pendiente' ? 'Puedes explorar ideas iniciales; aún no hay diagnóstico propio.' : 'Datos de INEI con fuente y año visibles en la página.' : 'Pausa, Lampa y Puyusca tienen análisis propios. En Loreto hay cinco perfiles iniciales.'}</span></div>
       <a className="home-map-button" href={selectedDistrict ? target : undefined} aria-disabled={!selectedDistrict}>Ver problemas y soluciones <ArrowUpRight size={16}/></a>
       <span className="home-map-hint">{selectedDistrict ? `Abrir la página de ${districtName(selectedDistrict)}.` : 'Selecciona un distrito para ver su página.'}</span>
     </div>

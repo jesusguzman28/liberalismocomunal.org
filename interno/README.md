@@ -14,7 +14,14 @@ Herramienta del equipo, no se publica en la web. Etiqueta cada distrito y dice q
 - `banco-seguridad.mjs`: banco del tema 1 (seguridad y convivencia, subejes 1.1 a 1.10), unas 77 ideas probadas en el mundo. Además de los campos de arriba, cada una lleva `mundo` (de dónde viene), `evidencia` (fuerte, moderada, mixta, debil o contraproducente, con una nota) y `costo`. Las de evidencia contraproducente no se proponen nunca: si el distrito las pediría, salen en "NO HACER" para tener el argumento listo. Las activadas se ordenan por fuerza de evidencia.
 - `banco-limpieza.mjs`: banco del tema 2 (limpieza pública y medio ambiente, subejes 2.1 a 2.10), 52 ideas con el mismo formato. Reemplaza a la antigua solución única de basura, partida en cobertura, compost familiar, acopio en anexos, cierre de botadero y relleno mancomunado.
 - `banco-agua.mjs`: banco del tema 3 (agua y saneamiento, subejes 3.1 a 3.10), 45 ideas. Reemplaza a las antiguas soluciones de baño para viviendas dispersas y cloración con JASS.
+- `banco-salud.mjs`: banco del tema 7, primera parte: malaria y vacunación, 7 ideas.
 - `activar.mjs`: el cruce.
+
+## Programa nacional
+
+- `PROGRAMA.md` y `datos/programa.csv`: orden de trabajo de los distritos por necesidad. Se regeneran con `node interno/programa.mjs`; con un ubigeo explica su puntaje.
+- `censo-descargar.mjs`: baja los cuadros del Censo 2025 a `datos/censo2025/`. `censo.mjs` los lee y arma el `num` de cualquier distrito.
+- Al empezar un distrito: agregar su perfil en `distritos.mjs` con `num: numerosDe('ubigeo')` y su ficha en `content/territorial/`. Pasa solo a «en investigación».
 
 ## Uso
 
@@ -31,7 +38,7 @@ El informe trae: SE ACTIVAN (con dónde, ajustes de diseño y qué revisar antes
 
 ## Para llegar a todo el Perú
 
-1. Llenar `num` de los 1 892 distritos con un script sobre la API de cuadros interactivos del Censo 2025 (la misma consulta que se usó para Puyusca y Lampa) y el directorio de centros poblados. Eso solo ya decide unas 15 etiquetas por distrito.
+1. Llenar `num` de los 1 890 distritos con un script sobre la API de cuadros interactivos del Censo 2025 (la misma consulta que se usó para Puyusca y Lampa) y el directorio de centros poblados. Eso solo ya decide unas 15 etiquetas por distrito.
 2. Cargar listas oficiales por ubigeo: escenario de heladas y friaje de CENEPRED, zona sísmica E.030, VRAEM, frontera, ANP y amortiguamiento, pasivos mineros, conflictos de la Defensoría, tipo MEF, RENAMU (nivel TI), OSIPTEL (señal).
 3. Lo que no tiene fuente nacional (ruido, faenas, desconfianza, robo de equipos) se llena a mano al investigar cada distrito.
 
