@@ -9,13 +9,13 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 8,200206,Piura,Ayabaca,Pacaipampa,89.2,24110,64.1,60.6,18.0,92.8,2.6,25.1,89.6,71.7,6,perfil publicado
 9,250103,Ucayali,Coronel Portillo,Iparia,89.1,14060,62.4,40.6,27.1,91.2,5.4,24.4,86.9,90.6,6,perfil publicado
 10,210405,Puno,Chucuito,Pisacoma,89.0,7836,52.7,47.3,43.0,76.3,26.4,35.1,76.6,85.8,6,perfil publicado
-11,160304,Loreto,Loreto,Trompeteros,88.9,10619,81.1,55.3,38.1,90.7,3.6,25.7,74.9,67.5,6,pendiente
+11,160304,Loreto,Loreto,Trompeteros,88.9,10619,81.1,55.3,38.1,90.7,3.6,25.7,74.9,67.5,6,perfil publicado
 12,160705,Loreto,Datem Del Marañon,Pastaza,88.9,10865,75.6,67.1,35.7,92.9,1.5,25.6,85.2,84.8,6,perfil publicado
 13,160703,Loreto,Datem Del Marañon,Manseriche,87.2,14105,96.0,41.3,35.0,77.0,3.8,28.5,60.9,70.6,6,perfil publicado
-14,210404,Puno,Chucuito,Kelluyo,87.2,9948,60.2,53.2,30.6,45.9,8.5,27.1,74.2,72.3,6,pendiente
-15,211203,Puno,Sandia,Limbani,86.3,3665,68.6,48.0,23.3,63.1,10.2,32.9,51.9,79.4,6,pendiente
-16,160105,Loreto,Maynas,Las Amazonas,85.2,7130,88.6,52.5,19.0,86.6,3.7,21.5,83.4,73.1,6,pendiente
-17,160110,Loreto,Maynas,Torres Causana,85.1,5660,86.4,83.9,32.9,96.7,1.7,23.0,94.3,84.0,6,pendiente
+14,210404,Puno,Chucuito,Kelluyo,87.2,9948,60.2,53.2,30.6,45.9,8.5,27.1,74.2,72.3,6,perfil publicado
+15,211203,Puno,Sandia,Limbani,86.3,3665,68.6,48.0,23.3,63.1,10.2,32.9,51.9,79.4,6,perfil publicado
+16,160105,Loreto,Maynas,Las Amazonas,85.2,7130,88.6,52.5,19.0,86.6,3.7,21.5,83.4,73.1,6,perfil publicado
+17,160110,Loreto,Maynas,Torres Causana,85.1,5660,86.4,83.9,32.9,96.7,1.7,23.0,94.3,84.0,6,perfil publicado
 18,250204,Ucayali,Atalaya,Yurua,84.8,1792,85.2,67.3,50.5,90.6,5.1,32.8,79.0,68.7,6,pendiente
 19,160403,Loreto,Mariscal Ramon Castilla,Yavari,84.7,6729,73.5,27.5,26.9,81.1,12.4,27.6,78.4,79.5,6,pendiente
 20,140202,Lambayeque,Ferreñafe,Cañaris,84.5,12593,68.8,52.1,13.7,94.7,1.4,23.0,96.5,77.6,6,pendiente

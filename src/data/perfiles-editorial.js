@@ -23,7 +23,79 @@ const cuentasPacaipampa = ['Municipalidad de Pacaipampa · 5/6/2026', 'https://w
 const cuentasPisacoma = ['Municipalidad de Pisacoma · rendición de cuentas 2026', 'https://www.gob.pe/institucion/munipisacoma/informes-publicaciones/8796308-rendicion-de-cuentas-de-titulares-por-cese-en-el-cargo-2026']
 const aguaPorLocalidad = ['Agua segura localidad por localidad', 'Hacer una lista de fuentes, calidad y averías antes de elegir entre red, pozo, manantial protegido o lluvia.', 'De dónde toma agua cada localidad y si se clora.']
 
+const ondaAzul = ['Radio Onda Azul · 15/10/2025', 'https://radioondaazul.com/pobladores-de-kelluyo-exigen-cumplimiento-de-promesas-para-el-nuevo-centro-de-salud/']
+const altoNapo = ['Evaluación del proyecto de Tarea e InteRed · mayo de 2025', 'https://intered.org/sites/default/files/2026-01/2_informe_evaluacion_final_kichwa_genval.pdf']
+const censo2025 = ['INEI · Censo 2025', 'https://censos2025.inei.gob.pe/resultados/descarga-de-datos/cuadros-estadisticos/cuadros-interactivos']
+const directorioNacional = ['INEI · Directorio de Centros Poblados 2017', 'https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1541/index.htm']
+
 export const perfiles = {
+  160304: {
+    nombre: 'Trompeteros',
+    intro: 'Trompeteros vive junto al río Corrientes, en una zona petrolera donde hay comunidades achuar. Tiene una de las tasas de malaria más altas de Loreto, y solo 425 de sus 2 253 viviendas usan red pública o pilón.',
+    dato: ['2 109', 'casos de malaria · enero a setiembre 2026'],
+    hallazgos: [
+      ['Malaria', '2 109 casos hasta la semana 37 de 2026, 467 de ellos de falciparum. Son menos que en 2025, pero el distrito sigue en riesgo muy alto.', geresa],
+      ['Tos ferina', '43 casos hasta la semana 37 de 2026. Es el quinto distrito con más casos de la región.', geresa],
+      ['Un operativo con un fallecido', 'En abril de 2026 un policía murió y varias personas resultaron heridas en un operativo para liberar embarcaciones con petróleo retenidas en Providencia.', ['La República · 28/4/2026', 'https://larepublica.pe/sociedad/2026/04/27/loreto-policia-fallece-durante-operativo-para-liberar-barcazas-retenidas-por-comunidad-indigena-851391']],
+      ['Comunidades que se deslindaron', 'Comunidades achuar de Trompeteros rechazaron la retención. No corresponde atribuir el hecho a todo un pueblo.', ['El Búho · abril de 2026', 'https://elbuho.pe/?p=420724']],
+      ['Pucacuro pidió personal médico', 'En agosto de 2021 la comunidad denunció que su puesto, que atiende a varias comunidades, no tenía médico. No conocemos la situación actual.', ['PUINAMUDT · 20/8/2021', 'https://observatoriopetrolero.org/mala-gestion-en-la-micro-red-del-distrito-trompeteros-genera-alarma-en-comunidad/']],
+      electrificacion,
+    ],
+    ideas: [promotores, ['Personal de salud a la vista de todos', 'Publicar cada mes quién atiende en cada puesto y avisar cuando una plaza queda vacía.', 'Plazas cubiertas hoy en Pucacuro y los demás puestos.'], aguaPorLocalidad, vacunas, ['Diálogo antes de la próxima crisis', 'Una mesa con comunidades, empresa y Estado, con acuerdos públicos y plazos.', 'Qué compromisos siguen pendientes y quién representa a cada comunidad.']],
+  },
+  210404: {
+    nombre: 'Kelluyo',
+    intro: 'En Kelluyo, distrito aimara de la frontera con Bolivia, 60 de cada 100 viviendas no tienen red de agua ni pilón. Su nuevo centro de salud se gestiona desde 2022.',
+    dato: ['2 005', 'viviendas sin energía eléctrica · 2025'],
+    hallazgos: [
+      ['Un centro de salud en espera', 'En octubre de 2025 el alcalde denunció que el expediente técnico no estaba aprobado, pese a que debía entregarse en setiembre. No hallamos si ya se aprobó.', ondaAzul],
+      ['El terreno está listo', 'Según el alcalde, la municipalidad ya entregó un terreno saneado y la obra costaría S/ 30 millones. El expediente depende del Gobierno Regional.', ondaAzul],
+      ['Carretera a Pisacoma', 'En julio de 2019 se inició el tramo II, de más de 27 km y S/ 42 millones, con un plazo de 12 meses. En abril de 2022 todavía se informaba que estaba en ejecución.', ['Radio Onda Azul · 22/4/2022', 'https://radioondaazul.com/exigen-a-la-contraloria-los-resultados-de-la-intervencion-a-la-obra-del-primer-tramo-de-la-carretera-desaguadero-a-kelluyo/']],
+      ['Basura sin recojo', '5 115 de 6 613 hogares queman su basura.', censo2025],
+      ['Lengua aimara', '8 468 personas aprendieron a hablar en aimara. La atención y los avisos públicos deben darse también en esa lengua.', censo2025],
+    ],
+    ideas: [['Calendario público del centro de salud', 'Publicar en qué paso está el expediente, quién lo tiene y qué falta.', 'Estado actual del expediente en el Gobierno Regional de Puno.'], aguaPorLocalidad, ['Recojo por rutas', 'Empezar por los centros poblados más grandes y las ferias, y separar los residuos orgánicos.', 'Cuánta basura se genera y dónde puede disponerse legalmente.'], ['Mapa de viviendas sin luz', 'Separar las que pueden conectarse a la red de las que necesitan paneles.', 'Cuántas están ocupadas todo el año.'], ['Baños con mantenimiento', 'Mejorar primero los pozos cercanos a las fuentes de agua.', 'Profundidad del agua subterránea y estado de los 2 074 pozos ciegos.']],
+  },
+  211203: {
+    nombre: 'Limbani',
+    intro: 'Limbani es un distrito quechua de la provincia de Sandia, con 90 localidades entre la altura y la ceja de selva. Hallamos pocos documentos recientes sobre él: este perfil es un punto de partida, y necesita sobre todo voces locales.',
+    dato: ['440', 'viviendas sin energía eléctrica · 2025'],
+    hallazgos: [
+      ['Límites en disputa con Coasa', 'En marzo de 2024 la Defensoría registró un conflicto con el distrito vecino, con enfrentamientos y al menos una persona herida. Se acordó crear una mesa de diálogo.', ['Defensoría del Pueblo · Reporte 241, marzo de 2024', 'https://www.defensoria.gob.pe/wp-content/uploads/2024/04/ReporteConflictos_marzo2024.pdf']],
+      ['Minería ilegal como trasfondo', 'En la reunión del 26 de marzo de 2024 las partes dijeron que la disputa tendría detrás la minería ilegal. Es una afirmación de los participantes.', ['Defensoría del Pueblo · Reporte 241, marzo de 2024', 'https://www.defensoria.gob.pe/wp-content/uploads/2024/04/ReporteConflictos_marzo2024.pdf']],
+      ['Puentes por renovar', 'En 2025 el Gobierno Regional dio conformidad ambiental a la renovación de los puentes San Miguel, en Huancasayani Bellavista, y Chamacani I. No hallamos si las obras se hicieron.', ['SINIA · Resolución 052-2025', 'https://sinia.minam.gob.pe/normas/conformidad-fitsa-ioarr-renovacion-puente-ella-camino-vecinal-pu-578']],
+      ['La provincia puede quedar aislada', 'En marzo de 2025 las lluvias cortaron la vía nacional a Sandia en Huayllabamba. Es un dato provincial.', ['La República · 5/3/2025', 'https://larepublica.pe/sociedad/2025/03/05/poblaciones-aisladas-tras-colapso-de-puentes-y-carreteras-por-intensas-lluvias-en-puno-409515']],
+      ['Pueblo disperso', 'Limbani, la capital, reunía en 2017 a 1 497 de los 2 970 habitantes censados. El resto vivía en otras 89 localidades.', directorioNacional],
+    ],
+    ideas: [aguaPorLocalidad, ['Estado de los puentes y trochas', 'Revisar cada paso antes de la temporada de lluvias y publicar el resultado.', 'Si se renovaron San Miguel y Chamacani I.'], ['Plan para quedar aislados', 'Reservas de medicinas, combustible y alimentos, con una radio que funcione.', 'Cuántos días dura un corte de vía y qué localidades quedan sin salida.'], ['Diálogo por los límites', 'Retomar la mesa con Coasa, la región y la PCM, sin violencia.', 'Qué ocurrió con la mesa acordada en 2024.'], ['Atención en quechua', '3 013 personas aprendieron a hablar en quechua: salud y trámites deben darse en su lengua.', 'Cuántos trabajadores públicos del distrito hablan quechua.']],
+  },
+  160105: {
+    nombre: 'Las Amazonas',
+    intro: 'En abril de 2026 un derrame de petróleo contaminó el río Amazonas y la zona de Yanashi, la localidad más poblada del distrito. Casi nueve de cada diez viviendas no tienen red de agua ni pilón, así que un río contaminado deja a las familias sin alternativa.',
+    dato: ['1 527', 'viviendas sin red de agua ni pilón · 2025'],
+    hallazgos: [
+      ['Derrame de abril de 2026', 'Una embarcación que transportaba crudo del Lote 95 tuvo un accidente cerca de la boca del Napo. La primera versión habló de unos 200 galones, cifra sin confirmar.', ['Vicariato San José del Amazonas · 13/4/2026', 'https://www.sanjosedelamazonas.org/2026/04/13/derrame-de-petroleo-en-el-rio-amazonas/']],
+      ['Dos informes que no coincidían', 'La ANA encontró hidrocarburos en el agua, mientras que un primer informe de salud ambiental decía que no había contaminación. La diferencia indignó a la población.', ['Diario La Región · 16/6/2026', 'https://diariolaregion.com/por-controversia-generada-desde-los-informes-de-ana-y-la-direccion-de-salud-ambiental-prefecta-de-loreto-convoco-a-una-reunion/']],
+      ['Reparación en disputa', 'En agosto de 2026 los pobladores reclamaban alimentos e indemnizaciones para más de mil familias. La empresa decía que cumplía y que faltaba el empadronamiento.', ['Diario La Región · 13/8/2026', 'https://diariolaregion.com/poblacion-de-yanashi-nuevamente-muestra-la-intencion-de-cerrar-el-rio-amazonas/']],
+      ['Un proyecto de agua de 2020', 'La ANA autorizó a la municipalidad obras de agua para Apayacu, Yanayacu, Sabalillo y Cuzco, con plazo de dos años. No hallamos si se construyeron.', ['ANA · RA 174-2020', 'https://www.ana.gob.pe/sites/default/files/normatividad/files/36-RA-0174-2020-06.pdf']],
+      ['Malaria baja', '46 casos hasta la semana 37 de 2026, menos que en el mismo periodo de 2025.', geresa],
+    ],
+    ideas: [['Un solo resultado sobre el agua', 'Muestreo conjunto de ANA, salud y la comunidad, publicado por punto y fecha.', 'Últimos análisis y si hoy se recomienda usar el agua.'], ['Agua que no dependa del río', 'Comparar pozo protegido, lluvia almacenada y plantas pequeñas para Yanashi, Orán y Francisco de Orellana.', 'Calidad del agua subterránea y costo de operación.'], ['Padrón público de afectados', 'Lista acordada por comunidad, con entregas y pendientes, sin exponer datos personales.', 'Qué se pactó con la empresa y quién lo verifica.'], ['Aclarar el proyecto de 2020', 'Visitar las cuatro comunidades y publicar qué se hizo.', 'Expediente, presupuesto y estado de las obras.'], banos],
+  },
+  160110: {
+    nombre: 'Torres Causana',
+    intro: 'Torres Causana está en el Alto Napo, en la frontera con Ecuador, y es mayoritariamente kichwa. Siete de sus escuelas ya tienen paneles solares, agua bombeada y baños: una experiencia local para aprender y extender.',
+    dato: ['964', 'viviendas sin baño, de un total de 1 161 · 2025'],
+    hallazgos: [
+      ['Siete escuelas con luz y baños', 'Un proyecto educativo instaló paneles solares y reparó los servicios higiénicos en siete escuelas. Una visita de fines de 2024 los encontró limpios y en uso.', altoNapo],
+      ['Por qué funcionó', 'Autoridades y familias participaron desde el diagnóstico, y las asociaciones de padres cuidan los baños en vacaciones.', altoNapo],
+      ['Baños: no basta construir', 'La evaluación advierte que muchas familias no quieren baños cerca de la vivienda, porque contradicen sus prácticas. Hay que conversar antes de diseñar.', altoNapo],
+      ['Clases perdidas', 'El mismo informe describe inasistencia de profesores y pérdida importante de días de clase.', altoNapo],
+      ['Derrames que llegan desde Ecuador', 'En noviembre de 2025 un representante vecinal alertó de un derrame río arriba. Pidió proteger a 410 pobladores de Cabo Pantoja que toman agua del Napo.', ['Rotafono de RPP · 12/11/2025', 'https://rotafono.pe/emergencias/loreto-pobladores-de-cabo-pantoja-preocupados-por-contaminacion-del-rio-napo-tras-derrame-de-petroleo-en-ecuador-1663469']],
+      ['Malaria', '90 casos hasta la semana 37 de 2026, algo más que los 83 del mismo periodo de 2025.', geresa],
+    ],
+    ideas: [['Extender lo que funcionó en siete escuelas', 'Llevar paneles, agua y baños a las demás escuelas y a los puestos de salud.', 'Cómo están hoy los equipos y cuánto cuesta reponer una batería o una bomba.'], ['Aviso temprano por derrames', 'Un acuerdo con las comunidades de río arriba para avisar por radio y cerrar las tomas a tiempo.', 'Qué canal usan hoy Perú y Ecuador y cuánto tarda el aviso.'], ['Agua de respaldo', 'Lluvia almacenada en Cabo Pantoja y Angoteros para cuando el río no se pueda usar.', 'Capacidad de los techos y meses de menos lluvia.'], banos, ['Control de asistencia docente', 'Registro comunal, vivienda digna para profesores y respuesta de la UGEL con plazo.', 'Días de clase perdidos por escuela.']],
+  },
   250203: {
     nombre: 'Tahuanía',
     intro: 'Más de la mitad de las viviendas de Tahuanía no tiene electricidad, y la capital, Bolognesi, depende de un motor. Hay dos microrredes solares proyectadas: la prioridad es que se construyan y que alcancen también a las comunidades.',

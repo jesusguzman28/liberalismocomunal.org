@@ -39,13 +39,13 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 8 | 200206 | Pacaipampa, Ayabaca, Piura | 89.2 | 24,110 | 64 % | 61 % | 18 % | 25 % | 6/6 | perfil publicado |
 | 9 | 250103 | Iparia, Coronel Portillo, Ucayali | 89.1 | 14,060 | 62 % | 41 % | 27 % | 24 % | 6/6 | perfil publicado |
 | 10 | 210405 | Pisacoma, Chucuito, Puno | 89.0 | 7,836 | 53 % | 47 % | 43 % | 35 % | 6/6 | perfil publicado |
-| 11 | 160304 | Trompeteros, Loreto, Loreto | 88.9 | 10,619 | 81 % | 55 % | 38 % | 26 % | 6/6 | pendiente |
+| 11 | 160304 | Trompeteros, Loreto, Loreto | 88.9 | 10,619 | 81 % | 55 % | 38 % | 26 % | 6/6 | perfil publicado |
 | 12 | 160705 | Pastaza, Datem Del Marañon, Loreto | 88.9 | 10,865 | 76 % | 67 % | 36 % | 26 % | 6/6 | perfil publicado |
 | 13 | 160703 | Manseriche, Datem Del Marañon, Loreto | 87.2 | 14,105 | 96 % | 41 % | 35 % | 29 % | 6/6 | perfil publicado |
-| 14 | 210404 | Kelluyo, Chucuito, Puno | 87.2 | 9,948 | 60 % | 53 % | 31 % | 27 % | 6/6 | pendiente |
-| 15 | 211203 | Limbani, Sandia, Puno | 86.3 | 3,665 | 69 % | 48 % | 23 % | 33 % | 6/6 | pendiente |
-| 16 | 160105 | Las Amazonas, Maynas, Loreto | 85.2 | 7,130 | 89 % | 52 % | 19 % | 21 % | 6/6 | pendiente |
-| 17 | 160110 | Torres Causana, Maynas, Loreto | 85.1 | 5,660 | 86 % | 84 % | 33 % | 23 % | 6/6 | pendiente |
+| 14 | 210404 | Kelluyo, Chucuito, Puno | 87.2 | 9,948 | 60 % | 53 % | 31 % | 27 % | 6/6 | perfil publicado |
+| 15 | 211203 | Limbani, Sandia, Puno | 86.3 | 3,665 | 69 % | 48 % | 23 % | 33 % | 6/6 | perfil publicado |
+| 16 | 160105 | Las Amazonas, Maynas, Loreto | 85.2 | 7,130 | 89 % | 52 % | 19 % | 21 % | 6/6 | perfil publicado |
+| 17 | 160110 | Torres Causana, Maynas, Loreto | 85.1 | 5,660 | 86 % | 84 % | 33 % | 23 % | 6/6 | perfil publicado |
 | 18 | 250204 | Yurua, Atalaya, Ucayali | 84.8 | 1,792 | 85 % | 67 % | 51 % | 33 % | 6/6 | pendiente |
 | 19 | 160403 | Yavari, Mariscal Ramon Castilla, Loreto | 84.7 | 6,729 | 74 % | 28 % | 27 % | 28 % | 6/6 | pendiente |
 | 20 | 140202 | Cañaris, Ferreñafe, Lambayeque | 84.5 | 12,593 | 69 % | 52 % | 14 % | 23 % | 6/6 | pendiente |
@@ -144,8 +144,13 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 8 | 200206 | Pacaipampa, Ayabaca, Piura | 89.2 | 24,110 | 64 % | 61 % | 18 % | 25 % | 6/6 | perfil publicado |
 | 9 | 250103 | Iparia, Coronel Portillo, Ucayali | 89.1 | 14,060 | 62 % | 41 % | 27 % | 24 % | 6/6 | perfil publicado |
 | 10 | 210405 | Pisacoma, Chucuito, Puno | 89.0 | 7,836 | 53 % | 47 % | 43 % | 35 % | 6/6 | perfil publicado |
+| 11 | 160304 | Trompeteros, Loreto, Loreto | 88.9 | 10,619 | 81 % | 55 % | 38 % | 26 % | 6/6 | perfil publicado |
 | 12 | 160705 | Pastaza, Datem Del Marañon, Loreto | 88.9 | 10,865 | 76 % | 67 % | 36 % | 26 % | 6/6 | perfil publicado |
 | 13 | 160703 | Manseriche, Datem Del Marañon, Loreto | 87.2 | 14,105 | 96 % | 41 % | 35 % | 29 % | 6/6 | perfil publicado |
+| 14 | 210404 | Kelluyo, Chucuito, Puno | 87.2 | 9,948 | 60 % | 53 % | 31 % | 27 % | 6/6 | perfil publicado |
+| 15 | 211203 | Limbani, Sandia, Puno | 86.3 | 3,665 | 69 % | 48 % | 23 % | 33 % | 6/6 | perfil publicado |
+| 16 | 160105 | Las Amazonas, Maynas, Loreto | 85.2 | 7,130 | 89 % | 52 % | 19 % | 21 % | 6/6 | perfil publicado |
+| 17 | 160110 | Torres Causana, Maynas, Loreto | 85.1 | 5,660 | 86 % | 84 % | 33 % | 23 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |
