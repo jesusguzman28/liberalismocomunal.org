@@ -49,7 +49,74 @@ const laRegion = 'https://diariolaregion.com/'
 const inforegion = 'https://inforegion.pe/'
 const diarioHuanuco = 'https://tudiariohuanuco.pe/actualidad/'
 
+const sunassNieva = ['Sunass · Informe 2-2025', 'https://cdn.www.gob.pe/uploads/document/file/7535470/6406280-informe-n-00002-2025-sunass-dap.pdf']
+const elBuho = 'https://elbuho.pe/'
+
 export const perfiles = {
+  110203: {
+    nombre: 'Chavín',
+    intro: 'Chavín es un distrito pequeño de la sierra de Chincha, vecino de Cerro Lindo, una gran mina de zinc. Más de la mitad de sus viviendas no tiene red de agua ni pilón.',
+    dato: ['237', 'personas de 60 años o más, de 859 habitantes · 2025'],
+    hallazgos: [
+      ['Tierra comunal en disputa', 'En julio de 2026 un grupo de comuneros denunció que se quería vender 28 hectáreas a la minera Nexa contra la voluntad de la mayoría. La nota no recoge la versión de la empresa.', ['Servindi · 14/7/2026', 'https://www.servindi.org/14/07/2026/denuncian-maniobras-para-mutilar-comunidad-favor-de-minera']],
+      ['Compromisos cuestionados', 'Según la misma denuncia, una asamblea de mayo de 2026 concluyó que la empresa no cumplió sus compromisos sociales.', ['Servindi · 14/7/2026', 'https://www.servindi.org/14/07/2026/denuncian-maniobras-para-mutilar-comunidad-favor-de-minera']],
+      ['Riego a medias', 'La obra de Chacrabaja, en Huirpina, quedó en 41,63 %. En 2026 la Contraloría advirtió dudas técnicas sobre los S/ 1,1 millones previstos para terminarla.', ['Correo · 27/10/2026', 'https://diariocorreo.pe/edicion/ica/chincha-riesgos-tecnicos-en-reactivacion-de-obra-de-riego-por-mas-de-s1-millon-en-chavin-noticia/']],
+      ['La mina seguirá', 'En octubre de 2026 se informó que Senace aprobó un plan de US$ 117,4 millones para Cerro Lindo.', ['Minería Pan-Americana · 23/10/2026', 'https://mineria-pa.com/2026/10/23/peru-senace-aprueba-plan-de-usd-117-4-millones-de-cerro-lindo/']],
+    ],
+    ideas: [['Compromisos a la vista', 'Tabla pública con cada promesa de la empresa, fecha, monto y estado.', 'Qué convenios firmados existen.'], ['Venta de tierra con garantías', 'Padrón de comuneros al día, asesoría independiente y voto verificable.', 'Qué dice el estatuto y qué se inscribió en Registros Públicos.'], ['Terminar el riego de Huirpina', 'Resolver el terreno del reservorio antes de volver a contratar.', 'Qué parte de lo construido todavía sirve.'], ['Agua en cada anexo', 'Usar el canon para sistemas pequeños y un operador pagado.', 'Cuánto canon recibe el distrito y en qué se gasta.'], ['Cuidado de los mayores', 'Visitas de salud y transporte programado a Chincha.', 'Quiénes viven solos.']],
+  },
+  '010401': {
+    nombre: 'Nieva',
+    intro: 'Nieva, capital de Condorcanqui, es territorio awajún. En la provincia, las mujeres organizadas sostienen un refugio para niñas víctimas de violencia sexual que ya no alcanza.',
+    dato: ['33 012', 'personas que declararon haber aprendido a hablar en awajún · 2025'],
+    hallazgos: [
+      ['Una emergencia de protección', 'En septiembre de 2026 una misión de la OEA concluyó que la violencia sexual contra niñas awajún y wampis es estructural y no se reduce a casos aislados.', ['Inforegión · 16/9/2026', inforegion + 'mision-internacional-de-la-oea-que-visito-condorcanqui-concluye-que-la-violencia-sexual-contra-ninas-awajun-y-wampis-es-estructural-y-persiste-entre-graves-brechas-del-estado/']],
+      ['Un refugio que no alcanza', 'El Consejo de Mujeres Awajún Wampis aloja a víctimas en la Casa del Buen Vivir. En diciembre de 2026 pidió apoyo porque el espacio es insuficiente.', ['Inforegión · 14/12/2026', inforegion + 'condorcanqui-enfrenta-mas-de-1400-casos-de-violencia-sexual-mientras-lideresas-indigenas-exigen-refugios-para-las-victimas/']],
+      ['Agua por horas', 'En tres sectores de la ciudad el agua llegaba 8 horas al día, y cuatro sectores no tenían planta de tratamiento de agua potable.', sunassNieva],
+      ['Desnutrición crónica', 'Alcanzaba al 31 % de la niñez menor de cinco años evaluada en Nieva, con datos a febrero de 2026.', ['Gobierno Regional de Amazonas · 29/5/2026', 'https://www3.congreso.gob.pe/Docs/comisiones2021/CEM-proteccion-infancia-emergencia-/files/exposiciones/sed-41-exposicion-gore_amazonas-29.05.2026.pdf']],
+      ['Lejos de la escuela', '6 880 de 22 230 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Sostener la Casa del Buen Vivir', 'Presupuesto público estable, con dirección de las propias mujeres y total reserva.', 'Qué necesitan ellas y qué riesgos corren.'], ['Residencias escolares seguras', 'Personal evaluado, visitas sin aviso y un canal de denuncia en awajún.', 'Cuáles funcionan hoy y quién las supervisa.'], ['Agua tratada en todos los sectores', 'Tratamiento y cloro para los cuatro sectores que no tienen planta.', 'Si algo cambió desde el informe de Sunass.'], ['Comida y salud en la infancia', 'Seguimiento por comunidad, con alimentos locales y agua segura.', 'Dónde se concentran los casos.'], aguaPorLocalidad],
+  },
+  211210: {
+    nombre: 'San Pedro de Putina Punco',
+    intro: 'San Pedro de Putina Punco está en la selva cafetalera de Puno. Su café gana premios en París, pero en 2026 el viaje a Juliaca podía pasar de 24 horas.',
+    dato: ['1 134', 'viviendas sin energía eléctrica, de un total de 4 380 · 2025'],
+    hallazgos: [
+      ['Café premiado', 'Productores de este y otros distritos de Sandia ganaron medallas de oro y plata en París en 2026.', ['Radio Onda Azul · 15/8/2026', oa + 'caficultores-de-sandia-seran-reconocidos-por-el-cafe-puneno-premiado-en-paris/']],
+      ['Un día entero de viaje', 'En febrero de 2026 los transportistas denunciaron el abandono de la vía PE-34 y anunciaron un paro.', ['Inforegión · 3/2/2026', inforegion + 'puno-sandia-anuncia-paro-para-el-4-de-marzo-por-abandono-de-la-carretera-nacional-pe-34/']],
+      ['Sin comisaría', 'En junio de 2026 el alcalde denunció asaltos y secuestros en las rutas. La comisaría más cercana está en San Juan del Oro.', ['Radio Onda Azul · 15/6/2026', oa + 'pobladores-de-putina-punco-exige-comisaria-propia-ante-incremento-de-asaltos-y-hechos-delictivos/']],
+      ['Sarampión', 'En abril de 2026 la provincia confirmó 19 casos. En el distrito, la vacunación de menores de un año llegó al 91 %.', ['Radio Onda Azul · 19/4/2026', oa + 'sandia-confirma-19-casos-de-sarampion-y-refuerza-vacunacion-ante-brote-en-la-provincia/']],
+      ['Cuántos viven aquí', 'El Censo 2025 contó 8 809 personas. El alcalde habla de más de 40 mil. La diferencia importa para pedir servicios.', censo2025],
+    ],
+    ideas: [['Aclarar la población', 'Registro de residentes y de quienes llegan por la cosecha.', 'Qué cifra usa el Estado para asignar policías y personal de salud.'], ['Ruta segura', 'Horarios de convoy, puntos con señal de radio y rondas coordinadas con la policía.', 'Tramos y horas de los asaltos.'], ['Café con valor local', 'Laboratorio, secado y venta conjunta de las cooperativas.', 'Precio que recibe hoy cada familia.'], ['Mantenimiento antes de las lluvias', 'Exigir el calendario de la vía nacional y publicar su cumplimiento.', 'Qué obliga el contrato vigente.'], aguaPorLocalidad],
+  },
+  '040517': {
+    nombre: 'Tisco',
+    intro: 'Tisco es un distrito alpaquero y quechua de las alturas de Caylloma. En 2026 las heladas y la sequía golpearon al ganado, del que vive casi toda su gente.',
+    dato: ['704', 'personas de 60 años o más, de 2 838 habitantes · 2025'],
+    hallazgos: [
+      ['Uno de cada cinco animales', 'En julio de 2026 el alcalde estimó en 20 % la mortandad del ganado por friaje y nevadas. Dijo que el 95 % de la población depende de esa actividad.', ['El Búho · 11/7/2026', elBuho + '2026/07/alcalde-de-tisco-en-caylloma-pide-ayuda-tras-registrarse-20-de-mortandad-en-ganado/']],
+      ['Sin agua ni pasto', 'En octubre de 2026 advirtió que las heladas y la sequía dejaban a las alpacas con poca comida.', ['El Búho · 7/10/2026', elBuho + '2026/10/caylloma-heladas-y-sequia-amenazan-la-ganaderia-en-el-distrito-de-tisco/']],
+      ['Camino cortado', 'En enero de 2026 los deslizamientos limitaron el paso. Los pobladores limpiaron la vía con herramientas de mano.', ['El Búho · 15/1/2026', elBuho + '2026/01/arequipa-lluvias-provocan-deslizamientos-y-restringen-paso-vehicular-hacia-tisco/']],
+      ['Fuego en los pastizales', 'Un incendio quemó pastos naturales en septiembre de 2025. Se había iniciado para espantar a un puma, según el alcalde.', ['El Búho · 17/9/2025', elBuho + '2025/09/caylloma-incendio-en-tisco-consumio-pastizales-pero-ya-fue-controlado/']],
+      ['Casas muy dispersas', 'El directorio de 2017 registra 517 localidades. Fuera de Tisco y Cota Cota casi todas son muy pequeñas.', directorioNacional],
+    ],
+    ideas: [['Cobertizos antes del friaje', 'Techos, forraje guardado y botiquín veterinario listos en abril.', 'Cuántas familias no tienen cobertizo.'], ['Guardar agua en la altura', 'Qochas y zanjas para recuperar bofedales, trabajadas por las comunidades.', 'Qué fuentes se secaron en 2026.'], ['Convivir con el puma', 'Corrales seguros y aviso rápido, para no usar fuego.', 'Dónde ocurren los ataques.'], ['Pozos protegidos', 'Mejorar los pozos familiares: 677 viviendas dependen de ellos.', 'Calidad del agua y distancia a los corrales.'], ['Vender fibra juntos', 'Acopio, clasificación y precio público por calidad.', 'Quién compra hoy y a cuánto.']],
+  },
+  211205: {
+    nombre: 'Phara',
+    intro: 'Phara es un distrito quechua entre la puna y la selva de Sandia. Sus problemas más visibles están en los caminos: barro, asaltos y conflictos por el territorio.',
+    dato: ['1 102', 'viviendas sin red de agua ni pilón, de un total de 2 130 · 2025'],
+    hallazgos: [
+      ['Caminos con huecos', 'En abril de 2025 un poblador contó que las lluvias habían dañado las vías y que los escolares llegaban con dificultad.', ['Radio Onda Azul · 11/4/2025', oa + 'las-continuas-lluvias-estarian-ocasionado-el-completo-deterioro-de-las-carreteras-en-el-distrito-de-phara/']],
+      ['Asalto en Aricoma', 'En diciembre de 2025 un grupo armado asaltó varios vehículos en la vía a Juliaca, en una zona sin señal.', ['Radio Onda Azul · 21/12/2025', oa + 'asalto-masivo-en-la-via-juliaca-phara-deja-vehiculos-robados-y-un-conductor-desaparecido/']],
+      ['Tierras en disputa', 'En junio de 2025 comuneros de Phara Toldoqueri denunciaron intentos de mineros ilegales de ocupar sus tierras. Otros distritos y comunidades también reclaman la zona.', ['Radio Onda Azul · 4/6/2025', oa + 'comuneros-de-phara-toldoqueri-denuncian-intentos-de-invasion-de-sus-tierras-por-ello-anuncian-vigilancia-permanente/']],
+      ['Máquinas de café sin luz suficiente', 'En 2025 un consejero denunció que las tostadoras y peladoras entregadas no funcionaban bien por el servicio eléctrico.', ['Radio Onda Azul · 1/9/2025', oa + 'consejero-de-sandia-denuncia-graves-deficiencias-en-el-proyecto-cafe-que-ejecuto-casi-7-millones-de-soles-sin-resultados-concretos/']],
+      ['Dinero por venir', 'En abril de 2026 la región anunció unos S/ 30 millones para proyectos de cinco distritos, entre ellos Phara.', ['Radio Onda Azul · 17/4/2026', oa + 'gobierno-regional-transferira-s-30-millones-a-distritos-de-la-region-puno/']],
+    ],
+    ideas: [['Seguir el dinero anunciado', 'Publicar cuánto llegó a Phara, para qué obra y con qué plazo.', 'Si la transferencia se concretó.'], ['Comunicación en Aricoma', 'Radio o antena en el paso y viajes en grupo de madrugada.', 'Horas y lugares de los asaltos.'], ['Diálogo por los límites', 'Mesa con todas las comunidades, planos originales y presencia de la Defensoría.', 'Qué títulos están inscritos.'], ['Hacer funcionar las máquinas', 'Revisar la conexión eléctrica y llevarlas a un local común.', 'Cuáles sirven y qué potencia requieren.'], aguaPorLocalidad],
+  },
   190306: {
     nombre: 'Puerto Bermúdez',
     intro: 'Puerto Bermúdez, en el valle del Pichis, tiene mujeres que ganan premios de chocolate en París y estudiantes que en 2025 cruzaban ríos con el agua a la cintura.',

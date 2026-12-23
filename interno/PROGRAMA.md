@@ -71,11 +71,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 40 | 250104 | Masisea, Coronel Portillo, Ucayali | 80.0 | 13,694 | 61 % | 28 % | 23 % | 23 % | 6/6 | perfil publicado |
 | 41 | 140310 | Salas, Lambayeque, Lambayeque | 79.4 | 15,481 | 74 % | 42 % | 14 % | 23 % | 6/6 | perfil publicado |
 | 42 | 140203 | Incahuasi, Ferreñafe, Lambayeque | 79.3 | 13,965 | 61 % | 52 % | 16 % | 15 % | 5/6 | perfil publicado |
-| 43 | 110203 | Chavin, Chincha, Ica | 79.2 | 859 | 56 % | 46 % | 21 % | 30 % | 5/6 | pendiente |
-| 44 | 010401 | Nieva, Condorcanqui, Amazonas | 79.2 | 41,451 | 55 % | 14 % | 27 % | 31 % | 5/6 | pendiente |
-| 45 | 211210 | San Pedro De Putina Punco, Sandia, Puno | 79.0 | 8,809 | 71 % | 17 % | 26 % | 25 % | 6/6 | pendiente |
-| 46 | 040517 | Tisco, Caylloma, Arequipa | 79.0 | 2,838 | 63 % | 44 % | 34 % | 22 % | 6/6 | pendiente |
-| 47 | 211205 | Phara, Sandia, Puno | 78.8 | 4,104 | 52 % | 41 % | 17 % | 28 % | 6/6 | pendiente |
+| 43 | 110203 | Chavin, Chincha, Ica | 79.2 | 859 | 56 % | 46 % | 21 % | 30 % | 5/6 | perfil publicado |
+| 44 | 010401 | Nieva, Condorcanqui, Amazonas | 79.2 | 41,451 | 55 % | 14 % | 27 % | 31 % | 5/6 | perfil publicado |
+| 45 | 211210 | San Pedro De Putina Punco, Sandia, Puno | 79.0 | 8,809 | 71 % | 17 % | 26 % | 25 % | 6/6 | perfil publicado |
+| 46 | 040517 | Tisco, Caylloma, Arequipa | 79.0 | 2,838 | 63 % | 44 % | 34 % | 22 % | 6/6 | perfil publicado |
+| 47 | 211205 | Phara, Sandia, Puno | 78.8 | 4,104 | 52 % | 41 % | 17 % | 28 % | 6/6 | perfil publicado |
 | 48 | 100804 | Umari, Pachitea, Huanuco | 78.7 | 10,966 | 51 % | 51 % | 12 % | 28 % | 6/6 | pendiente |
 | 49 | 160701 | Barranca, Datem Del Marañon, Loreto | 78.6 | 21,751 | 92 % | 39 % | 20 % | 24 % | 6/6 | pendiente |
 | 50 | 120203 | Andamarca, Concepcion, Junin | 78.5 | 4,155 | 72 % | 42 % | 14 % | 22 % | 6/6 | pendiente |
@@ -176,6 +176,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 40 | 250104 | Masisea, Coronel Portillo, Ucayali | 80.0 | 13,694 | 61 % | 28 % | 23 % | 23 % | 6/6 | perfil publicado |
 | 41 | 140310 | Salas, Lambayeque, Lambayeque | 79.4 | 15,481 | 74 % | 42 % | 14 % | 23 % | 6/6 | perfil publicado |
 | 42 | 140203 | Incahuasi, Ferreñafe, Lambayeque | 79.3 | 13,965 | 61 % | 52 % | 16 % | 15 % | 5/6 | perfil publicado |
+| 43 | 110203 | Chavin, Chincha, Ica | 79.2 | 859 | 56 % | 46 % | 21 % | 30 % | 5/6 | perfil publicado |
+| 44 | 010401 | Nieva, Condorcanqui, Amazonas | 79.2 | 41,451 | 55 % | 14 % | 27 % | 31 % | 5/6 | perfil publicado |
+| 45 | 211210 | San Pedro De Putina Punco, Sandia, Puno | 79.0 | 8,809 | 71 % | 17 % | 26 % | 25 % | 6/6 | perfil publicado |
+| 46 | 040517 | Tisco, Caylloma, Arequipa | 79.0 | 2,838 | 63 % | 44 % | 34 % | 22 % | 6/6 | perfil publicado |
+| 47 | 211205 | Phara, Sandia, Puno | 78.8 | 4,104 | 52 % | 41 % | 17 % | 28 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |

@@ -41,11 +41,11 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 40,250104,Ucayali,Coronel Portillo,Masisea,80.0,13694,61.2,27.6,23.2,82.2,5.7,23.3,73.1,75.9,6,perfil publicado
 41,140310,Lambayeque,Lambayeque,Salas,79.4,15481,74.3,42.5,13.8,78.0,1.4,22.6,66.1,64.6,6,perfil publicado
 42,140203,Lambayeque,Ferreñafe,Incahuasi,79.3,13965,60.6,52.4,16.2,94.8,0.7,15.4,94.1,85.4,5,perfil publicado
-43,110203,Ica,Chincha,Chavin,79.2,859,56.3,46.4,21.2,86.1,7.2,30.0,81.8,60.2,5,pendiente
-44,010401,Amazonas,Condorcanqui,Nieva,79.2,41451,55.4,13.5,27.3,84.5,6.5,30.9,82.2,72.7,5,pendiente
-45,211210,Puno,Sandia,San Pedro De Putina Punco,79.0,8809,70.7,17.2,25.9,73.7,8.4,25.1,69.9,84.7,6,pendiente
-46,040517,Arequipa,Caylloma,Tisco,79.0,2838,62.8,44.0,33.9,65.4,4.8,21.5,97.4,91.3,6,pendiente
-47,211205,Puno,Sandia,Phara,78.8,4104,51.7,40.7,16.6,65.3,10.0,27.8,56.7,82.6,6,pendiente
+43,110203,Ica,Chincha,Chavin,79.2,859,56.3,46.4,21.2,86.1,7.2,30.0,81.8,60.2,5,perfil publicado
+44,010401,Amazonas,Condorcanqui,Nieva,79.2,41451,55.4,13.5,27.3,84.5,6.5,30.9,82.2,72.7,5,perfil publicado
+45,211210,Puno,Sandia,San Pedro De Putina Punco,79.0,8809,70.7,17.2,25.9,73.7,8.4,25.1,69.9,84.7,6,perfil publicado
+46,040517,Arequipa,Caylloma,Tisco,79.0,2838,62.8,44.0,33.9,65.4,4.8,21.5,97.4,91.3,6,perfil publicado
+47,211205,Puno,Sandia,Phara,78.8,4104,51.7,40.7,16.6,65.3,10.0,27.8,56.7,82.6,6,perfil publicado
 48,100804,Huanuco,Pachitea,Umari,78.7,10966,51.0,50.8,11.9,91.0,0.9,28.1,64.1,82.8,6,pendiente
 49,160701,Loreto,Datem Del Marañon,Barranca,78.6,21751,91.5,38.7,20.3,63.8,2.1,24.0,34.1,50.3,6,pendiente
 50,120203,Junin,Concepcion,Andamarca,78.5,4155,72.1,42.4,13.6,92.2,3.1,22.4,75.8,75.4,6,pendiente
