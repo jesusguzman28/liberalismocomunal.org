@@ -63,6 +63,71 @@ const elTiempo = 'https://eltiempo.pe/local/'
 const pachamama = 'https://pachamamaradio.org/'
 
 export const perfiles = {
+  200202: {
+    nombre: 'Frías',
+    intro: 'Frías es un distrito de la sierra de Ayabaca con 148 localidades dispersas. Las lluvias de diciembre de 2026 causaron muertes allí, y su salida a la costa espera una obra mayor.',
+    dato: ['2 446', 'viviendas sin red de agua ni pilón, de un total de 5 840 · 2025'],
+    hallazgos: [
+      ['Dos muertes en la quebrada', 'En diciembre de 2026 un padre y su hijo, que trabajaban en el campo, murieron arrastrados por una quebrada. El balance regional aún es preliminar.', ['El Tiempo · 19/12/2026', elTiempo + 'lluvias-en-piura-dejan-cinco-fallecidos-y-mas-de-20-000-afectados-indeci-alerta-por-quebradas-activadas/']],
+      ['La carretera a Chulucanas', 'El proyecto cubre más de 39 kilómetros y cuesta S/ 395,7 millones. En abril de 2026 figuraba en la cartera de la autoridad nacional de infraestructura.', ['El Tiempo · 24/4/2026', elTiempo + 'megaproyectos-de-piura-requieren-estabilidad-en-el-nuevo-gobierno/']],
+      ['Vías cortadas', 'En febrero de 2026 las lluvias interrumpieron vías a Frías y a otros distritos.', ['El Tiempo · 20/2/2026', elTiempo + 'fuertes-lluvias-aislan-caserios-destruyen-cultivos-y-carreteras/']],
+      ['Laderas inestables', 'En noviembre de 2025 Frías figuró entre los distritos de Ayabaca con mayor riesgo de deslizamientos.', ['El Tiempo · 16/11/2025', elTiempo + 'nueve-distritos-estan-en-riesgo-por-deslizamientos/']],
+      ['Fuera de las aulas', '1 846 de 8 159 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Aviso de quebradas', 'Vigías, radio y sirena para quienes trabajan junto al cauce.', 'Qué quebradas crecen más rápido.'], ['Caseríos listos para el aislamiento', 'Alimentos, medicinas y herramientas guardados antes de las lluvias.', 'Cuántos días quedó aislado cada caserío.'], ['Seguir la carretera', 'Publicar plazos, dinero y ruta del proyecto Chulucanas–Frías.', 'Estado actual y fecha de inicio.'], ['Escuela cercana en época de lluvia', 'Alojamiento o clases en el caserío cuando no hay paso.', 'Dónde se abandona más.'], aguaPorLocalidad],
+  },
+  200604: {
+    nombre: 'Lancones',
+    intro: 'Lancones es un distrito de bosque seco en la frontera con Ecuador. Vive entre la sequía y las crecidas, y su economía sintió siete meses de frontera cerrada.',
+    dato: ['1 536', 'viviendas sin baño conectado, de un total de 4 598 · 2025'],
+    hallazgos: [
+      ['Días sin luz', 'En diciembre de 2026 las lluvias dañaron postes y dejaron a Lancones y a otros distritos varios días sin electricidad.', ['El Tiempo · 13/12/2026', elTiempo + 'distritos-de-sullana-piura-y-ayabaca-no-tienen-luz/']],
+      ['Colegios y salud en riesgo', 'En agosto de 2026 la Fiscalía encontró daños en colegios y en el centro de salud, incluido el almacén donde se guardan las vacunas.', ['El Tiempo · 17/8/2026', elTiempo + 'lancones-en-riesgo-colegios-y-un-centro-de-salud/']],
+      ['El río Alamor crece', 'En marzo de 2026 alcanzó el nivel rojo, con 610 metros cúbicos por segundo. Parte de los vecinos se trasladó a zonas altas.', ['El Tiempo · 8/3/2026', elTiempo + 'rio-alamor-alcanza-umbral-rojo-debido-a-las-intensas-lluvias-en-lancones/']],
+      ['Frontera reabierta', 'En julio de 2026 se reabrió el paso con Ecuador tras siete meses. Comerciantes y agricultores reportaron una fuerte caída de ingresos.', ['El Tiempo · 8/7/2026', 'https://eltiempo.pe/nacional/reabren-la-frontera-con-ecuador-tras-permanecer-cerrada-7-meses/']],
+      ['Agua de pozo', '1 508 de 4 598 viviendas usan agua de pozo.', censo2025],
+    ],
+    ideas: [['Vacunas protegidas', 'Reparar el almacén y darle energía solar de respaldo.', 'Si las observaciones de la Fiscalía se corrigieron.'], ['Alerta en el Alamor', 'Medidor visible, mensajes por radio y refugio en zona alta.', 'Cuánto tarda la crecida en llegar.'], ['Colegios seguros', 'Reparar techos y muros antes de marzo.', 'Qué daños dejaron las lluvias de diciembre.'], ['Comercio de frontera estable', 'Mercado formal y acuerdos con los vecinos de Loja.', 'Qué productos cruzan y con qué trabas.'], banos],
+  },
+  160103: {
+    nombre: 'Fernando Lores',
+    intro: 'Fernando Lores tiene su capital en Tamshiyacu, pueblo del Amazonas conocido por la piña, el umarí y el cacao. Tiene un colegio nuevo que en noviembre de 2026 aún no se había entregado.',
+    dato: ['4 757', 'menores de 15 años, de 14 146 habitantes · 2025'],
+    hallazgos: [
+      ['Un colegio en espera', 'En noviembre de 2026 todavía se corregían observaciones en el colegio Agustín Rivas, antes de recibir la obra.', ['La Región · 23/11/2026', laRegion + 'opipp-verifica-in-situ-el-levantamiento-de-observaciones-de-la-moderna-infraestructura-educativa-agustin-rivas-de-tamshiyacu/']],
+      ['Trabajadores sin cobrar', 'En diciembre, proveedores y cerca de 80 trabajadores de esa obra reclamaron pagos atrasados de cuatro a seis meses.', ['La Región · 18/12/2026', laRegion + 'trabajadores-y-proveedores-de-constructora-jvc-protestan-y-exigen-pago-de-deuda-de-medio-millon-de-soles/']],
+      ['Un juicio por la tierra', 'En junio de 2026 se anunció el inicio del juicio a una empresa cacaotera, acusada por agricultores de usurpar sus predios. No encontramos una sentencia.', ['La Voz de la Selva · 8/6/2026', vozSelva + '06/08/tras-casi-12-anos-de-espera-inicia-juicio-oral-por-usurpacion-agravada-contra-cacaotera-tamshi-s-a-c/']],
+      ['Energía del sol', 'Tamshiyacu tiene una central solar desde noviembre de 2024. La empresa eléctrica afirma que redujo los cortes.', ['La Región · 2/12/2025', laRegion + 'con-energia-solar-en-tamshiyacu-electro-oriente-impulsa-un-sistema-sostenible-y-seguro/']],
+      ['Agua que falta en casa', '2 113 de 3 626 viviendas no tienen red pública ni pilón.', censo2025],
+    ],
+    ideas: [['Abrir el colegio', 'Fecha pública de entrega y pagos al día para quienes lo construyeron.', 'Qué observaciones siguen pendientes.'], ['Títulos claros', 'Asesoría legal gratuita y mapa de predios revisado con cada familia.', 'Cuántos agricultores no tienen título.'], ['Piña y umarí con valor', 'Pulpa, frío y venta directa en Iquitos.', 'Cuánta fruta se pierde en cada cosecha.'], ['Luz solar río adentro', 'Llevar paneles a los caseríos fuera de la red.', 'Dónde están las 630 viviendas sin electricidad.'], aguaPorLocalidad],
+  },
+  210901: {
+    nombre: 'Moho',
+    intro: 'Moho es una capital provincial aimara junto al Titicaca. Casi un tercio de sus habitantes tiene 60 años o más, y su principal carretera avanza con retraso.',
+    dato: ['3 702', 'personas de 60 años o más, de 11 575 habitantes · 2025'],
+    hallazgos: [
+      ['La carretera, a medias', 'En noviembre de 2026 el tramo Jipata–Moho iba en 47 %, cuando debía llegar a 94 % en setiembre. La obra supera los S/ 65 millones.', ['Pachamama Radio · 30/11/2026', pachamama + 'moho-carretera-jipata-moho-tiene-47-de-avance-pese-a-que-debia-alcanzar-el-94/']],
+      ['Obras sin coordinador', 'La Contraloría advirtió que el municipio provincial ejecutó siete proyectos, por unos S/ 6 millones, sin designar al responsable de los contratos.', ['Pachamama Radio · 21/12/2026', pachamama + 'moho-ejecuto-s-6-millones-en-obras-sin-coordinador/']],
+      ['Conflicto por el agua', 'En noviembre de 2026 los usuarios defendieron a su junta de agua, denunciada por presunta usurpación de cargo.', ['Pachamama Radio · 27/11/2026', pachamama + 'moho-usuarios-de-agua-potable-exigen-al-alcalde-retirar-denuncia-contra-dirigentes-de-la-jasap/']],
+      ['Cortes de luz', 'En enero de 2026 los oyentes de una radio denunciaron apagones prolongados en toda la provincia.', ['Radio Onda Azul · 3/1/2026', oa + 'pobladores-denuncian-prolongados-cortes-de-energia-y-exigen-respuestas-a-electro-puno/']],
+      ['Baños que faltan', '2 360 de 6 303 viviendas no tienen baño conectado.', censo2025],
+    ],
+    ideas: [['Vigilar Jipata–Moho', 'Avance, pagos y calidad publicados cada mes.', 'Nuevo plazo y causas del retraso.'], ['Acuerdo por el agua', 'Mediación entre junta y municipio, con cuentas abiertas.', 'Quién administra, quién paga y quién debe.'], ['Salud para mayores', 'Visitas en aimara, control de presión y medicinas en casa.', 'Cuántos viven solos y lejos de un puesto.'], ['Registro de apagones', 'Los vecinos anotan fecha, duración y daños para reclamar juntos.', 'Qué sectores se cortan más.'], banos],
+  },
+  100702: {
+    nombre: 'Cholón',
+    intro: 'Cholón es un distrito de Marañón donde familias que antes sembraban coca hoy producen café premiado. En diciembre de 2026 las lluvias lo dejaron aislado.',
+    dato: ['1 723', 'viviendas sin red de agua ni pilón, de un total de 2 401 · 2025'],
+    hallazgos: [
+      ['El río arrasó cultivos', 'El 19 y 20 de diciembre de 2026 el río Frijol se desbordó en Paraíso por segunda vez en unos quince días.', ['Tu Diario · 21/12/2026', diarioHuanuco + 'pueblos-paraiso-desborde-inundacion-rio-frijol/']],
+      ['Paso controlado en Crisnejas', 'El puente colapsó a inicios de diciembre y aisló a tres distritos. A mitad de mes se permitió el paso de camionetas.', ['Tu Diario · 16/12/2026', diarioHuanuco + 'habilitan-transito-controlado-sector-puente-crisnejas/']],
+      ['Un café entre los mejores', 'Un café de San Vicente logró el segundo lugar en la Taza de Excelencia Perú 2026 y se vendió a más de US$ 100 por libra.', ['Tu Diario · 11/12/2026', diarioHuanuco + 'taza-excelencia-2026-cafe-cholon-maranon-alcides-rodriguez-precios-subasta/']],
+      ['Salud con poco personal', 'En noviembre de 2026 el alcalde de Paraíso denunció que el puesto tenía un solo médico y horario limitado, en pleno brote de dengue.', ['Tu Diario · 19/11/2026', diarioHuanuco + 'denuncian-abandono-y-carencias-en-el-puesto-de-salud-de-paraiso/']],
+      ['Un límite en disputa', 'Unas 5 000 personas de 15 caseríos podrían pasar a la jurisdicción de San Martín, según el alcalde de Paraíso.', ['Tu Diario · 19/11/2026', 'https://tudiariohuanuco.pe/politica/pobladores-de-15-caserios-piden-evitar-la-perdida-de-200-km2-de-territorio-en-paraiso/']],
+    ],
+    ideas: [['Defensa del río Frijol', 'Limpiar el cauce, proteger orillas y ubicar zonas seguras.', 'Familias y hectáreas afectadas.'], ['Café de Cholón', 'Laboratorio de taza, secadores y venta conjunta.', 'Cuántas familias producen y a qué precio venden.'], ['Atención de noche en Paraíso', 'Turnos, ambulancia y pruebas de dengue.', 'Personal que falta y casos por semana.'], ['Escuchar a los 15 caseríos', 'Consulta informada antes de fijar el límite.', 'Qué prefieren y qué servicios perderían.'], aguaPorLocalidad],
+  },
   '060202': {
     nombre: 'Cachachi',
     intro: 'Cachachi es un distrito joven y rural de Cajabamba. En el cerro Algamarca la minería ilegal de oro crece, y en 2026 el Gobierno declaró el distrito en emergencia.',

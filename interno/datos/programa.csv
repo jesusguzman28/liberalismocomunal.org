@@ -71,11 +71,11 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 70,160206,Loreto,Alto Amazonas,Lagunas,75.0,14042,85.4,36.3,15.8,76.3,1.2,21.0,68.0,51.7,3,perfil publicado
 71,210213,Puno,Azangaro,San Juan De Salinas,74.7,2686,84.8,51.6,15.5,22.2,2.9,24.5,94.7,80.1,4,perfil publicado
 72,100108,Huanuco,Huanuco,San Pedro De Chaulan,74.6,3310,52.5,40.4,18.6,93.4,0.4,28.3,76.4,79.6,4,perfil publicado
-73,200202,Piura,Ayabaca,Frias,74.6,19701,41.9,38.3,12.4,89.1,2.2,22.6,80.4,79.6,4,pendiente
-74,200604,Piura,Sullana,Lancones,74.5,14293,39.2,49.8,10.2,52.9,3.2,29.1,81.0,61.0,5,pendiente
-75,160103,Loreto,Maynas,Fernando Lores,74.4,14146,58.3,40.6,17.4,69.5,2.8,20.1,58.3,53.3,4,pendiente
-76,210901,Puno,Moho,Moho,74.2,11575,18.0,45.4,14.8,63.7,7.5,25.4,64.3,83.5,4,pendiente
-77,100702,Huanuco,Marañon,Cholon,74.2,6901,71.8,45.3,6.0,79.0,1.3,24.1,84.4,41.4,4,pendiente
+73,200202,Piura,Ayabaca,Frias,74.6,19701,41.9,38.3,12.4,89.1,2.2,22.6,80.4,79.6,4,perfil publicado
+74,200604,Piura,Sullana,Lancones,74.5,14293,39.2,49.8,10.2,52.9,3.2,29.1,81.0,61.0,5,perfil publicado
+75,160103,Loreto,Maynas,Fernando Lores,74.4,14146,58.3,40.6,17.4,69.5,2.8,20.1,58.3,53.3,4,perfil publicado
+76,210901,Puno,Moho,Moho,74.2,11575,18.0,45.4,14.8,63.7,7.5,25.4,64.3,83.5,4,perfil publicado
+77,100702,Huanuco,Marañon,Cholon,74.2,6901,71.8,45.3,6.0,79.0,1.3,24.1,84.4,41.4,4,perfil publicado
 78,210704,Puno,Lampa,Nicasio,74.2,2510,82.3,58.5,14.7,10.9,5.1,21.1,94.0,85.5,4,pendiente
 79,160804,Loreto,Putumayo,Yaguas,74.1,1369,95.1,35.4,37.4,86.3,4.2,22.7,87.5,58.2,4,pendiente
 80,230111,Tacna,Tacna,La Yarada Los Palos,74.0,13996,97.2,35.2,8.4,69.0,10.4,23.4,26.5,26.6,4,pendiente

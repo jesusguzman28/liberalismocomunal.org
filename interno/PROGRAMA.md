@@ -101,11 +101,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 70 | 160206 | Lagunas, Alto Amazonas, Loreto | 75.0 | 14,042 | 85 % | 36 % | 16 % | 21 % | 3/6 | perfil publicado |
 | 71 | 210213 | San Juan De Salinas, Azangaro, Puno | 74.7 | 2,686 | 85 % | 52 % | 15 % | 24 % | 4/6 | perfil publicado |
 | 72 | 100108 | San Pedro De Chaulan, Huanuco, Huanuco | 74.6 | 3,310 | 52 % | 40 % | 19 % | 28 % | 4/6 | perfil publicado |
-| 73 | 200202 | Frias, Ayabaca, Piura | 74.6 | 19,701 | 42 % | 38 % | 12 % | 23 % | 4/6 | pendiente |
-| 74 | 200604 | Lancones, Sullana, Piura | 74.5 | 14,293 | 39 % | 50 % | 10 % | 29 % | 5/6 | pendiente |
-| 75 | 160103 | Fernando Lores, Maynas, Loreto | 74.4 | 14,146 | 58 % | 41 % | 17 % | 20 % | 4/6 | pendiente |
-| 76 | 210901 | Moho, Moho, Puno | 74.2 | 11,575 | 18 % | 45 % | 15 % | 25 % | 4/6 | pendiente |
-| 77 | 100702 | Cholon, Marañon, Huanuco | 74.2 | 6,901 | 72 % | 45 % | 6 % | 24 % | 4/6 | pendiente |
+| 73 | 200202 | Frias, Ayabaca, Piura | 74.6 | 19,701 | 42 % | 38 % | 12 % | 23 % | 4/6 | perfil publicado |
+| 74 | 200604 | Lancones, Sullana, Piura | 74.5 | 14,293 | 39 % | 50 % | 10 % | 29 % | 5/6 | perfil publicado |
+| 75 | 160103 | Fernando Lores, Maynas, Loreto | 74.4 | 14,146 | 58 % | 41 % | 17 % | 20 % | 4/6 | perfil publicado |
+| 76 | 210901 | Moho, Moho, Puno | 74.2 | 11,575 | 18 % | 45 % | 15 % | 25 % | 4/6 | perfil publicado |
+| 77 | 100702 | Cholon, Marañon, Huanuco | 74.2 | 6,901 | 72 % | 45 % | 6 % | 24 % | 4/6 | perfil publicado |
 | 78 | 210704 | Nicasio, Lampa, Puno | 74.2 | 2,510 | 82 % | 58 % | 15 % | 21 % | 4/6 | pendiente |
 | 79 | 160804 | Yaguas, Putumayo, Loreto | 74.1 | 1,369 | 95 % | 35 % | 37 % | 23 % | 4/6 | pendiente |
 | 80 | 230111 | La Yarada Los Palos, Tacna, Tacna | 74.0 | 13,996 | 97 % | 35 % | 8 % | 23 % | 4/6 | pendiente |
@@ -206,6 +206,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 70 | 160206 | Lagunas, Alto Amazonas, Loreto | 75.0 | 14,042 | 85 % | 36 % | 16 % | 21 % | 3/6 | perfil publicado |
 | 71 | 210213 | San Juan De Salinas, Azangaro, Puno | 74.7 | 2,686 | 85 % | 52 % | 15 % | 24 % | 4/6 | perfil publicado |
 | 72 | 100108 | San Pedro De Chaulan, Huanuco, Huanuco | 74.6 | 3,310 | 52 % | 40 % | 19 % | 28 % | 4/6 | perfil publicado |
+| 73 | 200202 | Frias, Ayabaca, Piura | 74.6 | 19,701 | 42 % | 38 % | 12 % | 23 % | 4/6 | perfil publicado |
+| 74 | 200604 | Lancones, Sullana, Piura | 74.5 | 14,293 | 39 % | 50 % | 10 % | 29 % | 5/6 | perfil publicado |
+| 75 | 160103 | Fernando Lores, Maynas, Loreto | 74.4 | 14,146 | 58 % | 41 % | 17 % | 20 % | 4/6 | perfil publicado |
+| 76 | 210901 | Moho, Moho, Puno | 74.2 | 11,575 | 18 % | 45 % | 15 % | 25 % | 4/6 | perfil publicado |
+| 77 | 100702 | Cholon, Marañon, Huanuco | 74.2 | 6,901 | 72 % | 45 % | 6 % | 24 % | 4/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
