@@ -39,7 +39,77 @@ const sismo2019 = ['El Comercio · 28/5/2019', 'https://elcomercio.pe/peru/loret
 const yomibato = ['Actualidad Ambiental · 2/9/2024', 'https://www.actualidadambiental.pe/bebe-yomibato-comunidad-nativa/']
 const planManu = ['Actualidad Ambiental · 4/3/2026', 'https://www.actualidadambiental.pe/culminan-talleres-plan-de-desarrollo-manu/']
 
+const oa = 'https://radioondaazul.com/'
+const diresaAmantani = ['DIRESA Puno · informe de febrero de 2025', 'https://sinia.minam.gob.pe/documentos/informe-vigilancia-calidad-agua-las-localidades-ayari-ocuviri-llalli']
+const shiwilu = ['Ministerio de Cultura · Pueblo shiwilu', 'https://bdpi.cultura.gob.pe/pueblos/shiwilu']
+
 export const perfiles = {
+  160404: {
+    nombre: 'San Pablo',
+    intro: 'San Pablo, a orillas del Amazonas, cumplió cien años en 2026. Nació como colonia para personas con lepra, y su gente la convirtió en pueblo. Hallamos pocos documentos recientes sobre sus servicios: hacen falta voces locales.',
+    dato: ['1 909', 'personas sin seguro de salud · 2025'],
+    hallazgos: [
+      ['Cien años de historia', 'En 1926 el Estado compró una hacienda azucarera para alojar a personas con lepra. De allí nació el pueblo, con sus escuelas y organizaciones.', ['Vicariato San José del Amazonas · 2/7/2026', 'https://www.sanjosedelamazonas.org/2026/07/02/san-pablo-cien-anos-de-vida-resiliencia-y-esperanza-1926-2026/']],
+      ['Cacao en marcha', 'Dos proyectos públicos trabajan con cacao: uno con 182 familias de 10 comunidades y otro con unos 311 productores de 25 comunidades.', ['De Noticias Perú · 27/8/2026', 'https://denoticiasperu.com/cacao-amazonico-loreto-pebdicp-festival-cacao-2026/']],
+      ['Menos malaria', '80 casos hasta la semana 37 de 2026. En el mismo periodo de 2025 fueron 237.', geresa],
+      ['Uno de cada cuatro no estudia', '1 709 de 6 671 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+      ['Pueblo disperso', 'En 2017 la capital reunía a 3 137 de los 10 449 habitantes censados. El resto vivía en otras 40 localidades.', directorioNacional],
+    ],
+    ideas: [aguaPorLocalidad, ['Afiliar a quienes no tienen seguro', 'Jornadas por río con Reniec y el SIS, comunidad por comunidad.', 'Si falta el DNI, la información o el traslado.'], ['Cacao con comprador', 'Unir a los productores para vender juntos y negociar mejor precio.', 'Precio pagado hoy, calidad y costo del transporte.'], ['Memoria de San Pablo', 'Recoger la historia de las familias del antiguo leprosorio, contada por ellas.', 'Qué documentos y testimonios se están perdiendo.'], banos],
+  },
+  120608: {
+    nombre: 'Río Tambo',
+    intro: 'Río Tambo es un distrito extenso y mayoritariamente asháninka de la selva de Junín. En 2026 empezaron varias obras de agua y luz, y en octubre un incendio forestal golpeó a comunidades de Cutivireni.',
+    dato: ['3 372', 'viviendas sin energía eléctrica, de un total de 11 271 · 2025'],
+    hallazgos: [
+      ['Luz para 42 localidades', 'En octubre de 2026 comenzó la obra eléctrica de la cuenca baja del Ene, para 8 540 personas.', ['El Peruano · 8/10/2026', 'https://elperuano.pe/noticia/306441-ministro-shinno-dio-inicio-a-obras-de-electrificacion-para-42-localidades-de-la-cuenca-del-ene']],
+      ['Agua en Betania', 'En marzo de 2026 se inició un sistema de agua y 288 baños para 975 habitantes, por más de S/ 12 millones.', ['Perú Construye · 26/3/2026', 'https://peruconstruye.net/2026/03/26/satipo-proyecto-agua-saneamiento-ashaninka-betania/']],
+      ['Quempiri y Yoyato', 'En mayo de 2026 se entregaron 131 viviendas en Quempiri y se inició una obra de agua y baños para 861 personas.', ['Perú Construye · 4/5/2026', 'https://peruconstruye.net/2026/05/04/junin-entregan-131-viviendas-wasiymi-y-colocan-primera-piedra-de-obra-de-agua-potable-y-saneamiento/']],
+      ['Incendios en Cutivireni', 'La Defensoría contó 25 familias afectadas y unas 60 damnificadas, y advirtió que la zona no tiene bomberos especializados en incendios forestales.', ['Defensoría del Pueblo · Nota 639, octubre de 2026', 'https://www.defensoria.gob.pe/wp-content/uploads/2026/10/NP-639-026-DP.pdf.pdf']],
+      ['Lengua asháninka', '20 347 personas declararon haber aprendido a hablar en asháninka.', censo2025],
+    ],
+    ideas: [['Obras que se terminan', 'Una página con avance, plazo y responsable de cada obra de agua y luz iniciada en 2026.', 'Avance real en Betania, Quempiri, Yoyato y las 42 localidades.'], ['Brigadas comunales contra incendios', 'Equipo, seguro y formación para brigadistas de cada cuenca.', 'Qué necesitan quienes combatieron el fuego en octubre.'], aguaPorLocalidad, ['Cuidar los sistemas de agua', 'Formar y pagar a los operadores de cada comunidad desde el inicio de la obra.', 'Cuota posible y repuestos disponibles cerca.'], ['Servicios en asháninka', 'Personal bilingüe o intérpretes pagados en salud, justicia y municipalidad.', 'En qué servicios faltan hoy.']],
+  },
+  210103: {
+    nombre: 'Amantaní',
+    intro: 'Amantaní es una isla quechua del lago Titicaca que recibe visitantes en casas de familias. Un análisis oficial encontró que el agua de dos de sus reservorios no tenía el cloro exigido.',
+    dato: ['1 203', 'viviendas sin red de agua ni pilón, de un total de 1 440 · 2025'],
+    hallazgos: [
+      ['Agua sin cloro suficiente', 'En diciembre de 2024 la DIRESA tomó muestras en los reservorios de Pueblo Central y de Qeachi, en Sancayuni. Ninguno cumplía con el cloro residual.', diresaAmantani],
+      ['La buena noticia: los metales', 'En esas dos muestras, el resto de lo analizado, incluidos los metales, cumplía con la norma.', diresaAmantani],
+      ['El lago baja', 'Entre mayo y el 6 de octubre de 2026 el Titicaca perdió 53 centímetros. Se advirtieron dificultades para la agricultura y la navegación en las islas.', ['ProActivo · 6/10/2026', 'https://proactivo.com.pe/lago-titicaca-pierde-53-centimetros-de-nivel-y-aumenta-el-riesgo-de-sequia-en-puno/']],
+      ['Basura en una isla', '1 342 de 1 498 hogares queman su basura.', censo2025],
+      ['Población mayor', '800 de sus 3 387 habitantes tienen 60 años o más, y solo 593 son menores de 15.', censo2025],
+    ],
+    ideas: [['Clorar los reservorios', 'Dosificadores simples, un responsable pagado y registro visible de cada medición.', 'Si se corrigió después del análisis de 2024.'], ['Agua para el tiempo seco', 'Proteger los manantiales y guardar lluvia en los techos grandes.', 'Caudal de cada manantial en los meses secos.'], ['Basura que vuelve al puerto', 'Que cada visita saque sus residuos y que se composte lo orgánico.', 'Cuánta basura genera el turismo y quién puede recibirla.'], ['Turismo con reglas de la isla', 'Turnos y precios acordados por las comunidades, con cuentas públicas.', 'Cuánto queda hoy en las familias anfitrionas.'], ['Cuidado de los mayores', 'Visitas en quechua a quienes viven solos y traslado seguro por lago.', 'Cuántos son y cómo salen en una emergencia.']],
+  },
+  160205: {
+    nombre: 'Jeberos',
+    intro: 'Jeberos es la tierra del pueblo shiwilu, cuya lengua está en serio peligro de desaparecer. De cada cien viviendas, 97 no tienen red de agua ni pilón.',
+    dato: ['1 101', 'viviendas sin red de agua ni pilón, de un total de 1 134 · 2025'],
+    hallazgos: [
+      ['Una lengua en riesgo', 'En el censo de 2017 solo 53 personas en todo el país declararon haber aprendido a hablar en shiwilu.', shiwilu],
+      ['Un patrimonio vivo', 'En 2016 el Ministerio de Cultura la declaró Patrimonio Cultural. El pueblo creó antes un grupo de teatro con su tradición oral y una federación de comunidades.', shiwilu],
+      ['Otras lenguas', '2 164 personas del distrito declararon una lengua originaria distinta de las más extendidas. El cuadro censal no indica cuál.', censo2025],
+      ['Tos ferina', '11 casos hasta la semana 37 de 2026.', geresa],
+      ['Un centro de salud sin agua', 'En mayo de 2018 los pobladores denunciaron que el establecimiento no tenía agua ni equipos básicos. Es un dato antiguo: no conocemos la situación actual.', ['Diario La Región · 14/5/2018', 'https://diariolaregion.com/terrible-situacion-del-centro-de-salud-de-jeberos/']],
+    ],
+    ideas: [['Transmitir el shiwilu', 'Abuelas y abuelos hablantes, pagados como maestros, con grabaciones que queden en la comunidad.', 'Cuántos hablantes quedan y qué quieren hacer ellos.'], aguaPorLocalidad, ['Visita al centro de salud', 'Lista pública de agua, luz, equipos y personal, revisada con la población.', 'Qué cambió desde 2018.'], vacunas, luzIdea],
+  },
+  210107: {
+    nombre: 'Coata',
+    intro: 'Coata recibe en su río los desagües de Juliaca. Parte de su población depende de cisternas, y en 2026 seguía reclamando un nuevo puesto de salud.',
+    dato: ['2 829', 'viviendas sin red de agua ni pilón · 2025'],
+    hallazgos: [
+      ['Un fallo por cumplir', 'En 2023 un juzgado ordenó dar agua apta a Coata, Huata, Capachica y Caracoto, y dejar de verter aguas servidas sin tratar.', ['Servindi · 24/10/2023', 'https://servindi.org/actualidad-noticias/24/10/2023/fallo-exige-detener-contaminacion-en-cuenca-de-coata']],
+      ['Menos cisternas', 'En junio de 2025 un dirigente denunció que el reparto bajó de tres cisternas diarias a una y media, solo para personas empadronadas.', ['Radio Onda Azul · 5/6/2025', oa + 'denuncian-reduccion-en-la-entrega-de-agua-potable-mediante-cisterna-afectando-a-poblacion-del-distrito-de-coata/']],
+      ['Proyecto ambiental detenido', 'En noviembre de 2026 un exdirigente denunció que se desactivó el proyecto de recuperación de la cuenca, de más de S/ 28 millones, pese a tener expediente.', ['Radio Onda Azul · 10/11/2026', oa + 'dirigentes-de-puno-cuestionan-trato-de-congresistas-y-exigen-transparencia-presupuestal-y-reactivacion-del-proyecto-ambiental-de-la-cuenca-coata/']],
+      ['Puesto de salud y carretera', 'En junio de 2026 representantes de 11 comunidades exigieron plazos a la región para el nuevo establecimiento y la vía a Pusi.', ['Radio Onda Azul · 2/6/2026', oa + 'pobladores-de-coata-exigen-al-gobierno-regional-iniciar-construccion-del-puesto-de-salud-y-viabilizar-carretera-a-pusi/']],
+      ['Escuelas sin agua', 'En marzo de 2026 una directora advirtió que varias escuelas empezarían el año sin agua potable.', ['Radio Onda Azul · 12/3/2026', oa + 'directora-de-escuela-rural-en-coata-advierte-problemas-de-agua-electricidad-y-alza-del-combustible/']],
+      ['Agua para Carata', 'En noviembre de 2023 se puso la primera piedra de una obra de agua en Ángel Carata, con vigilancia de las rondas. No hallamos si terminó.', ['Radio Onda Azul · 17/11/2023', oa + 'rondas-campesinas-autoridades-y-dirigentes-de-coata-vigilaran-plazos-de-obra-de-saneamiento-basico/']],
+    ],
+    ideas: [['Cisternas para todas las familias', 'Padrón abierto, ruta y horario publicados, y escuelas primero.', 'Cuántas familias quedan fuera y cuántos litros recibe cada una.'], ['Tablero del fallo judicial', 'Junto con Caracoto, Huata y Capachica: cada orden, su responsable y lo cumplido.', 'Si la sentencia está firme y qué informes hay.'], ['Atención por metales pesados', 'Análisis, seguimiento médico y resultados entregados en privado a cada persona.', 'Cuántas personas fueron evaluadas y qué tratamiento reciben.'], ['Un plazo para el puesto de salud', 'Acta pública con la región: sí o no, fecha y presupuesto.', 'Estado del expediente técnico.'], ['Terminar el agua de Carata', 'Visita de las rondas y la JASS, y calendario para las comunidades que siguen.', 'Si la obra de 2023 funciona hoy.']],
+  },
   160107: {
     nombre: 'Napo',
     intro: 'El distrito del Napo se organiza alrededor de Santa Clotilde, donde está el principal establecimiento de salud del río. Casi ocho de cada diez viviendas no tienen red de agua ni pilón, y más de la mitad no tiene baño.',

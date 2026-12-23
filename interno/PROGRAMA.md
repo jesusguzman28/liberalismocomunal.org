@@ -56,11 +56,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 25 | 160605 | Sarayacu, Ucayali, Loreto | 83.2 | 15,898 | 86 % | 14 % | 18 % | 31 % | 6/6 | perfil publicado |
 | 26 | 170202 | Fitzcarrald, Manu, Madre De Dios | 82.8 | 1,218 | 80 % | 63 % | 41 % | 26 % | 5/6 | perfil publicado |
 | 27 | 160106 | Mazan, Maynas, Loreto | 82.6 | 11,733 | 68 % | 52 % | 20 % | 22 % | 6/6 | perfil publicado |
-| 28 | 160404 | San Pablo, Mariscal Ramon Castilla, Loreto | 82.1 | 13,497 | 78 % | 35 % | 12 % | 26 % | 6/6 | pendiente |
-| 29 | 120608 | Rio Tambo, Satipo, Junin | 81.9 | 38,569 | 65 % | 25 % | 30 % | 28 % | 6/6 | pendiente |
-| 30 | 210103 | Amantani, Puno, Puno | 81.4 | 3,387 | 84 % | 47 % | 5 % | 35 % | 6/6 | pendiente |
-| 31 | 160205 | Jeberos, Alto Amazonas, Loreto | 81.2 | 5,290 | 97 % | 42 % | 31 % | 26 % | 6/6 | pendiente |
-| 32 | 210107 | Coata, Puno, Puno | 81.2 | 8,468 | 78 % | 50 % | 16 % | 24 % | 6/6 | pendiente |
+| 28 | 160404 | San Pablo, Mariscal Ramon Castilla, Loreto | 82.1 | 13,497 | 78 % | 35 % | 12 % | 26 % | 6/6 | perfil publicado |
+| 29 | 120608 | Rio Tambo, Satipo, Junin | 81.9 | 38,569 | 65 % | 25 % | 30 % | 28 % | 6/6 | perfil publicado |
+| 30 | 210103 | Amantani, Puno, Puno | 81.4 | 3,387 | 84 % | 47 % | 5 % | 35 % | 6/6 | perfil publicado |
+| 31 | 160205 | Jeberos, Alto Amazonas, Loreto | 81.2 | 5,290 | 97 % | 42 % | 31 % | 26 % | 6/6 | perfil publicado |
+| 32 | 210107 | Coata, Puno, Puno | 81.2 | 8,468 | 78 % | 50 % | 16 % | 24 % | 6/6 | perfil publicado |
 | 33 | 130504 | Huaso, Julcan, La Libertad | 81.1 | 5,661 | 50 % | 58 % | 21 % | 30 % | 6/6 | pendiente |
 | 34 | 250201 | Raymondi, Atalaya, Ucayali | 81.1 | 37,583 | 57 % | 24 % | 31 % | 30 % | 6/6 | pendiente |
 | 35 | 160211 | Teniente Cesar Lopez Rojas, Alto Amazonas, Loreto | 80.8 | 6,601 | 70 % | 40 % | 19 % | 27 % | 6/6 | pendiente |
@@ -161,6 +161,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 25 | 160605 | Sarayacu, Ucayali, Loreto | 83.2 | 15,898 | 86 % | 14 % | 18 % | 31 % | 6/6 | perfil publicado |
 | 26 | 170202 | Fitzcarrald, Manu, Madre De Dios | 82.8 | 1,218 | 80 % | 63 % | 41 % | 26 % | 5/6 | perfil publicado |
 | 27 | 160106 | Mazan, Maynas, Loreto | 82.6 | 11,733 | 68 % | 52 % | 20 % | 22 % | 6/6 | perfil publicado |
+| 28 | 160404 | San Pablo, Mariscal Ramon Castilla, Loreto | 82.1 | 13,497 | 78 % | 35 % | 12 % | 26 % | 6/6 | perfil publicado |
+| 29 | 120608 | Rio Tambo, Satipo, Junin | 81.9 | 38,569 | 65 % | 25 % | 30 % | 28 % | 6/6 | perfil publicado |
+| 30 | 210103 | Amantani, Puno, Puno | 81.4 | 3,387 | 84 % | 47 % | 5 % | 35 % | 6/6 | perfil publicado |
+| 31 | 160205 | Jeberos, Alto Amazonas, Loreto | 81.2 | 5,290 | 97 % | 42 % | 31 % | 26 % | 6/6 | perfil publicado |
+| 32 | 210107 | Coata, Puno, Puno | 81.2 | 8,468 | 78 % | 50 % | 16 % | 24 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |
