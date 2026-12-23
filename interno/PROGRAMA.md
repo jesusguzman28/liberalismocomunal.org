@@ -224,16 +224,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 188 | 200110 | La Union, Piura, Piura | 65.6 | 48,307 | 31 % | 45 % | 8 % | 23 % | 1/6 | perfil publicado |
 | 189 | 230407 | Tarucachi, Tarata, Tacna | 65.4 | 366 | 70 % | 50 % | 24 % | 15 % | 1/6 | perfil publicado |
 | 190 | 140302 | Chochope, Lambayeque, Lambayeque | 65.4 | 1,920 | 91 % | 32 % | 9 % | 25 % | 0/6 | perfil publicado |
-| 191 | 160301 | Nauta, Loreto, Loreto | 65.4 | 36,619 | 78 % | 24 % | 11 % | 20 % | 1/6 | pendiente |
-| 192 | 040516 | Tapay, Caylloma, Arequipa | 65.3 | 1,128 | 49 % | 43 % | 14 % | 19 % | 0/6 | pendiente |
-| 193 | 211207 | San Juan Del Oro, Sandia, Puno | 65.2 | 3,962 | 56 % | 21 % | 19 % | 22 % | 0/6 | pendiente |
-| 194 | 040508 | Huanca, Caylloma, Arequipa | 65.2 | 1,302 | 64 % | 35 % | 15 % | 19 % | 0/6 | pendiente |
-| 195 | 140306 | Morrope, Lambayeque, Lambayeque | 65.2 | 61,271 | 29 % | 44 % | 4 % | 28 % | 1/6 | pendiente |
-| 196 | 200308 | Sondorillo, Huancabamba, Piura | 65.1 | 11,691 | 41 % | 23 % | 31 % | 22 % | 0/6 | pendiente |
-| 197 | 220202 | Alto Biavo, Bellavista, San Martin | 65.1 | 11,464 | 65 % | 18 % | 8 % | 25 % | 0/6 | pendiente |
-| 198 | 140304 | Jayanca, Lambayeque, Lambayeque | 65.1 | 26,036 | 52 % | 30 % | 6 % | 25 % | 0/6 | pendiente |
-| 199 | 100207 | San Rafael, Ambo, Huanuco | 65.0 | 9,569 | 29 % | 40 % | 6 % | 29 % | 0/6 | pendiente |
-| 200 | 210805 | Macari, Melgar, Puno | 64.9 | 8,024 | 47 % | 42 % | 18 % | 20 % | 0/6 | pendiente |
+| 191 | 160301 | Nauta, Loreto, Loreto | 65.4 | 36,619 | 78 % | 24 % | 11 % | 20 % | 1/6 | perfil publicado |
+| 192 | 040516 | Tapay, Caylloma, Arequipa | 65.3 | 1,128 | 49 % | 43 % | 14 % | 19 % | 0/6 | perfil publicado |
+| 193 | 211207 | San Juan Del Oro, Sandia, Puno | 65.2 | 3,962 | 56 % | 21 % | 19 % | 22 % | 0/6 | perfil publicado |
+| 194 | 040508 | Huanca, Caylloma, Arequipa | 65.2 | 1,302 | 64 % | 35 % | 15 % | 19 % | 0/6 | perfil publicado |
+| 195 | 140306 | Morrope, Lambayeque, Lambayeque | 65.2 | 61,271 | 29 % | 44 % | 4 % | 28 % | 1/6 | perfil publicado |
+| 196 | 200308 | Sondorillo, Huancabamba, Piura | 65.1 | 11,691 | 41 % | 23 % | 31 % | 22 % | 0/6 | perfil publicado |
+| 197 | 220202 | Alto Biavo, Bellavista, San Martin | 65.1 | 11,464 | 65 % | 18 % | 8 % | 25 % | 0/6 | perfil publicado |
+| 198 | 140304 | Jayanca, Lambayeque, Lambayeque | 65.1 | 26,036 | 52 % | 30 % | 6 % | 25 % | 0/6 | perfil publicado |
+| 199 | 100207 | San Rafael, Ambo, Huanuco | 65.0 | 9,569 | 29 % | 40 % | 6 % | 29 % | 0/6 | perfil publicado |
+| 200 | 210805 | Macari, Melgar, Puno | 64.9 | 8,024 | 47 % | 42 % | 18 % | 20 % | 0/6 | perfil publicado |
 
 ## Ya empezados
 
@@ -429,6 +429,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 188 | 200110 | La Union, Piura, Piura | 65.6 | 48,307 | 31 % | 45 % | 8 % | 23 % | 1/6 | perfil publicado |
 | 189 | 230407 | Tarucachi, Tarata, Tacna | 65.4 | 366 | 70 % | 50 % | 24 % | 15 % | 1/6 | perfil publicado |
 | 190 | 140302 | Chochope, Lambayeque, Lambayeque | 65.4 | 1,920 | 91 % | 32 % | 9 % | 25 % | 0/6 | perfil publicado |
+| 191 | 160301 | Nauta, Loreto, Loreto | 65.4 | 36,619 | 78 % | 24 % | 11 % | 20 % | 1/6 | perfil publicado |
+| 192 | 040516 | Tapay, Caylloma, Arequipa | 65.3 | 1,128 | 49 % | 43 % | 14 % | 19 % | 0/6 | perfil publicado |
+| 193 | 211207 | San Juan Del Oro, Sandia, Puno | 65.2 | 3,962 | 56 % | 21 % | 19 % | 22 % | 0/6 | perfil publicado |
+| 194 | 040508 | Huanca, Caylloma, Arequipa | 65.2 | 1,302 | 64 % | 35 % | 15 % | 19 % | 0/6 | perfil publicado |
+| 195 | 140306 | Morrope, Lambayeque, Lambayeque | 65.2 | 61,271 | 29 % | 44 % | 4 % | 28 % | 1/6 | perfil publicado |
+| 196 | 200308 | Sondorillo, Huancabamba, Piura | 65.1 | 11,691 | 41 % | 23 % | 31 % | 22 % | 0/6 | perfil publicado |
+| 197 | 220202 | Alto Biavo, Bellavista, San Martin | 65.1 | 11,464 | 65 % | 18 % | 8 % | 25 % | 0/6 | perfil publicado |
+| 198 | 140304 | Jayanca, Lambayeque, Lambayeque | 65.1 | 26,036 | 52 % | 30 % | 6 % | 25 % | 0/6 | perfil publicado |
+| 199 | 100207 | San Rafael, Ambo, Huanuco | 65.0 | 9,569 | 29 % | 40 % | 6 % | 29 % | 0/6 | perfil publicado |
+| 200 | 210805 | Macari, Melgar, Puno | 64.9 | 8,024 | 47 % | 42 % | 18 % | 20 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
