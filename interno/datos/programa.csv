@@ -76,16 +76,16 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 75,160103,Loreto,Maynas,Fernando Lores,74.4,14146,58.3,40.6,17.4,69.5,2.8,20.1,58.3,53.3,4,perfil publicado
 76,210901,Puno,Moho,Moho,74.2,11575,18.0,45.4,14.8,63.7,7.5,25.4,64.3,83.5,4,perfil publicado
 77,100702,Huanuco,Marañon,Cholon,74.2,6901,71.8,45.3,6.0,79.0,1.3,24.1,84.4,41.4,4,perfil publicado
-78,210704,Puno,Lampa,Nicasio,74.2,2510,82.3,58.5,14.7,10.9,5.1,21.1,94.0,85.5,4,pendiente
-79,160804,Loreto,Putumayo,Yaguas,74.1,1369,95.1,35.4,37.4,86.3,4.2,22.7,87.5,58.2,4,pendiente
-80,230111,Tacna,Tacna,La Yarada Los Palos,74.0,13996,97.2,35.2,8.4,69.0,10.4,23.4,26.5,26.6,4,pendiente
-81,061007,Cajamarca,San Marcos,Jose Sabogal,73.9,14500,31.9,35.2,20.0,94.1,1.5,28.8,79.0,62.8,4,pendiente
-82,150716,Lima,Huarochiri,San Antonio,73.8,954,51.4,53.8,18.4,80.8,3.7,28.6,85.3,64.7,4,pendiente
-83,210502,Puno,El Collao,Capazo,73.8,1940,28.8,49.0,19.5,72.9,6.5,25.2,86.8,86.4,4,pendiente
-84,100902,Huanuco,Puerto Inca,Codo Del Pozuzo,73.7,8917,68.3,25.3,14.0,63.0,5.1,32.4,53.3,58.1,4,pendiente
-85,210707,Puno,Lampa,Paratia,73.7,2617,65.6,43.3,35.3,38.8,3.4,23.9,60.9,78.8,3,pendiente
-86,150606,Lima,Huaral,Ihuari,73.6,2676,85.2,61.7,9.1,86.3,1.7,23.3,93.8,48.9,3,pendiente
-87,210501,Puno,El Collao,Ilave,73.6,48622,59.7,41.8,10.4,23.6,4.7,20.5,50.5,70.0,4,pendiente
+78,210704,Puno,Lampa,Nicasio,74.2,2510,82.3,58.5,14.7,10.9,5.1,21.1,94.0,85.5,4,perfil publicado
+79,160804,Loreto,Putumayo,Yaguas,74.1,1369,95.1,35.4,37.4,86.3,4.2,22.7,87.5,58.2,4,perfil publicado
+80,230111,Tacna,Tacna,La Yarada Los Palos,74.0,13996,97.2,35.2,8.4,69.0,10.4,23.4,26.5,26.6,4,perfil publicado
+81,061007,Cajamarca,San Marcos,Jose Sabogal,73.9,14500,31.9,35.2,20.0,94.1,1.5,28.8,79.0,62.8,4,perfil publicado
+82,150716,Lima,Huarochiri,San Antonio,73.8,954,51.4,53.8,18.4,80.8,3.7,28.6,85.3,64.7,4,perfil publicado
+83,210502,Puno,El Collao,Capazo,73.8,1940,28.8,49.0,19.5,72.9,6.5,25.2,86.8,86.4,4,perfil publicado
+84,100902,Huanuco,Puerto Inca,Codo Del Pozuzo,73.7,8917,68.3,25.3,14.0,63.0,5.1,32.4,53.3,58.1,4,perfil publicado
+85,210707,Puno,Lampa,Paratia,73.7,2617,65.6,43.3,35.3,38.8,3.4,23.9,60.9,78.8,3,perfil publicado
+86,150606,Lima,Huaral,Ihuari,73.6,2676,85.2,61.7,9.1,86.3,1.7,23.3,93.8,48.9,3,perfil publicado
+87,210501,Puno,El Collao,Ilave,73.6,48622,59.7,41.8,10.4,23.6,4.7,20.5,50.5,70.0,4,perfil publicado
 88,210205,Puno,Azangaro,Caminaca,73.5,3574,87.2,52.1,11.2,2.0,4.2,24.0,91.5,74.2,4,pendiente
 89,200114,Piura,Piura,Tambo Grande,73.4,136350,51.5,39.8,5.1,56.5,3.4,29.2,58.6,52.4,5,pendiente
 90,100901,Huanuco,Puerto Inca,Puerto Inca,73.3,12774,70.1,24.1,16.6,66.5,4.0,27.4,39.1,53.2,4,pendiente

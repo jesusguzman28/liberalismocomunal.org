@@ -106,16 +106,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 75 | 160103 | Fernando Lores, Maynas, Loreto | 74.4 | 14,146 | 58 % | 41 % | 17 % | 20 % | 4/6 | perfil publicado |
 | 76 | 210901 | Moho, Moho, Puno | 74.2 | 11,575 | 18 % | 45 % | 15 % | 25 % | 4/6 | perfil publicado |
 | 77 | 100702 | Cholon, Marañon, Huanuco | 74.2 | 6,901 | 72 % | 45 % | 6 % | 24 % | 4/6 | perfil publicado |
-| 78 | 210704 | Nicasio, Lampa, Puno | 74.2 | 2,510 | 82 % | 58 % | 15 % | 21 % | 4/6 | pendiente |
-| 79 | 160804 | Yaguas, Putumayo, Loreto | 74.1 | 1,369 | 95 % | 35 % | 37 % | 23 % | 4/6 | pendiente |
-| 80 | 230111 | La Yarada Los Palos, Tacna, Tacna | 74.0 | 13,996 | 97 % | 35 % | 8 % | 23 % | 4/6 | pendiente |
-| 81 | 061007 | Jose Sabogal, San Marcos, Cajamarca | 73.9 | 14,500 | 32 % | 35 % | 20 % | 29 % | 4/6 | pendiente |
-| 82 | 150716 | San Antonio, Huarochiri, Lima | 73.8 | 954 | 51 % | 54 % | 18 % | 29 % | 4/6 | pendiente |
-| 83 | 210502 | Capazo, El Collao, Puno | 73.8 | 1,940 | 29 % | 49 % | 20 % | 25 % | 4/6 | pendiente |
-| 84 | 100902 | Codo Del Pozuzo, Puerto Inca, Huanuco | 73.7 | 8,917 | 68 % | 25 % | 14 % | 32 % | 4/6 | pendiente |
-| 85 | 210707 | Paratia, Lampa, Puno | 73.7 | 2,617 | 66 % | 43 % | 35 % | 24 % | 3/6 | pendiente |
-| 86 | 150606 | Ihuari, Huaral, Lima | 73.6 | 2,676 | 85 % | 62 % | 9 % | 23 % | 3/6 | pendiente |
-| 87 | 210501 | Ilave, El Collao, Puno | 73.6 | 48,622 | 60 % | 42 % | 10 % | 20 % | 4/6 | pendiente |
+| 78 | 210704 | Nicasio, Lampa, Puno | 74.2 | 2,510 | 82 % | 58 % | 15 % | 21 % | 4/6 | perfil publicado |
+| 79 | 160804 | Yaguas, Putumayo, Loreto | 74.1 | 1,369 | 95 % | 35 % | 37 % | 23 % | 4/6 | perfil publicado |
+| 80 | 230111 | La Yarada Los Palos, Tacna, Tacna | 74.0 | 13,996 | 97 % | 35 % | 8 % | 23 % | 4/6 | perfil publicado |
+| 81 | 061007 | Jose Sabogal, San Marcos, Cajamarca | 73.9 | 14,500 | 32 % | 35 % | 20 % | 29 % | 4/6 | perfil publicado |
+| 82 | 150716 | San Antonio, Huarochiri, Lima | 73.8 | 954 | 51 % | 54 % | 18 % | 29 % | 4/6 | perfil publicado |
+| 83 | 210502 | Capazo, El Collao, Puno | 73.8 | 1,940 | 29 % | 49 % | 20 % | 25 % | 4/6 | perfil publicado |
+| 84 | 100902 | Codo Del Pozuzo, Puerto Inca, Huanuco | 73.7 | 8,917 | 68 % | 25 % | 14 % | 32 % | 4/6 | perfil publicado |
+| 85 | 210707 | Paratia, Lampa, Puno | 73.7 | 2,617 | 66 % | 43 % | 35 % | 24 % | 3/6 | perfil publicado |
+| 86 | 150606 | Ihuari, Huaral, Lima | 73.6 | 2,676 | 85 % | 62 % | 9 % | 23 % | 3/6 | perfil publicado |
+| 87 | 210501 | Ilave, El Collao, Puno | 73.6 | 48,622 | 60 % | 42 % | 10 % | 20 % | 4/6 | perfil publicado |
 | 88 | 210205 | Caminaca, Azangaro, Puno | 73.5 | 3,574 | 87 % | 52 % | 11 % | 24 % | 4/6 | pendiente |
 | 89 | 200114 | Tambo Grande, Piura, Piura | 73.4 | 136,350 | 52 % | 40 % | 5 % | 29 % | 5/6 | pendiente |
 | 90 | 100901 | Puerto Inca, Puerto Inca, Huanuco | 73.3 | 12,774 | 70 % | 24 % | 17 % | 27 % | 4/6 | pendiente |
@@ -211,6 +211,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 75 | 160103 | Fernando Lores, Maynas, Loreto | 74.4 | 14,146 | 58 % | 41 % | 17 % | 20 % | 4/6 | perfil publicado |
 | 76 | 210901 | Moho, Moho, Puno | 74.2 | 11,575 | 18 % | 45 % | 15 % | 25 % | 4/6 | perfil publicado |
 | 77 | 100702 | Cholon, Marañon, Huanuco | 74.2 | 6,901 | 72 % | 45 % | 6 % | 24 % | 4/6 | perfil publicado |
+| 78 | 210704 | Nicasio, Lampa, Puno | 74.2 | 2,510 | 82 % | 58 % | 15 % | 21 % | 4/6 | perfil publicado |
+| 79 | 160804 | Yaguas, Putumayo, Loreto | 74.1 | 1,369 | 95 % | 35 % | 37 % | 23 % | 4/6 | perfil publicado |
+| 80 | 230111 | La Yarada Los Palos, Tacna, Tacna | 74.0 | 13,996 | 97 % | 35 % | 8 % | 23 % | 4/6 | perfil publicado |
+| 81 | 061007 | Jose Sabogal, San Marcos, Cajamarca | 73.9 | 14,500 | 32 % | 35 % | 20 % | 29 % | 4/6 | perfil publicado |
+| 82 | 150716 | San Antonio, Huarochiri, Lima | 73.8 | 954 | 51 % | 54 % | 18 % | 29 % | 4/6 | perfil publicado |
+| 83 | 210502 | Capazo, El Collao, Puno | 73.8 | 1,940 | 29 % | 49 % | 20 % | 25 % | 4/6 | perfil publicado |
+| 84 | 100902 | Codo Del Pozuzo, Puerto Inca, Huanuco | 73.7 | 8,917 | 68 % | 25 % | 14 % | 32 % | 4/6 | perfil publicado |
+| 85 | 210707 | Paratia, Lampa, Puno | 73.7 | 2,617 | 66 % | 43 % | 35 % | 24 % | 3/6 | perfil publicado |
+| 86 | 150606 | Ihuari, Huaral, Lima | 73.6 | 2,676 | 85 % | 62 % | 9 % | 23 % | 3/6 | perfil publicado |
+| 87 | 210501 | Ilave, El Collao, Puno | 73.6 | 48,622 | 60 % | 42 % | 10 % | 20 % | 4/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
