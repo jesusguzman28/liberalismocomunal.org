@@ -154,16 +154,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 118 | 040203 | Mariano Nicolas Valcarcel, Camana, Arequipa | 70.4 | 13,806 | 92 % | 39 % | 3 % | 32 % | 3/6 | perfil publicado |
 | 119 | 160504 | Emilio San Martin, Requena, Loreto | 70.3 | 5,697 | 83 % | 34 % | 6 % | 18 % | 0/6 | perfil publicado |
 | 120 | 020102 | Cochabamba, Huaraz, Ancash | 70.2 | 1,627 | 71 % | 45 % | 9 % | 23 % | 2/6 | perfil publicado |
-| 121 | 210702 | Cabanilla, Lampa, Puno | 70.1 | 6,609 | 73 % | 43 % | 9 % | 21 % | 1/6 | pendiente |
-| 122 | 210310 | Usicayos, Carabaya, Puno | 70.0 | 7,253 | 44 % | 42 % | 37 % | 29 % | 0/6 | pendiente |
-| 123 | 100106 | Quisqui, Huanuco, Huanuco | 69.9 | 3,917 | 55 % | 35 % | 17 % | 22 % | 0/6 | pendiente |
-| 124 | 100904 | Tournavista, Puerto Inca, Huanuco | 69.9 | 6,302 | 63 % | 22 % | 21 % | 26 % | 0/6 | pendiente |
-| 125 | 021804 | Macate, Santa, Ancash | 69.7 | 2,987 | 64 % | 44 % | 5 % | 25 % | 0/6 | pendiente |
-| 126 | 120113 | Cullhuas, Huancayo, Junin | 69.7 | 1,448 | 47 % | 56 % | 11 % | 25 % | 1/6 | pendiente |
-| 127 | 010402 | El Cenepa, Condorcanqui, Amazonas | 69.7 | 16,759 | 39 % | 12 % | 41 % | 29 % | 2/6 | pendiente |
-| 128 | 200208 | Sapillica, Ayabaca, Piura | 69.7 | 12,362 | 37 % | 58 % | 8 % | 26 % | 1/6 | pendiente |
-| 129 | 210203 | Arapa, Azangaro, Puno | 69.7 | 8,005 | 51 % | 47 % | 6 % | 21 % | 0/6 | pendiente |
-| 130 | 080914 | Megantoni, La Convencion, Cusco | 69.6 | 16,333 | 57 % | 17 % | 17 % | 29 % | 2/6 | pendiente |
+| 121 | 210702 | Cabanilla, Lampa, Puno | 70.1 | 6,609 | 73 % | 43 % | 9 % | 21 % | 1/6 | perfil publicado |
+| 122 | 210310 | Usicayos, Carabaya, Puno | 70.0 | 7,253 | 44 % | 42 % | 37 % | 29 % | 0/6 | perfil publicado |
+| 123 | 100106 | Quisqui, Huanuco, Huanuco | 69.9 | 3,917 | 55 % | 35 % | 17 % | 22 % | 0/6 | perfil publicado |
+| 124 | 100904 | Tournavista, Puerto Inca, Huanuco | 69.9 | 6,302 | 63 % | 22 % | 21 % | 26 % | 0/6 | perfil publicado |
+| 125 | 021804 | Macate, Santa, Ancash | 69.7 | 2,987 | 64 % | 44 % | 5 % | 25 % | 0/6 | perfil publicado |
+| 126 | 120113 | Cullhuas, Huancayo, Junin | 69.7 | 1,448 | 47 % | 56 % | 11 % | 25 % | 1/6 | perfil publicado |
+| 127 | 010402 | El Cenepa, Condorcanqui, Amazonas | 69.7 | 16,759 | 39 % | 12 % | 41 % | 29 % | 2/6 | perfil publicado |
+| 128 | 200208 | Sapillica, Ayabaca, Piura | 69.7 | 12,362 | 37 % | 58 % | 8 % | 26 % | 1/6 | perfil publicado |
+| 129 | 210203 | Arapa, Azangaro, Puno | 69.7 | 8,005 | 51 % | 47 % | 6 % | 21 % | 0/6 | perfil publicado |
+| 130 | 080914 | Megantoni, La Convencion, Cusco | 69.6 | 16,333 | 57 % | 17 % | 17 % | 29 % | 2/6 | perfil publicado |
 | 131 | 050607 | Huac-Huas, Lucanas, Ayacucho | 69.5 | 1,750 | 36 % | 54 % | 20 % | 23 % | 1/6 | pendiente |
 | 132 | 130905 | Marcabal, Sanchez Carrion, La Libertad | 69.5 | 11,573 | 33 % | 41 % | 13 % | 31 % | 0/6 | pendiente |
 | 133 | 022005 | Quillo, Yungay, Ancash | 69.3 | 11,980 | 38 % | 50 % | 5 % | 29 % | 0/6 | pendiente |
@@ -359,6 +359,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 118 | 040203 | Mariano Nicolas Valcarcel, Camana, Arequipa | 70.4 | 13,806 | 92 % | 39 % | 3 % | 32 % | 3/6 | perfil publicado |
 | 119 | 160504 | Emilio San Martin, Requena, Loreto | 70.3 | 5,697 | 83 % | 34 % | 6 % | 18 % | 0/6 | perfil publicado |
 | 120 | 020102 | Cochabamba, Huaraz, Ancash | 70.2 | 1,627 | 71 % | 45 % | 9 % | 23 % | 2/6 | perfil publicado |
+| 121 | 210702 | Cabanilla, Lampa, Puno | 70.1 | 6,609 | 73 % | 43 % | 9 % | 21 % | 1/6 | perfil publicado |
+| 122 | 210310 | Usicayos, Carabaya, Puno | 70.0 | 7,253 | 44 % | 42 % | 37 % | 29 % | 0/6 | perfil publicado |
+| 123 | 100106 | Quisqui, Huanuco, Huanuco | 69.9 | 3,917 | 55 % | 35 % | 17 % | 22 % | 0/6 | perfil publicado |
+| 124 | 100904 | Tournavista, Puerto Inca, Huanuco | 69.9 | 6,302 | 63 % | 22 % | 21 % | 26 % | 0/6 | perfil publicado |
+| 125 | 021804 | Macate, Santa, Ancash | 69.7 | 2,987 | 64 % | 44 % | 5 % | 25 % | 0/6 | perfil publicado |
+| 126 | 120113 | Cullhuas, Huancayo, Junin | 69.7 | 1,448 | 47 % | 56 % | 11 % | 25 % | 1/6 | perfil publicado |
+| 127 | 010402 | El Cenepa, Condorcanqui, Amazonas | 69.7 | 16,759 | 39 % | 12 % | 41 % | 29 % | 2/6 | perfil publicado |
+| 128 | 200208 | Sapillica, Ayabaca, Piura | 69.7 | 12,362 | 37 % | 58 % | 8 % | 26 % | 1/6 | perfil publicado |
+| 129 | 210203 | Arapa, Azangaro, Puno | 69.7 | 8,005 | 51 % | 47 % | 6 % | 21 % | 0/6 | perfil publicado |
+| 130 | 080914 | Megantoni, La Convencion, Cusco | 69.6 | 16,333 | 57 % | 17 % | 17 % | 29 % | 2/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
