@@ -8,8 +8,10 @@ const leer = (r) => JSON.parse(readFileSync(new URL(r, import.meta.url)))
 const salida = {}
 for (const u of Object.keys(perfiles)) {
   const loc = leer(`./datos/localidades/${u.slice(0, 2)}.json`)[u], num = numerosDe(u)
-  if (!loc || !num) throw new Error(`${u}: faltan datos`)
-  salida[u] = { num, total2017: loc.total, localidades: loc.lugares }
+  if (!num) throw new Error(`${u}: faltan datos del censo`)
+  // Los distritos creados después de 2017 no están en el directorio; la página lo dice.
+  if (!loc) console.log(`${u} ${perfiles[u].nombre}: sin localidades en el directorio de 2017`)
+  salida[u] = { num, total2017: loc?.total ?? 0, localidades: loc?.lugares ?? [] }
 }
 writeFileSync(new URL('../src/data/perfiles.json', import.meta.url), JSON.stringify(salida) + '\n')
 console.log(`${Object.keys(salida).length} perfiles`)

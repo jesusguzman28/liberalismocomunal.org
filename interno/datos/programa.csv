@@ -209,16 +209,16 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 208,160501,Loreto,Requena,Requena,64.6,28631,71.9,29.9,7.0,57.9,2.7,19.1,10.5,41.8,0,perfil publicado
 209,160509,Loreto,Requena,Tapiche,64.5,952,90.9,23.1,21.5,96.9,3.2,17.6,98.2,65.9,0,perfil publicado
 210,160302,Loreto,Loreto,Parinari,64.4,6068,59.8,19.0,21.4,87.8,1.6,18.4,82.4,55.0,0,perfil publicado
-211,210115,Puno,Puno,Vilque,64.4,3198,63.7,44.1,8.1,12.9,3.1,20.8,77.5,62.7,0,pendiente
-212,080802,Cusco,Espinar,Condoroma,64.3,928,62.5,31.4,32.4,47.5,6.9,19.9,67.7,53.0,0,pendiente
-213,050413,Ayacucho,Huanta,Putis,64.3,304,67.3,28.7,25.9,83.5,0.3,34.1,100.0,95.3,1,pendiente
-214,120609,Junin,Satipo,Vizcatan Del Ene,64.3,6227,58.0,24.6,7.7,76.8,2.9,30.0,40.2,63.7,0,pendiente
-215,100105,Huanuco,Huanuco,Margos,64.2,4921,46.0,36.4,9.1,90.2,0.6,22.5,64.8,77.8,0,pendiente
-216,151003,Lima,Yauyos,Ayauca,64.2,1054,51.5,42.1,8.5,78.4,9.3,17.1,64.9,64.0,0,pendiente
-217,090607,Huancavelica,Huaytara,Pilpichaca,64.0,3348,58.6,33.6,11.8,60.2,1.7,19.3,81.4,79.6,0,pendiente
-218,210708,Puno,Lampa,Pucara,63.8,5910,42.8,39.8,13.1,22.5,5.0,18.4,64.6,80.3,0,pendiente
-219,210106,Puno,Puno,Chucuito,63.7,7099,31.5,46.3,4.8,65.6,3.8,20.2,76.9,61.0,0,pendiente
-220,060309,Cajamarca,Celendin,Sorochuco,63.7,8022,37.6,38.5,8.7,93.9,1.7,20.0,80.5,46.9,0,pendiente
+211,210115,Puno,Puno,Vilque,64.4,3198,63.7,44.1,8.1,12.9,3.1,20.8,77.5,62.7,0,perfil publicado
+212,080802,Cusco,Espinar,Condoroma,64.3,928,62.5,31.4,32.4,47.5,6.9,19.9,67.7,53.0,0,perfil publicado
+213,050413,Ayacucho,Huanta,Putis,64.3,304,67.3,28.7,25.9,83.5,0.3,34.1,100.0,95.3,1,perfil publicado
+214,120609,Junin,Satipo,Vizcatan Del Ene,64.3,6227,58.0,24.6,7.7,76.8,2.9,30.0,40.2,63.7,0,perfil publicado
+215,100105,Huanuco,Huanuco,Margos,64.2,4921,46.0,36.4,9.1,90.2,0.6,22.5,64.8,77.8,0,perfil publicado
+216,151003,Lima,Yauyos,Ayauca,64.2,1054,51.5,42.1,8.5,78.4,9.3,17.1,64.9,64.0,0,perfil publicado
+217,090607,Huancavelica,Huaytara,Pilpichaca,64.0,3348,58.6,33.6,11.8,60.2,1.7,19.3,81.4,79.6,0,perfil publicado
+218,210708,Puno,Lampa,Pucara,63.8,5910,42.8,39.8,13.1,22.5,5.0,18.4,64.6,80.3,0,perfil publicado
+219,210106,Puno,Puno,Chucuito,63.7,7099,31.5,46.3,4.8,65.6,3.8,20.2,76.9,61.0,0,perfil publicado
+220,060309,Cajamarca,Celendin,Sorochuco,63.7,8022,37.6,38.5,8.7,93.9,1.7,20.0,80.5,46.9,0,perfil publicado
 221,210401,Puno,Chucuito,Juli,63.7,21734,30.5,41.7,9.3,50.8,4.5,16.7,52.6,60.3,0,pendiente
 222,050410,Ayacucho,Huanta,Uchuraccay,63.7,4630,35.0,36.0,12.8,94.1,0.1,27.2,39.4,87.4,0,pendiente
 223,050511,Ayacucho,La Mar,Oronccoy,63.6,1190,49.1,39.0,20.8,99.1,0.2,19.0,98.0,61.8,0,pendiente

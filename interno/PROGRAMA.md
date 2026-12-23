@@ -249,16 +249,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 208 | 160501 | Requena, Requena, Loreto | 64.6 | 28,631 | 72 % | 30 % | 7 % | 19 % | 0/6 | perfil publicado |
 | 209 | 160509 | Tapiche, Requena, Loreto | 64.5 | 952 | 91 % | 23 % | 21 % | 18 % | 0/6 | perfil publicado |
 | 210 | 160302 | Parinari, Loreto, Loreto | 64.4 | 6,068 | 60 % | 19 % | 21 % | 18 % | 0/6 | perfil publicado |
-| 211 | 210115 | Vilque, Puno, Puno | 64.4 | 3,198 | 64 % | 44 % | 8 % | 21 % | 0/6 | pendiente |
-| 212 | 080802 | Condoroma, Espinar, Cusco | 64.3 | 928 | 62 % | 31 % | 32 % | 20 % | 0/6 | pendiente |
-| 213 | 050413 | Putis, Huanta, Ayacucho | 64.3 | 304 | 67 % | 29 % | 26 % | 34 % | 1/6 | pendiente |
-| 214 | 120609 | Vizcatan Del Ene, Satipo, Junin | 64.3 | 6,227 | 58 % | 25 % | 8 % | 30 % | 0/6 | pendiente |
-| 215 | 100105 | Margos, Huanuco, Huanuco | 64.2 | 4,921 | 46 % | 36 % | 9 % | 23 % | 0/6 | pendiente |
-| 216 | 151003 | Ayauca, Yauyos, Lima | 64.2 | 1,054 | 51 % | 42 % | 9 % | 17 % | 0/6 | pendiente |
-| 217 | 090607 | Pilpichaca, Huaytara, Huancavelica | 64.0 | 3,348 | 59 % | 34 % | 12 % | 19 % | 0/6 | pendiente |
-| 218 | 210708 | Pucara, Lampa, Puno | 63.8 | 5,910 | 43 % | 40 % | 13 % | 18 % | 0/6 | pendiente |
-| 219 | 210106 | Chucuito, Puno, Puno | 63.7 | 7,099 | 32 % | 46 % | 5 % | 20 % | 0/6 | pendiente |
-| 220 | 060309 | Sorochuco, Celendin, Cajamarca | 63.7 | 8,022 | 38 % | 38 % | 9 % | 20 % | 0/6 | pendiente |
+| 211 | 210115 | Vilque, Puno, Puno | 64.4 | 3,198 | 64 % | 44 % | 8 % | 21 % | 0/6 | perfil publicado |
+| 212 | 080802 | Condoroma, Espinar, Cusco | 64.3 | 928 | 62 % | 31 % | 32 % | 20 % | 0/6 | perfil publicado |
+| 213 | 050413 | Putis, Huanta, Ayacucho | 64.3 | 304 | 67 % | 29 % | 26 % | 34 % | 1/6 | perfil publicado |
+| 214 | 120609 | Vizcatan Del Ene, Satipo, Junin | 64.3 | 6,227 | 58 % | 25 % | 8 % | 30 % | 0/6 | perfil publicado |
+| 215 | 100105 | Margos, Huanuco, Huanuco | 64.2 | 4,921 | 46 % | 36 % | 9 % | 23 % | 0/6 | perfil publicado |
+| 216 | 151003 | Ayauca, Yauyos, Lima | 64.2 | 1,054 | 51 % | 42 % | 9 % | 17 % | 0/6 | perfil publicado |
+| 217 | 090607 | Pilpichaca, Huaytara, Huancavelica | 64.0 | 3,348 | 59 % | 34 % | 12 % | 19 % | 0/6 | perfil publicado |
+| 218 | 210708 | Pucara, Lampa, Puno | 63.8 | 5,910 | 43 % | 40 % | 13 % | 18 % | 0/6 | perfil publicado |
+| 219 | 210106 | Chucuito, Puno, Puno | 63.7 | 7,099 | 32 % | 46 % | 5 % | 20 % | 0/6 | perfil publicado |
+| 220 | 060309 | Sorochuco, Celendin, Cajamarca | 63.7 | 8,022 | 38 % | 38 % | 9 % | 20 % | 0/6 | perfil publicado |
 | 221 | 210401 | Juli, Chucuito, Puno | 63.7 | 21,734 | 31 % | 42 % | 9 % | 17 % | 0/6 | pendiente |
 | 222 | 050410 | Uchuraccay, Huanta, Ayacucho | 63.7 | 4,630 | 35 % | 36 % | 13 % | 27 % | 0/6 | pendiente |
 | 223 | 050511 | Oronccoy, La Mar, Ayacucho | 63.6 | 1,190 | 49 % | 39 % | 21 % | 19 % | 0/6 | pendiente |
@@ -659,6 +659,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 208 | 160501 | Requena, Requena, Loreto | 64.6 | 28,631 | 72 % | 30 % | 7 % | 19 % | 0/6 | perfil publicado |
 | 209 | 160509 | Tapiche, Requena, Loreto | 64.5 | 952 | 91 % | 23 % | 21 % | 18 % | 0/6 | perfil publicado |
 | 210 | 160302 | Parinari, Loreto, Loreto | 64.4 | 6,068 | 60 % | 19 % | 21 % | 18 % | 0/6 | perfil publicado |
+| 211 | 210115 | Vilque, Puno, Puno | 64.4 | 3,198 | 64 % | 44 % | 8 % | 21 % | 0/6 | perfil publicado |
+| 212 | 080802 | Condoroma, Espinar, Cusco | 64.3 | 928 | 62 % | 31 % | 32 % | 20 % | 0/6 | perfil publicado |
+| 213 | 050413 | Putis, Huanta, Ayacucho | 64.3 | 304 | 67 % | 29 % | 26 % | 34 % | 1/6 | perfil publicado |
+| 214 | 120609 | Vizcatan Del Ene, Satipo, Junin | 64.3 | 6,227 | 58 % | 25 % | 8 % | 30 % | 0/6 | perfil publicado |
+| 215 | 100105 | Margos, Huanuco, Huanuco | 64.2 | 4,921 | 46 % | 36 % | 9 % | 23 % | 0/6 | perfil publicado |
+| 216 | 151003 | Ayauca, Yauyos, Lima | 64.2 | 1,054 | 51 % | 42 % | 9 % | 17 % | 0/6 | perfil publicado |
+| 217 | 090607 | Pilpichaca, Huaytara, Huancavelica | 64.0 | 3,348 | 59 % | 34 % | 12 % | 19 % | 0/6 | perfil publicado |
+| 218 | 210708 | Pucara, Lampa, Puno | 63.8 | 5,910 | 43 % | 40 % | 13 % | 18 % | 0/6 | perfil publicado |
+| 219 | 210106 | Chucuito, Puno, Puno | 63.7 | 7,099 | 32 % | 46 % | 5 % | 20 % | 0/6 | perfil publicado |
+| 220 | 060309 | Sorochuco, Celendin, Cajamarca | 63.7 | 8,022 | 38 % | 38 % | 9 % | 20 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
