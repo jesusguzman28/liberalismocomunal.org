@@ -184,16 +184,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 148 | 050619 | Sancos, Lucanas, Ayacucho | 68.4 | 5,882 | 70 % | 48 % | 6 % | 22 % | 1/6 | perfil publicado |
 | 149 | 050613 | Otoca, Lucanas, Ayacucho | 68.3 | 2,012 | 63 % | 49 % | 9 % | 21 % | 1/6 | perfil publicado |
 | 150 | 200304 | Huarmaca, Huancabamba, Piura | 68.2 | 38,417 | 11 % | 40 % | 18 % | 23 % | 2/6 | perfil publicado |
-| 151 | 120504 | Ulcumayo, Junin, Junin | 68.2 | 5,353 | 36 % | 54 % | 6 % | 24 % | 0/6 | pendiente |
-| 152 | 100103 | Chinchao, Huanuco, Huanuco | 68.1 | 14,990 | 50 % | 33 % | 8 % | 27 % | 0/6 | pendiente |
-| 153 | 140205 | Pitipo, Ferreñafe, Lambayeque | 68.1 | 24,508 | 52 % | 32 % | 7 % | 24 % | 1/6 | pendiente |
-| 154 | 210710 | Vilavila, Lampa, Puno | 68.0 | 1,327 | 64 % | 34 % | 50 % | 24 % | 1/6 | pendiente |
-| 155 | 040504 | Callalli, Caylloma, Arequipa | 68.0 | 2,896 | 61 % | 31 % | 9 % | 23 % | 1/6 | pendiente |
-| 156 | 061103 | Calquis, San Miguel, Cajamarca | 68.0 | 3,937 | 50 % | 45 % | 8 % | 21 % | 0/6 | pendiente |
-| 157 | 130501 | Julcan, Julcan, La Libertad | 68.0 | 11,475 | 28 % | 45 % | 11 % | 25 % | 0/6 | pendiente |
-| 158 | 250202 | Sepahua, Atalaya, Ucayali | 67.9 | 9,253 | 50 % | 18 % | 32 % | 26 % | 1/6 | pendiente |
-| 159 | 021102 | Cochapeti, Huarmey, Ancash | 67.9 | 742 | 55 % | 50 % | 15 % | 25 % | 1/6 | pendiente |
-| 160 | 160603 | Padre Marquez, Ucayali, Loreto | 67.8 | 5,065 | 49 % | 22 % | 27 % | 23 % | 1/6 | pendiente |
+| 151 | 120504 | Ulcumayo, Junin, Junin | 68.2 | 5,353 | 36 % | 54 % | 6 % | 24 % | 0/6 | perfil publicado |
+| 152 | 100103 | Chinchao, Huanuco, Huanuco | 68.1 | 14,990 | 50 % | 33 % | 8 % | 27 % | 0/6 | perfil publicado |
+| 153 | 140205 | Pitipo, Ferreñafe, Lambayeque | 68.1 | 24,508 | 52 % | 32 % | 7 % | 24 % | 1/6 | perfil publicado |
+| 154 | 210710 | Vilavila, Lampa, Puno | 68.0 | 1,327 | 64 % | 34 % | 50 % | 24 % | 1/6 | perfil publicado |
+| 155 | 040504 | Callalli, Caylloma, Arequipa | 68.0 | 2,896 | 61 % | 31 % | 9 % | 23 % | 1/6 | perfil publicado |
+| 156 | 061103 | Calquis, San Miguel, Cajamarca | 68.0 | 3,937 | 50 % | 45 % | 8 % | 21 % | 0/6 | perfil publicado |
+| 157 | 130501 | Julcan, Julcan, La Libertad | 68.0 | 11,475 | 28 % | 45 % | 11 % | 25 % | 0/6 | perfil publicado |
+| 158 | 250202 | Sepahua, Atalaya, Ucayali | 67.9 | 9,253 | 50 % | 18 % | 32 % | 26 % | 1/6 | perfil publicado |
+| 159 | 021102 | Cochapeti, Huarmey, Ancash | 67.9 | 742 | 55 % | 50 % | 15 % | 25 % | 1/6 | perfil publicado |
+| 160 | 160603 | Padre Marquez, Ucayali, Loreto | 67.8 | 5,065 | 49 % | 22 % | 27 % | 23 % | 1/6 | perfil publicado |
 | 161 | 160802 | Rosa Panduro, Putumayo, Loreto | 67.8 | 478 | 100 % | 38 % | 41 % | 28 % | 1/6 | pendiente |
 | 162 | 080803 | Coporaque, Espinar, Cusco | 67.8 | 9,639 | 42 % | 32 % | 28 % | 22 % | 0/6 | pendiente |
 | 163 | 170102 | Inambari, Tambopata, Madre De Dios | 67.8 | 25,223 | 74 % | 15 % | 5 % | 28 % | 2/6 | pendiente |
@@ -389,6 +389,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 148 | 050619 | Sancos, Lucanas, Ayacucho | 68.4 | 5,882 | 70 % | 48 % | 6 % | 22 % | 1/6 | perfil publicado |
 | 149 | 050613 | Otoca, Lucanas, Ayacucho | 68.3 | 2,012 | 63 % | 49 % | 9 % | 21 % | 1/6 | perfil publicado |
 | 150 | 200304 | Huarmaca, Huancabamba, Piura | 68.2 | 38,417 | 11 % | 40 % | 18 % | 23 % | 2/6 | perfil publicado |
+| 151 | 120504 | Ulcumayo, Junin, Junin | 68.2 | 5,353 | 36 % | 54 % | 6 % | 24 % | 0/6 | perfil publicado |
+| 152 | 100103 | Chinchao, Huanuco, Huanuco | 68.1 | 14,990 | 50 % | 33 % | 8 % | 27 % | 0/6 | perfil publicado |
+| 153 | 140205 | Pitipo, Ferreñafe, Lambayeque | 68.1 | 24,508 | 52 % | 32 % | 7 % | 24 % | 1/6 | perfil publicado |
+| 154 | 210710 | Vilavila, Lampa, Puno | 68.0 | 1,327 | 64 % | 34 % | 50 % | 24 % | 1/6 | perfil publicado |
+| 155 | 040504 | Callalli, Caylloma, Arequipa | 68.0 | 2,896 | 61 % | 31 % | 9 % | 23 % | 1/6 | perfil publicado |
+| 156 | 061103 | Calquis, San Miguel, Cajamarca | 68.0 | 3,937 | 50 % | 45 % | 8 % | 21 % | 0/6 | perfil publicado |
+| 157 | 130501 | Julcan, Julcan, La Libertad | 68.0 | 11,475 | 28 % | 45 % | 11 % | 25 % | 0/6 | perfil publicado |
+| 158 | 250202 | Sepahua, Atalaya, Ucayali | 67.9 | 9,253 | 50 % | 18 % | 32 % | 26 % | 1/6 | perfil publicado |
+| 159 | 021102 | Cochapeti, Huarmey, Ancash | 67.9 | 742 | 55 % | 50 % | 15 % | 25 % | 1/6 | perfil publicado |
+| 160 | 160603 | Padre Marquez, Ucayali, Loreto | 67.8 | 5,065 | 49 % | 22 % | 27 % | 23 % | 1/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |

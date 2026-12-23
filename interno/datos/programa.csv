@@ -149,16 +149,16 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 148,050619,Ayacucho,Lucanas,Sancos,68.4,5882,69.5,47.7,5.9,52.6,4.1,22.0,31.1,32.8,1,perfil publicado
 149,050613,Ayacucho,Lucanas,Otoca,68.3,2012,62.8,48.6,9.4,75.6,3.6,21.0,57.3,53.1,1,perfil publicado
 150,200304,Piura,Huancabamba,Huarmaca,68.2,38417,10.8,40.1,17.9,88.3,1.1,23.1,83.9,54.9,2,perfil publicado
-151,120504,Junin,Junin,Ulcumayo,68.2,5353,36.2,54.5,6.4,80.2,2.7,23.8,77.4,76.1,0,pendiente
-152,100103,Huanuco,Huanuco,Chinchao,68.1,14990,50.1,32.8,8.3,79.0,1.5,26.7,60.1,52.7,0,pendiente
-153,140205,Lambayeque,Ferreñafe,Pitipo,68.1,24508,51.9,31.9,6.7,61.3,2.8,23.9,54.8,61.9,1,pendiente
-154,210710,Puno,Lampa,Vilavila,68.0,1327,63.7,34.5,50.4,52.3,3.0,24.1,63.9,92.3,1,pendiente
-155,040504,Arequipa,Caylloma,Callalli,68.0,2896,60.8,31.4,8.7,56.4,9.9,22.6,61.7,72.4,1,pendiente
-156,061103,Cajamarca,San Miguel,Calquis,68.0,3937,49.5,44.8,8.0,95.1,0.6,21.3,98.1,66.4,0,pendiente
-157,130501,La Libertad,Julcan,Julcan,68.0,11475,28.0,44.6,10.6,89.2,0.9,24.7,72.7,62.6,0,pendiente
-158,250202,Ucayali,Atalaya,Sepahua,67.9,9253,50.4,18.3,31.6,68.8,3.2,26.1,60.9,78.8,1,pendiente
-159,021102,Ancash,Huarmey,Cochapeti,67.9,742,55.5,50.4,15.2,91.3,1.8,24.8,67.6,65.5,1,pendiente
-160,160603,Loreto,Ucayali,Padre Marquez,67.8,5065,48.8,22.2,26.7,89.3,3.6,22.8,89.6,60.1,1,pendiente
+151,120504,Junin,Junin,Ulcumayo,68.2,5353,36.2,54.5,6.4,80.2,2.7,23.8,77.4,76.1,0,perfil publicado
+152,100103,Huanuco,Huanuco,Chinchao,68.1,14990,50.1,32.8,8.3,79.0,1.5,26.7,60.1,52.7,0,perfil publicado
+153,140205,Lambayeque,Ferreñafe,Pitipo,68.1,24508,51.9,31.9,6.7,61.3,2.8,23.9,54.8,61.9,1,perfil publicado
+154,210710,Puno,Lampa,Vilavila,68.0,1327,63.7,34.5,50.4,52.3,3.0,24.1,63.9,92.3,1,perfil publicado
+155,040504,Arequipa,Caylloma,Callalli,68.0,2896,60.8,31.4,8.7,56.4,9.9,22.6,61.7,72.4,1,perfil publicado
+156,061103,Cajamarca,San Miguel,Calquis,68.0,3937,49.5,44.8,8.0,95.1,0.6,21.3,98.1,66.4,0,perfil publicado
+157,130501,La Libertad,Julcan,Julcan,68.0,11475,28.0,44.6,10.6,89.2,0.9,24.7,72.7,62.6,0,perfil publicado
+158,250202,Ucayali,Atalaya,Sepahua,67.9,9253,50.4,18.3,31.6,68.8,3.2,26.1,60.9,78.8,1,perfil publicado
+159,021102,Ancash,Huarmey,Cochapeti,67.9,742,55.5,50.4,15.2,91.3,1.8,24.8,67.6,65.5,1,perfil publicado
+160,160603,Loreto,Ucayali,Padre Marquez,67.8,5065,48.8,22.2,26.7,89.3,3.6,22.8,89.6,60.1,1,perfil publicado
 161,160802,Loreto,Putumayo,Rosa Panduro,67.8,478,100.0,37.5,41.4,91.4,1.7,28.1,43.8,62.5,1,pendiente
 162,080803,Cusco,Espinar,Coporaque,67.8,9639,41.9,32.1,28.3,18.4,4.0,22.2,82.1,85.5,0,pendiente
 163,170102,Madre De Dios,Tambopata,Inambari,67.8,25223,73.9,15.3,5.3,21.4,8.1,27.8,54.2,42.6,2,pendiente
