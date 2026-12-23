@@ -279,16 +279,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 238 | 080705 | Livitaca, Chumbivilcas, Cusco | 63.0 | 12,660 | 30 % | 34 % | 17 % | 24 % | 0/6 | perfil publicado |
 | 239 | 090603 | Cordova, Huaytara, Huancavelica | 63.0 | 834 | 35 % | 47 % | 15 % | 18 % | 0/6 | perfil publicado |
 | 240 | 100504 | Jacas Grande, Huamalies, Huanuco | 62.9 | 5,081 | 34 % | 40 % | 13 % | 20 % | 0/6 | perfil publicado |
-| 241 | 120606 | Pangoa, Satipo, Junin | 62.9 | 67,537 | 36 % | 18 % | 10 % | 28 % | 0/6 | pendiente |
-| 242 | 100802 | Chaglla, Pachitea, Huanuco | 62.8 | 12,773 | 38 % | 18 % | 11 % | 27 % | 0/6 | pendiente |
-| 243 | 080915 | Kumpirushiato, La Convencion, Cusco | 62.8 | 6,093 | 76 % | 16 % | 8 % | 27 % | 0/6 | pendiente |
-| 244 | 020104 | Huanchay, Huaraz, Ancash | 62.8 | 1,430 | 34 % | 56 % | 8 % | 23 % | 0/6 | pendiente |
-| 245 | 210206 | Chupa, Azangaro, Puno | 62.8 | 7,012 | 26 % | 41 % | 6 % | 26 % | 0/6 | pendiente |
-| 246 | 160502 | Alto Tapiche, Requena, Loreto | 62.7 | 1,126 | 100 % | 39 % | 7 % | 19 % | 0/6 | pendiente |
-| 247 | 210604 | Inchupalla, Huancane, Puno | 62.7 | 3,238 | 21 % | 44 % | 11 % | 30 % | 0/6 | pendiente |
-| 248 | 090103 | Acoria, Huancavelica, Huancavelica | 62.7 | 18,409 | 19 % | 39 % | 7 % | 26 % | 0/6 | pendiente |
-| 249 | 250106 | Nueva Requena, Coronel Portillo, Ucayali | 62.7 | 8,131 | 39 % | 26 % | 11 % | 29 % | 0/6 | pendiente |
-| 250 | 130606 | La Cuesta, Otuzco, La Libertad | 62.7 | 596 | 64 % | 37 % | 6 % | 25 % | 0/6 | pendiente |
+| 241 | 120606 | Pangoa, Satipo, Junin | 62.9 | 67,537 | 36 % | 18 % | 10 % | 28 % | 0/6 | perfil publicado |
+| 242 | 100802 | Chaglla, Pachitea, Huanuco | 62.8 | 12,773 | 38 % | 18 % | 11 % | 27 % | 0/6 | perfil publicado |
+| 243 | 080915 | Kumpirushiato, La Convencion, Cusco | 62.8 | 6,093 | 76 % | 16 % | 8 % | 27 % | 0/6 | perfil publicado |
+| 244 | 020104 | Huanchay, Huaraz, Ancash | 62.8 | 1,430 | 34 % | 56 % | 8 % | 23 % | 0/6 | perfil publicado |
+| 245 | 210206 | Chupa, Azangaro, Puno | 62.8 | 7,012 | 26 % | 41 % | 6 % | 26 % | 0/6 | perfil publicado |
+| 246 | 160502 | Alto Tapiche, Requena, Loreto | 62.7 | 1,126 | 100 % | 39 % | 7 % | 19 % | 0/6 | perfil publicado |
+| 247 | 210604 | Inchupalla, Huancane, Puno | 62.7 | 3,238 | 21 % | 44 % | 11 % | 30 % | 0/6 | perfil publicado |
+| 248 | 090103 | Acoria, Huancavelica, Huancavelica | 62.7 | 18,409 | 19 % | 39 % | 7 % | 26 % | 0/6 | perfil publicado |
+| 249 | 250106 | Nueva Requena, Coronel Portillo, Ucayali | 62.7 | 8,131 | 39 % | 26 % | 11 % | 29 % | 0/6 | perfil publicado |
+| 250 | 130606 | La Cuesta, Otuzco, La Libertad | 62.7 | 596 | 64 % | 37 % | 6 % | 25 % | 0/6 | perfil publicado |
 | 251 | 050609 | Leoncio Prado, Lucanas, Ayacucho | 62.6 | 1,560 | 54 % | 60 % | 6 % | 14 % | 0/6 | pendiente |
 | 252 | 170204 | Huepetuhe, Manu, Madre De Dios | 62.6 | 8,355 | 59 % | 29 % | 6 % | 23 % | 0/6 | pendiente |
 | 253 | 130613 | Sinsicap, Otuzco, La Libertad | 62.6 | 7,124 | 25 % | 42 % | 6 % | 28 % | 0/6 | pendiente |
@@ -689,6 +689,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 238 | 080705 | Livitaca, Chumbivilcas, Cusco | 63.0 | 12,660 | 30 % | 34 % | 17 % | 24 % | 0/6 | perfil publicado |
 | 239 | 090603 | Cordova, Huaytara, Huancavelica | 63.0 | 834 | 35 % | 47 % | 15 % | 18 % | 0/6 | perfil publicado |
 | 240 | 100504 | Jacas Grande, Huamalies, Huanuco | 62.9 | 5,081 | 34 % | 40 % | 13 % | 20 % | 0/6 | perfil publicado |
+| 241 | 120606 | Pangoa, Satipo, Junin | 62.9 | 67,537 | 36 % | 18 % | 10 % | 28 % | 0/6 | perfil publicado |
+| 242 | 100802 | Chaglla, Pachitea, Huanuco | 62.8 | 12,773 | 38 % | 18 % | 11 % | 27 % | 0/6 | perfil publicado |
+| 243 | 080915 | Kumpirushiato, La Convencion, Cusco | 62.8 | 6,093 | 76 % | 16 % | 8 % | 27 % | 0/6 | perfil publicado |
+| 244 | 020104 | Huanchay, Huaraz, Ancash | 62.8 | 1,430 | 34 % | 56 % | 8 % | 23 % | 0/6 | perfil publicado |
+| 245 | 210206 | Chupa, Azangaro, Puno | 62.8 | 7,012 | 26 % | 41 % | 6 % | 26 % | 0/6 | perfil publicado |
+| 246 | 160502 | Alto Tapiche, Requena, Loreto | 62.7 | 1,126 | 100 % | 39 % | 7 % | 19 % | 0/6 | perfil publicado |
+| 247 | 210604 | Inchupalla, Huancane, Puno | 62.7 | 3,238 | 21 % | 44 % | 11 % | 30 % | 0/6 | perfil publicado |
+| 248 | 090103 | Acoria, Huancavelica, Huancavelica | 62.7 | 18,409 | 19 % | 39 % | 7 % | 26 % | 0/6 | perfil publicado |
+| 249 | 250106 | Nueva Requena, Coronel Portillo, Ucayali | 62.7 | 8,131 | 39 % | 26 % | 11 % | 29 % | 0/6 | perfil publicado |
+| 250 | 130606 | La Cuesta, Otuzco, La Libertad | 62.7 | 596 | 64 % | 37 % | 6 % | 25 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
