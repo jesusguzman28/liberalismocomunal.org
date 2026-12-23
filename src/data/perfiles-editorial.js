@@ -52,7 +52,75 @@ const diarioHuanuco = 'https://tudiariohuanuco.pe/actualidad/'
 const sunassNieva = ['Sunass · Informe 2-2025', 'https://cdn.www.gob.pe/uploads/document/file/7535470/6406280-informe-n-00002-2025-sunass-dap.pdf']
 const elBuho = 'https://elbuho.pe/'
 
+const jornada = 'https://jornada.com.pe/'
+const vozSelva = 'https://radiolavozdelaselva.org/2026/'
+
 export const perfiles = {
+  100804: {
+    nombre: 'Umari',
+    intro: 'Umari es un distrito quechua y agrícola de Pachitea. Uno de sus caseríos tiene arsénico en el agua, y el bosque que su gente protege desde 2011 fue abierto con maquinaria.',
+    dato: ['6 286', 'personas que declararon haber aprendido a hablar en quechua · 2025'],
+    hallazgos: [
+      ['Arsénico en Cucho', 'En diciembre de 2026 la autoridad de salud informó que halló arsénico en el agua de este caserío.', ['Tu Diario · 10/12/2026', 'https://tudiariohuanuco.pe/actualidad/salud-advierte-metales-pesados-en-agua-de-consumo-humano-en-ocho-localidades-de-huanuco/']],
+      ['Tala en San Marcos', 'En agosto de 2026 los pobladores denunciaron tala y maquinaria en su área de conservación privada. La fiscalía ambiental investiga una trocha abierta allí.', ['Tu Diario · 21/8/2026', diarioHuanuco + 'investigan-danos-causados-al-abrir-trocha-carrosables-en-bosques-de-san-marcos/']],
+      ['Emergencia por falta de agua', 'Umari está entre los 71 distritos de Huánuco declarados en emergencia por déficit hídrico.', ['Tu Diario · 16/12/2026', diarioHuanuco + '71-distritos-huanuco-declarados-emergencia-deficit-hidrico/']],
+      ['Desvíos sin terminar', 'En julio de 2026 la ruta Chullqui–Umari, alterna a la vía Rancho–Panao en obras, seguía sin habilitarse.', ['Tu Diario · 1/7/2026', diarioHuanuco + 'preocupacion-por-lento-avance-del-asfaltado-en-la-via-rancho-panao/']],
+      ['Una obra paralizada', 'El Gobierno Regional reconoció en diciembre de 2026 que una de sus obras en Umari llevaba más de seis meses detenida. La nota no dice cuál.', ['Tu Diario · 17/12/2026', 'https://tudiariohuanuco.pe/politica/de-las-20-obras-paralizadas-del-gorehco-17-son-de-picon-y-alvarado-y-tres-de-la/']],
+    ],
+    ideas: [['Agua sin arsénico en Cucho', 'Una fuente alterna de inmediato y análisis público cada trimestre.', 'Nivel medido y cuántas familias la beben.'], ['Guardianes de San Marcos', 'Vigilancia comunal con mapas, fotos fechadas y aviso directo a la fiscalía.', 'Situación legal del área y de la trocha.'], ['Guardar la lluvia', 'Reservorios pequeños y riego por aspersión en las chacras.', 'Qué manantiales bajaron este año.'], ['Saber qué obra está parada', 'Publicar nombre, avance, causa y fecha de reinicio.', 'Informe del Gobierno Regional.'], aguaPorLocalidad],
+  },
+  160701: {
+    nombre: 'Barranca',
+    intro: 'Barranca tiene como centro a San Lorenzo, la ciudad que atiende a todo el Datem del Marañón. Está junto al gran río, pero nueve de cada diez viviendas no tienen red de agua ni pilón.',
+    dato: ['8 669', 'menores de 15 años, de 21 751 habitantes · 2025'],
+    hallazgos: [
+      ['Sin cirujano', 'En diciembre de 2026 la Defensoría advirtió que al centro de salud de San Lorenzo le faltan especialistas, sobre todo en cirugía, además de equipos.', ['La Voz de la Selva · 5/12/2026', vozSelva + '12/05/defensoria-del-pueblo-advierte-deficiencias-en-servicios-de-salud-en-datem-del-maranon/']],
+      ['Pacientes rechazados', 'Algunas referencias a Yurimaguas no son aceptadas y hay que llevar a los pacientes hasta Iquitos.', ['La Voz de la Selva · 5/12/2026', vozSelva + '12/05/defensoria-del-pueblo-advierte-deficiencias-en-servicios-de-salud-en-datem-del-maranon/']],
+      ['Un hospital en camino', 'El nuevo hospital, de más de S/ 179 millones, tenía 70 % de avance en septiembre de 2026, según el director de la red de salud.', ['La Región · 12/9/2026', laRegion + 'el-equipo-de-la-red-de-salud-de-datem-del-maranon-estaba-desarticulado/']],
+      ['Alerta por la minería', 'En noviembre de 2026 el Frente de Defensa alertó sobre una presunta concesión minera frente a la ciudad. Aún reunía información para confirmarla.', ['La Región · 4/11/2026', laRegion + 'frente-de-defensa-del-datem-del-maranon-alerta-sobre-presuntas-concesiones-mineras-en-rios-maranon-y-cahuapanas/']],
+      ['Agua, la mayor falta', '4 525 de 4 943 viviendas no tienen red pública ni pilón, y 1 373 no tienen baño conectado.', censo2025],
+    ],
+    ideas: [['Agua para San Lorenzo', 'Planta, red por etapas y cloro, con una tarifa que cubra la operación.', 'Qué proyecto existe y por qué no avanza.'], ['Personal antes que edificio', 'Contratar y alojar especialistas antes de inaugurar el hospital.', 'Plazas aprobadas y presupuesto para 2027.'], ['Referencias que no se rechacen', 'Acuerdo escrito entre San Lorenzo, Yurimaguas e Iquitos.', 'Cuántos rechazos hubo y por qué.'], ['Concesiones a la vista', 'Mapa público de pedidos mineros, explicado en lenguas indígenas.', 'Qué figura en el catastro oficial.'], aguaPorLocalidad],
+  },
+  120203: {
+    nombre: 'Andamarca',
+    intro: 'Andamarca está en la sierra de Concepción que baja hacia la selva. Siete de cada diez viviendas no tienen red de agua ni pilón, y una de sus comunidades espera su reubicación desde 2013.',
+    dato: ['901', 'personas de 60 años o más, de 4 155 habitantes · 2025'],
+    hallazgos: [
+      ['Una mudanza pendiente', 'El reasentamiento de Antacaya empezó en 2013. En septiembre de 2026 todavía faltaba actualizar los datos de su población.', ['Jornada · 1/9/2026', jornada + 'junin-pumpunya-no-podra-ser-reconstruida-hasta-determinar-si-el-suelo-es-seguro-advierte-cenepred/']],
+      ['Caminos peligrosos', 'En noviembre de 2025 dos personas murieron y dos menores quedaron graves al caer un auto a un abismo en San Ignacio.', ['Jornada · 24/11/2025', jornada + 'chofer-y-pasajera-mueren-al-caer-auto-a-un-abismo-en-andamarca-dos-menores-estan-graves/']],
+      ['Truchas en Santa Rosa', 'Familias de Santa Rosa de Cullpapata crían truchas con apoyo de Devida. En 2025 recibieron nuevos alevinos, junto con dos localidades de Pangoa.', ['Inforegión · 10/10/2025', inforegion + 'familias-del-vraem-fortalecen-la-acuicultura-con-la-crianza-de-mas-de-73-mil-truchas-en-pangoa-y-andamarca/']],
+      ['Agua de pozo', '1 106 de 1 535 viviendas no tienen red ni pilón. De ellas, 475 usan pozo.', censo2025],
+      ['Poca información pública', 'Encontramos pocas noticias recientes sobre el distrito. Este perfil necesita más que otros la voz de su gente.', directorioNacional],
+    ],
+    ideas: [['Cerrar el caso Antacaya', 'Padrón de familias, terreno seguro y un calendario firmado.', 'Quiénes siguen viviendo en la zona de riesgo.'], ['Curvas seguras', 'Guardavías, espejos y plazoletas de cruce en los tramos más angostos.', 'Dónde ocurrieron los accidentes.'], ['Pozos y manantiales protegidos', 'Tapa, cerco, análisis y cloro mientras llega la red.', 'Calidad del agua de los 475 pozos.'], ['Vender mejor la trucha', 'Frío, registro sanitario y venta conjunta.', 'Producción y precio actuales.'], ['Escuchar primero', 'Una reunión por anexo para ordenar las necesidades.', 'Fechas y lugares que convienen a cada anexo.']],
+  },
+  130906: {
+    nombre: 'Sanagorán',
+    intro: 'Sanagorán es un distrito joven y rural de Sánchez Carrión. Tiene dinero asignado para luz y salud, pero en octubre de 2026 no había gastado nada de esos fondos.',
+    dato: ['5 298', 'menores de 15 años, de 14 952 habitantes · 2025'],
+    hallazgos: [
+      ['S/ 1,6 millones sin usar', 'La Contraloría advirtió que dos proyectos seguían en 0 % de gasto: electricidad para cuatro sectores y atención de salud en 24 de Junio.', ['Macronorte · 5/11/2026', macronorte + '11/05/sanagoran-contraloria-alerta-que-dos-proyectos-financiados-con-foncomun-no-registran-ejecucioon/']],
+      ['Agua mal construida', 'En 2024 la obra de Yerba Buena estaba paralizada y el órgano de control halló trabajos mal hechos en captaciones y reservorios. No encontramos su estado actual.', ['Macronorte · 13/11/2024', 'https://macronorte.pe/2024/11/13/contraloria-consorcio-yerdisa-ejecuta-obra-de-saneamiento-con-deficiencias-tecnicas-en-sanagoran/']],
+      ['Más agua anunciada', 'En octubre de 2025 se convocó una obra de más de S/ 11 millones para Los Loros y Pampa Verde.', ['Macronorte · 3/11/2025', 'https://macronorte.pe/2025/11/03/municipio-de-sanagoran-lanza-convocatoria-para-ejecutar-obra-por-mas-de-11-millones-de-soles/']],
+      ['Explosivos entre las casas', 'En octubre de 2025 la policía halló 12 300 cartuchos de dinamita en un inmueble de Chugurbamba. Se presume que eran para minería ilegal.', ['Macronorte · 13/10/2025', 'https://macronorte.pe/2025/10/13/pnp-incauta-12-300-explosivos-en-almacen-clandestino-en-sanagoran/']],
+      ['Una carretera esperada', 'En febrero de 2026 la región buscaba una empresa que financie la vía a Markahuamachuco mediante obras por impuestos.', ['Macronorte · 9/2/2026', macronorte + '02/09/la-libertad-construccion-de-carretera-markahuamachuco-sanagoran-sera-una-realidad/']],
+    ],
+    ideas: [['Gastar lo ya asignado', 'Un cronograma público para la luz y la salud, revisado cada mes.', 'Qué trámite detuvo los dos proyectos.'], ['Revisar Yerba Buena', 'Prueba de funcionamiento con vecinos y corrección a cargo del contratista.', 'Si la obra se reinició y quién la recibió.'], ['Vecinos que vigilan obras', 'Un comité por caserío, con copia del expediente.', 'Avance real en Los Loros y Pampa Verde.'], ['Alejar los explosivos', 'Denuncia reservada y charlas de riesgo en escuelas.', 'Qué protección tendría quien denuncia.'], aguaPorLocalidad],
+  },
+  210307: {
+    nombre: 'Ituata',
+    intro: 'Ituata es un distrito quechua de Carabaya, entre la cordillera y la zona minera. En 2026 un río desbordado dejó aislada a Caxile, que ya vivía sin luz ni agua potable.',
+    dato: ['5 381', 'personas que declararon haber aprendido a hablar en quechua · 2025'],
+    hallazgos: [
+      ['Caxile, incomunicada', 'A fines de marzo de 2026 el río arrasó puentes y cortó el camino a Macusani, según el presidente de la comunidad.', ['Radio Onda Azul · 2/4/2026', oa + 'mas-de-1500-familias-quedan-aisladas-tras-desborde-de-rio-en-carabaya/']],
+      ['Seis años de espera', 'En abril de 2026 un rondero denunció que Caxile llevaba unos seis años sin luz, agua potable ni desagüe, y sin señal de celular.', ['Radio Onda Azul · 24/4/2026', oa + 'pobladores-del-centro-poblado-de-caxile-ituata-denuncian-seis-anos-sin-servicios-basicos-y-vias-en-mal-estado/']],
+      ['Campamentos sepultados', 'Las mismas lluvias causaron un deslizamiento en una zona minera entre Ituata y Ayapata. El primer reporte fue de dos muertos.', ['Radio Onda Azul · 31/3/2026', oa + 'deslizamiento-en-carabaya-deja-fallecidos-y-graves-danos/']],
+      ['Un puesto cerrado', 'En abril de 2025 un consejero encontró cerrado el puesto de Tambillo. La red de salud respondió que el personal había salido a almorzar.', ['Radio Onda Azul · 18/5/2025', oa + 'consejero-de-carabaya-denuncia-ausencia-de-medicos-en-puesto-de-salud-de-ituata-y-genera-compromiso-para-su-mejora/']],
+      ['Pozos, no red', '1 966 de 3 410 viviendas no tienen red ni pilón. De ellas, 1 185 usan pozo.', censo2025],
+    ],
+    ideas: [['Reconectar Caxile', 'Puente seguro, ruta alterna y reserva de alimentos antes de cada temporada de lluvias.', 'Si los puentes ya fueron repuestos.'], ['Radio para emergencias', 'Equipos de radio y un responsable en cada centro poblado.', 'Dónde no hay señal.'], ['Puesto de salud con turnos visibles', 'Rol de personal y teléfono de emergencia en la puerta.', 'Cuántos trabajan hoy en Tambillo.'], ['Campamentos fuera de las quebradas', 'Mapa de riesgo y aviso por lluvia para quienes trabajan en la zona.', 'Qué lugares siguen ocupados.'], aguaPorLocalidad],
+  },
   110203: {
     nombre: 'Chavín',
     intro: 'Chavín es un distrito pequeño de la sierra de Chincha, vecino de Cerro Lindo, una gran mina de zinc. Más de la mitad de sus viviendas no tiene red de agua ni pilón.',

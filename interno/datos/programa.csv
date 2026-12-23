@@ -46,11 +46,11 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 45,211210,Puno,Sandia,San Pedro De Putina Punco,79.0,8809,70.7,17.2,25.9,73.7,8.4,25.1,69.9,84.7,6,perfil publicado
 46,040517,Arequipa,Caylloma,Tisco,79.0,2838,62.8,44.0,33.9,65.4,4.8,21.5,97.4,91.3,6,perfil publicado
 47,211205,Puno,Sandia,Phara,78.8,4104,51.7,40.7,16.6,65.3,10.0,27.8,56.7,82.6,6,perfil publicado
-48,100804,Huanuco,Pachitea,Umari,78.7,10966,51.0,50.8,11.9,91.0,0.9,28.1,64.1,82.8,6,pendiente
-49,160701,Loreto,Datem Del Marañon,Barranca,78.6,21751,91.5,38.7,20.3,63.8,2.1,24.0,34.1,50.3,6,pendiente
-50,120203,Junin,Concepcion,Andamarca,78.5,4155,72.1,42.4,13.6,92.2,3.1,22.4,75.8,75.4,6,pendiente
-51,130906,La Libertad,Sanchez Carrion,Sanagoran,78.5,14952,37.2,44.2,23.2,93.4,2.4,33.0,56.2,61.2,6,pendiente
-52,210307,Puno,Carabaya,Ituata,78.4,6307,57.7,44.6,13.9,48.5,5.6,32.2,66.3,66.1,6,pendiente
+48,100804,Huanuco,Pachitea,Umari,78.7,10966,51.0,50.8,11.9,91.0,0.9,28.1,64.1,82.8,6,perfil publicado
+49,160701,Loreto,Datem Del Marañon,Barranca,78.6,21751,91.5,38.7,20.3,63.8,2.1,24.0,34.1,50.3,6,perfil publicado
+50,120203,Junin,Concepcion,Andamarca,78.5,4155,72.1,42.4,13.6,92.2,3.1,22.4,75.8,75.4,6,perfil publicado
+51,130906,La Libertad,Sanchez Carrion,Sanagoran,78.5,14952,37.2,44.2,23.2,93.4,2.4,33.0,56.2,61.2,6,perfil publicado
+52,210307,Puno,Carabaya,Ituata,78.4,6307,57.7,44.6,13.9,48.5,5.6,32.2,66.3,66.1,6,perfil publicado
 53,210210,Puno,Azangaro,Saman,78.4,11362,92.9,57.5,6.0,15.6,3.6,27.6,89.3,76.4,6,pendiente
 54,230107,Tacna,Tacna,Palca,77.6,1161,75.4,54.4,33.3,95.7,3.7,21.6,69.5,73.0,5,pendiente
 55,160303,Loreto,Loreto,Tigre,77.5,7737,67.1,41.3,39.7,91.2,0.9,18.9,70.6,74.0,5,pendiente
