@@ -269,16 +269,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 228 | 100311 | Marias, Dos De Mayo, Huanuco | 63.4 | 6,336 | 34 % | 33 % | 10 % | 28 % | 0/6 | perfil publicado |
 | 229 | 210303 | Ayapata, Carabaya, Puno | 63.4 | 11,352 | 29 % | 32 % | 17 % | 25 % | 0/6 | perfil publicado |
 | 230 | 040603 | Cayarani, Condesuyos, Arequipa | 63.3 | 2,963 | 46 % | 35 % | 19 % | 24 % | 0/6 | perfil publicado |
-| 231 | 211002 | Ananea, San Antonio De Putina, Puno | 63.2 | 6,913 | 70 % | 23 % | 9 % | 23 % | 0/6 | pendiente |
-| 232 | 210209 | Potoni, Azangaro, Puno | 63.2 | 4,087 | 50 % | 36 % | 32 % | 21 % | 0/6 | pendiente |
-| 233 | 210114 | Tiquillaca, Puno, Puno | 63.1 | 1,997 | 51 % | 37 % | 12 % | 21 % | 0/6 | pendiente |
-| 234 | 061303 | Catache, Santa Cruz, Cajamarca | 63.1 | 8,292 | 27 % | 43 % | 10 % | 21 % | 0/6 | pendiente |
-| 235 | 080502 | Checca, Canas, Cusco | 63.1 | 5,139 | 32 % | 41 % | 22 % | 26 % | 0/6 | pendiente |
-| 236 | 040507 | Huambo, Caylloma, Arequipa | 63.0 | 1,435 | 47 % | 32 % | 7 % | 30 % | 0/6 | pendiente |
-| 237 | 210304 | Coasa, Carabaya, Puno | 63.0 | 7,210 | 35 % | 35 % | 14 % | 28 % | 0/6 | pendiente |
-| 238 | 080705 | Livitaca, Chumbivilcas, Cusco | 63.0 | 12,660 | 30 % | 34 % | 17 % | 24 % | 0/6 | pendiente |
-| 239 | 090603 | Cordova, Huaytara, Huancavelica | 63.0 | 834 | 35 % | 47 % | 15 % | 18 % | 0/6 | pendiente |
-| 240 | 100504 | Jacas Grande, Huamalies, Huanuco | 62.9 | 5,081 | 34 % | 40 % | 13 % | 20 % | 0/6 | pendiente |
+| 231 | 211002 | Ananea, San Antonio De Putina, Puno | 63.2 | 6,913 | 70 % | 23 % | 9 % | 23 % | 0/6 | perfil publicado |
+| 232 | 210209 | Potoni, Azangaro, Puno | 63.2 | 4,087 | 50 % | 36 % | 32 % | 21 % | 0/6 | perfil publicado |
+| 233 | 210114 | Tiquillaca, Puno, Puno | 63.1 | 1,997 | 51 % | 37 % | 12 % | 21 % | 0/6 | perfil publicado |
+| 234 | 061303 | Catache, Santa Cruz, Cajamarca | 63.1 | 8,292 | 27 % | 43 % | 10 % | 21 % | 0/6 | perfil publicado |
+| 235 | 080502 | Checca, Canas, Cusco | 63.1 | 5,139 | 32 % | 41 % | 22 % | 26 % | 0/6 | perfil publicado |
+| 236 | 040507 | Huambo, Caylloma, Arequipa | 63.0 | 1,435 | 47 % | 32 % | 7 % | 30 % | 0/6 | perfil publicado |
+| 237 | 210304 | Coasa, Carabaya, Puno | 63.0 | 7,210 | 35 % | 35 % | 14 % | 28 % | 0/6 | perfil publicado |
+| 238 | 080705 | Livitaca, Chumbivilcas, Cusco | 63.0 | 12,660 | 30 % | 34 % | 17 % | 24 % | 0/6 | perfil publicado |
+| 239 | 090603 | Cordova, Huaytara, Huancavelica | 63.0 | 834 | 35 % | 47 % | 15 % | 18 % | 0/6 | perfil publicado |
+| 240 | 100504 | Jacas Grande, Huamalies, Huanuco | 62.9 | 5,081 | 34 % | 40 % | 13 % | 20 % | 0/6 | perfil publicado |
 | 241 | 120606 | Pangoa, Satipo, Junin | 62.9 | 67,537 | 36 % | 18 % | 10 % | 28 % | 0/6 | pendiente |
 | 242 | 100802 | Chaglla, Pachitea, Huanuco | 62.8 | 12,773 | 38 % | 18 % | 11 % | 27 % | 0/6 | pendiente |
 | 243 | 080915 | Kumpirushiato, La Convencion, Cusco | 62.8 | 6,093 | 76 % | 16 % | 8 % | 27 % | 0/6 | pendiente |
@@ -679,6 +679,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 228 | 100311 | Marias, Dos De Mayo, Huanuco | 63.4 | 6,336 | 34 % | 33 % | 10 % | 28 % | 0/6 | perfil publicado |
 | 229 | 210303 | Ayapata, Carabaya, Puno | 63.4 | 11,352 | 29 % | 32 % | 17 % | 25 % | 0/6 | perfil publicado |
 | 230 | 040603 | Cayarani, Condesuyos, Arequipa | 63.3 | 2,963 | 46 % | 35 % | 19 % | 24 % | 0/6 | perfil publicado |
+| 231 | 211002 | Ananea, San Antonio De Putina, Puno | 63.2 | 6,913 | 70 % | 23 % | 9 % | 23 % | 0/6 | perfil publicado |
+| 232 | 210209 | Potoni, Azangaro, Puno | 63.2 | 4,087 | 50 % | 36 % | 32 % | 21 % | 0/6 | perfil publicado |
+| 233 | 210114 | Tiquillaca, Puno, Puno | 63.1 | 1,997 | 51 % | 37 % | 12 % | 21 % | 0/6 | perfil publicado |
+| 234 | 061303 | Catache, Santa Cruz, Cajamarca | 63.1 | 8,292 | 27 % | 43 % | 10 % | 21 % | 0/6 | perfil publicado |
+| 235 | 080502 | Checca, Canas, Cusco | 63.1 | 5,139 | 32 % | 41 % | 22 % | 26 % | 0/6 | perfil publicado |
+| 236 | 040507 | Huambo, Caylloma, Arequipa | 63.0 | 1,435 | 47 % | 32 % | 7 % | 30 % | 0/6 | perfil publicado |
+| 237 | 210304 | Coasa, Carabaya, Puno | 63.0 | 7,210 | 35 % | 35 % | 14 % | 28 % | 0/6 | perfil publicado |
+| 238 | 080705 | Livitaca, Chumbivilcas, Cusco | 63.0 | 12,660 | 30 % | 34 % | 17 % | 24 % | 0/6 | perfil publicado |
+| 239 | 090603 | Cordova, Huaytara, Huancavelica | 63.0 | 834 | 35 % | 47 % | 15 % | 18 % | 0/6 | perfil publicado |
+| 240 | 100504 | Jacas Grande, Huamalies, Huanuco | 62.9 | 5,081 | 34 % | 40 % | 13 % | 20 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
