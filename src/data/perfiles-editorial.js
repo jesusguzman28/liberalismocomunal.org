@@ -15,7 +15,80 @@ const banos = ['Baños decididos por cada comunidad', 'Acordar en asamblea la so
 
 const progreso = ['PNSR · 19/5/2025', 'https://www.gob.pe/institucion/pnsr/noticias/1170932-pnsr-invierte-mas-de-s-12-millones-en-sistema-de-agua-y-saneamiento-para-comunidad-nativa-de-progreso-en-loreto']
 
+const opsCondorcanqui = ['OPS · 25/6/2025', 'https://www.paho.org/es/noticias/25-6-2025-peru-refuerza-abordaje-vih-tuberculosis-comunidades-indigenas-amazonicas']
+const defensoria287 = ['Defensoría del Pueblo · Informe 287, setiembre de 2026', 'https://www.defensoria.gob.pe/wp-content/uploads/2026/09/Informe-Defensorial-287-El-servicio-educativo-brindado-a-adolescentes-ind%C3%ADgenas-en-la-provincia-de-Condorcanqui.pdf']
+const corredor24 = ['El Peruano · 2/9/2026', 'https://elperuano.pe/noticia/303924-mtc-impulsara-conectividad-vial-de-ucayali-con-una-inversion-superior-a-s-217-millones']
+const microrredes = ['Energías Renovables · 14/10/2025', 'https://www.energias-renovables.com/fotovoltaica/solartia-impulsa-la-electrificaci-n-rural-en-20251014']
+const cuentasPacaipampa = ['Municipalidad de Pacaipampa · 5/6/2026', 'https://www.gob.pe/institucion/munipacaipampa/noticias/1402163-alcalde-de-pacaipampa-rinde-cuentas-2025-2026-destacando-el-trabajo-capacidad-y-eficiencia-para-la-transformacion-del-distrito']
+const cuentasPisacoma = ['Municipalidad de Pisacoma · rendición de cuentas 2026', 'https://www.gob.pe/institucion/munipisacoma/informes-publicaciones/8796308-rendicion-de-cuentas-de-titulares-por-cese-en-el-cargo-2026']
+const aguaPorLocalidad = ['Agua segura localidad por localidad', 'Hacer una lista de fuentes, calidad y averías antes de elegir entre red, pozo, manantial protegido o lluvia.', 'De dónde toma agua cada localidad y si se clora.']
+
 export const perfiles = {
+  250203: {
+    nombre: 'Tahuanía',
+    intro: 'Más de la mitad de las viviendas de Tahuanía no tiene electricidad, y la capital, Bolognesi, depende de un motor. Hay dos microrredes solares proyectadas: la prioridad es que se construyan y que alcancen también a las comunidades.',
+    dato: ['1 310', 'viviendas sin energía eléctrica · 2025'],
+    hallazgos: [
+      ['Emergencia por el motor de luz', 'En mayo de 2026 el concejo declaró en emergencia al distrito para comprar el grupo electrógeno que abastece a la población. No hallamos si ya funciona.', ['Municipalidad de Tahuanía · 15/5/2026', 'https://www.gob.pe/institucion/munitahuania/normas-legales/8895060-023-2026-alc']],
+      ['Energía solar para Bolognesi', 'En enero de 2026 el MINEM otorgó una concesión para una microrred solar de 2,4 MW que atendería 1 155 lotes. Es un permiso, no una obra terminada.', ['MINEM · RD 0005-2026, El Peruano', 'https://busquedas.elperuano.pe/dispositivo/NL/2481974-1']],
+      ['Segunda microrred, en Nueva Italia', 'En noviembre de 2026 el concejo cedió un terreno por diez años para la compensación ambiental de ese proyecto.', ['Municipalidad de Tahuanía · 30/11/2026', 'https://www.gob.pe/institucion/munitahuania/normas-legales/8893942-57-2026-alc']],
+      ['Carretera anunciada', 'El MTC anunció más de S/ 217 millones para un corredor vial que uniría Nueva Italia, Bolognesi y el puente Sheshea. Beneficiaría a 32 475 personas de Tahuanía e Iparía.', corredor24],
+      ['Hospital de referencia', 'Desde junio de 2023 el Hospital Atalaya atiende a comunidades de Tahuanía y otros tres distritos, con 32 camas. Falta conocer cuánto cuesta y demora llegar.', ['El Peruano · 21/6/2023', 'https://www.elperuano.pe/noticia/215892-inauguran-el-primer-hospital-intercultural']],
+    ],
+    ideas: [['Seguimiento público de las microrredes', 'Publicar plazo, tarifa, lotes conectados y qué pasa con el motor actual.', 'Cronograma de la empresa y contrato con quien distribuirá la energía.'], ['Luz para las comunidades que quedan fuera', 'Listar las localidades que ninguna microrred cubre y estudiar paneles por vivienda.', 'Qué localidades incluye cada concesión.'], aguaPorLocalidad, banos, ['Carretera con acuerdos previos', 'Definir con las comunidades el trazo, los cruces de agua y el control de nuevas ocupaciones de tierras.', 'Si hubo consulta y qué estudios ambientales existen.']],
+  },
+  '010403': {
+    nombre: 'Río Santiago',
+    intro: 'Río Santiago está en la frontera con Ecuador y es territorio wampis y awajún. El río es a la vez camino, fuente de vida y zona de minería ilegal. Agua, salud y seguridad no pueden tratarse por separado.',
+    dato: ['2 274', 'viviendas sin baño conectado · 2025'],
+    hallazgos: [
+      ['Minería ilegal en el río', 'En enero de 2025 un reportaje registró dragas a lo largo del río, entre Nieva y Villa Gonzalo, e informó que no había ningún policía destacado en el distrito.', ['La República y Convoca · 18/1/2025', 'https://larepublica.pe/politica/2025/01/18/los-charip-autodefensas-wampis-contra-la-mineria-ilegal-310176']],
+      ['La posición wampis', 'En julio de 2025 el Gobierno Territorial Autónomo de la Nación Wampís anunció acciones propias contra la minería ilegal ante la falta de respuesta del Estado.', ['La República · 12/7/2025', 'https://larepublica.pe/sociedad/2025/07/12/amazonas-ante-abandono-del-estado-wampis-anuncian-desalojo-de-mineros-ilegales-mineria-ilegal-hnews-253944']],
+      ['Escuelas sin agua', 'La Defensoría supervisó en 2024 18 colegios con residencia en Condorcanqui: solo 4 tenían agua potable y 8, electricidad. Es un dato de la provincia, no del distrito.', defensoria287],
+      ['Residencias estudiantiles', 'De las 18 residencias donde viven los adolescentes, 5 tenían agua potable y 9, electricidad. También es un dato provincial.', defensoria287],
+      ['VIH y tuberculosis en la provincia', 'Condorcanqui notificó 756 casos de VIH entre 2019 y 2024, y la adherencia al tratamiento era del 28 %. Río Santiago es el segundo distrito con más tuberculosis.', opsCondorcanqui],
+    ],
+    ideas: [['Agua y baños en las residencias', 'Empezar por los lugares donde los adolescentes viven toda la semana.', 'Qué residencias del distrito siguen sin servicio y quién dará mantenimiento.'], ['Análisis del agua y del pescado', 'Medir mercurio y publicar los resultados en wampis, awajún y castellano.', 'Mediciones existentes, laboratorio y acuerdo con las comunidades.'], ['Tratamientos que no se interrumpan', 'Entregas por río y acompañamiento confidencial, en la lengua de cada persona.', 'Existencias de medicinas y personal en cada puesto. La DIRESA dirige la atención.'], ['Presencia del Estado acordada', 'Pedir policía, fiscalía y control fluvial, coordinados con las autoridades wampis y awajún.', 'Qué puestos existen hoy y qué acuerdos ya se firmaron. La interdicción no corresponde al municipio.'], banos],
+  },
+  200206: {
+    nombre: 'Pacaipampa',
+    intro: 'Pacaipampa guarda páramos donde nacen dos de los principales afluentes del río Quiroz. Sin embargo, casi dos de cada tres viviendas del distrito no tienen red de agua ni pilón.',
+    dato: ['1 159', 'viviendas sin energía eléctrica · 2025'],
+    hallazgos: [
+      ['Obras de agua en marcha', 'En junio de 2026 el alcalde informó proyectos ejecutados o en ejecución en San Luis, Tierra Colorada, Bellavista de Cachiaco, Tazajeras y Livín – El Royo. Suman cerca de S/ 50 millones. No detalló el avance de cada uno.', cuentasPacaipampa],
+      ['Agua y saneamiento pendientes en Matalacas', 'El mismo mes el alcalde dijo en Tulmán de Matalacas que se abocará a hacer realidad el proyecto de agua y saneamiento.', ['Municipalidad de Pacaipampa · 2/6/2026', 'https://www.gob.pe/institucion/munipacaipampa/noticias/1400554-alcalde-entrega-mobiliario-a-establecimiento-de-salud-tulman-de-matalacas-pacaipampa']],
+      ['Curilcas: un expediente de 2022', 'La ANA acreditó agua del manantial Piedra Bola para la primera etapa de un proyecto en El Carmen de Curilcas. La acreditación valía dos años.', ['ANA · 2/8/2022', 'https://www.ana.gob.pe/sites/default/files/normatividad/files/RA.125.2022.pdf']],
+      ['Páramos que dan agua', 'Los páramos del distrito están entre 2 900 y 3 800 metros, con lluvias de hasta 2 550 mm al año en promedio, y son reconocidos por su buen estado.', ['Red GLORIA-Andes', 'https://redgloria.condesan.org/sitios-piloto/en_paramos-pacaipampa-pe-pac/']],
+      ['Caminos', 'La municipalidad informó S/ 5,4 millones en vías vecinales y puentes.', cuentasPacaipampa],
+    ],
+    ideas: [['Tablero de las obras de agua', 'Publicar avance, plazo, viviendas conectadas y responsable de cada proyecto.', 'Código de inversión y estado real de los cinco proyectos anunciados.'], ['Retomar Curilcas', 'Confirmar si la obra se hizo o si hay que renovar la acreditación del agua.', 'Estado del expediente y caudal actual del manantial.'], ['Cuidar el páramo con quienes viven allí', 'Acuerdos de pastoreo y vigilancia, con aporte de los usuarios de la cuenca baja.', 'Situación actual del fondo de agua y acuerdos de las comunidades campesinas.'], ['Cocinas con salida de humo', 'Unos 6 150 hogares cocinan con leña: empezar por los que tienen niños pequeños.', 'Cuántas cocinas mejoradas hay y cuántas siguen en uso.'], ['Baños según el terreno', 'Elegir la solución de cada caserío junto con el proyecto de agua.', 'Tipo de suelo, pendiente y distancia a manantiales.']],
+  },
+  250103: {
+    nombre: 'Iparía',
+    intro: 'Iparía tiene comunidades nativas y caseríos a lo largo del Ucayali. Una de ellas, Amaquiría, consiguió agua potable después de once años de gestión. En la zona del Caco, diez comunidades esperan electricidad solar.',
+    dato: ['868', 'viviendas sin energía eléctrica · 2025'],
+    hallazgos: [
+      ['Energía para diez comunidades', 'En 2025 el MINEM otorgó la concesión de la microrred solar El Caco, de S/ 25 millones, para diez comunidades y más de 7 000 habitantes, según la nota. No hallamos el avance de la obra.', ['ProActivo · 1/8/2025', 'https://proactivo.com.pe/minem-otorga-concesion-electrica-para-10-comunidades-nativas-en-iparia/']],
+      ['Otra microrred en la capital', 'La empresa informó en octubre de 2025 que también obtuvo la concesión para la localidad de Iparía.', microrredes],
+      ['Amaquiría: agua tras once años', 'El 2 de agosto de 2023 se inauguró el sistema de agua y saneamiento de la comunidad. Conviene saber cómo funciona hoy.', ['Municipalidad de Iparía · 9/8/2023', 'https://www.gob.pe/institucion/muniiparia/noticias/815935-el-alcalde-pedro-saldana-balarezo-trabaja-para-brindar-el-servicio-de-agua-las-24-horas-del-dia-en-la-c-n-amaquiria-del-distrito-de-iparia']],
+      ['Una junta que se formaliza', 'La junta de agua del caserío Cunchuri pidió en octubre de 2025 su licencia de uso de agua, y la ANA la resolvió en noviembre.', ['ANA · RD 0852-2025', 'https://www.ana.gob.pe/sites/default/files/normatividad/files/RESOLUCI%C3%93N%20DIRECTORAL%20N%C2%B0%200852-2025-ANA-AAA.U.pdf']],
+      ['Carretera anunciada', 'El corredor vial de más de S/ 217 millones anunciado por el MTC beneficiaría a Iparía y Tahuanía.', corredor24],
+    ],
+    ideas: [['Seguimiento de la microrred El Caco', 'Publicar plazo, tarifa y viviendas conectadas en cada una de las diez comunidades.', 'Cronograma, y cuántas personas viven realmente en la zona.'], ['Aprender de Amaquiría', 'Revisar horas de servicio, cloro, cuota y averías antes de repetir el modelo.', 'Quién opera el sistema y cuánto recauda.'], ['Apoyo a las juntas de agua', 'Ayudar con licencias, cloro, repuestos y cuentas claras, como en Cunchuri.', 'Lista de juntas activas y estado de cada sistema.'], banos, ['Plan ante la creciente', 'Marcar con las comunidades las zonas que se inundan y dónde proteger agua, semillas y medicinas.', 'Niveles del río y daños de los últimos años por localidad.']],
+  },
+  210405: {
+    nombre: 'Pisacoma',
+    intro: 'Pisacoma es un distrito aimara de altura, con 184 localidades en el directorio de 2017. Una de cada cuatro personas no tiene seguro de salud, cinco veces la proporción del país.',
+    dato: ['2 072', 'personas sin seguro de salud · 2025'],
+    hallazgos: [
+      ['Presupuesto sin gastar', 'Según la rendición de cuentas de 2026, la municipalidad contaba con S/ 13,3 millones y había ejecutado S/ 6,1 millones, el 46 %, a la fecha de corte.', cuentasPisacoma],
+      ['Obras paralizadas', 'De 17 obras públicas informadas, 2 estaban paralizadas, 5 en ejecución, 2 sin iniciar y 8 terminadas.', cuentasPisacoma],
+      ['En qué se destacó la gestión', 'Los logros de 2026 que enumera el informe son vías, un mirador, un local comunal, un pontón y aulas. La lista no incluye obras de agua, desagüe ni electricidad.', cuentasPisacoma],
+      ['Canales por limpiar', 'En 2025 la ANA aprobó un plan para mantener 14 sistemas de riego, con 176,2 km y un presupuesto de S/ 531 082.', ['ANA · RA 0200-2025', 'https://www.ana.gob.pe/sites/default/files/normatividad/files/68-RA-00200-2025-03.pdf']],
+      ['Población mayor', 'En 2025 se censaron 1 456 personas de 60 años o más, frente a 1 086 menores de 15. Los servicios deben llegar a quienes viven solos y lejos.', ['INEI · Censo 2025', 'https://censos2025.inei.gob.pe/resultados/descarga-de-datos/cuadros-estadisticos/cuadros-interactivos']],
+    ],
+    ideas: [['Afiliación casa por casa', 'Campaña en aimara y castellano, unida a las jornadas de DNI y salud.', 'Por qué no están afiliadas esas 2 072 personas: documentos, distancia, residencia en Bolivia u otra causa.'], ['Agua y luz primero en el presupuesto', 'Reservar parte de la inversión de 2027 para las localidades sin servicio.', 'Proyectos con expediente listo y saldo real al cierre de 2026.'], ['Mapa de viviendas sin luz', 'Separar las que pueden conectarse a la red de las que necesitan paneles.', 'Cuántas están ocupadas todo el año y qué prevé Electrificación Rural.'], ['Destrabar las dos obras paralizadas', 'Publicar causa, costo de terminar y responsable de cada una.', 'Informe técnico y legal de cada obra.'], ['Visitas a personas mayores', 'Ruta de salud, abrigo y compañía durante las heladas.', 'Quiénes viven solos, con su consentimiento y sin publicar datos personales.']],
+  },
   160305: {
     nombre: 'Urarinas',
     intro: 'Urarinas es uno de los distritos con más carencias del país según el Censo 2025. En 2026 fue además el centro del brote de tos ferina en Loreto, que golpeó a las comunidades del río Chambira.',

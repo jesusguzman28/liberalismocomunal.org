@@ -31,14 +31,14 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 1 | 160706 | Andoas, Datem Del Marañon, Loreto | 97.6 | 17,756 | 74 % | 78 % | 74 % | 26 % | 6/6 | perfil publicado |
 | 2 | 160305 | Urarinas, Loreto, Loreto | 97.0 | 17,195 | 86 % | 54 % | 20 % | 32 % | 6/6 | perfil publicado |
-| 3 | 250203 | Tahuania, Atalaya, Ucayali | 96.5 | 10,222 | 89 % | 49 % | 55 % | 30 % | 6/6 | pendiente |
+| 3 | 250203 | Tahuania, Atalaya, Ucayali | 96.5 | 10,222 | 89 % | 49 % | 55 % | 30 % | 6/6 | perfil publicado |
 | 4 | 160202 | Balsapuerto, Alto Amazonas, Loreto | 91.2 | 24,734 | 89 % | 76 % | 52 % | 24 % | 6/6 | perfil publicado |
 | 5 | 160702 | Cahuapanas, Datem Del Marañon, Loreto | 91.0 | 11,411 | 97 % | 93 % | 52 % | 27 % | 6/6 | perfil publicado |
-| 6 | 010403 | Rio Santiago, Condorcanqui, Amazonas | 90.9 | 22,216 | 64 % | 55 % | 56 % | 26 % | 6/6 | pendiente |
+| 6 | 010403 | Rio Santiago, Condorcanqui, Amazonas | 90.9 | 22,216 | 64 % | 55 % | 56 % | 26 % | 6/6 | perfil publicado |
 | 7 | 160704 | Morona, Datem Del Marañon, Loreto | 89.5 | 10,374 | 86 % | 76 % | 60 % | 25 % | 6/6 | perfil publicado |
-| 8 | 200206 | Pacaipampa, Ayabaca, Piura | 89.2 | 24,110 | 64 % | 61 % | 18 % | 25 % | 6/6 | pendiente |
-| 9 | 250103 | Iparia, Coronel Portillo, Ucayali | 89.1 | 14,060 | 62 % | 41 % | 27 % | 24 % | 6/6 | pendiente |
-| 10 | 210405 | Pisacoma, Chucuito, Puno | 89.0 | 7,836 | 53 % | 47 % | 43 % | 35 % | 6/6 | pendiente |
+| 8 | 200206 | Pacaipampa, Ayabaca, Piura | 89.2 | 24,110 | 64 % | 61 % | 18 % | 25 % | 6/6 | perfil publicado |
+| 9 | 250103 | Iparia, Coronel Portillo, Ucayali | 89.1 | 14,060 | 62 % | 41 % | 27 % | 24 % | 6/6 | perfil publicado |
+| 10 | 210405 | Pisacoma, Chucuito, Puno | 89.0 | 7,836 | 53 % | 47 % | 43 % | 35 % | 6/6 | perfil publicado |
 | 11 | 160304 | Trompeteros, Loreto, Loreto | 88.9 | 10,619 | 81 % | 55 % | 38 % | 26 % | 6/6 | pendiente |
 | 12 | 160705 | Pastaza, Datem Del Marañon, Loreto | 88.9 | 10,865 | 76 % | 67 % | 36 % | 26 % | 6/6 | perfil publicado |
 | 13 | 160703 | Manseriche, Datem Del Marañon, Loreto | 87.2 | 14,105 | 96 % | 41 % | 35 % | 29 % | 6/6 | perfil publicado |
@@ -136,9 +136,14 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 1 | 160706 | Andoas, Datem Del Marañon, Loreto | 97.6 | 17,756 | 74 % | 78 % | 74 % | 26 % | 6/6 | perfil publicado |
 | 2 | 160305 | Urarinas, Loreto, Loreto | 97.0 | 17,195 | 86 % | 54 % | 20 % | 32 % | 6/6 | perfil publicado |
+| 3 | 250203 | Tahuania, Atalaya, Ucayali | 96.5 | 10,222 | 89 % | 49 % | 55 % | 30 % | 6/6 | perfil publicado |
 | 4 | 160202 | Balsapuerto, Alto Amazonas, Loreto | 91.2 | 24,734 | 89 % | 76 % | 52 % | 24 % | 6/6 | perfil publicado |
 | 5 | 160702 | Cahuapanas, Datem Del Marañon, Loreto | 91.0 | 11,411 | 97 % | 93 % | 52 % | 27 % | 6/6 | perfil publicado |
+| 6 | 010403 | Rio Santiago, Condorcanqui, Amazonas | 90.9 | 22,216 | 64 % | 55 % | 56 % | 26 % | 6/6 | perfil publicado |
 | 7 | 160704 | Morona, Datem Del Marañon, Loreto | 89.5 | 10,374 | 86 % | 76 % | 60 % | 25 % | 6/6 | perfil publicado |
+| 8 | 200206 | Pacaipampa, Ayabaca, Piura | 89.2 | 24,110 | 64 % | 61 % | 18 % | 25 % | 6/6 | perfil publicado |
+| 9 | 250103 | Iparia, Coronel Portillo, Ucayali | 89.1 | 14,060 | 62 % | 41 % | 27 % | 24 % | 6/6 | perfil publicado |
+| 10 | 210405 | Pisacoma, Chucuito, Puno | 89.0 | 7,836 | 53 % | 47 % | 43 % | 35 % | 6/6 | perfil publicado |
 | 12 | 160705 | Pastaza, Datem Del Marañon, Loreto | 88.9 | 10,865 | 76 % | 67 % | 36 % | 26 % | 6/6 | perfil publicado |
 | 13 | 160703 | Manseriche, Datem Del Marañon, Loreto | 87.2 | 14,105 | 96 % | 41 % | 35 % | 29 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
