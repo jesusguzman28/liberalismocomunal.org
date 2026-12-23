@@ -67,6 +67,10 @@ if (pedido) {
   const cab = '| N.º | Ubigeo | Distrito | Puntaje | Hab. | Sin agua | Desagüe | Sin luz | No estudia | Firmeza | Estado |\n|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|'
   const fila = (f) => `| ${f.puesto} | ${f.ubigeo} | ${titulo(f.distrito)}, ${titulo(f.provincia)}, ${titulo(f.departamento)} | ${f.puntaje.toFixed(1)} | ${f.n.pob.toLocaleString('es-PE')} | ${pc(f.r.agua)} | ${pc(f.r.desague)} | ${pc(f.r.luz)} | ${pc(f.r.estudio)} | ${f.firme}/6 | ${f.estado} |`
   const deptos = Object.entries(Object.groupBy(filas.slice(0, 100), (f) => titulo(f.departamento))).sort((a, b) => b[1].length - a[1].length)
+  // Olas de 100 puestos: todas las empezadas y siempre una más con pendientes.
+  const primero = filas.findIndex((f) => f.estado === 'pendiente'), cuantas = primero < 0 ? Math.ceil(filas.length / 100) : Math.floor(primero / 100) + 2
+  const olas = Array.from({ length: cuantas }, (_, i) => [i, filas.slice(100 * i, 100 * i + 100)]).filter(([, x]) => x.length)
+    .map(([i, x]) => `## Ola ${i + 1}: puestos ${100 * i + 1} a ${100 * i + x.length}\n\n${cab}\n${x.map(fila).join('\n')}`)
   writeFileSync(new URL('./PROGRAMA.md', import.meta.url), `# Programa nacional de análisis distritales
 
 Generado por \`node interno/programa.mjs\`; no editar a mano. ${filas.length} distritos ordenados por necesidad. La lista completa está en \`datos/programa.csv\`.
@@ -87,15 +91,7 @@ Sin datos en el Censo 2025: ${sinDatos.map((l) => `${titulo(l.distrito)} (${l.ub
 
 ${deptos.map(([d, x]) => `${d} ${x.length}`).join(' · ')}
 
-## Primera ola: puestos 1 a 100
-
-${cab}
-${filas.slice(0, 100).map(fila).join('\n')}
-
-## Segunda ola: puestos 101 a 200
-
-${cab}
-${filas.slice(100, 200).map(fila).join('\n')}
+${olas.join('\n\n')}
 
 ## Ya empezados
 
