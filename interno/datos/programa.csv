@@ -109,16 +109,16 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 108,210504,Puno,El Collao,Santa Rosa,72.0,4948,44.9,41.3,23.0,54.6,3.1,25.1,69.3,74.9,1,perfil publicado
 109,210212,Puno,Azangaro,San Jose,72.0,4810,60.0,39.0,21.3,5.7,3.9,25.5,63.4,91.3,1,perfil publicado
 110,131102,La Libertad,Gran Chimu,Lucma,71.9,4544,38.0,46.3,13.4,83.4,1.5,28.8,87.1,60.2,2,perfil publicado
-111,150802,Lima,Huaura,Ambar,71.7,2468,57.7,60.9,8.5,76.2,4.0,25.2,74.8,53.7,2,pendiente
-112,210108,Puno,Puno,Huata,71.6,3480,63.4,38.4,15.7,11.3,5.5,23.9,82.3,77.1,2,pendiente
-113,210706,Puno,Lampa,Palca,71.6,2171,68.9,39.5,31.3,56.6,2.0,21.9,61.9,85.8,2,pendiente
-114,210113,Puno,Puno,San Antonio,71.4,1240,62.9,47.0,22.1,58.7,0.9,29.5,64.3,61.0,2,pendiente
-115,150611,Lima,Huaral,Sumbilca,71.1,959,66.9,63.2,4.2,85.9,5.0,21.5,92.2,76.7,2,pendiente
-116,120135,Junin,Huancayo,Santo Domingo De Acobamba,70.8,5339,39.6,43.0,11.6,94.3,1.9,23.4,82.2,79.0,1,pendiente
-117,210701,Puno,Lampa,Lampa,70.7,12613,56.7,42.3,16.4,16.1,3.8,19.5,57.8,70.9,2,pendiente
-118,040203,Arequipa,Camana,Mariano Nicolas Valcarcel,70.4,13806,91.8,39.4,2.7,10.5,13.3,31.8,19.0,36.4,3,pendiente
-119,160504,Loreto,Requena,Emilio San Martin,70.3,5697,83.0,33.5,6.3,94.4,2.2,17.9,76.4,88.3,0,pendiente
-120,020102,Ancash,Huaraz,Cochabamba,70.2,1627,70.5,45.0,9.3,88.7,1.3,23.3,68.5,62.9,2,pendiente
+111,150802,Lima,Huaura,Ambar,71.7,2468,57.7,60.9,8.5,76.2,4.0,25.2,74.8,53.7,2,perfil publicado
+112,210108,Puno,Puno,Huata,71.6,3480,63.4,38.4,15.7,11.3,5.5,23.9,82.3,77.1,2,perfil publicado
+113,210706,Puno,Lampa,Palca,71.6,2171,68.9,39.5,31.3,56.6,2.0,21.9,61.9,85.8,2,perfil publicado
+114,210113,Puno,Puno,San Antonio,71.4,1240,62.9,47.0,22.1,58.7,0.9,29.5,64.3,61.0,2,perfil publicado
+115,150611,Lima,Huaral,Sumbilca,71.1,959,66.9,63.2,4.2,85.9,5.0,21.5,92.2,76.7,2,perfil publicado
+116,120135,Junin,Huancayo,Santo Domingo De Acobamba,70.8,5339,39.6,43.0,11.6,94.3,1.9,23.4,82.2,79.0,1,perfil publicado
+117,210701,Puno,Lampa,Lampa,70.7,12613,56.7,42.3,16.4,16.1,3.8,19.5,57.8,70.9,2,perfil publicado
+118,040203,Arequipa,Camana,Mariano Nicolas Valcarcel,70.4,13806,91.8,39.4,2.7,10.5,13.3,31.8,19.0,36.4,3,perfil publicado
+119,160504,Loreto,Requena,Emilio San Martin,70.3,5697,83.0,33.5,6.3,94.4,2.2,17.9,76.4,88.3,0,perfil publicado
+120,020102,Ancash,Huaraz,Cochabamba,70.2,1627,70.5,45.0,9.3,88.7,1.3,23.3,68.5,62.9,2,perfil publicado
 121,210702,Puno,Lampa,Cabanilla,70.1,6609,72.8,42.6,8.8,19.5,3.2,20.8,82.6,61.8,1,pendiente
 122,210310,Puno,Carabaya,Usicayos,70.0,7253,44.0,42.0,37.0,48.7,1.3,29.5,41.7,68.7,0,pendiente
 123,100106,Huanuco,Huanuco,Quisqui,69.9,3917,55.4,34.6,17.3,93.6,0.9,21.9,80.2,71.9,0,pendiente

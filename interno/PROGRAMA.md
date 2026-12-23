@@ -144,16 +144,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 108 | 210504 | Santa Rosa, El Collao, Puno | 72.0 | 4,948 | 45 % | 41 % | 23 % | 25 % | 1/6 | perfil publicado |
 | 109 | 210212 | San Jose, Azangaro, Puno | 72.0 | 4,810 | 60 % | 39 % | 21 % | 25 % | 1/6 | perfil publicado |
 | 110 | 131102 | Lucma, Gran Chimu, La Libertad | 71.9 | 4,544 | 38 % | 46 % | 13 % | 29 % | 2/6 | perfil publicado |
-| 111 | 150802 | Ambar, Huaura, Lima | 71.7 | 2,468 | 58 % | 61 % | 8 % | 25 % | 2/6 | pendiente |
-| 112 | 210108 | Huata, Puno, Puno | 71.6 | 3,480 | 63 % | 38 % | 16 % | 24 % | 2/6 | pendiente |
-| 113 | 210706 | Palca, Lampa, Puno | 71.6 | 2,171 | 69 % | 39 % | 31 % | 22 % | 2/6 | pendiente |
-| 114 | 210113 | San Antonio, Puno, Puno | 71.4 | 1,240 | 63 % | 47 % | 22 % | 30 % | 2/6 | pendiente |
-| 115 | 150611 | Sumbilca, Huaral, Lima | 71.1 | 959 | 67 % | 63 % | 4 % | 21 % | 2/6 | pendiente |
-| 116 | 120135 | Santo Domingo De Acobamba, Huancayo, Junin | 70.8 | 5,339 | 40 % | 43 % | 12 % | 23 % | 1/6 | pendiente |
-| 117 | 210701 | Lampa, Lampa, Puno | 70.7 | 12,613 | 57 % | 42 % | 16 % | 20 % | 2/6 | pendiente |
-| 118 | 040203 | Mariano Nicolas Valcarcel, Camana, Arequipa | 70.4 | 13,806 | 92 % | 39 % | 3 % | 32 % | 3/6 | pendiente |
-| 119 | 160504 | Emilio San Martin, Requena, Loreto | 70.3 | 5,697 | 83 % | 34 % | 6 % | 18 % | 0/6 | pendiente |
-| 120 | 020102 | Cochabamba, Huaraz, Ancash | 70.2 | 1,627 | 71 % | 45 % | 9 % | 23 % | 2/6 | pendiente |
+| 111 | 150802 | Ambar, Huaura, Lima | 71.7 | 2,468 | 58 % | 61 % | 8 % | 25 % | 2/6 | perfil publicado |
+| 112 | 210108 | Huata, Puno, Puno | 71.6 | 3,480 | 63 % | 38 % | 16 % | 24 % | 2/6 | perfil publicado |
+| 113 | 210706 | Palca, Lampa, Puno | 71.6 | 2,171 | 69 % | 39 % | 31 % | 22 % | 2/6 | perfil publicado |
+| 114 | 210113 | San Antonio, Puno, Puno | 71.4 | 1,240 | 63 % | 47 % | 22 % | 30 % | 2/6 | perfil publicado |
+| 115 | 150611 | Sumbilca, Huaral, Lima | 71.1 | 959 | 67 % | 63 % | 4 % | 21 % | 2/6 | perfil publicado |
+| 116 | 120135 | Santo Domingo De Acobamba, Huancayo, Junin | 70.8 | 5,339 | 40 % | 43 % | 12 % | 23 % | 1/6 | perfil publicado |
+| 117 | 210701 | Lampa, Lampa, Puno | 70.7 | 12,613 | 57 % | 42 % | 16 % | 20 % | 2/6 | perfil publicado |
+| 118 | 040203 | Mariano Nicolas Valcarcel, Camana, Arequipa | 70.4 | 13,806 | 92 % | 39 % | 3 % | 32 % | 3/6 | perfil publicado |
+| 119 | 160504 | Emilio San Martin, Requena, Loreto | 70.3 | 5,697 | 83 % | 34 % | 6 % | 18 % | 0/6 | perfil publicado |
+| 120 | 020102 | Cochabamba, Huaraz, Ancash | 70.2 | 1,627 | 71 % | 45 % | 9 % | 23 % | 2/6 | perfil publicado |
 | 121 | 210702 | Cabanilla, Lampa, Puno | 70.1 | 6,609 | 73 % | 43 % | 9 % | 21 % | 1/6 | pendiente |
 | 122 | 210310 | Usicayos, Carabaya, Puno | 70.0 | 7,253 | 44 % | 42 % | 37 % | 29 % | 0/6 | pendiente |
 | 123 | 100106 | Quisqui, Huanuco, Huanuco | 69.9 | 3,917 | 55 % | 35 % | 17 % | 22 % | 0/6 | pendiente |
@@ -349,6 +349,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 108 | 210504 | Santa Rosa, El Collao, Puno | 72.0 | 4,948 | 45 % | 41 % | 23 % | 25 % | 1/6 | perfil publicado |
 | 109 | 210212 | San Jose, Azangaro, Puno | 72.0 | 4,810 | 60 % | 39 % | 21 % | 25 % | 1/6 | perfil publicado |
 | 110 | 131102 | Lucma, Gran Chimu, La Libertad | 71.9 | 4,544 | 38 % | 46 % | 13 % | 29 % | 2/6 | perfil publicado |
+| 111 | 150802 | Ambar, Huaura, Lima | 71.7 | 2,468 | 58 % | 61 % | 8 % | 25 % | 2/6 | perfil publicado |
+| 112 | 210108 | Huata, Puno, Puno | 71.6 | 3,480 | 63 % | 38 % | 16 % | 24 % | 2/6 | perfil publicado |
+| 113 | 210706 | Palca, Lampa, Puno | 71.6 | 2,171 | 69 % | 39 % | 31 % | 22 % | 2/6 | perfil publicado |
+| 114 | 210113 | San Antonio, Puno, Puno | 71.4 | 1,240 | 63 % | 47 % | 22 % | 30 % | 2/6 | perfil publicado |
+| 115 | 150611 | Sumbilca, Huaral, Lima | 71.1 | 959 | 67 % | 63 % | 4 % | 21 % | 2/6 | perfil publicado |
+| 116 | 120135 | Santo Domingo De Acobamba, Huancayo, Junin | 70.8 | 5,339 | 40 % | 43 % | 12 % | 23 % | 1/6 | perfil publicado |
+| 117 | 210701 | Lampa, Lampa, Puno | 70.7 | 12,613 | 57 % | 42 % | 16 % | 20 % | 2/6 | perfil publicado |
+| 118 | 040203 | Mariano Nicolas Valcarcel, Camana, Arequipa | 70.4 | 13,806 | 92 % | 39 % | 3 % | 32 % | 3/6 | perfil publicado |
+| 119 | 160504 | Emilio San Martin, Requena, Loreto | 70.3 | 5,697 | 83 % | 34 % | 6 % | 18 % | 0/6 | perfil publicado |
+| 120 | 020102 | Cochabamba, Huaraz, Ancash | 70.2 | 1,627 | 71 % | 45 % | 9 % | 23 % | 2/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
