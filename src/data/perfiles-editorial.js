@@ -61,6 +61,84 @@ const correoIca = 'https://diariocorreo.pe/edicion/ica/'
 const elTiempo = 'https://eltiempo.pe/local/'
 
 export const perfiles = {
+  210309: {
+    nombre: 'San Gabán',
+    intro: 'San Gabán vive un duelo. La noche del 21 de diciembre de 2026 un huaico sepultó casas y vehículos en el sector Thiuni, un lugar que ya había sido golpeado en febrero.',
+    dato: ['54', 'fallecidos por el huaico, según el reporte preliminar del 23 de diciembre de 2026'],
+    hallazgos: [
+      ['La emergencia', 'El reporte de las 10:30 del 23 de diciembre contaba 54 fallecidos, 60 desaparecidos y 60 heridos. Son cifras preliminares y pueden cambiar.', ['Pachamama Radio · 23/12/2026', 'https://pachamamaradio.org/huaico-en-san-gaban-deja-54-fallecidos-y-60-desaparecidos-segun-coer-puno/']],
+      ['Servicios cortados', 'Se destruyeron 19 viviendas y quedaron dañados unos dos kilómetros de la Interoceánica. También se cortaron el agua, la luz y las comunicaciones.', ['Correo · 23/12/2026', 'https://diariocorreo.pe/edicion/puno/puno-huaico-en-san-gaban-deja-54-fallecidos-60-heridos-y-60-desaparecidos-noticia/']],
+      ['Ya había pasado en febrero', 'El huaico del 4 de febrero de 2026 afectó a unas 190 familias de Tunquini, Tiuni y Chacaneque.', ['Radio Onda Azul · 19/2/2026', oa + 'huaico-en-san-gaban-deja-graves-perdidas-agricolas-y-mas-de-190-familias-afectadas/']],
+      ['Una advertencia pública', 'Ese mismo mes el jefe regional de riesgos alertó que las quebradas podían activarse en minutos y nombró a San Gabán.', ['Radio Onda Azul · 25/2/2026', oa + 'alertan-que-quebradas-pueden-activarse-en-minutos-y-causar-graves-danos-en-diferentes-puntos-de-la-region-de-puno/']],
+      ['Un centro de salud insuficiente', 'Un representante local señaló que no tenía ambientes ni equipos para una emergencia así, y que el proyecto para mejorarlo quedó olvidado.', ['Radio Onda Azul · 23/12/2026', oa + 'huaico-en-san-gaban-evidencia-falta-de-preparacion-y-urgencia-de-mejorar-el-centro-de-salud/']],
+    ],
+    ideas: [['Primero, las familias', 'Búsqueda, identificación digna, techo, agua segura y apoyo en quechua.', 'Qué piden hoy las familias y qué falta en la zona.'], ['No reconstruir en el cauce', 'Estudio de la quebrada y un terreno seguro acordado con los vecinos.', 'Qué zonas pueden volver a sepultarse.'], ['Alerta en las quebradas', 'Vigías, sirena y radio, con poder para cerrar la carretera cuando llueve fuerte.', 'Qué avisos hubo el 21 de diciembre.'], ['Un centro de salud capaz', 'Retomar el proyecto con ambulancia, energía propia y personal permanente.', 'En qué estado está el expediente.'], ['Saber qué se hizo desde febrero', 'Un informe público de medidas, responsables y gastos.', 'Documentos de la región, el municipio y los ministerios.']],
+  },
+  210605: {
+    nombre: 'Pusi',
+    intro: 'Pusi es un distrito quechua junto al lago Titicaca. Su camino a Juliaca y un proyecto de riego compartido con Samán y Taraco siguen entre sus grandes pendientes.',
+    dato: ['5 089', 'personas que declararon haber aprendido a hablar en quechua · 2025'],
+    hallazgos: [
+      ['Una vía peligrosa', 'En junio de 2026 una madre murió y su esposo y su hijo quedaron graves en un choque camino a Pusi, en el sector Salinas.', ['Radio Onda Azul · 16/6/2026', oa + 'tragedia-en-la-via-a-pusi-madre-de-familia-pierde-la-vida-y-su-esposo-e-hijo-quedan-gravemente-heridos/']],
+      ['El camino por Coata', 'Ese mes las comunidades de Coata exigieron a la región plazos para la carretera que une ambos distritos.', ['Radio Onda Azul · 2/6/2026', oa + 'pobladores-de-coata-exigen-al-gobierno-regional-iniciar-construccion-del-puesto-de-salud-y-viabilizar-carretera-a-pusi/']],
+      ['Riego en espera', 'En enero de 2025 los pobladores pidieron el expediente técnico del riego Samán–Taraco–Pusi, de más de S/ 80 millones.', ['Radio Onda Azul · 23/1/2025', oa + 'pobladores-de-huancane-y-azangaro-piden-la-formulacion-del-expediente-del-proyecto-de-riego-saman-taraco-pusi/']],
+      ['Cushuro contra la anemia', 'En julio de 2025 se presentó Kumara, un proyecto que usa esta alga andina en comidas para la niñez.', ['Radio Onda Azul · 17/7/2025', oa + 'galeria-de-fotos-presentan-proyecto-kumara-para-contribuir-en-la-disminucion-de-la-anemia-infantil-en-el-distrito-de-pusi-huancane/']],
+      ['Pozos en las casas', '1 206 de 2 748 viviendas usan agua de pozo.', censo2025],
+    ],
+    ideas: [['Camino seguro', 'Bermas, señales y control de velocidad en Muni Grande.', 'Dónde y a qué hora ocurren los accidentes.'], ['Riego por etapas', 'Empezar por un tramo pequeño mientras avanza el proyecto grande.', 'Estado del expediente y derechos de agua.'], ['Evaluar Kumara', 'Medir la hemoglobina antes y después, y seguir solo si funciona.', 'Resultados del primer año.'], ['Pozos seguros', 'Análisis, tapa y cloro, sobre todo cerca del lago.', 'Calidad del agua de cada comunidad.'], banos],
+  },
+  210202: {
+    nombre: 'Achaya',
+    intro: 'El río Ramis parte en dos a Achaya, un distrito quechua y lechero de Azángaro. Falta un puente, y nueve de cada diez viviendas figuran sin red de agua ni pilón.',
+    dato: ['1 763', 'viviendas sin red de agua ni pilón, de un total de 1 920 · 2025'],
+    hallazgos: [
+      ['Una obra de agua observada', 'En febrero de 2025 la Contraloría halló partidas inconclusas pagadas al 100 % en una obra de S/ 9,3 millones para cinco comunidades.', ['Radio Onda Azul · 18/2/2025', oa + 'contraloria-alerta-sobre-deficiencias-en-obra-de-agua-potable-que-beneficiara-a-mas-de-9-mil-habitantes-en-azangaro/']],
+      ['Números que no calzan', 'Se anunció para más de 9 800 habitantes, pero el Censo 2025 contó 3 739 en todo el distrito.', censo2025],
+      ['El puente que falta', 'En noviembre de 2025 el alcalde pidió S/ 6 millones para un puente de 210 metros sobre el Ramis.', ['Radio Onda Azul · 9/11/2025', oa + 'alcalde-de-achaya-pide-financiamiento-para-construir-puente-carrozable-sobre-el-rio-ramis/']],
+      ['Ríos desbordados', 'En marzo de 2025 colapsaron viviendas y se perdieron cultivos en Chuquillano, Collana, Huayrapata y Licas.', ['Radio Onda Azul · 16/3/2025', oa + 'achaya-desborde-de-rios-pucara-y-azangaro-deja-familias-damnificadas-y-viviendas-colapsadas/']],
+      ['Apuesta por la leche', 'En diciembre de 2025 se lanzó un proyecto de S/ 6,4 millones para más de 900 productores.', ['Radio Onda Azul · 20/12/2025', oa + 'lanzan-proyecto-de-cadena-lactea-en-achaya-con-inversion-superior-a-s-6-4-millones/']],
+    ],
+    ideas: [['Probar la obra de agua', 'Visita casa por casa con vecinos para saber dónde sale agua.', 'Si las fallas se corrigieron.'], ['Cruce seguro del Ramis', 'Una solución temporal mientras se financia el puente.', 'Dónde cruza hoy la gente y con qué riesgo.'], ['Leche con cuentas públicas', 'Publicar compras, asistencia técnica y resultados por comunidad.', 'Avance del proyecto a un año.'], ['Preparar las crecidas', 'Aviso temprano, zonas altas para el ganado y limpieza del cauce.', 'Viviendas que siguen en riesgo.'], banos],
+  },
+  170203: {
+    nombre: 'Madre de Dios',
+    intro: 'El distrito de Madre de Dios, con capital en Boca Colorado, es tierra harakbut marcada por el oro. En Puerto Luz una escuela recupera su lengua y su arte.',
+    dato: ['2 299', 'viviendas sin red de agua ni pilón, de un total de 3 366 · 2025'],
+    hallazgos: [
+      ['El río Colorado cambió', 'Es uno de los tres tramos que concentran más del 80 % de las nuevas pozas detectadas en Madre de Dios, ligadas a la minería.', ['El Clip y Mongabay Latam · 14/9/2026', 'https://www.elclip.org/mineria-oro-madre-de-dios-agua-contaminada-pueblos-indigenas/']],
+      ['Comprar el agua', 'En toda la región, dos de cada tres comunidades indígenas deben comprar agua, según la misma investigación.', ['El Clip y Mongabay Latam · 14/9/2026', 'https://www.elclip.org/mineria-oro-madre-de-dios-agua-contaminada-pueblos-indigenas/']],
+      ['Territorio invadido', 'En febrero de 2025 la nación Harakbut denunció el avance de la minería ilegal en San José de Karene, Puerto Luz y otras comunidades.', ['Inforegión · 4/2/2025', inforegion + 'nacion-harakbut-alerta-el-avance-descontrolado-de-la-mineria-ilegal/']],
+      ['Una carretera rechazada', 'En octubre de 2025 cuatro comunidades nativas rechazaron la vía Boca Manu–Boca Colorado por falta de consulta.', ['Inforegión · 2/11/2025', inforegion + 'madre-de-dios-comunidades-nativas-rechazan-proyecto-de-carretera-boca-manu-boca-colorado/']],
+      ['Una escuela que teje', 'En Puerto Luz los estudiantes aprenden a hacer el machinue, atuendo tradicional harakbut.', ['Inforegión · 19/12/2025', inforegion + 'el-renacer-del-machinue-como-una-escuela-en-madre-de-dios-esta-sanando-la-identidad-harakbut/']],
+    ],
+    ideas: [['Agua limpia en cada comunidad', 'Fuentes sin mercurio, tratamiento local y análisis publicados.', 'Qué toma hoy cada familia y cuánto paga.'], ['Control de salud por mercurio', 'Pruebas a gestantes y niños, con resultados en su lengua y seguimiento.', 'Qué laboratorio y presupuesto existen.'], ['Consulta antes de la carretera', 'Ruta, impactos y alternativas explicados antes de decidir.', 'Qué quieren las comunidades y los centros poblados.'], ['Sostener la escuela de Puerto Luz', 'Pagar a los sabios que enseñan y abrir venta directa de artesanía.', 'Qué necesita la escuela.'], ['Trabajo fuera de la mina ilegal', 'Castaña, cacao, pesca y recuperación de suelos con pago justo.', 'Qué actividades ya sostienen familias.']],
+  },
+  160402: {
+    nombre: 'Pebas',
+    intro: 'En Pebas conviven comunidades bora, yagua y huitoto a orillas del Amazonas. El distrito volverá a votar en 2027 y su municipio enfrenta una investigación por corrupción.',
+    dato: ['4 364', 'menores de 15 años, de 11 307 habitantes · 2025'],
+    hallazgos: [
+      ['Elección repetida', 'El Jurado anuló los comicios de octubre de 2026. Pebas volverá a las urnas el 4 de julio de 2027.', ['La Región · 18/12/2026', laRegion + 'en-cinco-distritos-de-loreto-volveran-a-las-urnas-el-4-de-julio/']],
+      ['Dinero bajo investigación', 'La fiscalía investiga el presunto desvío de más de S/ 1,8 millones en dos obras. En octubre de 2026 se ordenó prisión preventiva; no hay sentencia.', ['La Región · 15/10/2026', laRegion + 'sala-penal-ordena-12-meses-de-prision-preventiva-para-alcaldesa-de-pebas/']],
+      ['Menos malaria', '481 casos hasta la semana 37 de 2026. En el mismo periodo de 2025 fueron 1 253.', geresa],
+      ['Robo de un bote escolar', 'En junio de 2026 hombres armados se llevaron una embarcación de transporte escolar. La policía la recuperó.', ['La Región · 25/6/2026', laRegion + 'recuperan-embarcacion-escolar-robada-en-el-rio-amazonas/']],
+      ['Chambira y maloca', 'En 2026 los artesanos se capacitaron en fibra de chambira. Un año antes, San José de Pirí anunció la inauguración de su maloca comunal.', ['La Región · 19/9/2026', laRegion + 'artesanos-de-pebas-fortalecen-sus-capacidades-en-el-manejo-de-la-fibra-de-chambira/']],
+    ],
+    ideas: [['Un municipio que rinde cuentas', 'Publicar cada pago y el estado de las dos obras hasta que haya nuevas autoridades.', 'Quién gobierna el distrito durante la transición.'], ['Viaje escolar seguro', 'Radio en cada bote, horarios comunicados y apoyo de la comisaría.', 'Rutas con más asaltos.'], promotores, ['Artesanía con precio justo', 'Venta conjunta y manejo de la chambira para que no se agote.', 'Cuántas artesanas participan y dónde venden.'], aguaPorLocalidad],
+  },
+  140308: {
+    nombre: 'Olmos',
+    intro: 'Olmos tiene un gran proyecto de riego para la agroexportación. Sin embargo, 8 793 de sus viviendas no cuentan con red pública de agua ni pilón.',
+    dato: ['7 442', 'viviendas que usan agua de pozo, de un total de 19 530 · 2025'],
+    hallazgos: [
+      ['Defensas a medio camino', 'En julio de 2026 la protección contra inundaciones del río Olmos tenía 27,31 % de avance y retrasos, con El Niño en camino.', ['Correo · 23/7/2026', 'https://diariocorreo.pe/edicion/lambayeque/lambayeque-siete-obras-contra-inundaciones-a-paso-lento-ante-alerta-por-el-nino-costero-noticia/']],
+      ['Goteras en salud', 'En marzo de 2026 la Contraloría encontró filtraciones en áreas sensibles del centro de salud, como la observación de emergencia.', ['El Huerequeque · 28/3/2026', 'https://elhuerequeque.com/noticias/contraloria-advierte-deficiencias-en-establecimientos-de-salud-de-lambayeque/']],
+      ['Dengue', 'En junio de 2026 se programó fumigar 4 676 viviendas. En muchas nadie abrió o la familia no aceptó.', ['Gobierno Regional de Lambayeque · 5/6/2026', 'https://www.gob.pe/institucion/regionlambayeque/noticias/1402098-se-intensifican-acciones-contra-el-dengue-con-fumigacion-de-mas-de-4-600-viviendas-en-olmos']],
+      ['Agua para la ciudad', 'En diciembre de 2024 se informó la mejora de tres pozos y un reservorio. Aun así, el Censo 2025 registró miles de viviendas sin red.', ['Congreso · 19/12/2024', 'https://comunicaciones.congreso.gob.pe/despacho-informa/congresista-aguinaga-verifica-rehabilitacion-de-pozos-y-reservorio-del-sistema-de-agua-potable-en-olmos/']],
+      ['Fuera de las aulas', '8 238 de 26 802 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Agua para la gente, no solo para el riego', 'Un plan por caserío, con fuente, costo y fecha.', 'Qué puede aportar el trasvase y qué permite la ley.'], ['Prepararse para El Niño', 'Refugios, rutas de salida y limpieza de cauces en los puntos sin defensa.', 'Avance actual de la obra.'], ['Techo seguro en el centro de salud', 'Reparar las filtraciones antes de las lluvias.', 'Qué se corrigió desde marzo.'], ['Dengue con vecinos', 'Tapar y lavar depósitos casa por casa, con promotores del barrio.', 'Por qué algunas familias no abren.'], ['Volver a estudiar', 'Horarios flexibles y cuidado infantil para jóvenes que trabajan en el campo.', 'Cuántos dejaron la escuela por trabajo.']],
+  },
   210214: {
     nombre: 'Santiago de Pupuja',
     intro: 'Santiago de Pupuja es un distrito quechua de Azángaro, en tierra de ceramistas. Casi un tercio de su gente tiene 60 años o más y la mayoría de viviendas no tiene red de agua ni pilón.',

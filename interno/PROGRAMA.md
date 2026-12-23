@@ -91,11 +91,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 60 | 210505 | Conduriri, El Collao, Puno | 76.8 | 3,818 | 52 % | 49 % | 28 % | 30 % | 6/6 | perfil publicado |
 | 61 | 200303 | El Carmen De La Frontera, Huancabamba, Piura | 76.7 | 12,837 | 37 % | 54 % | 21 % | 25 % | 6/6 | perfil publicado |
 | 62 | 211206 | Quiaca, Sandia, Puno | 76.4 | 2,032 | 58 % | 46 % | 11 % | 28 % | 5/6 | perfil publicado |
-| 63 | 210605 | Pusi, Huancane, Puno | 76.1 | 6,435 | 38 % | 50 % | 9 % | 24 % | 6/6 | pendiente |
-| 64 | 210202 | Achaya, Azangaro, Puno | 75.7 | 3,739 | 92 % | 48 % | 12 % | 28 % | 5/6 | pendiente |
-| 65 | 170203 | Madre De Dios, Manu, Madre De Dios | 75.6 | 10,499 | 68 % | 39 % | 11 % | 26 % | 5/6 | pendiente |
-| 66 | 160402 | Pebas, Mariscal Ramon Castilla, Loreto | 75.6 | 11,307 | 70 % | 37 % | 14 % | 20 % | 4/6 | pendiente |
-| 67 | 140308 | Olmos, Lambayeque, Lambayeque | 75.4 | 64,864 | 45 % | 41 % | 8 % | 31 % | 5/6 | pendiente |
+| 63 | 210605 | Pusi, Huancane, Puno | 76.1 | 6,435 | 38 % | 50 % | 9 % | 24 % | 6/6 | perfil publicado |
+| 64 | 210202 | Achaya, Azangaro, Puno | 75.7 | 3,739 | 92 % | 48 % | 12 % | 28 % | 5/6 | perfil publicado |
+| 65 | 170203 | Madre De Dios, Manu, Madre De Dios | 75.6 | 10,499 | 68 % | 39 % | 11 % | 26 % | 5/6 | perfil publicado |
+| 66 | 160402 | Pebas, Mariscal Ramon Castilla, Loreto | 75.6 | 11,307 | 70 % | 37 % | 14 % | 20 % | 4/6 | perfil publicado |
+| 67 | 140308 | Olmos, Lambayeque, Lambayeque | 75.4 | 64,864 | 45 % | 41 % | 8 % | 31 % | 5/6 | perfil publicado |
 | 68 | 060202 | Cachachi, Cajabamba, Cajamarca | 75.4 | 26,580 | 23 % | 34 % | 19 % | 29 % | 4/6 | pendiente |
 | 69 | 210608 | Vilque Chico, Huancane, Puno | 75.1 | 8,152 | 35 % | 49 % | 11 % | 24 % | 6/6 | pendiente |
 | 70 | 160206 | Lagunas, Alto Amazonas, Loreto | 75.0 | 14,042 | 85 % | 36 % | 16 % | 21 % | 3/6 | pendiente |
@@ -196,6 +196,12 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 60 | 210505 | Conduriri, El Collao, Puno | 76.8 | 3,818 | 52 % | 49 % | 28 % | 30 % | 6/6 | perfil publicado |
 | 61 | 200303 | El Carmen De La Frontera, Huancabamba, Piura | 76.7 | 12,837 | 37 % | 54 % | 21 % | 25 % | 6/6 | perfil publicado |
 | 62 | 211206 | Quiaca, Sandia, Puno | 76.4 | 2,032 | 58 % | 46 % | 11 % | 28 % | 5/6 | perfil publicado |
+| 63 | 210605 | Pusi, Huancane, Puno | 76.1 | 6,435 | 38 % | 50 % | 9 % | 24 % | 6/6 | perfil publicado |
+| 64 | 210202 | Achaya, Azangaro, Puno | 75.7 | 3,739 | 92 % | 48 % | 12 % | 28 % | 5/6 | perfil publicado |
+| 65 | 170203 | Madre De Dios, Manu, Madre De Dios | 75.6 | 10,499 | 68 % | 39 % | 11 % | 26 % | 5/6 | perfil publicado |
+| 66 | 160402 | Pebas, Mariscal Ramon Castilla, Loreto | 75.6 | 11,307 | 70 % | 37 % | 14 % | 20 % | 4/6 | perfil publicado |
+| 67 | 140308 | Olmos, Lambayeque, Lambayeque | 75.4 | 64,864 | 45 % | 41 % | 8 % | 31 % | 5/6 | perfil publicado |
+| 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |
