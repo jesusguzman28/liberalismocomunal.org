@@ -194,16 +194,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 158 | 250202 | Sepahua, Atalaya, Ucayali | 67.9 | 9,253 | 50 % | 18 % | 32 % | 26 % | 1/6 | perfil publicado |
 | 159 | 021102 | Cochapeti, Huarmey, Ancash | 67.9 | 742 | 55 % | 50 % | 15 % | 25 % | 1/6 | perfil publicado |
 | 160 | 160603 | Padre Marquez, Ucayali, Loreto | 67.8 | 5,065 | 49 % | 22 % | 27 % | 23 % | 1/6 | perfil publicado |
-| 161 | 160802 | Rosa Panduro, Putumayo, Loreto | 67.8 | 478 | 100 % | 38 % | 41 % | 28 % | 1/6 | pendiente |
-| 162 | 080803 | Coporaque, Espinar, Cusco | 67.8 | 9,639 | 42 % | 32 % | 28 % | 22 % | 0/6 | pendiente |
-| 163 | 170102 | Inambari, Tambopata, Madre De Dios | 67.8 | 25,223 | 74 % | 15 % | 5 % | 28 % | 2/6 | pendiente |
-| 164 | 130503 | Carabamba, Julcan, La Libertad | 67.8 | 7,040 | 17 % | 49 % | 11 % | 30 % | 0/6 | pendiente |
-| 165 | 130602 | Agallpampa, Otuzco, La Libertad | 67.7 | 10,097 | 36 % | 37 % | 9 % | 28 % | 0/6 | pendiente |
-| 166 | 060304 | Huasmin, Celendin, Cajamarca | 67.7 | 10,837 | 23 % | 41 % | 10 % | 26 % | 0/6 | pendiente |
-| 167 | 210110 | Paucarcolla, Puno, Puno | 67.6 | 5,028 | 48 % | 55 % | 8 % | 25 % | 0/6 | pendiente |
-| 168 | 130807 | Ongon, Pataz, La Libertad | 67.4 | 1,130 | 79 % | 35 % | 8 % | 24 % | 1/6 | pendiente |
-| 169 | 100104 | Churubamba, Huanuco, Huanuco | 67.2 | 19,150 | 57 % | 17 % | 8 % | 30 % | 1/6 | pendiente |
-| 170 | 210215 | Tirapata, Azangaro, Puno | 67.1 | 2,847 | 57 % | 47 % | 15 % | 24 % | 0/6 | pendiente |
+| 161 | 160802 | Rosa Panduro, Putumayo, Loreto | 67.8 | 478 | 100 % | 38 % | 41 % | 28 % | 1/6 | perfil publicado |
+| 162 | 080803 | Coporaque, Espinar, Cusco | 67.8 | 9,639 | 42 % | 32 % | 28 % | 22 % | 0/6 | perfil publicado |
+| 163 | 170102 | Inambari, Tambopata, Madre De Dios | 67.8 | 25,223 | 74 % | 15 % | 5 % | 28 % | 2/6 | perfil publicado |
+| 164 | 130503 | Carabamba, Julcan, La Libertad | 67.8 | 7,040 | 17 % | 49 % | 11 % | 30 % | 0/6 | perfil publicado |
+| 165 | 130602 | Agallpampa, Otuzco, La Libertad | 67.7 | 10,097 | 36 % | 37 % | 9 % | 28 % | 0/6 | perfil publicado |
+| 166 | 060304 | Huasmin, Celendin, Cajamarca | 67.7 | 10,837 | 23 % | 41 % | 10 % | 26 % | 0/6 | perfil publicado |
+| 167 | 210110 | Paucarcolla, Puno, Puno | 67.6 | 5,028 | 48 % | 55 % | 8 % | 25 % | 0/6 | perfil publicado |
+| 168 | 130807 | Ongon, Pataz, La Libertad | 67.4 | 1,130 | 79 % | 35 % | 8 % | 24 % | 1/6 | perfil publicado |
+| 169 | 100104 | Churubamba, Huanuco, Huanuco | 67.2 | 19,150 | 57 % | 17 % | 8 % | 30 % | 1/6 | perfil publicado |
+| 170 | 210215 | Tirapata, Azangaro, Puno | 67.1 | 2,847 | 57 % | 47 % | 15 % | 24 % | 0/6 | perfil publicado |
 | 171 | 151009 | Chocos, Yauyos, Lima | 67.1 | 730 | 63 % | 46 % | 12 % | 22 % | 1/6 | pendiente |
 | 172 | 040514 | San Antonio De Chuca, Caylloma, Arequipa | 66.7 | 1,700 | 59 % | 36 % | 10 % | 25 % | 0/6 | pendiente |
 | 173 | 160511 | Yaquerana, Requena, Loreto | 66.6 | 2,614 | 85 % | 12 % | 73 % | 24 % | 0/6 | pendiente |
@@ -399,6 +399,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 158 | 250202 | Sepahua, Atalaya, Ucayali | 67.9 | 9,253 | 50 % | 18 % | 32 % | 26 % | 1/6 | perfil publicado |
 | 159 | 021102 | Cochapeti, Huarmey, Ancash | 67.9 | 742 | 55 % | 50 % | 15 % | 25 % | 1/6 | perfil publicado |
 | 160 | 160603 | Padre Marquez, Ucayali, Loreto | 67.8 | 5,065 | 49 % | 22 % | 27 % | 23 % | 1/6 | perfil publicado |
+| 161 | 160802 | Rosa Panduro, Putumayo, Loreto | 67.8 | 478 | 100 % | 38 % | 41 % | 28 % | 1/6 | perfil publicado |
+| 162 | 080803 | Coporaque, Espinar, Cusco | 67.8 | 9,639 | 42 % | 32 % | 28 % | 22 % | 0/6 | perfil publicado |
+| 163 | 170102 | Inambari, Tambopata, Madre De Dios | 67.8 | 25,223 | 74 % | 15 % | 5 % | 28 % | 2/6 | perfil publicado |
+| 164 | 130503 | Carabamba, Julcan, La Libertad | 67.8 | 7,040 | 17 % | 49 % | 11 % | 30 % | 0/6 | perfil publicado |
+| 165 | 130602 | Agallpampa, Otuzco, La Libertad | 67.7 | 10,097 | 36 % | 37 % | 9 % | 28 % | 0/6 | perfil publicado |
+| 166 | 060304 | Huasmin, Celendin, Cajamarca | 67.7 | 10,837 | 23 % | 41 % | 10 % | 26 % | 0/6 | perfil publicado |
+| 167 | 210110 | Paucarcolla, Puno, Puno | 67.6 | 5,028 | 48 % | 55 % | 8 % | 25 % | 0/6 | perfil publicado |
+| 168 | 130807 | Ongon, Pataz, La Libertad | 67.4 | 1,130 | 79 % | 35 % | 8 % | 24 % | 1/6 | perfil publicado |
+| 169 | 100104 | Churubamba, Huanuco, Huanuco | 67.2 | 19,150 | 57 % | 17 % | 8 % | 30 % | 1/6 | perfil publicado |
+| 170 | 210215 | Tirapata, Azangaro, Puno | 67.1 | 2,847 | 57 % | 47 % | 15 % | 24 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |

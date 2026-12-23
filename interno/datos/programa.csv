@@ -159,16 +159,16 @@ puesto,ubigeo,departamento,provincia,distrito,puntaje,poblacion,agua,desague,luz
 158,250202,Ucayali,Atalaya,Sepahua,67.9,9253,50.4,18.3,31.6,68.8,3.2,26.1,60.9,78.8,1,perfil publicado
 159,021102,Ancash,Huarmey,Cochapeti,67.9,742,55.5,50.4,15.2,91.3,1.8,24.8,67.6,65.5,1,perfil publicado
 160,160603,Loreto,Ucayali,Padre Marquez,67.8,5065,48.8,22.2,26.7,89.3,3.6,22.8,89.6,60.1,1,perfil publicado
-161,160802,Loreto,Putumayo,Rosa Panduro,67.8,478,100.0,37.5,41.4,91.4,1.7,28.1,43.8,62.5,1,pendiente
-162,080803,Cusco,Espinar,Coporaque,67.8,9639,41.9,32.1,28.3,18.4,4.0,22.2,82.1,85.5,0,pendiente
-163,170102,Madre De Dios,Tambopata,Inambari,67.8,25223,73.9,15.3,5.3,21.4,8.1,27.8,54.2,42.6,2,pendiente
-164,130503,La Libertad,Julcan,Carabamba,67.8,7040,16.8,48.9,11.0,93.6,1.5,29.9,82.5,62.4,0,pendiente
-165,130602,La Libertad,Otuzco,Agallpampa,67.7,10097,36.1,37.3,9.4,94.1,1.1,28.5,84.6,39.2,0,pendiente
-166,060304,Cajamarca,Celendin,Huasmin,67.7,10837,23.2,41.5,10.0,94.4,1.4,26.1,94.4,61.1,0,pendiente
-167,210110,Puno,Puno,Paucarcolla,67.6,5028,48.1,54.8,8.0,29.4,3.6,24.7,84.0,58.6,0,pendiente
-168,130807,La Libertad,Pataz,Ongon,67.4,1130,79.1,35.5,7.7,91.1,1.2,24.1,83.5,87.2,1,pendiente
-169,100104,Huanuco,Huanuco,Churubamba,67.2,19150,56.7,17.4,7.7,86.6,1.3,29.9,72.9,63.2,1,pendiente
-170,210215,Puno,Azangaro,Tirapata,67.1,2847,56.7,47.5,14.9,4.9,2.4,24.0,82.1,65.5,0,pendiente
+161,160802,Loreto,Putumayo,Rosa Panduro,67.8,478,100.0,37.5,41.4,91.4,1.7,28.1,43.8,62.5,1,perfil publicado
+162,080803,Cusco,Espinar,Coporaque,67.8,9639,41.9,32.1,28.3,18.4,4.0,22.2,82.1,85.5,0,perfil publicado
+163,170102,Madre De Dios,Tambopata,Inambari,67.8,25223,73.9,15.3,5.3,21.4,8.1,27.8,54.2,42.6,2,perfil publicado
+164,130503,La Libertad,Julcan,Carabamba,67.8,7040,16.8,48.9,11.0,93.6,1.5,29.9,82.5,62.4,0,perfil publicado
+165,130602,La Libertad,Otuzco,Agallpampa,67.7,10097,36.1,37.3,9.4,94.1,1.1,28.5,84.6,39.2,0,perfil publicado
+166,060304,Cajamarca,Celendin,Huasmin,67.7,10837,23.2,41.5,10.0,94.4,1.4,26.1,94.4,61.1,0,perfil publicado
+167,210110,Puno,Puno,Paucarcolla,67.6,5028,48.1,54.8,8.0,29.4,3.6,24.7,84.0,58.6,0,perfil publicado
+168,130807,La Libertad,Pataz,Ongon,67.4,1130,79.1,35.5,7.7,91.1,1.2,24.1,83.5,87.2,1,perfil publicado
+169,100104,Huanuco,Huanuco,Churubamba,67.2,19150,56.7,17.4,7.7,86.6,1.3,29.9,72.9,63.2,1,perfil publicado
+170,210215,Puno,Azangaro,Tirapata,67.1,2847,56.7,47.5,14.9,4.9,2.4,24.0,82.1,65.5,0,perfil publicado
 171,151009,Lima,Yauyos,Chocos,67.1,730,63.4,46.2,11.9,83.6,3.4,21.9,68.4,54.7,1,pendiente
 172,040514,Arequipa,Caylloma,San Antonio De Chuca,66.7,1700,58.8,35.5,9.8,71.6,5.2,24.9,62.7,62.6,0,pendiente
 173,160511,Loreto,Requena,Yaquerana,66.6,2614,85.1,12.0,73.0,97.5,1.1,24.3,81.9,96.5,0,pendiente
