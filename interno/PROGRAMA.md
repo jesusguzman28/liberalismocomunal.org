@@ -214,16 +214,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 178 | 040111 | Mollebaya, Arequipa, Arequipa | 66.3 | 8,219 | 86 % | 41 % | 6 % | 18 % | 0/6 | perfil publicado |
 | 179 | 200204 | Lagunas, Ayabaca, Piura | 66.3 | 5,101 | 33 % | 71 % | 12 % | 23 % | 0/6 | perfil publicado |
 | 180 | 100113 | San Pablo De Pillao, Huanuco, Huanuco | 66.2 | 9,563 | 30 % | 41 % | 8 % | 30 % | 0/6 | perfil publicado |
-| 181 | 210111 | Pichacani, Puno, Puno | 66.2 | 5,604 | 42 % | 43 % | 18 % | 19 % | 0/6 | pendiente |
-| 182 | 040125 | Vitor, Arequipa, Arequipa | 66.1 | 6,262 | 49 % | 40 % | 16 % | 19 % | 0/6 | pendiente |
-| 183 | 040406 | Choco, Castilla, Arequipa | 66.0 | 1,439 | 52 % | 36 % | 7 % | 27 % | 0/6 | pendiente |
-| 184 | 060104 | Cospan, Cajamarca, Cajamarca | 65.9 | 6,543 | 16 % | 44 % | 15 % | 26 % | 0/6 | pendiente |
-| 185 | 080507 | Quehue, Canas, Cusco | 65.7 | 2,549 | 44 % | 48 % | 22 % | 24 % | 0/6 | pendiente |
-| 186 | 040511 | Lluta, Caylloma, Arequipa | 65.7 | 1,103 | 68 % | 50 % | 11 % | 15 % | 0/6 | pendiente |
-| 187 | 210807 | Orurillo, Melgar, Puno | 65.6 | 8,760 | 52 % | 45 % | 11 % | 21 % | 0/6 | pendiente |
-| 188 | 200110 | La Union, Piura, Piura | 65.6 | 48,307 | 31 % | 45 % | 8 % | 23 % | 1/6 | pendiente |
-| 189 | 230407 | Tarucachi, Tarata, Tacna | 65.4 | 366 | 70 % | 50 % | 24 % | 15 % | 1/6 | pendiente |
-| 190 | 140302 | Chochope, Lambayeque, Lambayeque | 65.4 | 1,920 | 91 % | 32 % | 9 % | 25 % | 0/6 | pendiente |
+| 181 | 210111 | Pichacani, Puno, Puno | 66.2 | 5,604 | 42 % | 43 % | 18 % | 19 % | 0/6 | perfil publicado |
+| 182 | 040125 | Vitor, Arequipa, Arequipa | 66.1 | 6,262 | 49 % | 40 % | 16 % | 19 % | 0/6 | perfil publicado |
+| 183 | 040406 | Choco, Castilla, Arequipa | 66.0 | 1,439 | 52 % | 36 % | 7 % | 27 % | 0/6 | perfil publicado |
+| 184 | 060104 | Cospan, Cajamarca, Cajamarca | 65.9 | 6,543 | 16 % | 44 % | 15 % | 26 % | 0/6 | perfil publicado |
+| 185 | 080507 | Quehue, Canas, Cusco | 65.7 | 2,549 | 44 % | 48 % | 22 % | 24 % | 0/6 | perfil publicado |
+| 186 | 040511 | Lluta, Caylloma, Arequipa | 65.7 | 1,103 | 68 % | 50 % | 11 % | 15 % | 0/6 | perfil publicado |
+| 187 | 210807 | Orurillo, Melgar, Puno | 65.6 | 8,760 | 52 % | 45 % | 11 % | 21 % | 0/6 | perfil publicado |
+| 188 | 200110 | La Union, Piura, Piura | 65.6 | 48,307 | 31 % | 45 % | 8 % | 23 % | 1/6 | perfil publicado |
+| 189 | 230407 | Tarucachi, Tarata, Tacna | 65.4 | 366 | 70 % | 50 % | 24 % | 15 % | 1/6 | perfil publicado |
+| 190 | 140302 | Chochope, Lambayeque, Lambayeque | 65.4 | 1,920 | 91 % | 32 % | 9 % | 25 % | 0/6 | perfil publicado |
 | 191 | 160301 | Nauta, Loreto, Loreto | 65.4 | 36,619 | 78 % | 24 % | 11 % | 20 % | 1/6 | pendiente |
 | 192 | 040516 | Tapay, Caylloma, Arequipa | 65.3 | 1,128 | 49 % | 43 % | 14 % | 19 % | 0/6 | pendiente |
 | 193 | 211207 | San Juan Del Oro, Sandia, Puno | 65.2 | 3,962 | 56 % | 21 % | 19 % | 22 % | 0/6 | pendiente |
@@ -419,6 +419,16 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 178 | 040111 | Mollebaya, Arequipa, Arequipa | 66.3 | 8,219 | 86 % | 41 % | 6 % | 18 % | 0/6 | perfil publicado |
 | 179 | 200204 | Lagunas, Ayabaca, Piura | 66.3 | 5,101 | 33 % | 71 % | 12 % | 23 % | 0/6 | perfil publicado |
 | 180 | 100113 | San Pablo De Pillao, Huanuco, Huanuco | 66.2 | 9,563 | 30 % | 41 % | 8 % | 30 % | 0/6 | perfil publicado |
+| 181 | 210111 | Pichacani, Puno, Puno | 66.2 | 5,604 | 42 % | 43 % | 18 % | 19 % | 0/6 | perfil publicado |
+| 182 | 040125 | Vitor, Arequipa, Arequipa | 66.1 | 6,262 | 49 % | 40 % | 16 % | 19 % | 0/6 | perfil publicado |
+| 183 | 040406 | Choco, Castilla, Arequipa | 66.0 | 1,439 | 52 % | 36 % | 7 % | 27 % | 0/6 | perfil publicado |
+| 184 | 060104 | Cospan, Cajamarca, Cajamarca | 65.9 | 6,543 | 16 % | 44 % | 15 % | 26 % | 0/6 | perfil publicado |
+| 185 | 080507 | Quehue, Canas, Cusco | 65.7 | 2,549 | 44 % | 48 % | 22 % | 24 % | 0/6 | perfil publicado |
+| 186 | 040511 | Lluta, Caylloma, Arequipa | 65.7 | 1,103 | 68 % | 50 % | 11 % | 15 % | 0/6 | perfil publicado |
+| 187 | 210807 | Orurillo, Melgar, Puno | 65.6 | 8,760 | 52 % | 45 % | 11 % | 21 % | 0/6 | perfil publicado |
+| 188 | 200110 | La Union, Piura, Piura | 65.6 | 48,307 | 31 % | 45 % | 8 % | 23 % | 1/6 | perfil publicado |
+| 189 | 230407 | Tarucachi, Tarata, Tacna | 65.4 | 366 | 70 % | 50 % | 24 % | 15 % | 1/6 | perfil publicado |
+| 190 | 140302 | Chochope, Lambayeque, Lambayeque | 65.4 | 1,920 | 91 % | 32 % | 9 % | 25 % | 0/6 | perfil publicado |
 | 267 | 210309 | San Gaban, Carabaya, Puno | 61.8 | 4,012 | 39 % | 29 % | 24 % | 22 % | 0/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
