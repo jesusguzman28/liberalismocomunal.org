@@ -61,11 +61,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 30 | 210103 | Amantani, Puno, Puno | 81.4 | 3,387 | 84 % | 47 % | 5 % | 35 % | 6/6 | perfil publicado |
 | 31 | 160205 | Jeberos, Alto Amazonas, Loreto | 81.2 | 5,290 | 97 % | 42 % | 31 % | 26 % | 6/6 | perfil publicado |
 | 32 | 210107 | Coata, Puno, Puno | 81.2 | 8,468 | 78 % | 50 % | 16 % | 24 % | 6/6 | perfil publicado |
-| 33 | 130504 | Huaso, Julcan, La Libertad | 81.1 | 5,661 | 50 % | 58 % | 21 % | 30 % | 6/6 | pendiente |
-| 34 | 250201 | Raymondi, Atalaya, Ucayali | 81.1 | 37,583 | 57 % | 24 % | 31 % | 30 % | 6/6 | pendiente |
-| 35 | 160211 | Teniente Cesar Lopez Rojas, Alto Amazonas, Loreto | 80.8 | 6,601 | 70 % | 40 % | 19 % | 27 % | 6/6 | pendiente |
-| 36 | 210607 | Taraco, Huancane, Puno | 80.4 | 12,672 | 92 % | 55 % | 7 % | 20 % | 6/6 | pendiente |
-| 37 | 160803 | Teniente Manuel Clavero, Putumayo, Loreto | 80.3 | 2,578 | 88 % | 38 % | 49 % | 25 % | 6/6 | pendiente |
+| 33 | 130504 | Huaso, Julcan, La Libertad | 81.1 | 5,661 | 50 % | 58 % | 21 % | 30 % | 6/6 | perfil publicado |
+| 34 | 250201 | Raymondi, Atalaya, Ucayali | 81.1 | 37,583 | 57 % | 24 % | 31 % | 30 % | 6/6 | perfil publicado |
+| 35 | 160211 | Teniente Cesar Lopez Rojas, Alto Amazonas, Loreto | 80.8 | 6,601 | 70 % | 40 % | 19 % | 27 % | 6/6 | perfil publicado |
+| 36 | 210607 | Taraco, Huancane, Puno | 80.4 | 12,672 | 92 % | 55 % | 7 % | 20 % | 6/6 | perfil publicado |
+| 37 | 160803 | Teniente Manuel Clavero, Putumayo, Loreto | 80.3 | 2,578 | 88 % | 38 % | 49 % | 25 % | 6/6 | perfil publicado |
 | 38 | 190306 | Puerto Bermudez, Oxapampa, Pasco | 80.2 | 22,157 | 62 % | 24 % | 32 % | 28 % | 6/6 | pendiente |
 | 39 | 100801 | Panao, Pachitea, Huanuco | 80.0 | 20,069 | 55 % | 47 % | 9 % | 30 % | 6/6 | pendiente |
 | 40 | 250104 | Masisea, Coronel Portillo, Ucayali | 80.0 | 13,694 | 61 % | 28 % | 23 % | 23 % | 6/6 | pendiente |
@@ -166,6 +166,11 @@ Puno 33 · Loreto 25 · Ucayali 6 · Piura 6 · Huanuco 6 · Lambayeque 4 · La 
 | 30 | 210103 | Amantani, Puno, Puno | 81.4 | 3,387 | 84 % | 47 % | 5 % | 35 % | 6/6 | perfil publicado |
 | 31 | 160205 | Jeberos, Alto Amazonas, Loreto | 81.2 | 5,290 | 97 % | 42 % | 31 % | 26 % | 6/6 | perfil publicado |
 | 32 | 210107 | Coata, Puno, Puno | 81.2 | 8,468 | 78 % | 50 % | 16 % | 24 % | 6/6 | perfil publicado |
+| 33 | 130504 | Huaso, Julcan, La Libertad | 81.1 | 5,661 | 50 % | 58 % | 21 % | 30 % | 6/6 | perfil publicado |
+| 34 | 250201 | Raymondi, Atalaya, Ucayali | 81.1 | 37,583 | 57 % | 24 % | 31 % | 30 % | 6/6 | perfil publicado |
+| 35 | 160211 | Teniente Cesar Lopez Rojas, Alto Amazonas, Loreto | 80.8 | 6,601 | 70 % | 40 % | 19 % | 27 % | 6/6 | perfil publicado |
+| 36 | 210607 | Taraco, Huancane, Puno | 80.4 | 12,672 | 92 % | 55 % | 7 % | 20 % | 6/6 | perfil publicado |
+| 37 | 160803 | Teniente Manuel Clavero, Putumayo, Loreto | 80.3 | 2,578 | 88 % | 38 % | 49 % | 25 % | 6/6 | perfil publicado |
 | 1031 | 050702 | Chumpi, Parinacochas, Ayacucho | 39.7 | 1,998 | 15 % | 25 % | 5 % | 19 % | 0/6 | en investigación |
 | 1098 | 050706 | Puyusca, Parinacochas, Ayacucho | 38.3 | 2,368 | 13 % | 24 % | 7 % | 17 % | 0/6 | publicado |
 | 1359 | 050804 | Lampa, Paucar Del Sara Sara, Ayacucho | 32.6 | 2,415 | 8 % | 25 % | 3 % | 16 % | 0/6 | publicado |

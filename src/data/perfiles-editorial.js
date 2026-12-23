@@ -43,7 +43,76 @@ const oa = 'https://radioondaazul.com/'
 const diresaAmantani = ['DIRESA Puno · informe de febrero de 2025', 'https://sinia.minam.gob.pe/documentos/informe-vigilancia-calidad-agua-las-localidades-ayari-ocuviri-llalli']
 const shiwilu = ['Ministerio de Cultura · Pueblo shiwilu', 'https://bdpi.cultura.gob.pe/pueblos/shiwilu']
 
+const macronorte = 'https://macronorte.pe/2026/'
+const laRegion = 'https://diariolaregion.com/'
+
 export const perfiles = {
+  130504: {
+    nombre: 'Huaso',
+    intro: 'Huaso es un distrito andino y campesino de Julcán. La Contraloría halló en 2026 fallas en tres puentes y falta de preparación ante desastres. En enero de 2027 entra una nueva gestión municipal.',
+    dato: ['384', 'viviendas sin energía eléctrica, de un total de 1 843 · 2025'],
+    hallazgos: [
+      ['Dos puentes observados', 'Jaulabamba y Paibal costaron cerca de S/ 2 millones. Se reportaron terminados, pero el 29 de enero de 2026 aún faltaban trabajos.', ['Contraloría · 26/2/2026', 'https://www.gob.pe/institucion/contraloria/noticias/1359142-renovacion-de-dos-puentes-en-julcan-registra-deficiencias-y-suspensiones-con-inconsistencias']],
+      ['Un tercer puente con grietas', 'En octubre de 2026 la Contraloría vio grietas y concreto desprendido en el puente de Pampa Baja, camino a Huaynas.', ['Macronorte · 9/12/2026', macronorte + '12/09/contraloria-advierte-deficiencias-constructivas-en-puente-ejecutado-por-el-municipio-de-huaso/']],
+      ['Sin plan ante emergencias', 'Al 17 de septiembre de 2026 la municipalidad no tenía plan de respuesta ante desastres.', ['Macronorte · 18/10/2026', macronorte + '10/18/contraloria-municipio-distrital-de-huaso-no-cuenta-con-plan-de-gestion-reactiva-ante-desastres/']],
+      ['Dinero sin usar', 'Hasta mediados de octubre de 2026 se había ejecutado el 30,9 % de los S/ 5,6 millones para proyectos.', ['Macronorte, con datos del MEF · 14/10/2026', macronorte + '10/14/julcan-municipio-de-huaso-es-la-peor-en-ejecucion-presupuestal-en-lo-que-va-del-2026/']],
+      ['Una presa que no termina', 'En 2020 las rondas de Cerro Grande pedían revisar la presa La Huacatina, inconclusa tras 20 años. No hallamos su estado actual.', ['La República · 23/9/2020', 'https://larepublica.pe/sociedad/2020/09/23/la-libertad-obra-de-megaproyecto-de-irrigacion-esta-paralizada-lrnd']],
+    ],
+    ideas: [['Entrega pública de la gestión', 'Que la nueva municipalidad publique en enero sus obras, saldos y observaciones de control.', 'Qué recibe de la gestión que termina.'], ['Revisar los tres puentes', 'Visita técnica con las rondas y reparación a cargo del contratista cuando corresponda.', 'Si son seguros en la temporada de lluvias.'], ['Plan sencillo ante emergencias', 'Rutas, almacén y responsables por caserío, preparado con las rondas.', 'Qué caseríos quedan aislados.'], aguaPorLocalidad, ['La verdad sobre la presa', 'Reunir expediente, dinero gastado y obra faltante antes de prometer más.', 'Cuánta agua y tierra regaría de verdad.']],
+  },
+  250201: {
+    nombre: 'Raymondi',
+    intro: 'Raymondi reúne a la ciudad de Atalaya y a decenas de comunidades asháninkas, ashéninkas y yines. Las del Gran Pajonal, lejos de la capital, piden ser distrito.',
+    dato: ['2 949', 'viviendas sin energía eléctrica, de un total de 9 552 · 2025'],
+    hallazgos: [
+      ['Gran Pajonal quiere ser distrito', 'En agosto de 2026 la Defensoría reunió al INEI con Oventeni y otras organizaciones para avanzar en el pedido.', ['Defensoría del Pueblo · Nota 476, 19/8/2026', 'https://www.defensoria.gob.pe/wp-content/uploads/2026/08/NP-476-2026.pdf']],
+      ['Un hospital intercultural', 'El Hospital de Atalaya se inauguró en junio de 2023 con 32 camas, para unas 60 000 personas de cuatro distritos. No hallamos una evaluación reciente.', ['El Peruano · 21/6/2023', 'https://www.elperuano.pe/noticia/215892-inauguran-el-primer-hospital-intercultural']],
+      ['Cacao que cuida el bosque', 'En Santa Clara de Raimondi, 35 familias producen chocolate y cacao en polvo y conservan más de 8 200 hectáreas.', ['Programa Bosques · 15/6/2026', 'https://www.gob.pe/institucion/bosques/noticias/1406472-atalaya-comunidades-nativas-presentan-resultados-de-produccion-sostenible-de-cacao-y-conservacion-de-mas-de-15-mil-hectareas-de-bosques']],
+      ['Turismo en Sapani', 'La comunidad asháninka abrió en abril de 2026 una ruta de 3,7 kilómetros que beneficia a 65 familias.', ['Inforegión · 10/4/2026', 'https://inforegion.pe/ucayali-atalaya-inaugura-ruta-turistica-liderada-por-la-comunidad-ashaninka-sapani/']],
+      ['Muchos fuera de la escuela', '5 883 de 19 450 personas de 3 a 24 años no asisten a un centro educativo.', censo2025],
+    ],
+    ideas: [['Servicios en Oventeni desde ahora', 'Una oficina municipal y presupuesto propio para el Gran Pajonal, sin esperar la ley.', 'Qué trámites obligan hoy a viajar hasta Atalaya.'], aguaPorLocalidad, ['Preguntar por el hospital', 'Encuesta a pacientes en su lengua: trato, intérpretes, traslado y medicinas.', 'Cuánto personal habla asháninka, ashéninka o yine.'], ['Vender juntos', 'Unir el cacao y el turismo de varias comunidades con una sola marca y cuentas claras.', 'Quién compra, a qué precio y cuánto queda en cada familia.'], ['Escuela cerca', 'Residencias, transporte por río y maestros bilingües donde falta secundaria.', 'En qué edad y comunidades se deja de estudiar.']],
+  },
+  160211: {
+    nombre: 'Teniente César López Rojas',
+    intro: 'El río Huallaga se ha llevado parte de Shucushyacu, la capital del distrito, y dos veces su plaza. Cualquier obra debe empezar por una pregunta: dónde es seguro vivir.',
+    dato: ['1 205', 'viviendas sin red de agua ni pilón, de un total de 1 719 · 2025'],
+    hallazgos: [
+      ['El río se llevó la plaza', 'En septiembre de 2020 más de la mitad de la plaza cayó al Huallaga. La anterior ya había desaparecido.', ['Diario La Región · 10/9/2020', laRegion + 'barranco-destruye-plaza-principal-de-la-capital-del-distrito-de-teniente-cesar-lopez-rojas/']],
+      ['Una mudanza pendiente', 'En 2017 el alcalde buscaba comprar 25 hectáreas para una nueva capital. No hallamos si se concretó.', ['Diario La Región · 30/3/2017', laRegion + 'capital-del-distrito-de-teniente-cesar-lopez-a-punto-de-desaparecer/']],
+      ['Emergencia por lluvias', 'En julio de 2026 el distrito fue incluido en la emergencia por el riesgo asociado a El Niño.', ['Diario La Región · 3/7/2026', laRegion + 'declaran-estado-de-emergencia-en-30-distritos-de-loreto-por-riesgo-de-lluvias-asociadas-al-fenomeno-el-nino/']],
+      ['Luz que falla', 'En abril de 2026 la población y Electro Oriente se reunieron para mejorar el servicio eléctrico.', ['Diario La Región · 15/4/2026', laRegion + 'electro-oriente-fortalece-dialogo-con-autoridades-y-poblacion-de-shucusyacu-para-mejorar-servicio-electrico/']],
+      ['Mordeduras de serpiente', '14 casos hasta la semana 37 de 2026.', geresa],
+    ],
+    ideas: [['Decidir dónde vivir', 'Estudio de riesgo actualizado y asamblea antes de cualquier mudanza.', 'Cuánto avanza el río y si hay terreno seguro.'], ['Alerta temprana en el Huallaga', 'Vigías, radio y ruta de salida en cada localidad ribereña.', 'Qué pueblos se inundan primero.'], ['Suero contra serpientes', 'Suero disponible, frío seguro y bote listo en los puestos de salud.', 'Dónde ocurren los casos y cuánto demora el traslado.'], aguaPorLocalidad, banos],
+  },
+  210607: {
+    nombre: 'Taraco',
+    intro: 'Taraco vive a orillas del río Ramis, que inundó comunidades en 2025. De cada cien viviendas, 92 no tienen red de agua ni pilón, y casi la mitad del distrito saca agua de pozo.',
+    dato: ['2 608', 'viviendas que se abastecen de pozo · 2025'],
+    hallazgos: [
+      ['Arsénico en los pozos de la zona', 'Un estudio de 2023 halló exceso de arsénico en 96 de 372 pozos de cuatro zonas de Puno; 45 estaban en la del Ramis. No da un resultado propio de Taraco.', ['Ciencia Latina · estudio de 372 pozos', 'https://ciencialatina.org/index.php/cienciala/article/download/27123/38128/']],
+      ['El Ramis se desborda', 'En marzo de 2025 inundó la escuela primaria de Collana, viviendas y cultivos, y aisló a varios sectores.', ['Radio Onda Azul · 18/3/2025', oa + 'el-desborde-del-rio-ramis-inunda-un-centro-educativo-en-taraco-y-afecta-a-agricultores/']],
+      ['Defensa sin terminar', 'En agosto de 2026 la comunidad vecina de Chucaripo pedía completar 300 a 400 metros de protección. El tramo también expone a Collana.', ['Radio Onda Azul · 29/8/2026', oa + 'pobladores-de-chucaripo-exige-culminar-defensas-riberenas-del-rio-ramis-ante-riesgo-de-nuevos-desbordes/']],
+      ['Un centro de salud en obra', 'La región contrató su ampliación en febrero de 2025, por S/ 58,6 millones. El contrato vencía en marzo de 2026 y no hallamos el avance.', ['Mesa de Concertación · informe de integridad', 'https://intranet.mesadeconcertacion.org.pe/storage/documentos/2026-01-16/informe-de-integridad-estandar-3-y-9-modificado-23-diciembre-1-final.pdf']],
+      ['Una escuela de los años 60', 'En julio de 2025 la escuela César Vallejo, con más de 500 estudiantes, pedía un local nuevo.', ['Radio Onda Azul · 31/7/2025', oa + 'retraso-en-obra-educativa-por-desidia-municipal-en-taraco/']],
+    ],
+    ideas: [['Analizar cada pozo', 'Medir arsénico y bacterias, marcar los pozos seguros y dar otra fuente a los demás.', 'Qué pozos se usan para beber.'], ['Terminar la defensa del Ramis', 'Pedido conjunto de Taraco y Samán, con metros, costo y fecha.', 'Qué tramos siguen abiertos antes de las lluvias.'], ['Vigilar el centro de salud', 'Avance, pagos y plazo publicados cada mes en la plaza y la radio.', 'Estado de la obra y personal previsto para atender.'], ['Agua para los mayores', 'Empezar por las casas de personas de 60 años o más, que son 2 957.', 'Quiénes viven solos y cargan agua.'], banos],
+  },
+  160803: {
+    nombre: 'Teniente Manuel Clavero',
+    intro: 'Teniente Manuel Clavero es un distrito de frontera sobre el Putumayo, con comunidades kichwas, secoyas y muruis. Vive entre la distancia y la presencia de grupos armados.',
+    dato: ['310', 'viviendas sin energía eléctrica, de un total de 629 · 2025'],
+    hallazgos: [
+      ['Comer bien no es seguro', 'De 39 familias secoyas encuestadas, el 64 % dijo que sus alimentos nativos no alcanzan. Es una muestra pequeña.', ['Proyecto Putumayo-Içá · encuestas, 2026', 'https://cuencaputumayoica.com/wp-content/uploads/2026/06/Resultados-de-encuestas-de-Necesidades-basicas-Proyecto-GEF-Putumayo-Ica.docx.pdf']],
+      ['Violencia en la frontera', 'En abril de 2026 se prorrogó la emergencia en la provincia. La prensa informó del hallazgo de seis extranjeros asesinados en Puerto Lupita.', ['La República · 2/4/2026', 'https://larepublica.pe/sociedad/2026/04/02/intensifican-operaciones-de-combate-contra-el-narcotrafico-y-mineria-ilegal-en-pataz-y-putumayo-operativos-hnews-147986']],
+      ['Votar más lejos', 'Por seguridad, la ONPE retiró en abril de 2026 el local de votación de Nueva Angusilla y llevó las mesas a otro punto del distrito.', ['Diario La Región · 6/4/2026', laRegion + 'onpe-retira-cuatro-locales-de-votacion-en-loreto-por-riesgos-de-seguridad-en-zonas-de-frontera/']],
+      ['Minería en el río', 'En diciembre de 2026 las fuerzas del orden inutilizaron una draga artesanal en Soplín Vargas, la primera en ese sector.', ['Desde Adentro · 14/12/2026', 'https://www.desdeadentro.pe/2026/12/interdiccion-draga-soplin-vargas/']],
+      ['Menos malaria', '87 casos hasta la semana 37 de 2026. En el mismo periodo de 2025 fueron 401.', geresa],
+      ['En bote a la escuela', 'En 2026 el servicio Movitambos incluyó a estudiantes de Nueva Angusilla, Soplín Vargas y Tres Fronteras.', ['Diario La Región · 21/3/2026', laRegion + 'implementan-servicio-fluvial-movitambos-para-trasladar-a-mas-de-300-estudiantes-en-comunidades-amazonicas/']],
+    ],
+    ideas: [['Chacra y pesca para comer', 'Semillas nativas, crianza de peces y huertos elegidos por cada comunidad.', 'Qué alimentos faltan y en qué meses.'], ['Protección sin exponer a nadie', 'Canal reservado para pedir ayuda, con la Defensoría y las federaciones.', 'Qué medidas consideran seguras las propias comunidades.'], aguaPorLocalidad, ['Bote escolar todo el año', 'Combustible y conductor asegurados desde marzo hasta diciembre.', 'Qué estudiantes siguen sin transporte.'], luzIdea],
+  },
   160404: {
     nombre: 'San Pablo',
     intro: 'San Pablo, a orillas del Amazonas, cumplió cien años en 2026. Nació como colonia para personas con lepra, y su gente la convirtió en pueblo. Hallamos pocos documentos recientes sobre sus servicios: hacen falta voces locales.',
@@ -91,7 +160,7 @@ export const perfiles = {
       ['Una lengua en riesgo', 'En el censo de 2017 solo 53 personas en todo el país declararon haber aprendido a hablar en shiwilu.', shiwilu],
       ['Un patrimonio vivo', 'En 2016 el Ministerio de Cultura la declaró Patrimonio Cultural. El pueblo creó antes un grupo de teatro con su tradición oral y una federación de comunidades.', shiwilu],
       ['Otras lenguas', '2 164 personas del distrito declararon una lengua originaria distinta de las más extendidas. El cuadro censal no indica cuál.', censo2025],
-      ['Tos ferina', '11 casos hasta la semana 37 de 2026.', geresa],
+      ['Tos ferina y serpientes', '11 casos de tos ferina y 14 mordeduras de serpiente hasta la semana 37 de 2026.', geresa],
       ['Un centro de salud sin agua', 'En mayo de 2018 los pobladores denunciaron que el establecimiento no tenía agua ni equipos básicos. Es un dato antiguo: no conocemos la situación actual.', ['Diario La Región · 14/5/2018', 'https://diariolaregion.com/terrible-situacion-del-centro-de-salud-de-jeberos/']],
     ],
     ideas: [['Transmitir el shiwilu', 'Abuelas y abuelos hablantes, pagados como maestros, con grabaciones que queden en la comunidad.', 'Cuántos hablantes quedan y qué quieren hacer ellos.'], aguaPorLocalidad, ['Visita al centro de salud', 'Lista pública de agua, luz, equipos y personal, revisada con la población.', 'Qué cambió desde 2018.'], vacunas, luzIdea],
