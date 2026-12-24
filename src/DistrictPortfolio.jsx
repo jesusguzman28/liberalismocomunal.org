@@ -91,7 +91,6 @@ function Budget({ d, project, argument, count, scenarioInputs, scenarioValid }) 
         <div className="lampa-decision-copy"><span className="lampa-section-label">Propuesta para la alcaldía de {d.name}</span><h3>{execution.decisionHeading}</h3><p>{execution.kickoff}</p>{scenarioValid && <p className="lampa-decision-outcome">{execution.outcome(scenarioInputs, count, format)}</p>}<small>Ruta propuesta · {execution.modality}</small></div>
         <div className="lampa-decision-cost" aria-live="polite"><span>Inversión y operación previstas</span><strong>{complete ? money(total) : '—'}</strong><span>Aporte indicado {available !== null ? money(available) : '—'}</span><span>Por gestionar {gap !== null ? money(gap) : '—'}</span><button type="button" onClick={() => window.print()}><Printer size={17}/> Imprimir propuesta y presupuesto</button></div>
       </section>
-      <div className="lampa-funding-links">{execution.links.map(([label,url])=><a href={url} key={url} target="_blank" rel="noreferrer">{label} <ArrowUpRight size={12}/></a>)}</div>
     </section>
   </>
 }

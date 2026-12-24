@@ -60,7 +60,7 @@ for (const [ubigeo, perfil] of Object.entries(perfiles)) editorial[ubigeo] = {
   title: `${perfil.nombre}, ${departamentoDe(ubigeo)}: agua, salud y necesidades del distrito | Liberalismo Comunal`,
   description: `Perfil preliminar de ${perfil.nombre}, ${provinciaDe(ubigeo)}, con datos del Censo 2025: agua, saneamiento, electricidad y salud.`,
   heading: `${perfil.nombre}, ${provinciaDe(ubigeo)}, ${departamentoDe(ubigeo)}`, figure: '',
-  body: (path) => `<p>${escapeHtml(perfil.intro)}</p><p>Perfil preliminar, sin consulta a las comunidades. Revisión del 23 de diciembre de 2026.</p>${tablaCenso(ubigeo)}<h2>Lo que sabemos</h2>${perfil.hallazgos.map(([title, text, [label, url]]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} <a href="${escapeHtml(url)}">${escapeHtml(label)}</a></p></article>`).join('')}${soluciones(ubigeo, path) || `<h2>Por dónde empezar</h2>${perfil.ideas.map(([title, text, before]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} Antes hay que saber: ${escapeHtml(before)}</p></article>`).join('')}`}`,
+  body: (path) => `<p>${escapeHtml(perfil.intro)}</p><p>Perfil preliminar, sin consulta a las comunidades. Revisión del 23 de diciembre de 2026.</p>${tablaCenso(ubigeo)}<h2>Lo que sabemos</h2>${perfil.hallazgos.map(([title, text]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)}</p></article>`).join('')}${soluciones(ubigeo, path) || `<h2>Por dónde empezar</h2>${perfil.ideas.map(([title, text, before]) => `<article><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)} Antes hay que saber: ${escapeHtml(before)}</p></article>`).join('')}`}`,
 }
 
 for (const place of places) {
