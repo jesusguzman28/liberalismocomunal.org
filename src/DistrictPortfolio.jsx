@@ -12,10 +12,6 @@ export const format = value => new Intl.NumberFormat('es-PE', { maximumFractionD
 export const money = value => new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN', maximumFractionDigits: 2 }).format(value)
 const validNumber = value => value !== '' && Number.isFinite(Number(value)) && Number(value) >= 0
 
-export function Sources({ ids, sources }) {
-  return <ul className="lampa-source-links">{ids.map(id => <li key={id}><a href={sources[id][1]} target="_blank" rel="noreferrer">{sources[id][0]} <ArrowUpRight size={12}/></a></li>)}</ul>
-}
-
 export function Chart({ chart, format: show = format }) {
   const max = chart.max || Math.max(...chart.values.map(([, value]) => value))
   return <figure className="lampa-chart"><figcaption><h3>{chart.title}</h3><p>{chart.label}</p></figcaption><div className="lampa-bars">{chart.values.map(([label, value]) => <div className="lampa-bar-row" key={label}><div className="lampa-bar-label"><span>{label}</span><strong>{show(value)} {chart.unit}{chart.share && ` · ${show(value / chart.share * 100)} %`}</strong></div><div className="lampa-bar-track" aria-hidden="true"><div style={{ width: `${value / max * 100}%` }}/></div></div>)}</div></figure>
@@ -136,11 +132,10 @@ function ProjectDetail({ d, project }) {
     <section className="lampa-detail-section lampa-problem-story">
       <span className="lampa-section-label">Diagnóstico del problema</span><h2>{argument.heading}</h2>
       <p className="lampa-character-note">Relato ilustrativo de {argument.character}. Personajes ficticios, localidades y cifras documentadas.</p><p className="lampa-story-intro">{argument.story[0]}</p>
-      <div className="lampa-story-facts">{argument.facts.map(([value,label,source])=><div key={label}><strong>{value}</strong><span>{label}</span><small>{source}</small></div>)}</div>
+      <div className="lampa-story-facts">{argument.facts.map(([value,label])=><div key={label}><strong>{value}</strong><span>{label}</span></div>)}</div>
       <p className="lampa-story-copy">{argument.story[1]}</p>
       {project.chart && <Chart chart={project.chart}/>}
       {argument.story.slice(2).map(paragraph => <p className="lampa-story-copy" key={paragraph}>{paragraph}</p>)}
-      <Sources ids={project.refs} sources={d.sources}/>
     </section>
     <section className="lampa-detail-section lampa-proposal-section">
       <span className="lampa-section-label">Proyecto municipal</span><h2>{argument.proposalHeading}</h2>
@@ -166,7 +161,7 @@ export function ProjectCards({ d }) {
 }
 
 export function Diagnosis({ d }) {
-  return <div className="lampa-diagnosis-table">{d.diagnosis.map(([area, status, finding, ...refs]) => <article key={area}><div><h3>{area}</h3><span className={`lampa-status ${status === 'Brecha documentada' || status === 'Prioridad documentada' ? 'priority' : status === 'Información insuficiente' ? 'neutral' : 'opportunity'}`}>{status}</span></div><div><p>{finding}</p>{refs.length > 0 && <Sources ids={refs} sources={d.sources}/>}</div></article>)}</div>
+  return <div className="lampa-diagnosis-table">{d.diagnosis.map(([area, status, finding]) => <article key={area}><div><h3>{area}</h3><span className={`lampa-status ${status === 'Brecha documentada' || status === 'Prioridad documentada' ? 'priority' : status === 'Información insuficiente' ? 'neutral' : 'opportunity'}`}>{status}</span></div><div><p>{finding}</p></div></article>)}</div>
 }
 
 export default function DistrictPortfolioPage({ d, Overview }) {

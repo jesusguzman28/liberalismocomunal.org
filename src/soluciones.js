@@ -11,6 +11,7 @@ export function leerSoluciones(md) {
   const [, cabecera, cuerpo] = md.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/)
   const datos = Object.fromEntries(cabecera.split('\n').map((l) => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 1).trim()]))
   const [intro, ...partes] = cuerpo.split(/^## /m)
+  if (datos.personajes) datos.personajes = datos.personajes.replace(/, con su fuente al final/, '').replace(/ (Los hechos documentados llevan su fuente|Los lugares y hechos documentados llevan fuentes y fechas|Las cifras se atribuyen a sus fuentes públicas)\./, '')
   const r = { ...datos, intro: intro.trim(), ejes: [], cierre: '', fuentes: {} }
   for (const parte of partes) {
     const corte = parte.indexOf('\n'), titulo = parte.slice(0, corte).trim(), texto = parte.slice(corte + 1).trim()
@@ -58,10 +59,9 @@ export function solucionesHtml(md, ruta) {
 export function paginasSoluciones(md, ruta, distrito) {
   const s = leerSoluciones(md)
   return s.ejes.map((e, i) => {
-    // Las fuentes se numeran de nuevo en cada página, en el orden en que aparecen.
-    const orden = [], final = i === s.ejes.length - 1
-    const cita = (n) => { if (!orden.includes(n)) orden.push(n); return orden.indexOf(n) + 1 }
-    const linea = (t) => esc(t).replace(/\[(\d+)\]/g, (_, n) => `<sup><a href="#fuente-${cita(n)}" aria-label="Fuente ${cita(n)}">${cita(n)}</a></sup>`).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    // Las fuentes quedan en el archivo de contenido; en la web no se muestran.
+    const final = i === s.ejes.length - 1
+    const linea = (t) => esc(t).replace(/\s?\[\d+\]/g, '').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     const parrafos = (t) => t.split(/\n\n+/).map((p) => `<p>${linea(p.replace(/\n/g, ' '))}</p>`).join('')
     const otra = (x, texto) => x ? `<a href="${rutaSolucion(ruta, x.eje)}"><span>${texto}</span>${esc(x.titulo)}</a>` : `<a href="${ruta}#soluciones"><span>Volver</span>Todas las soluciones de ${esc(distrito)}</a>`
     const cuerpo = `<p class="eje">${EJES[e.eje - 1]}</p><h1>${esc(e.titulo)}</h1><p class="familia">${esc(e.quien)}</p>
@@ -69,8 +69,7 @@ export function paginasSoluciones(md, ruta, distrito) {
 ${e.partes.map(([t, x]) => `<section class="${t === 'Cómo se haría' ? 'como' : t === 'Qué se gana' ? 'gana' : 'parte'}"><h2>${esc(t)}</h2>${bloquesHtml(x, linea)}</section>`).join('\n')}
 <section class="acciones"><h2>Diez acciones para empezar</h2><dl>${e.subejes.map((x) => `<div><dt>${esc(x.tema.replace(/\.$/, ''))}</dt><dd>${linea(x.idea)}</dd></div>`).join('')}</dl></section>
 ${final ? `<section class="escena cierre">${parrafos(s.cierre)}</section>` : ''}
-${orden.length ? `<section class="fuentes"><h2>Fuentes</h2><ol>${orden.map((n, k) => `<li id="fuente-${k + 1}"><a href="${esc(s.fuentes[n].url)}" target="_blank" rel="noreferrer">${esc(s.fuentes[n].nombre)}</a></li>`).join('')}</ol></section>` : ''}
-<p class="nota">${esc(s.personajes.replace(', con su fuente al final', ''))} ${NOTA}</p>
+<p class="nota">${esc(s.personajes)} ${NOTA}</p>
 <nav class="siguiente" aria-label="Más soluciones">${otra(s.ejes[i - 1], 'Anterior')}${otra(s.ejes[i + 1], 'Siguiente')}</nav>`
     const texto = plano(e.escena), corto = texto.length > 155 ? texto.slice(0, texto.lastIndexOf(' ', 152)) + '…' : texto
     return { ruta: rutaSolucion(ruta, e.eje), titulo: `${e.titulo}: ${EJES[e.eje - 1].toLowerCase()} en ${distrito}`, descripcion: corto, cuerpo, fecha: s.fecha }

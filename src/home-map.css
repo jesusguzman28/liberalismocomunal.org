@@ -1,47 +1,52 @@
-.hero:has(.home-map-shell){grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:36px}
-.home-map-shell{min-width:0;min-height:520px;display:grid;grid-template-columns:51% 49%;background:#f8f5ed;border:1px solid var(--ink);box-shadow:12px 12px 0 var(--orange);overflow:hidden}
-.home-map-visual{position:relative;min-width:0;background:linear-gradient(165deg,#183a36,#276054);color:#fffdf8;overflow:hidden}
-.home-map-visual:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 22% 15%,rgba(228,168,60,.16),transparent 42%),linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:auto,27px 27px,27px 27px;pointer-events:none}
-.home-map-overline{position:absolute;top:20px;left:20px;right:20px;z-index:1;display:flex;justify-content:space-between;color:#ead4a2;font:500 10px 'DM Mono',monospace;letter-spacing:.1em}
-.home-map-overline span:last-child{font-size:19px;line-height:10px}
-.peru-map{position:absolute;top:49px;left:0;width:100%;height:414px;overflow:hidden}
-.peru-area{fill:#c4d5bd;stroke:#1b5148;stroke-width:1.25;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .18s ease,filter .18s ease}
-.peru-area.status-avance{fill:#e4a83c}
-.peru-area.status-analisis{fill:#e7653e}
-.peru-area.status-datos{fill:#82c5aa}
-.peru-area:hover,.peru-area:focus{fill:#e4a83c;filter:drop-shadow(0 0 5px rgba(228,168,60,.45));outline:none}
-.peru-area.is-selected{fill:#e7653e;stroke:#f9f3df;stroke-width:1.9}
-.peru-area.is-selected:hover,.peru-area.is-selected:focus{fill:#f08b62}
-.peru-map:focus-visible{outline:2px solid #e4a83c}
-.map-breadcrumb{position:absolute;top:40px;left:17px;right:17px;z-index:2;display:flex;align-items:center;gap:5px;max-width:calc(100% - 34px);overflow:hidden;white-space:nowrap;color:#f5e8c8;font-size:10px;background:#12302dd9;padding:7px 8px}
-.map-breadcrumb button{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:0;background:none;padding:0;color:inherit;font:700 10px 'DM Sans',sans-serif;cursor:pointer}
-.map-breadcrumb button:hover,.map-breadcrumb button:focus-visible{text-decoration:underline;color:var(--gold)}
-.home-map-visual:has(.map-breadcrumb) .peru-map{top:63px;height:375px}
-.map-loading{position:absolute;z-index:2;top:55%;left:50%;transform:translate(-50%,-50%);background:#12302de8;color:var(--paper);padding:8px 12px;font-size:11px;white-space:nowrap}
-.home-map-label{position:absolute;left:18px;right:18px;bottom:46px;display:flex;align-items:center;gap:8px;min-height:29px;color:#fffdf8;font-size:12px;font-weight:700;background:#12302dcc;padding:6px 8px}
-.home-map-label span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.home-map-label button{margin-left:auto;display:grid;place-items:center;flex:none;border:0;background:none;color:#fffdf8;cursor:pointer}.home-map-label button:hover{color:var(--gold)}
-.map-progress-legend{position:absolute;top:83px;left:17px;z-index:2;display:flex;flex-direction:column;gap:5px;background:#12302ddd;padding:8px;color:#fffdf8;font:500 9px 'DM Sans',sans-serif;pointer-events:none}.map-progress-legend span{display:flex;align-items:center;gap:6px}.map-progress-legend i{display:inline-block;width:9px;height:9px;border:1px solid #fff8}.map-progress-legend .is-progress{background:#e4a83c}.map-progress-legend .is-analysis{background:#e7653e}.map-progress-legend .is-data{background:#82c5aa}.map-progress-legend .is-pending{background:#c4d5bd}
-.home-map-source{position:absolute;left:19px;right:19px;bottom:14px;color:#cad7d0;font-size:9px}.home-map-source a{text-decoration:underline}
-.map-warning{position:absolute;left:18px;right:18px;bottom:83px;background:#f4f1e9;color:#9a4328;padding:6px 8px;font-size:10px;line-height:1.25}
-.home-map-controls{display:flex;flex-direction:column;min-width:0;padding:20px 19px 22px;color:var(--ink)}
-.map-step{font:500 10px 'DM Mono',monospace;letter-spacing:.05em;color:var(--orange)}
-.home-map-controls h2{font-size:clamp(25px,2.4vw,34px);line-height:1.05;letter-spacing:-.035em;margin:10px 0 8px}
-.home-map-controls h2 i{color:var(--orange)}
-.home-map-controls>p{font-size:11px;line-height:1.45;color:var(--muted);margin:0 0 14px}
-.home-map-controls label{display:flex;flex-direction:column;gap:4px;font-size:10px;font-weight:700;margin-bottom:9px}
-.home-map-controls select{width:100%;min-width:0;height:34px;border:1px solid #c9d1c7;border-radius:0;background:white;color:var(--ink);padding:0 7px;font:500 11px 'DM Sans',sans-serif}
-.home-map-controls select:focus-visible{outline:2px solid var(--orange);outline-offset:1px}
-.home-map-controls select:disabled{opacity:.55}
-.home-map-button{display:flex;justify-content:space-between;align-items:center;gap:6px;background:var(--ink);color:var(--paper);min-height:37px;padding:8px 10px;font-size:11px;font-weight:700;margin-top:auto}
-.home-map-button:hover{background:var(--orange);color:white}
-.home-map-button[aria-disabled="true"]{opacity:.55;cursor:not-allowed}.home-map-button[aria-disabled="true"]:hover{background:var(--ink);color:var(--paper)}
-.home-map-preview{display:flex;flex-direction:column;gap:5px;border-top:1px solid var(--line);padding-top:14px;margin-top:5px;color:var(--ink)}.home-map-preview b{font:700 11px 'DM Sans',sans-serif}.home-map-preview span{font-size:10px;line-height:1.4;color:var(--muted)}
-.home-map-hint{font-size:9px;line-height:1.4;color:var(--muted);margin-top:7px}
+.hero:has(.home-map-shell){grid-template-columns:minmax(0,43%) minmax(0,1fr);gap:28px}
+.home-map-shell{min-width:0;display:grid;grid-template-columns:minmax(0,56%) minmax(0,1fr);grid-template-rows:auto 1fr;grid-template-areas:"mapa buscar" "mapa lista";height:610px;background:#fffdf8;border:1px solid var(--ink);box-shadow:12px 12px 0 var(--orange);color:var(--ink);scroll-margin-top:16px}
+.home-map-find{grid-area:buscar;position:relative;padding:22px 20px 16px;border-bottom:1px solid var(--line)}
+.home-map-find h2{font-size:clamp(23px,2vw,30px);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px}
+.map-search{display:flex;align-items:center;gap:9px;height:52px;padding:0 13px;background:white;border:2px solid var(--ink)}
+.map-search:focus-within{border-color:var(--orange)}
+.map-search svg{flex:none}
+.map-search input{flex:1;min-width:0;height:100%;border:0;outline:0;background:none;color:var(--ink);font:500 17px 'DM Sans',sans-serif}
+.map-results{position:absolute;z-index:5;left:20px;right:20px;top:calc(100% - 17px);max-height:390px;overflow:auto;background:white;border:2px solid var(--ink);box-shadow:0 14px 30px rgba(18,48,45,.22)}
+.map-results ul,.home-map-list ul{list-style:none;margin:0;padding:0}
+.map-results li+li{border-top:1px solid var(--line)}
+.map-results a{display:flex;flex-direction:column;gap:1px;padding:10px 13px;font-family:'DM Sans',sans-serif}
+.map-results b{font-size:16px}.map-results span{font-size:13px;color:var(--muted)}
+.map-results a:hover,.map-results a:focus-visible{background:#f6e3d8;outline:none}
+.map-results p{margin:0;padding:13px;font-size:15px}
+.home-map-visual{grid-area:mapa;position:relative;min-width:0;display:flex;flex-direction:column;background:#1d463f;color:#fffdf8;scroll-margin-top:0}
+.map-bar{display:flex;align-items:center;gap:12px;min-height:68px;padding:10px 16px}
+.map-bar p{min-width:0;margin:0;display:flex;flex-direction:column;font-family:'DM Sans',sans-serif;line-height:1.25}
+.map-bar b{font-size:19px}.map-bar span{font-size:13px;color:#d9e5da}
+.map-back{flex:none;display:flex;align-items:center;gap:6px;height:44px;padding:0 13px;border:1px solid #fffdf8;background:none;color:inherit;font:700 15px 'DM Sans',sans-serif;cursor:pointer}
+.map-back:hover{background:#fffdf8;color:var(--ink)}
+.peru-map{flex:1;min-height:0;width:100%;padding:0 8px 12px;overflow:hidden;touch-action:manipulation}
+.peru-area{fill:#cfe0c8;stroke:#1d463f;stroke-width:1.4;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .15s ease;-webkit-tap-highlight-color:transparent}
+.peru-area:focus{outline:none}.peru-area:focus-visible{fill:#f0b94f}
+@media(hover:hover){.peru-area:hover{fill:#f0b94f}}
+.peru-area.is-selected{fill:#e7653e}
+.map-names{pointer-events:none;font-family:'DM Sans',sans-serif;font-weight:700;text-anchor:middle;fill:#12302d;stroke:#e6efdf;stroke-linejoin:round;paint-order:stroke;stroke-opacity:.75}
+.map-loading{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#12302d;color:#fffdf8;padding:10px 15px;font-size:15px;white-space:nowrap}
+.map-go{margin:0 14px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:56px;padding:10px 17px;background:var(--orange);color:#1b1410;font:700 18px 'DM Sans',sans-serif;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.map-go svg{flex:none}
+.map-go:hover,.map-go:focus-visible{background:#fffdf8}
+.home-map-list{grid-area:lista;min-height:0;overflow:auto;padding:14px 20px 18px}
+.home-map-shell .home-map-list h3{margin:0 0 8px;font:700 14px 'DM Sans',sans-serif;letter-spacing:0;color:var(--muted)}
+.home-map-list li+li{border-top:1px solid var(--line)}
+.home-map-list a,.home-map-list button{display:flex;align-items:center;width:100%;min-height:44px;padding:6px 4px;border:0;background:none;color:var(--ink);font:600 16px 'DM Sans',sans-serif;text-align:left;cursor:pointer}
+.home-map-list a:hover,.home-map-list button:hover,.home-map-list a:focus-visible,.home-map-list button:focus-visible,.home-map-list .is-selected{background:#f6e3d8;outline:none}
+.mi-distrito-mapa{padding-bottom:80px}
 .footer-inner>div{flex-wrap:wrap}
-@media(max-width:1100px){.hero:has(.home-map-shell){grid-template-columns:minmax(0,43%) minmax(0,1fr);gap:24px}.home-map-shell{grid-template-columns:48% 52%}.home-map-controls{padding:17px 14px}.peru-map{height:390px}}
-@media(max-width:760px){.hero:has(.home-map-shell){display:block}.home-map-shell{margin-top:45px;grid-template-columns:1fr;box-shadow:8px 8px 0 var(--orange)}.home-map-visual{height:410px}.home-map-controls{padding:25px}.home-map-controls h2{font-size:34px}.home-map-controls>p{font-size:13px}.home-map-controls label{font-size:12px;margin-bottom:12px}.home-map-controls select{height:43px;font-size:13px}.home-map-button{min-height:45px;font-size:13px;margin-top:8px}.home-map-hint{font-size:11px}.peru-map{top:24px;height:320px}.home-map-label{bottom:34px}.home-map-source{bottom:10px}}
-@media(max-width:390px){.home-map-visual{height:380px}.peru-map{height:305px;top:25px}.home-map-controls{padding:20px}}
-.home-map-visual:not(:has(.map-breadcrumb)) .map-progress-legend{top:51px}
-.home-map-visual:has(.map-breadcrumb) .peru-map{top:63px;height:365px}
-@media(max-width:760px){.home-map-visual:has(.map-breadcrumb) .peru-map{top:58px;height:282px}}
-@media(max-width:390px){.home-map-visual:has(.map-breadcrumb) .peru-map{top:58px;height:255px}}
+@media(max-width:1100px){.hero:has(.home-map-shell){grid-template-columns:1fr;gap:40px}}
+@media(max-width:760px){
+  .hero:has(.home-map-shell){display:block}
+  .home-map-shell{height:auto;margin-top:36px;grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"buscar" "mapa" "lista";box-shadow:6px 6px 0 var(--orange)}
+  .home-map-find{padding:20px 16px}.home-map-find h2{font-size:28px}
+  .map-results{left:16px;right:16px;top:calc(100% - 21px);max-height:330px}
+  .home-map-visual{height:min(560px,82svh)}
+  .map-bar{padding:10px 14px}
+  .home-map-list{overflow:visible;padding:16px}
+  .home-map-list ul{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+  .home-map-list li{border-top:1px solid var(--line)}
+  .home-map-list a,.home-map-list button{min-height:48px;line-height:1.2}
+}
+@media(prefers-reduced-motion:reduce){.peru-area{transition:none}}

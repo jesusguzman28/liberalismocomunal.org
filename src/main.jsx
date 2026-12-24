@@ -103,7 +103,7 @@ function App() {
           <h1>El desarrollo<br /><i>empieza en tu distrito.</i></h1>
           <p className="hero-lead">Elige tu distrito, identifica un desafío y explora ideas para resolverlo desde el territorio. Un espacio abierto para autoridades, equipos municipales y vecinos.</p>
           <p className="hero-signature">Liberalismo Comunal <span>·</span> conocimiento y decisiones desde abajo</p>
-          <div className="hero-actions"><a className="button button-dark" href="/mi-distrito/">Explorar mi distrito <ArrowUpRight size={17}/></a><a className="text-link" href="#doctrina">Conocer nuestras ideas <span>↓</span></a></div>
+          <div className="hero-actions"><a className="button button-dark" href="#mapa">Buscar mi distrito <ArrowUpRight size={17}/></a><a className="text-link" href="#doctrina">Conocer nuestras ideas <span>↓</span></a></div>
         </div>
         <HomeMap />
       </section>

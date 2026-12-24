@@ -4,8 +4,6 @@ import './territorial-research.css'
 import './censo-distrito.css'
 
 const nombrePropio = value => value.toLocaleLowerCase('es-PE').replace(/(^|[\s(-])\p{L}/gu, letter => letter.toLocaleUpperCase('es-PE'))
-const censo = 'https://censos2025.inei.gob.pe/resultados/descarga-de-datos/cuadros-estadisticos/cuadros-interactivos'
-const directorio = 'https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1541/index.htm'
 
 export default function CensoDistrito({ place, name }) {
   const [estado, setEstado] = useState({ ubigeo: '', datos: null, error: false })
@@ -30,6 +28,6 @@ export default function CensoDistrito({ place, name }) {
     <p className="censo-nota">La barra muestra el porcentaje del distrito y la marca vertical, el del Perú. Tener red o pilón no garantiza agua segura ni continua.</p>
     {primeras.length > 0 ? <><h3 className="censo-subtitulo">Qué revisar primero</h3><div className="research-priorities">{primeras.map((b, index) => <article key={b.clave}><span className="research-number">{String(index + 1).padStart(2, '0')} / Peor que el promedio</span><h3>{b.titulo}</h3><p>{formato(b.aqui)} % aquí, frente a {formato(b.pais)} % en el país.</p><p><b>Por averiguar:</b> {b.revisar}</p></article>)}</div></> : <p className="censo-nota">En estos siete indicadores el distrito no está peor que el promedio del país. Puede haber diferencias grandes entre sus barrios y localidades.</p>}
     {l && <details className="censo-localidades"><summary>{l[1].length === 1 ? 'Ver la localidad' : `Ver las ${formato(l[1].length)} localidades`} del directorio de 2017</summary><div className="censo-tabla-wrap"><table className="censo-tabla"><thead><tr><th scope="col">Localidad</th><th scope="col">Habitantes en 2017</th><th scope="col">Altitud (m)</th></tr></thead><tbody>{l[1].map(([lugar, poblacion, altitud], index) => <tr key={index}><th scope="row">{nombrePropio(lugar)}</th><td>{formato(poblacion)}</td><td>{formato(altitud)}</td></tr>)}</tbody></table></div></details>}
-    <div className="research-footer"><p>Datos generados a partir de los cuadros del INEI, consultados el 23 de diciembre de 2026. Todavía no hay una investigación propia de este distrito ni consulta local. El censo no mide causas.</p><div className="research-sources"><a href={censo} target="_blank" rel="noreferrer">INEI · Censo 2025 ↗</a>{l && <a href={directorio} target="_blank" rel="noreferrer">INEI · Directorio de Centros Poblados 2017 ↗</a>}</div></div>
+    <div className="research-footer"><p>Datos del Censo 2025. Todavía no hay una investigación propia de este distrito ni consulta local. El censo no mide causas.</p></div>
   </div></section>
 }
