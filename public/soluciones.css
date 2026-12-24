@@ -25,4 +25,16 @@ sup{line-height:0;font-size:.62em}sup a{text-decoration:none;padding:0 2px}
 .siguiente span{display:block;font-weight:400;font-size:15px;color:#52635d;margin-bottom:4px}
 .siguiente a:last-child{text-align:right}
 a:focus-visible{outline:2px solid #bd4829;outline-offset:3px}
+.parte{margin-top:52px}
+.parte p,.parte li{font-size:19px}.parte p{margin:0 0 16px}.como p+p,.gana p+p{margin-top:14px}
+.parte ol,.parte ul{padding-left:24px;margin:0 0 18px}.parte li{margin:0 0 10px}
+.tabla{overflow-x:auto;margin:0 0 20px;border:1px solid #d8d1c5;background:#fffdf8}
+table{border-collapse:collapse;width:100%;font-size:16.5px;line-height:1.4;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid #d8d1c5;min-width:92px}
+tbody tr:last-child td{border-bottom:0}th{font-weight:700;color:#52635d}
+.barras{margin:8px 0 24px}.barras figcaption{font-weight:700;font-size:18px;margin-bottom:12px}
+.parte .barras ul{list-style:none;padding:0;margin:0}
+.parte .barras li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;font-size:17px;margin:0 0 11px}
+.barras small{color:#52635d;font-size:15px}.barras b{font-variant-numeric:tabular-nums}
+.barras i{grid-column:1/-1;height:9px;background:#e6dfd1}.barras em{display:block;height:100%;background:#bd4829}
 @media(max-width:600px){body{padding-top:28px}.escena p{font-size:20px}.siguiente{grid-template-columns:1fr}.siguiente a:last-child{text-align:left}}

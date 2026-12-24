@@ -129,6 +129,12 @@ El [Directorio Nacional de Centros Poblados, Censo 2017, tomo IV, pp. 1419–142
 
 Comunidades nombradas por OEFA o PUINAMUDT en 2024: Titiyacu, Nuevo Porvenir, Nuevo Andoas, Los Jardines, Brillantes de Andoas, Alianza Topal, Nueva Alianza Capirona, Andoas Viejo, Capahuari Urko, Pañayacu, Nueva Vista, Huagramona, Naranjal Pastaza y Nueva Vida. Deben reconciliarse con el inventario: Capahuari Urko no figura con ese nombre en el directorio de 2017.
 
+### Malaria por comunidad, agregado el 23/12/2026
+
+[Red de Salud Datem, II trimestre de 2024](https://cdn.www.gob.pe/uploads/document/file/7067614/5494163-boletin-ii-trimestre-de-malaria-2024.pdf): 1 992 casos (semanas 1 a 26) en 75 localidades. Doce suman 1 300 (65,3 %) y tenían 2 737 de los 11 714 habitantes censados en 2017 (23,4 %): Washintsa 251, Puerto Rubina 174, Limón Cocha 149, Alianza Cristiana 130, Siwin 99, Puerto Pijuayal 89, Puerto Alegre 86, Kuyuntsa 83, Chuintar 75, Anatico 56, Unión Antonieta 56, Hortencia Cocha 52. Nombres emparejados a mano con el directorio del INEI.
+
+Otros datos verificados: tres muertes por malaria y veinte por tos ferina en 2025, ninguna por malaria en 2026 hasta la semana 37 (GERESA). Presupuesto municipal modificado a junio de 2025: S/ 48 021 540, corriente S/ 15 776 792 (Congreso, reporte 212). Obra de agua de Limón Cocha, CUI 2602885, S/ 9 412 682,78, paralizada por reclamos de pago según [Radio Oriente, 14/12/2026](https://roriente.org/); falta contrastar con el MEF y la municipalidad.
+
 ## Lectura preliminar
 
 1. **Agua segura.** Seis de cada diez viviendas toman agua de río, acequia o laguna, en una cuenca con derrames documentados. No se sabe qué viviendas usan agua del Pastaza ni qué plantas funcionan hoy. El cloro no elimina hidrocarburos: la solución depende de la fuente de cada comunidad.

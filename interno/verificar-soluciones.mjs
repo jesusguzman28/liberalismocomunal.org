@@ -25,6 +25,12 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith('.md'))) {
     for (const id of ids) if (!usa.includes(id) && !no.includes(id)) mal.push(`eje ${e.eje}: falta ${id}`)
     for (const id of [...usa, ...no].filter((x) => x !== 'nada')) if (!ids.includes(id)) mal.push(`eje ${e.eje}: ${id} no se activa aquí`)
   }
+  // Presupuestos: cantidad × precio = subtotal y los subtotales suman el total.
+  for (const e of s.ejes) for (const [t, x] of e.partes) for (const tabla of x.split(/\n\n+/).filter((b) => /^\|.*Cantidad.*Precio.*Subtotal/.test(b))) {
+    const n = (c) => Number(c.replace(/[^\d,]/g, '').replace(',', '.')), filas = tabla.split('\n').slice(2).map((f) => f.split('|').slice(1, -1).map((c) => c.trim()))
+    let suma = 0
+    for (const f of filas) { if (/Total/.test(f[0])) { if (n(f[3]) !== suma) mal.push(`eje ${e.eje}: total ${f[3]} ≠ ${suma}`) } else { suma += n(f[3]); if (n(f[1]) * n(f[2]) !== n(f[3])) mal.push(`eje ${e.eje}: ${f[0]} no cuadra`) } }
+  }
   const citas = new Set([...md.split('## Fuentes')[0].matchAll(/\[(\d+)\]/g)].map((m) => m[1]))
   for (const c of citas) if (!s.fuentes[c]) mal.push(`cita [${c}] sin fuente`)
   for (const [n, x] of Object.entries(s.fuentes)) { if (!citas.has(n)) mal.push(`fuente ${n} sin usar`); urls.add(x.url) }

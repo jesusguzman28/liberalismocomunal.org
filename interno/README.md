@@ -56,3 +56,8 @@ El informe trae: SE ACTIVAN (con dónde, ajustes de diseño y qué revisar antes
 - `peligro:*` es lo que ya pasó; `riesgo:*` es lo que dicen los escenarios oficiales aunque no haya pasado.
 - No escribir a mano lo que se calcula: `--revisar` avisa.
 - Etiqueta nueva: primero en `etiquetas.mjs` con su criterio y fuente.
+
+## Cómo se escribe una solución a fondo
+
+Aplica `METODOLOGIA-TERRITORIAL.md` (pasos 5 a 11). Modelo: eje 7 de `content/soluciones/160706.md`. Después de la escena van secciones `###` libres, en este orden: cuánto pesa (cifra y total), dónde está (por localidad si hay dato), por qué ocurre, lo que ya se probó, opciones comparadas, cómo se haría, paso a paso con responsable, costo, de dónde saldría, qué cambiaría, metas, qué falta saber y qué se gana. Admite tablas, listas y `barras:`. Los precios sin cotización se declaran supuestos. `verificar-soluciones.mjs` comprueba las cuentas del presupuesto.
+Buscar primero: boletines de la red de salud (casos por comunidad), página gob.pe de la municipalidad (POI, PEI, cuadro de necesidades), reportes del Congreso sobre presupuesto municipal y estudios publicados sobre la zona.

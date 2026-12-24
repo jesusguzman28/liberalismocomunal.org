@@ -18,10 +18,26 @@ export function leerSoluciones(md) {
       const [escena, ...bloques] = texto.split(/^### /m)
       const b = Object.fromEntries(bloques.map((x) => [x.slice(0, x.indexOf('\n')).trim(), x.slice(x.indexOf('\n') + 1).trim()]))
       const subejes = [...(b.Subejes ?? '').matchAll(/^- \*\*(\d+\.\d+) (.+?)\*\* (.+)$/gm)].map(([, codigo, tema, idea]) => ({ codigo, tema, idea }))
-      r.ejes.push({ eje: +eje, titulo: nombre, quien: b['Quién'], escena: escena.trim(), como: b['Cómo se haría'], gana: b['Qué se gana'], subejes, motor: b.Motor ?? '' })
+      r.ejes.push({ eje: +eje, titulo: nombre, quien: b['Quién'], escena: escena.trim(), como: b['Cómo se haría'], gana: b['Qué se gana'], subejes, motor: b.Motor ?? '', partes: Object.entries(b).filter(([t]) => !['Quién', 'Motor', 'Subejes'].includes(t)) })
     }
   }
   return r
+}
+
+// Texto con tablas, listas y barras. Una barra es «barras: título | total» y debajo «- nombre | valor | nota».
+const num = (t) => Number(t.replace(/[^\d,]/g, '').replace(',', '.'))
+export function bloquesHtml(t, linea) {
+  return t.split(/\n\n+/).map((b) => {
+    const filas = b.split('\n'), celdas = (f) => f.split('|').slice(1, -1).map((c) => linea(c.trim()))
+    if (b.startsWith('|')) return `<div class="tabla" tabindex="0" role="region" aria-label="Tabla"><table><thead><tr>${celdas(filas[0]).map((c) => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${filas.slice(2).map((f) => `<tr>${celdas(f).map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+    if (b.startsWith('barras: ')) {
+      const [titulo, total] = filas[0].slice(8).split(' | '), datos = filas.slice(1).map((f) => f.slice(2).split(' | ')), max = total ? num(total) : Math.max(...datos.map((d) => num(d[1])))
+      return `<figure class="barras"><figcaption>${linea(titulo)}</figcaption><ul>${datos.map(([n, v, nota]) => `<li><span>${linea(n)}${nota ? ` <small>${linea(nota)}</small>` : ''}</span><b>${linea(v)}</b><i aria-hidden="true"><em style="width:${(num(v) / max * 100).toFixed(1)}%"></em></i></li>`).join('')}</ul></figure>`
+    }
+    if (/^\d+\. /.test(b)) return `<ol>${filas.map((f) => `<li>${linea(f.replace(/^\d+\. /, ''))}</li>`).join('')}</ol>`
+    if (b.startsWith('- ')) return `<ul>${filas.map((f) => `<li>${linea(f.slice(2))}</li>`).join('')}</ul>`
+    return `<p>${linea(filas.join(' '))}</p>`
+  }).join('')
 }
 
 const SLUGS = ['seguridad', 'limpieza', 'agua', 'caminos', 'territorio', 'economia', 'salud', 'educacion', 'emergencias', 'gobierno']
@@ -42,13 +58,12 @@ export function paginasSoluciones(md, ruta, distrito) {
     // Las fuentes se numeran de nuevo en cada página, en el orden en que aparecen.
     const orden = [], final = i === s.ejes.length - 1
     const cita = (n) => { if (!orden.includes(n)) orden.push(n); return orden.indexOf(n) + 1 }
-    const linea = (t) => esc(t).replace(/\[(\d+)\]/g, (_, n) => `<sup><a href="#fuente-${cita(n)}" aria-label="Fuente ${cita(n)}">${cita(n)}</a></sup>`)
+    const linea = (t) => esc(t).replace(/\[(\d+)\]/g, (_, n) => `<sup><a href="#fuente-${cita(n)}" aria-label="Fuente ${cita(n)}">${cita(n)}</a></sup>`).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     const parrafos = (t) => t.split(/\n\n+/).map((p) => `<p>${linea(p.replace(/\n/g, ' '))}</p>`).join('')
     const otra = (x, texto) => x ? `<a href="${rutaSolucion(ruta, x.eje)}"><span>${texto}</span>${esc(x.titulo)}</a>` : `<a href="${ruta}#soluciones"><span>Volver</span>Todas las soluciones de ${esc(distrito)}</a>`
     const cuerpo = `<p class="eje">${EJES[e.eje - 1]}</p><h1>${esc(e.titulo)}</h1><p class="familia">${esc(e.quien)}</p>
 <section class="escena">${parrafos(e.escena)}</section>
-<section class="como"><h2>Cómo se haría</h2>${parrafos(e.como)}</section>
-<section class="gana"><h2>Qué se gana</h2>${parrafos(e.gana)}</section>
+${e.partes.map(([t, x]) => `<section class="${t === 'Cómo se haría' ? 'como' : t === 'Qué se gana' ? 'gana' : 'parte'}"><h2>${esc(t)}</h2>${bloquesHtml(x, linea)}</section>`).join('\n')}
 <section class="acciones"><h2>Diez acciones para empezar</h2><dl>${e.subejes.map((x) => `<div><dt>${esc(x.tema.replace(/\.$/, ''))}</dt><dd>${linea(x.idea)}</dd></div>`).join('')}</dl></section>
 ${final ? `<section class="escena cierre">${parrafos(s.cierre)}</section>` : ''}
 ${orden.length ? `<section class="fuentes"><h2>Fuentes</h2><ol>${orden.map((n, k) => `<li id="fuente-${k + 1}"><a href="${esc(s.fuentes[n].url)}" target="_blank" rel="noreferrer">${esc(s.fuentes[n].nombre)}</a></li>`).join('')}</ol></section>` : ''}
