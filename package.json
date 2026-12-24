@@ -8,7 +8,7 @@
     "ensayos": "node scripts/build-ensayos.mjs && node scripts/aplicar-layout.mjs",
     "prebuild": "node scripts/build-ensayos.mjs && node scripts/aplicar-layout.mjs",
     "build": "vite build",
-    "postbuild": "node scripts/build-district-routes.mjs",
+    "postbuild": "node scripts/build-district-routes.mjs && node scripts/build-solution-pages.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

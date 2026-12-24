@@ -8,7 +8,6 @@ import { solucionesHtml } from './soluciones.js'
 import './perfil-page.css'
 
 const textosSoluciones = import.meta.glob('../content/soluciones/*.md', { query: '?raw', import: 'default' })
-const etiquetasSoluciones = import.meta.glob('../content/soluciones/*.json', { import: 'default' })
 
 const censo = ['INEI · Censo 2025, cuadros interactivos', 'https://censos2025.inei.gob.pe/resultados/descarga-de-datos/cuadros-estadisticos/cuadros-interactivos']
 const directorio = ['INEI · Directorio de Centros Poblados 2017', 'https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1541/index.htm']
@@ -29,9 +28,9 @@ export default function PerfilPage({ place }) {
     setSoluciones('')
     if (!cargarSoluciones) return
     let vigente = true
-    Promise.all([cargarSoluciones(), etiquetasSoluciones[`../content/soluciones/${place.ubigeo}.json`]()]).then(([texto, activas]) => { if (vigente) setSoluciones(solucionesHtml(texto, activas)) })
+    cargarSoluciones().then(texto => { if (vigente) setSoluciones(solucionesHtml(texto, path)) })
     return () => { vigente = false }
-  }, [cargarSoluciones, place.ubigeo])
+  }, [cargarSoluciones, path])
   useEffect(() => {
     document.title = `${perfil.nombre}, ${nombre(place.departamento)}: agua, salud y necesidades del distrito | Liberalismo Comunal`
     if (window.location.pathname !== path) window.history.replaceState(null, '', path)

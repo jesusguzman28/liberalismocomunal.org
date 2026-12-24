@@ -1,0 +1,34 @@
+/* Páginas de cada solución: /mi-distrito/.../soluciones/<eje>/ */
+@font-face{font-family:Alegreya;src:url(/fonts/alegreya-normal-latin.woff2) format('woff2');font-weight:400 900;font-display:swap}
+@font-face{font-family:Alegreya;src:url(/fonts/alegreya-italic-latin.woff2) format('woff2');font-weight:400 900;font-style:italic;font-display:swap}
+body{max-width:780px;margin:0 auto;padding:44px 24px 60px;background:#f7f2e8;color:#15312e;font:18px/1.65 Alegreya,Georgia,serif}
+main{max-width:680px}
+main a{color:#bd4829}
+.eje{color:#52635d;margin:0 0 8px}
+h1{font-size:clamp(40px,8vw,64px);line-height:1.04;letter-spacing:-.025em;margin:0 0 20px;text-wrap:balance}
+h2{font-size:28px;line-height:1.2;margin:0 0 12px}
+.familia{font-style:italic;color:#52635d;font-size:19px;margin:0 0 34px}
+.escena p{font-size:22px;line-height:1.62;margin:0 0 20px}
+sup{line-height:0;font-size:.62em}sup a{text-decoration:none;padding:0 2px}
+.como,.activas,.acciones,.fuentes,.cierre{margin-top:52px}
+.como p,.gana p{font-size:19px;margin:0}
+.gana{margin-top:32px;background:#fffdf8;border:1px solid #d8d1c5;padding:26px}
+.activas h2:not(:first-child){margin-top:34px}
+.activas ul{list-style:none;margin:0;padding:0}
+.activas li{padding:16px 0;border-top:1px solid #d8d1c5}
+.activas b{line-height:1.35;display:block}
+.activas p{margin:4px 0 0;font-size:17px;line-height:1.5}
+.solucion-porque{color:#bd4829}
+.acciones dl{margin:0}
+.acciones dl div{padding:16px 0;border-top:1px solid #d8d1c5}
+.acciones dt{font-weight:700}
+.acciones dd{margin:2px 0 0}
+.fuentes li{margin:6px 0;font-size:16px}
+.nota{margin-top:34px;color:#52635d;font-size:16px}
+.siguiente{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.siguiente a{border:1px solid #d8d1c5;background:#fffdf8;padding:18px;color:#15312e;text-decoration:none;font-weight:700;font-size:19px;line-height:1.25}
+.siguiente a:hover{border-color:#bd4829}
+.siguiente span{display:block;font-weight:400;font-size:15px;color:#52635d;margin-bottom:4px}
+.siguiente a:last-child{text-align:right}
+a:focus-visible{outline:2px solid #bd4829;outline-offset:3px}
+@media(max-width:600px){body{padding-top:28px}.escena p{font-size:20px}.siguiente{grid-template-columns:1fr}.siguiente a:last-child{text-align:left}}

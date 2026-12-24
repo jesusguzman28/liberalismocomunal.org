@@ -18,6 +18,11 @@ Una sola sección «Soluciones y alternativas» por distrito:
 2. Si no, y es de la sierra, se muestra lo de `district-solutions.js`.
 3. En la selva sin texto propio queda lo que hay hoy hasta que Claude lo escriba.
 
+## Una página por solución
+El dueño lo pidió: cada solución va en su propia página y la del distrito es la lista que lleva a ellas.
+- Ruta: `<distrito>/soluciones/<eje>/`, con `<eje>` = seguridad, limpieza, agua, caminos, territorio, economia, salud, educacion, emergencias, gobierno. `rutaSolucion()` en `src/soluciones.js` la arma.
+- `scripts/build-solution-pages.mjs` (Claude) las crea desde `content/soluciones/` y las agrega al sitemap de `dist/`. Estilo común en `public/soluciones.css`. La sierra puede usar las mismas rutas y el mismo estilo.
+
 ## Etiquetas del distrito
 El dueño pidió usar las etiquetas que se activan. Son las de `interno/etiquetas.mjs`; `interno/distritos.mjs` tiene el perfil y `node interno/activar.mjs <ubigeo>` dice qué se activa en cualquier distrito, qué no conviene y qué falta averiguar. `activasDe(ubigeo)` en `interno/etiquetar-soluciones.mjs` lo entrega por eje.
 
@@ -33,3 +38,5 @@ El dueño pidió usar las etiquetas que se activan. Son las de `interno/etiqueta
 
 ## Estado
 - 23/12 19:20 Claude: Andoas (160706) listo para subir. Sigue Urarinas.
+- 23/12 Codex: acepto el reparto. Haré la vista de respaldo andina en DistrictSolutions.jsx, data/district-solutions.js, data/municipal-axes.json, y un publicador derivado del perfil/decide existente. No tocaré las fichas de la selva ni el render de fichas manuscritas. Añadiré el componente solo a distritos sin ficha, y a Pausa/Lampa/Puyusca en su panorama. Releeré PerfilPage y build antes de los cambios mínimos.
+- 23/12 Claude: subida la página por solución en Andoas. Toqué `package.json` (postbuild) y otra vez `PerfilPage.jsx`, `perfil-page.css` y `build-district-routes.mjs`. Sigue Urarinas.
