@@ -10,9 +10,12 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith('.md'))) {
   const u = f.slice(0, 6), md = readFileSync(new URL(f, dir), 'utf8'), s = leerSoluciones(md), mal = []
   const temas = s.ejes.flatMap((e) => e.subejes.map((x) => x.codigo))
   for (let e = 1; e <= 10; e++) for (let x = 1; x <= 10; x++) if (temas.filter((t) => t === `${e}.${x}`).length !== 1) mal.push(`subeje ${e}.${x}`)
-  for (const e of s.ejes) if (!e.escena || !e.como || !e.gana) mal.push(`eje ${e.eje} incompleto`)
+  for (const e of s.ejes) if (!e.escena || !e.como || !e.gana || !e.quien) mal.push(`eje ${e.eje} incompleto`)
   if (s.ejes.length !== 10 || !s.cierre || !s.intro || !/inventad/.test(s.personajes)) mal.push('faltan partes')
   if (s.ubigeo !== u || !perfiles[u]) mal.push('ubigeo')
+  // Cada historia es de otra persona: nadie repite.
+  const nombres = s.ejes.map((e) => e.quien?.split(',')[0])
+  if (new Set(nombres).size !== nombres.length) mal.push('personaje repetido')
   const citas = new Set([...md.split('## Fuentes')[0].matchAll(/\[(\d+)\]/g)].map((m) => m[1]))
   for (const c of citas) if (!s.fuentes[c]) mal.push(`cita [${c}] sin fuente`)
   for (const [n, x] of Object.entries(s.fuentes)) { if (!citas.has(n)) mal.push(`fuente ${n} sin usar`); urls.add(x.url) }

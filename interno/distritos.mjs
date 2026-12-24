@@ -93,6 +93,27 @@ export const distritos = {
     },
   },
 
+  urarinas: {
+    nombre: 'Urarinas (Loreto, Loreto)',
+    ubigeo: '160305',
+    alt_min: 100, alt_max: 158,
+    num: { ...numerosDe('160305'), centros_poblados: 95 },
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'lengua:amazonica', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'potable:anexos-sin-red', 'ambiente:contaminacion-agua', 'salud:tos-ferina', 'salud:malaria-alta', 'peligro:inundacion', 'educacion:eib', 'eco:artesania', 'cultura:patrimonio-inmaterial', 'comunidad:desconfianza-municipio', 'acceso:fluvial?', 'conflicto:activo?'],
+    no: NO_DATEM,
+    ev: {
+      'lengua:amazonica': { año: 2025, fuente: 'Censo 2025, cuadro 1083: 6 015 personas' },
+      'potable:anexos-sin-red': { año: 2025, fuente: 'Censo 2025, cuadro 1144: 9 viviendas con red y 544 con pilón de 3 942' },
+      'ambiente:contaminacion-agua': { donde: ['Cuninico', 'San Francisco', 'Nueva Esperanza', 'Santa Rosa', 'Saramurillo'], año: 2026, fuente: 'OEFA y ANA, vía Actualidad Ambiental, 2024; derrame del 7/3/2026, vía El Búho y La Voz de la Selva' },
+      'salud:tos-ferina': { donde: ['río Chambira'], año: 2026, fuente: 'GERESA Loreto, sala situacional SE 37: 202 casos' },
+      'salud:malaria-alta': { año: 2026, fuente: 'GERESA Loreto, SE 37: 962 casos, 56 por mil habitantes' },
+      'peligro:inundacion': { donde: ['Nueva Alianza'], año: 2023, fuente: 'Radio La Voz de la Selva, 20/4/2023' },
+      'educacion:eib': { donde: ['Lagartococha'], año: 2025, fuente: 'I. E. 601761 con docente bilingüe, El Búho, 9/8/2025' },
+      'cultura:patrimonio-inmaterial': { año: 2024, fuente: 'Tejido ela o cachihuango, vía Andina' },
+      'comunidad:desconfianza-municipio': { año: 2025, fuente: 'FEIURCHA, Inforegión, 25/4/2025; diez quejas ante la Defensoría en 2025' },
+      'conflicto:activo': { año: 2026, fuente: 'Indicio: control territorial en el Lote 8, El Búho, 7/1/2026; falta el reporte de la Defensoría' },
+    },
+  },
+
   puyusca: {
     nombre: 'Puyusca (Parinacochas, Ayacucho)',
     ubigeo: '050706',

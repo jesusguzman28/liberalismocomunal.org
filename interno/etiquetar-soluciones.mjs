@@ -13,7 +13,7 @@ const publico = {
   'pob:dispersa': 'población repartida en muchas localidades', 'servicio:saneamiento-brecha': 'viviendas sin desagüe', 'sanea:defecacion-aire-libre': 'familias sin baño', 'potable:anexos-sin-red': 'comunidades sin red de agua',
   'ambiente:contaminacion-agua': 'agua contaminada', 'energia:sin-red-anexos': 'comunidades sin luz', 'tic:internet-hogar-bajo': 'pocos hogares con internet', 'lengua:amazonica': 'lenguas amazónicas', 'ambito:frontera': 'distrito de frontera',
   'eco:cacao': 'cacao', 'eco:forestal': 'productos del bosque', 'org:asociaciones-productores': 'productores organizados', '!acceso:capital-provincia': 'lejos de la capital provincial',
-  'agua:rio': 'pueblos junto al río', 'peligro:inundacion': 'crecientes', 'conflicto:activo': 'conflicto abierto', 'region:selva': 'selva',
+  'agua:rio': 'pueblos junto al río', 'peligro:inundacion': 'crecientes', 'conflicto:activo': 'conflicto abierto', 'region:selva': 'selva', 'residuos:quema-alta': 'basura quemada', 'comunidad:desconfianza-municipio': 'desconfianza con la municipalidad', 'educacion:eib': 'escuelas bilingües', 'acceso:fluvial': 'se llega por río',
 }
 // Lo que se pregunta cuando un eje no tiene nada activo.
 const preguntas = {

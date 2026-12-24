@@ -17,7 +17,7 @@ export function leerSoluciones(md) {
       const [escena, ...bloques] = texto.split(/^### /m)
       const b = Object.fromEntries(bloques.map((x) => [x.slice(0, x.indexOf('\n')).trim(), x.slice(x.indexOf('\n') + 1).trim()]))
       const subejes = [...(b.Subejes ?? '').matchAll(/^- \*\*(\d+\.\d+) (.+?)\*\* (.+)$/gm)].map(([, codigo, tema, idea]) => ({ codigo, tema, idea }))
-      r.ejes.push({ eje: +eje, titulo: nombre, escena: escena.trim(), como: b['Cómo se haría'], gana: b['Qué se gana'], subejes })
+      r.ejes.push({ eje: +eje, titulo: nombre, quien: b['Quién'], escena: escena.trim(), como: b['Cómo se haría'], gana: b['Qué se gana'], subejes })
     }
   }
   return r
@@ -33,13 +33,12 @@ function activasHtml(a) {
 const SLUGS = ['seguridad', 'limpieza', 'agua', 'caminos', 'territorio', 'economia', 'salud', 'educacion', 'emergencias', 'gobierno']
 const NOTA = 'Las soluciones son propuestas: falta conversarlas con cada comunidad, que tiene la última palabra.'
 const plano = (t) => t.replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim()
-const primeraFrase = (t) => plano(t).match(/^.*?[.?!](?=\s|$)/)[0]
 export const rutaSolucion = (distrito, eje) => `${distrito}soluciones/${SLUGS[eje - 1]}/`
 
 // La lista que va en la página del distrito: cada solución abre su propia página.
 export function solucionesHtml(md, ruta) {
   const s = leerSoluciones(md)
-  return `<div class="soluciones"><p class="soluciones-intro">${esc(plano(s.intro))}</p><ol class="soluciones-lista">${s.ejes.map((e) => `<li><a href="${rutaSolucion(ruta, e.eje)}"><span class="solucion-eje">${EJES[e.eje - 1]}</span><span><strong>${esc(e.titulo)}</strong><span class="solucion-gancho">${esc(primeraFrase(e.escena))}</span></span></a></li>`).join('')}</ol><p class="soluciones-nota">${esc(s.personajes)} ${NOTA}</p></div>`
+  return `<div class="soluciones"><p class="soluciones-intro">${esc(plano(s.intro))}</p><ol class="soluciones-lista">${s.ejes.map((e) => `<li><a href="${rutaSolucion(ruta, e.eje)}"><span class="solucion-eje">${EJES[e.eje - 1]}</span><span><strong>${esc(e.titulo)}</strong><span class="solucion-gancho">${esc(e.quien)}</span></span></a></li>`).join('')}</ol><p class="soluciones-nota">${esc(s.personajes)} ${NOTA}</p></div>`
 }
 
 // Una página por solución. Devuelve lo que cambia de una a otra; el marco lo pone scripts/build-solution-pages.mjs.
@@ -52,7 +51,7 @@ export function paginasSoluciones(md, activas, ruta, distrito) {
     const linea = (t) => esc(t).replace(/\[(\d+)\]/g, (_, n) => `<sup><a href="#fuente-${cita(n)}" aria-label="Fuente ${cita(n)}">${cita(n)}</a></sup>`)
     const parrafos = (t) => t.split(/\n\n+/).map((p) => `<p>${linea(p.replace(/\n/g, ' '))}</p>`).join('')
     const otra = (x, texto) => x ? `<a href="${rutaSolucion(ruta, x.eje)}"><span>${texto}</span>${esc(x.titulo)}</a>` : `<a href="${ruta}#soluciones"><span>Volver</span>Todas las soluciones de ${esc(distrito)}</a>`
-    const cuerpo = `<p class="eje">${EJES[e.eje - 1]}</p><h1>${esc(e.titulo)}</h1><p class="familia">${esc(s.familia)}</p>
+    const cuerpo = `<p class="eje">${EJES[e.eje - 1]}</p><h1>${esc(e.titulo)}</h1><p class="familia">${esc(e.quien)}</p>
 <section class="escena">${parrafos(e.escena)}</section>
 <section class="como"><h2>Cómo se haría</h2>${parrafos(e.como)}</section>
 <section class="gana"><h2>Qué se gana</h2>${parrafos(e.gana)}</section>
