@@ -1,7 +1,6 @@
 import catalogue from './municipal-axes.json' with { type: 'json' }
 import { formato } from '../censo-indicadores.js'
 
-export const solutionAxes = catalogue.map(({ id, title }) => ({ id, title }))
 export const solutionSources = {
   census: 'https://censos2025.inei.gob.pe/resultados/descarga-de-datos/cuadros-estadisticos/cuadros-interactivos',
   places: 'https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1541/index.htm',
@@ -15,16 +14,18 @@ const elders = ['Eusebio', 'Manuel', 'Gregorio', 'Felipe', 'Santiago', 'Víctor'
 const young = ['Claudia', 'Milagros', 'Rocío', 'Diana', 'Ruth', 'Gabriela', 'Luz', 'Daniela', 'Flor', 'Yuliana', 'Soledad', 'Natalia', 'Patricia']
 const workers = ['Martín', 'Edgar', 'Raúl', 'David', 'Hugo', 'Jorge', 'Oscar', 'Nelson', 'César', 'Wilmer', 'Javier', 'Marco', 'Hernán']
 
-function context(place, data, displayName) {
+function context(place, data, displayName, axisIndex = 0) {
   const district = displayName || name(place.distrito)
   const n = data?.n
   const locations = (data?.l?.[1] || []).filter(([, population]) => population > 0)
     .sort((a, b) => b[1] - a[1])
   const main = locations[0]
   const high = locations.filter(([, , altitude]) => altitude >= 2000)
-  const second = locations.find(row => row !== main && row[1] >= 10) || locations[1]
-  const pilot = high[0] || main
-  const comparison = pilot === main ? second : main
+  // Elegir localidades reales diferentes para cada relato. Si el directorio
+  // registra menos de diez, las historias restantes se sitúan en el distrito.
+  const distinct = [...new Map([...high, ...locations].map(row => [row[0], row])).values()]
+  const pilot = distinct[axisIndex]
+  const comparison = pilot ? (pilot === main ? distinct.find(row => row !== pilot) : main) : undefined
   const population = locations.reduce((sum, [, residents]) => sum + residents, 0)
   const concentration = population ? main[1] / population : null
   const dispersed = concentration !== null && concentration < .65 && locations.length > 2
@@ -32,10 +33,10 @@ function context(place, data, displayName) {
   const altitude = pilot?.[2]
   const highland = altitude >= 3000
   const route = comparison ? `el recorrido entre ${name(pilot[0])} y ${name(comparison[0])}` : `los recorridos cotidianos de ${district}`
-  const local = pilot ? name(pilot[0]) : district
+  const local = pilot ? name(pilot[0]) : `una zona de ${district}`
   const other = comparison ? name(comparison[0]) : 'otro sector del distrito'
   const inOther = comparison ? `en ${other}` : 'en otro sector del distrito'
-  const seed = Number(place.ubigeo)
+  const seed = Number(place.ubigeo) + axisIndex * 7
   const p = women[seed % women.length]
   const e = elders[seed % elders.length]
   const j = young[seed % young.length]
@@ -53,14 +54,7 @@ function context(place, data, displayName) {
   const territoryFact = pilot ? `El directorio de 2017 registró ${formato(pilot[1])} habitantes en ${local}${altitude > 0 ? `, a ${formato(altitude)} m s. n. m.` : ''}${comparison ? `, y ${formato(comparison[1])} en ${other}` : ''}. Es una referencia para elegir lugares de consulta y actualizar el mapa.` : `El listado de localidades del directorio de 2017 requiere completarse para ${district}. La primera visita debe acordar el ámbito con los vecinos.`
   const economyFact = n ? `De los ${formato(n.hogares)} hogares censados en 2025, ${formato(n.hog_internet_fijo)} declararon internet fijo y ${formato(n.hog_internet_movil)} internet móvil. Conviene investigar cuánto cuesta vender y trabajar desde cada localidad.` : 'Los costos comerciales, la actividad productiva y la conectividad requieren una consulta de partida.'
   const riskFact = pilot && altitude > 0 ? `La referencia de altitud de ${local} es ${formato(altitude)} m s. n. m. (2017). Los riesgos deben determinarse por relieve, exposición y evaluaciones técnicas vigentes.` : 'Corresponde actualizar el mapa de exposición y consultar los registros técnicos de riesgo.'
-  const priority = !n ? 1 : [
-    [3, pct(water, n.viviendas) + pct(n.viv_aire_libre, n.viviendas) * .4],
-    [2, pct(n.hog_quema, n.hogares)],
-    [7, pct(n.pob60, n.pob) + pct(n.sin_seguro, n.pob)],
-    [8, pct(n.no_asiste, n.pob3_24)],
-    [6, 20],
-  ].sort((a, b) => b[1] - a[1])[0][0]
-  return { district, local, other, inOther, route, p, e, j, t, n, pilot, comparison, dispersed, urban, highland, waterGap, trashGap, digitalGap, eldersShare, waterFact, wasteFact, healthFact, educationFact, territoryFact, economyFact, riskFact, priority }
+  return { district, local, other, inOther, route, p, e, j, t, dispersed, urban, highland, waterGap, trashGap, digitalGap, eldersShare, waterFact, wasteFact, healthFact, educationFact, territoryFact, economyFact, riskFact }
 }
 
 // Cada eje ofrece diez alternativas. Las escenas son invenciones literarias; los datos
@@ -68,7 +62,6 @@ function context(place, data, displayName) {
 function security(c) {
   const { local, inOther, route, p, e, j, t, dispersed, urban } = c
   return {
-    headline: 'El derecho a volver a casa',
     story: `Al anochecer, ${p} termina de contar las monedas de sus ventas en ${local}. Guarda una parte para el desayuno de mañana y camina hacia su casa. Su hija ${j} la espera despierta. «Avísame cuando salgas, mamá». Esa frase le basta para advertir cuánto pesa la tranquilidad de su familia. Imaginemos que llegara a necesitar ayuda en alguno de sus recorridos. ¿A quién llamaría? ¿Cuánto tardarían en encontrarla? Una madre debería poder ganarse el día y regresar con los suyos en paz.`,
     evidence: `${c.territoryFact} Hace falta comprobar denuncias, horarios y tiempos de respuesta con la Policía y la población. La seguridad merece una respuesta distinta en cada zona.`,
     principle: 'La seguridad protege la vida, la propiedad y la posibilidad de cooperar sin miedo. Los vecinos aportan conocimiento de su territorio, y los profesionales asumen la respuesta con garantías para todos.',
@@ -91,7 +84,6 @@ function security(c) {
 function environment(c) {
   const { local, other, inOther, route, p, e, j, t, dispersed, trashGap, urban } = c
   return {
-    headline: trashGap ? 'El humo que llega a la mesa' : 'Un pueblo que puede respirar tranquilo',
     story: trashGap ? `En la casa de ${p}, en ${local}, imaginemos una bolsa que lleva días esperando un lugar donde dejarla. Quemarla parece resolver algo hasta que el humo alcanza la ventana de su padre, don ${e}. Ella hace cuentas: el viaje, el trabajo del día, la leña, el tiempo de lavar otra vez la ropa. ¿Cuántas veces una familia tiene que pagar por una solución que debería poder organizarse entre todos?` : `${e} lleva a su nieta a caminar por ${local}. Le enseña a recoger lo que encuentra a su paso. Quisiera que la limpieza del sitio que comparten dependa de un servicio que cada familia pueda entender y comprobar. La voluntad de cuidar el pueblo merece una respuesta que dure todo el año.`,
     evidence: c.wasteFact,
     principle: 'Quien habita y trabaja cerca de un recurso tiene razones para conservarlo. Un servicio previsible y acuerdos voluntarios de separación permiten que las familias, trabajadores y recicladores reciban un beneficio concreto.',
@@ -114,7 +106,6 @@ function environment(c) {
 function water(c) {
   const { local, inOther, other, p, e, j, t, waterGap, dispersed, highland } = c
   return {
-    headline: waterGap ? 'El agua que falta antes del desayuno' : 'Que el agua llegue y se pueda beber',
     story: waterGap ? `Antes de que ${j} abra su cuaderno, su madre ${p} revisa el recipiente de agua. Queda tan poca que tendrá que escoger entre preparar el desayuno y guardar algo para el regreso. La niña quiere lavarse antes de salir. «Espera, hijita», le dice. Don ${e} acerca un balde y ella se lo quita despacio de las manos. Le duele verlo cargar a su edad. En esa casa de ${local}, los minutos pasan mientras nadie ha resuelto cómo conseguir el agua de mañana. La libertad también se mide en las horas que esa madre recupera para cuidar, trabajar y descansar.` : `En ${local}, ${p} abre el caño. Imaginemos un día en que el servicio se interrumpe. Espera, vuelve a abrirlo y nada. Don ${e} le alcanza la última botella que guardó para su nieta. ¿Cuándo volverá el agua? ¿Quién puede contestarle? La vida familiar vuelve a organizarse alrededor de una espera. Mantener la cobertura y comprobar la calidad y continuidad del servicio significa devolverle certeza a esa casa.`,
     evidence: c.waterFact,
     principle: 'El agua requiere reglas claras, derechos reconocidos y una administración cercana al usuario. Una cuota comprensible, mantenimiento planificado y decisiones informadas de las organizaciones comunales hacen posible exigir continuidad y calidad.',
@@ -137,7 +128,6 @@ function water(c) {
 function mobility(c) {
   const { local, other, inOther, route, p, e, j, t, dispersed, urban, highland } = c
   return {
-    headline: 'Las horas que se quedan en el camino',
     story: `Imaginemos que don ${e} debe salir hacia una cita. En ${local}, ${t} calcula el viaje, la hora de volver y cuánto podría cobrar por llevarlo. ${j} se ofrece a acompañarlo, aunque tiene una tarea pendiente. Si el viaje se prolonga, los tres pierden parte del día. Llegar al médico, vender una carga o acudir a clases debería formar parte de la vida que cada uno elige.`,
     evidence: `${c.territoryFact} ${highland ? 'La altura obliga a comprobar las condiciones de transporte en las distintas temporadas.' : 'Hay que comprobar rutas, accesibilidad y tiempos de viaje en las localidades.'}`,
     principle: 'La movilidad permite usar la propiedad, comerciar y acceder a derechos. Los usuarios conocen qué recorridos importan. La autoridad responsable de la vía debe sostener su funcionamiento y rendir cuentas del costo.',
@@ -160,7 +150,6 @@ function mobility(c) {
 function property(c) {
   const { local, inOther, p, e, j, t, dispersed } = c
   return {
-    headline: 'La casa que una familia levantó con sus manos',
     story: `Don ${e} abre una carpeta. Dentro imagina encontrar recibos, un plano doblado y los documentos que fue juntando durante años. Quiere que ${j} pueda decidir qué hacer con la casa de la familia en ${local}. ${p} le pregunta qué falta para conocer con certeza los límites y las reglas de uso. Las horas de trabajo de toda una vida merecen seguridad y acuerdos que puedan hacerse valer.`,
     evidence: `${c.territoryFact} Hay que contrastar catastro, derechos inscritos, derechos comunales, patrimonio y zonas de riesgo con las entidades responsables.`,
     principle: 'La propiedad familiar, individual y comunal permite decidir, invertir y transmitir lo que se ha construido. Una comunidad libre protege sus acuerdos y los derechos de cada integrante mediante reglas claras y procedimientos respetuosos.',
@@ -183,7 +172,6 @@ function property(c) {
 function economy(c) {
   const { local, other, inOther, p, e, j, t, dispersed, urban, digitalGap } = c
   return {
-    headline: 'Lo que queda después de vender',
     story: `${p} extiende un cuaderno sobre la mesa de su casa en ${local}. En una página escribe lo que ingresó por sus ventas. En la siguiente anota transporte, materiales y horas de trabajo. ${j} le pregunta si podrá ahorrar para estudiar. Su madre vuelve a hacer la cuenta. Una economía digna comienza cuando una persona conoce cuánto gana, puede negociar con otros y tiene opciones para hacer crecer el fruto de su esfuerzo.`,
     evidence: c.economyFact,
     principle: 'Los mercados reúnen conocimiento disperso entre compradores y vendedores. La autoridad local puede liberar tiempo, facilitar información y abrir espacios de intercambio. Las asociaciones elegidas por sus integrantes permiten compartir costos y negociar con autonomía.',
@@ -206,7 +194,6 @@ function economy(c) {
 function health(c) {
   const { local, other, inOther, p, e, j, t, eldersShare, dispersed } = c
   return {
-    headline: eldersShare ? 'Los que esperan en casa' : 'La cita que no debería costar un día entero',
     story: `Don ${e} se pone su mejor abrigo y espera en la puerta de su casa de ${local}. Ha guardado en una bolsa los documentos de su próxima consulta. ${p} quiere acompañarlo, pero ese día también tiene que trabajar. «Yo puedo solo, hija», le dice. Ella sabe cuánto le cuesta caminar a su padre. Imaginemos que todavía quedan dificultades de traslado o de horarios por resolver. En esa familia, el dinero para comer y el tiempo para cuidar a un padre salen muchas veces del mismo bolsillo. Acercar la atención a sus hogares les devolvería una elección.`,
     evidence: c.healthFact,
     principle: 'El cuidado se fortalece cuando la persona puede decidir y ser atendida con dignidad. La comunidad conoce barreras cotidianas y puede acordar apoyo voluntario. El sistema sanitario asume la atención clínica con personal capacitado.',
@@ -229,7 +216,6 @@ function health(c) {
 function education(c) {
   const { local, other, inOther, p, e, j, t, digitalGap, dispersed } = c
   return {
-    headline: 'El cuaderno que todavía está abierto',
     story: `${j} sueña con terminar lo que empezó. Imaginemos que en una mesa de ${local}, junto a un cuaderno de estudios, tiene también una lista de tareas familiares. Su abuelo, don ${e}, le enseña algo que aprendió trabajando. Ella quiere saber si podrá vivir de lo que aprende y si algún día podrá devolverle ese tiempo. Un pueblo gana cuando sus hijos adquieren herramientas para decidir su camino y conservar la memoria que quieren llevar consigo.`,
     evidence: c.educationFact,
     principle: 'La educación amplía la capacidad de elegir, trabajar, crear y participar. Las lenguas y los saberes de quienes viven en el territorio pueden transmitirse con libertad, junto con nuevas competencias y acceso a oportunidades.',
@@ -252,7 +238,6 @@ function education(c) {
 function risks(c) {
   const { local, other, inOther, route, p, e, j, t, highland, dispersed } = c
   return {
-    headline: 'Que una familia sepa adónde ir',
     story: `Imaginemos que una emergencia alcanza a ${p} cuando su hija está fuera de casa. Don ${e} necesita ayuda para desplazarse y ${t} quiere saber qué camino está abierto. En ese instante, cada minuto cuesta. ${p} quisiera conocer de antemano quién recibe un aviso, dónde reunirse y cómo encontrar a su familia. Organizar esa respuesta antes de necesitarla es una responsabilidad que podemos compartir.`,
     evidence: c.riskFact,
     principle: 'La prevención protege la vida y los bienes que cada hogar ha construido. Las decisiones de preparación se acercan a quienes deben ejecutarlas y la respuesta institucional utiliza información del territorio con responsabilidades profesionales.',
@@ -275,7 +260,6 @@ function risks(c) {
 function government(c) {
   const { local, other, inOther, p, e, j, t, digitalGap, dispersed } = c
   return {
-    headline: 'Lo que prometieron en la plaza',
     story: `Don ${e} imagina volver de una reunión con una libreta en la que anotó una promesa para ${local}. Pasa el tiempo. ${p} pide saber cuándo se ejecutará porque necesita organizar su trabajo. ${j} le propone que los tres busquen juntos el costo, el responsable y la fecha. La reunión debió terminar con una respuesta que cualquiera de ellos pudiera comprobar. Eso es gobernarse cerca de casa.`,
     evidence: `${c.territoryFact} La ejecución presupuestaria, los servicios y los trámites deben contrastarse con los registros públicos y la atención municipal de cada localidad.`,
     principle: 'La autoridad administra recursos de todos y debe explicar sus decisiones a cada persona que vive sus consecuencias. La participación es voluntaria, plural y abierta. Los acuerdos locales necesitan costos, plazos y un mecanismo para comprobarlos.',
@@ -326,19 +310,51 @@ function localFindings(editorial, index) {
 }
 
 export function districtSolutions(place, data, displayName, editorial) {
-  const c = context(place, data, displayName)
+  const district = displayName || name(place.distrito)
   return {
-    name: c.district,
-    priority: c.priority,
-    introduction: `En ${c.local} vive, en este relato, ${c.p}. Su padre, don ${c.e}, pasa las mañanas en casa. ${c.j}, su hija, guarda en un cuaderno las cosas que quisiera aprender. ${c.t}, un vecino que conoce los caminos del distrito, también forma parte de sus días. Cada uno tiene sus propios planes. Vamos a acompañarlos mientras intentan trabajar, estudiar, cuidar a los suyos y decidir qué hacer con lo que han construido.`,
+    name: district,
+    introduction: `En ${district} cada persona tiene una historia y una manera distinta de imaginar el futuro de su pueblo. Diez relatos nos acercan a sus necesidades cotidianas, a lo que podrían decidir juntos y a las oportunidades que cada solución podría abrir.`,
     axes: catalogue.map((axis, index) => {
-      const text = authors[index](c)
+      const c = context(place, data, displayName, index)
+      const { ideas, ...text } = authors[index](c)
+      const characters = [
+        [c.p, 'comerciante', `Que ${c.p} pueda regresar a casa`],
+        c.trashGap ? [c.p, 'vecina que cuida su hogar', `El humo que llega a la mesa de ${c.p}`] : [c.e, 'vecino mayor', `El pueblo que don ${c.e} quiere dejar a su nieta`],
+        [c.p, 'madre de familia', c.waterGap ? `El balde que ${c.p} vuelve a cargar` : `Que el agua llegue a la casa de ${c.p}`],
+        [c.e, 'vecino mayor', `Las horas que don ${c.e} pierde en el camino`],
+        [c.e, 'vecino que cuida los documentos de su casa', `La casa que don ${c.e} construyó con sus manos`],
+        [c.p, 'pequeña emprendedora', `Lo que le queda a ${c.p} después de vender`],
+        [c.e, 'persona adulta mayor', `La cita que don ${c.e} espera`],
+        [c.j, 'joven que quiere estudiar', `El cuaderno abierto de ${c.j}`],
+        [c.p, 'vecina y madre', `Que ${c.p} encuentre a su familia a tiempo`],
+        [c.e, 'vecino que participa en su comunidad', `La promesa que don ${c.e} anotó en su libreta`],
+      ]
+      const [person, occupation, headline] = characters[index]
+      const sensitive = index === 0 || index === 6
+      const at = sensitive ? `una zona de ${c.district}` : c.local
+      const story = sensitive && c.local !== at ? text.story.replaceAll(c.local, at) : text.story
+      const benefits = [
+        `Que ${c.p} vuelva del trabajo con mayor tranquilidad y sepa a quién recurrir, con respuestas que puedan verificarse.`,
+        `Que ${person} encuentre un espacio limpio y un servicio previsible, y que las familias recuperen el tiempo que hoy podrían gastar gestionando su basura.`,
+        `Que ${c.p} pueda planificar su día, acceder a agua y saneamiento dignos y conocer quién responde cuando el sistema falla.`,
+        `Que don ${c.e} pueda organizar una visita, llegar a sus servicios y regresar a casa con menos horas y gastos evitables.`,
+        `Que don ${c.e} comprenda la situación de su casa y pueda transmitir sus derechos y sus documentos con mayor certeza.`,
+        `Que ${c.p} conserve más del valor de su trabajo, pueda comparar ofertas y elija con quién y cómo comerciar.`,
+        `Que don ${c.e} llegue a una atención oportuna, conserve su autonomía y reciba ayuda compatible con las decisiones de su familia.`,
+        `Que ${c.j} tenga oportunidades reales de aprender, aplicar un oficio y decidir dónde quiere construir su vida.`,
+        `Que ${c.p} y sus vecinos conozcan los pasos de protección antes de una emergencia, y que los servicios puedan restablecerse con menos demora.`,
+        `Que don ${c.e} pueda seguir una propuesta pública desde su presentación hasta la ejecución y recibir una explicación de cada decisión.`,
+      ]
       return {
         ...axis,
         ...text,
+        story,
+        headline,
+        who: `${person}, ${occupation} en ${at}.`,
+        gain: benefits[index],
         findings: localFindings(editorial, index),
         subaxes: axis.subaxes.map((subaxis, subindex) => {
-          const [proposal, scene, implementation, gain] = text.ideas[subindex]
+          const [proposal, scene, implementation, gain] = ideas[subindex]
           return { ...subaxis, proposal, scene, implementation, gain }
         }),
       }

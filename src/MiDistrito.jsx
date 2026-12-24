@@ -10,7 +10,7 @@ import LampaPage from './LampaPage.jsx'
 import CensoDistrito from './CensoDistrito.jsx'
 import { territorialResearch } from './data/territorial-research.js'
 import PerfilPage from './PerfilPage.jsx'
-import DistrictSolutions from './DistrictSolutions.jsx'
+import DistrictSolutions, { DistrictSolutionPage } from './DistrictSolutions.jsx'
 import { perfiles } from './data/perfiles-editorial.js'
 import { researchStatus } from './data/territorial-research.js'
 import './mi-distrito.css'
@@ -25,12 +25,14 @@ const problemName = code => problems.find(([id]) => id === code)?.[1] || 'Todos 
 const money = value => new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN', maximumFractionDigits: 0 }).format(value || 0)
 const params = new URLSearchParams(window.location.search)
 const initialPath = window.location.pathname.endsWith('/') ? window.location.pathname : `${window.location.pathname}/`
-const initialPlace = ubigeos.find(row => districtPath(row) === initialPath) || ubigeos.find(row => row.ubigeo === params.get('ubigeo'))
+const solutionRoot = initialPath.match(/^(\/mi-distrito\/[^/]+\/[^/]+\/[^/]+\/)soluciones\/[^/]+\/$/)?.[1]
+const initialPlace = ubigeos.find(row => districtPath(row) === (solutionRoot || initialPath)) || ubigeos.find(row => row.ubigeo === params.get('ubigeo'))
 const initialUbigeo = initialPlace?.ubigeo || ''
 const researchedDistricts = ['050801', '050706', '050804']
 const initialProblem = problems.some(([id]) => id === params.get('problema')) ? params.get('problema') : 'all'
 
 export default function MiDistrito() {
+  if (solutionRoot && initialPlace) return <DistrictSolutionPage place={initialPlace} name={perfiles[initialUbigeo]?.nombre || districtName(initialPlace)} path={initialPath}/>
   return initialUbigeo === '050801' ? <PausaPage/> : initialUbigeo === '050706' ? <PuyuscaPage/> : initialUbigeo === '050804' ? <LampaPage/> : perfiles[initialUbigeo] ? <PerfilPage place={initialPlace}/> : <MunicipalDistrict/>
 }
 
