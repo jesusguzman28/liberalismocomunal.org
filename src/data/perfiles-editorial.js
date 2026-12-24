@@ -3426,9 +3426,11 @@ export const perfiles = {
       ['Brigadas de salud', 'En junio de 2025 una brigada del MINSA atendió comunidades de la provincia, entre ellas Yamakai Entsa y Najaem, en Cahuapanas.', ['Andina · 29/6/2025', 'https://andina.pe/agencia/noticia-brigadas-del-minsa-brindaron-647-atenciones-comunidades-nativas-del-datem-del-maranon-1035368.aspx']],
       ['Malaria baja, por ahora', 'Solo 3 casos hasta la semana 37 de 2026, frente a miles en Andoas y Pastaza. Conviene vigilar, no copiar el mismo programa.', geresa],
       tosFerina,
+      ['Agua pagada, por comprobar', 'El ministerio registra una obra terminada en 2023 para seis comunidades: 311 conexiones y S/ 21,7 millones. El Censo 2025 contó en todo el distrito 70 viviendas con red o pilón.', ['Ministerio de Vivienda · consultado 23/12/2026', 'https://ssp.vivienda.gob.pe/Monitor/Ayuda_Memoria.aspx?id=45878&idtipo=3&t=r']],
+      ['Escuelas a medias', 'En noviembre de 2025 el director de Sachavaca denunció que los niños estudiaban bajo plásticos por una obra parada.', ['Diario La Región · 12/11/2025', 'https://diariolaregion.com/docentes-denuncian-abandono-de-obra-educativa-en-comunidad-shawi-del-distrito-cahuapanas/']],
       ['Pueblo muy disperso', 'El directorio de 2017 registró 51 localidades. La mayor, Santa María de Cahuapanas, tenía 780 habitantes.', directorio],
     ],
-    ideas: [['Agua segura comunidad por comunidad', 'Comparar lluvia recogida en techos, pozo o manantial protegido y filtro en casa.', 'Calidad de cada fuente y meses de escasez. No hallamos un proyecto de agua vigente.'], banos, vacunas, ['Paneles solares para puestos y escuelas', 'Empezar por la conservación de vacunas, la radio y la luz para estudiar.', 'Qué locales tienen equipos y quién los mantendría.']],
+    ideas: [['Agua segura comunidad por comunidad', 'Comparar lluvia recogida en techos, pozo o manantial protegido y filtro en casa.', 'Calidad de cada fuente y meses de escasez. La obra terminada en 2023 para seis comunidades registra 311 conexiones; falta comprobar cuántas funcionan.'], banos, vacunas, ['Paneles solares para puestos y escuelas', 'Empezar por la conservación de vacunas, la radio y la luz para estudiar.', 'Qué locales tienen equipos y quién los mantendría.']],
   },
   160704: {
     nombre: 'Morona',

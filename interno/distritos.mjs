@@ -123,11 +123,17 @@ export const distritos = {
     nombre: 'Cahuapanas (Datem del Marañón, Loreto)',
     ubigeo: '160702',
     alt_min: 128, alt_max: 319,
-    num: { ...numerosDe('160702'), centros_poblados: 51 }, // sin pob2017: el censo de 2017 dejó comunidades fuera
-    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'salud:tos-ferina'],
+    num: { ...numerosDe('160702'), centros_poblados: 51 }, // sin pob2017: el directorio suma 6 336 y otras fuentes citan cerca de 7 900
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'potable:anexos-sin-red', 'acceso:fluvial', 'acceso:aislado-lluvias', 'peligro:inundacion', 'peligro:sismo', 'salud:tos-ferina', 'educacion:eib'],
     no: NO_DATEM,
     ev: {
-      'salud:tos-ferina': { año: 2025, fuente: 'GERESA Loreto, sala situacional SE 37: 1 confirmado en 2025' },
+      'potable:anexos-sin-red': { año: 2025, fuente: 'Censo 2025, cuadro 1144: 2 160 de 2 230 viviendas sin red ni pilón' },
+      'acceso:fluvial': { año: 2026, fuente: 'Diario Voces, 3/12/2026; ATV, 23/12/2026' },
+      'acceso:aislado-lluvias': { año: 2026, donde: ['río Sillay'], fuente: 'ATV, 23/12/2026: palizada cierra el paso' },
+      'peligro:inundacion': { año: 2026, donde: ['río Sillay'], fuente: 'ATV, 23/12/2026' },
+      'peligro:sismo': { año: 2019, fuente: 'Decreto Supremo 140-2019-PCM' },
+      'salud:tos-ferina': { año: 2025, fuente: 'GERESA Loreto, sala situacional SE 37 de 2026: 227 casos en 2025 y 1 en 2026' },
+      'educacion:eib': { año: 2026, fuente: 'Diario Voces, 25/3/2026: UGEL intercultural bilingüe del Datem' },
     },
   },
 
