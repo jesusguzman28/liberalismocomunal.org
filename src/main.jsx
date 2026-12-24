@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useLayoutEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowUpRight, Menu, X, Mountain, Users, Sprout, Scale, Radio, ChevronDown } from 'lucide-react'
 import './styles.css'
@@ -63,6 +63,8 @@ function TopicRoute({data}) {
 }
 
 function Router() {
+  // Antes de pintar: el texto previo del HTML ya no está, se quita su estilo.
+  useLayoutEffect(() => document.body.classList.remove('previa'), [])
   const path = window.location.pathname.endsWith('/') ? window.location.pathname : `${window.location.pathname}/`
   if (path.startsWith('/mi-distrito/')) return <MiDistrito />
   if (path === '/pedro-jesus-guzman-ramos/') return <AuthorRoute />
