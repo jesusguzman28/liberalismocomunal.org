@@ -15,6 +15,7 @@ const NO_DATEM = ['agua:mar', 'region:costa', 'region:sierra', 'acceso:capital-p
 
 const pisacomaCenso = perfilCensal('210405')
 const kelluyoCenso = perfilCensal('210404')
+const limbaniCenso = perfilCensal('211203')
 
 export const distritos = {
   andoas: {
@@ -309,6 +310,23 @@ export const distritos = {
       'clima:viento-fuerte': { año: 2026, fuente: 'PPRRD Kelluyo, registro SINPAD 2003-2024: 9 eventos de viento fuerte' },
       'salud:essalud-en-provincia': { fuente: 'Directorio de EsSalud, CAP I Desaguadero; verificar establecimiento asignado' },
       'educacion:superior-en-provincia': { año: 2025, fuente: 'RVM 114-2025-MINEDU, licenciamiento del IES público Juli' },
+    },
+  },
+
+  limbani: {
+    ...limbaniCenso,
+    nombre: 'Limbani (Sandia, Puno)',
+    si: [...limbaniCenso.si, 'region:sierra', 'peligro:lluvias', 'peligro:huaicos', 'peligro:inundacion', 'acceso:aislado-lluvias', 'conflicto:activo', 'salud:essalud-en-provincia', 'educacion:superior-en-provincia'],
+    no: [...limbaniCenso.no, 'region:costa', 'agua:mar'],
+    ev: {
+      'region:sierra': { año: 2017, fuente: 'INEI, directorio: capital a 3333 m, localidades de 870 a 4630 m; también ceja de selva' },
+      'peligro:lluvias': { año: 2024, donde: ['Punchini', 'Chamacani'], fuente: 'COEN-INDECI reporte 2311, 6/3/2024: desborde y deslizamiento del 31/1/2024' },
+      'peligro:huaicos': { año: 2024, donde: ['Chamacani (Huancasayani)'], fuente: 'COEN-INDECI reporte 2311: deslizamiento con daño a infraestructura vial y educativa' },
+      'peligro:inundacion': { año: 2024, donde: ['Punchini', 'río Chinchalamani'], fuente: 'COEN-INDECI reporte 2311: viviendas dañadas por desborde' },
+      'acceso:aislado-lluvias': { año: 2024, donde: ['Chamacani'], fuente: 'COEN-INDECI reporte 2311: daño a carretera y puente; comprobar duración y recorrido alternativo' },
+      'conflicto:activo': { año: 2026, fuente: 'Defensoría del Pueblo, RCS 272 octubre: Coasa–Limbani, fase de acuerdos' },
+      'salud:essalud-en-provincia': { fuente: 'EsSalud directorio de redes, Posta Médica Sandia' },
+      'educacion:superior-en-provincia': { año: 2025, fuente: 'Gobierno Regional Puno: gestión de mejora del IESTP San Juan del Oro; verificar oferta y licenciamiento' },
     },
   },
 
