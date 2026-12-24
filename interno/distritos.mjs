@@ -16,6 +16,7 @@ const NO_DATEM = ['agua:mar', 'region:costa', 'region:sierra', 'acceso:capital-p
 const pisacomaCenso = perfilCensal('210405')
 const kelluyoCenso = perfilCensal('210404')
 const limbaniCenso = perfilCensal('211203')
+const pacaipampaCenso = perfilCensal('200206')
 
 export const distritos = {
   andoas: {
@@ -358,6 +359,27 @@ export const distritos = {
       'conflicto:activo': { año: 2026, fuente: 'Defensoría del Pueblo, RCS 272 octubre: Coasa–Limbani, fase de acuerdos' },
       'salud:essalud-en-provincia': { fuente: 'EsSalud directorio de redes, Posta Médica Sandia' },
       'educacion:superior-en-provincia': { año: 2025, fuente: 'Gobierno Regional Puno: gestión de mejora del IESTP San Juan del Oro; verificar oferta y licenciamiento' },
+    },
+  },
+
+  pacaipampa: {
+    ...pacaipampaCenso,
+    nombre: 'Pacaipampa (Ayabaca, Piura)',
+    si: [...pacaipampaCenso.si, 'region:sierra', 'acceso:aislado-lluvias', 'peligro:lluvias', 'peligro:huaicos', 'riesgo:movimiento-masa', 'clima:viento-fuerte', 'seguridad:serenazgo?', 'org:rondas?', 'servicio:jass?', 'riego:canales', 'salud:essalud-en-provincia', 'educacion:superior-en-provincia'],
+    no: [...pacaipampaCenso.no, 'region:costa', 'region:selva', 'agua:mar'],
+    ev: {
+      'region:sierra': { año: 2017, fuente: 'INEI, directorio de 135 localidades de 1105 a 3303 m; páramos en partes altas' },
+      'peligro:lluvias': { año: 2026, donde: ['Tailín', 'Tauma', 'Méjico', 'San José de Matalacas'], fuente: 'COEN-INDECI reportes 3014 (marzo) y 15631 (noviembre)' },
+      'peligro:huaicos': { año: 2026, donde: ['Tailín'], fuente: 'COEN-INDECI 3014, 4/3/2026: deslizamiento del 2/3; verificar cuadro que rotula Frías' },
+      'riesgo:movimiento-masa': { año: 2022, fuente: 'PPRRD 2022–2024, cuadros 38 y 40; actualizar escenario' },
+      'acceso:aislado-lluvias': { año: 2026, fuente: 'COEN-INDECI 15631, 7/11/2026: daños a viviendas y vías; verificar interrupción por tramo' },
+      'clima:viento-fuerte': { año: 2022, donde: ['Totora', 'Carmen de Curilcas', 'La Cría de San Pablo'], fuente: 'PPRRD 2022–2024, cuadro 38; verificar puntos actuales' },
+      'seguridad:serenazgo': { año: 2024, fuente: 'Plan de patrullaje municipal; confirmar turnos y disponibilidad de personal' },
+      'org:rondas': { año: 2024, fuente: 'Plan de patrullaje municipal menciona rondas; confirmar representación activa' },
+      'servicio:jass': { año: 2026, donde: ['Méjico'], fuente: 'Municipalidad, reconocimiento de consejo directivo 2026–2028; inspeccionar operación' },
+      'riego:canales': { año: 2026, donde: ['Tucaque', 'Curilcas'], fuente: 'MEF, anexo de inversiones 2026, CUI 2343871 y 2506614; contrastar expediente y uso' },
+      'salud:essalud-en-provincia': { fuente: 'Directorio EsSalud, Posta Médica Ayabaca; verificar adscripción' },
+      'educacion:superior-en-provincia': { año: 2026, fuente: 'IESPP Manuel Vegas Castillo de Ayabaca; verificar continuidad, oferta y estado de licenciamiento' },
     },
   },
 
