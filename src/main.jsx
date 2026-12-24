@@ -99,11 +99,9 @@ function App() {
     <main id="inicio">
       <section className="hero container">
         <div className="hero-copy">
-          <p className="eyebrow"><span></span> Ideas para cada distrito del Perú</p>
-          <h1>El desarrollo<br /><i>empieza en tu distrito.</i></h1>
-          <p className="hero-lead">Elige tu distrito, identifica un desafío y explora ideas para resolverlo desde el territorio. Un espacio abierto para autoridades, equipos municipales y vecinos.</p>
-          <p className="hero-signature">Liberalismo Comunal <span>·</span> conocimiento y decisiones desde abajo</p>
-          <div className="hero-actions"><a className="button button-dark" href="#mapa">Buscar mi distrito <ArrowUpRight size={17}/></a><a className="text-link" href="#doctrina">Conocer nuestras ideas <span>↓</span></a></div>
+          <h1>Tu distrito<br /><i>tiene arreglo.</i></h1>
+          <p className="hero-lead">Busca el lugar donde vives. Mira qué le falta a su gente y qué se puede hacer para cambiarlo.</p>
+          <a className="hero-historia" href="/mi-distrito/loreto/datem-del-maranon/morona/soluciones/agua/"><span>A los setenta y un años, Leoncio aprendió a escribir su nombre para firmar por el agua de su pueblo. El agua no llegó.</span><b>Leer su historia <ArrowUpRight size={16}/></b><small>Leoncio es un personaje. La espera es real.</small></a>
         </div>
         <HomeMap />
       </section>

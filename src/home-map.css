@@ -34,12 +34,26 @@
 .home-map-list li+li{border-top:1px solid var(--line)}
 .home-map-list a,.home-map-list button{display:flex;align-items:center;width:100%;min-height:44px;padding:6px 4px;border:0;background:none;color:var(--ink);font:600 16px 'DM Sans',sans-serif;text-align:left;cursor:pointer}
 .home-map-list a:hover,.home-map-list button:hover,.home-map-list a:focus-visible,.home-map-list button:focus-visible,.home-map-list .is-selected{background:#f6e3d8;outline:none}
+.hero-historia{display:block;max-width:430px;margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+.hero-historia span{display:block;font:italic 500 20px/1.42 'Playfair Display',serif}
+.hero-historia b{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:15px;border-bottom:2px solid var(--orange)}
+.hero-historia:hover b{color:#a8401f}
+.hero-historia small{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
 .mi-distrito-mapa{padding-bottom:80px}
 .footer-inner>div{flex-wrap:wrap}
-@media(max-width:1100px){.hero:has(.home-map-shell){grid-template-columns:1fr;gap:40px}}
+@media(max-width:1100px){
+  .hero:has(.home-map-shell){display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:108px}
+  .hero:has(.home-map-shell) .hero-copy{display:contents}
+  .hero-historia{order:3;margin-top:46px}
+  .home-map-shell{margin-top:26px}
+}
+@media(min-width:761px) and (max-width:1100px){
+  .menu-btn{display:block}
+  .nav-links{display:none;position:absolute;top:70px;left:20px;right:20px;background:var(--paper);padding:20px;flex-direction:column;align-items:stretch;gap:20px;box-shadow:0 15px 30px #132d2d22}
+  .nav-links.is-open{display:flex}
+}
 @media(max-width:760px){
-  .hero:has(.home-map-shell){display:block}
-  .home-map-shell{height:auto;margin-top:36px;grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"buscar" "mapa" "lista";box-shadow:6px 6px 0 var(--orange)}
+  .home-map-shell{height:auto;margin-top:26px;grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"buscar" "mapa" "lista";box-shadow:6px 6px 0 var(--orange)}
   .home-map-find{padding:20px 16px}.home-map-find h2{font-size:28px}
   .map-results{left:16px;right:16px;top:calc(100% - 21px);max-height:330px}
   .home-map-visual{height:min(560px,82svh)}
