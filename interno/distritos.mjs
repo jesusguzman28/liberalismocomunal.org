@@ -61,6 +61,32 @@ export const distritos = {
     },
   },
 
+  balsapuerto: {
+    nombre: 'Balsapuerto (Alto Amazonas, Loreto)',
+    ubigeo: '160202',
+    alt_min: 146, alt_max: 670,
+    num: { ...numerosDe('160202'), centros_poblados: 101 }, // sin pob2017: el directorio suma 13 707 y el plan municipal cita 16 083; no sirve para medir crecimiento
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'potable:anexos-sin-red', 'acceso:fluvial', 'acceso:solo-trocha', 'acceso:aislado-lluvias', 'peligro:inundacion', 'peligro:sequia', 'conflicto:activo', 'salud:tos-ferina', 'eco:cacao', 'org:asociaciones-productores', 'seguridad:serenazgo', 'seguridad:sin-comisaria', 'residuos:botadero', 'residuos:sin-recojo-anexos', 'educacion:eib', 'educacion:alumnos-caminan-lejos'],
+    no: ['agua:mar', 'region:costa', 'region:sierra', 'acceso:capital-provincia'],
+    ev: {
+      'potable:anexos-sin-red': { año: 2025, fuente: 'Censo 2025, cuadro 1144: 4 228 de 4 751 viviendas sin red ni pilón' },
+      'acceso:solo-trocha': { año: 2025, fuente: 'Diario Voces, 1/4/2025: unos 46 km sin asfaltar' },
+      'acceso:aislado-lluvias': { año: 2025, fuente: 'Radio Oriente, 9/6/2025: vía Trancayacu–Balsapuerto en pésimo estado' },
+      'peligro:inundacion': { año: 2023, donde: ['Tres Unidos', 'San Pedro', 'Nueva Alianza', 'Centro América', 'Oculiza', 'Pachiza', 'Fray Martín', 'Moyobambillo', 'Loma Linda', 'Varadero'], fuente: 'Andina, 19/3/2023' },
+      'peligro:sequia': { año: 2024, fuente: 'Municipalidad de Balsapuerto, 6/11/2024: ayuda para 902 familias de 32 comunidades' },
+      'conflicto:activo': { año: 2026, fuente: 'Defensoría del Pueblo, reporte 264: caso nuevo y resuelto en febrero; las protestas siguieron en marzo' },
+      'salud:tos-ferina': { año: 2026, fuente: 'GERESA Loreto, sala situacional SE 37: 49 casos' },
+      'eco:cacao': { año: 2024, donde: ['San Gabriel de Varadero'], fuente: 'COEECI, cooperativa COOPAKP; Municipalidad de Balsapuerto, 15/10/2024' },
+      'org:asociaciones-productores': { año: 2024, fuente: 'Asociación de Productores de Cacao Orgánico, Municipalidad de Balsapuerto, 15/10/2024' },
+      'seguridad:sin-comisaria': { año: 2026, fuente: 'Plan distrital de seguridad 2024-2027 y acta CODISEC del 26/6/2026' },
+      'seguridad:serenazgo': { año: 2024, donde: ['Balsapuerto'], fuente: 'Plan distrital de seguridad 2024-2027: 10 serenos' },
+      'residuos:botadero': { año: 2024, donde: ['Balsapuerto'], fuente: 'Ordenanza 003-2024, plan de rutas' },
+      'residuos:sin-recojo-anexos': { año: 2024, fuente: 'Ordenanza 003-2024: las rutas cubren solo la capital' },
+      'educacion:eib': { año: 2023, donde: ['Balsapuerto'], fuente: 'El Peruano, 29/5/2023' },
+      'educacion:alumnos-caminan-lejos': { año: 2023, fuente: 'El Peruano, 29/5/2023: de 9 a 12 horas para llegar' },
+    },
+  },
+
   pastaza: {
     nombre: 'Pastaza (Datem del Marañón, Loreto)',
     ubigeo: '160705',
