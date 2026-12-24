@@ -6,7 +6,7 @@ import { districtPath } from './district-url.js'
 import './home-map.css'
 
 const accents = { ANCASH: 'Áncash', APURIMAC: 'Apurímac', HUANUCO: 'Huánuco', JUNIN: 'Junín', 'SAN MARTIN': 'San Martín', 'DATEM DEL MARAÑON': 'Datem del Marañón' }
-const titleCase = value => accents[value] || value.toLocaleLowerCase('es-PE').replace(/(^|[\s(-])\p{L}/gu, match => match.toLocaleUpperCase('es-PE')).replace(/ (De|Del|La|Las|Los|El|Y)(?= )/g, match => match.toLocaleLowerCase('es-PE'))
+export const titleCase = value => accents[value] || value.toLocaleLowerCase('es-PE').replace(/(^|[\s(-])\p{L}/gu, match => match.toLocaleUpperCase('es-PE')).replace(/ (De|Del|La|Las|Los|El|Y)(?= )/g, match => match.toLocaleLowerCase('es-PE'))
 const districtName = row => row.ubigeo === '050801' ? 'Pausa (Pauza)' : titleCase(row.distrito)
 const aspect = 300 / 420
 const countryBounds = departmentsMap.reduce((all, { bounds: b }) => [Math.min(all[0], b[0]), Math.min(all[1], b[1]), Math.max(all[2], b[2]), Math.max(all[3], b[3])], [999, 999, 0, 0])
@@ -37,7 +37,7 @@ function widestSpots(item) {
   return found
 }
 
-function placeNames(items, size) {
+export function placeNames(items, size) {
   const taken = [], names = []
   const area = ({ bounds: b }) => (b[2] - b[0]) * (b[3] - b[1])
   for (const item of [...items].sort((a, b) => area(b) - area(a))) {
