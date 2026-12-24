@@ -3,6 +3,7 @@ import { ArrowUpRight, ArrowLeft, MapPin, Droplets, Recycle, Printer, Graduation
 import { territorialSources } from './data/territorial-research.js'
 import DistrictSolutions from './DistrictSolutions.jsx'
 import './pausa-page.css'
+import Marca from './Marca.jsx'
 
 const base = '/mi-distrito/ayacucho/paucar-del-sara-sara/pausa/'
 const initial = new URLSearchParams(window.location.search).get('problema')
@@ -180,7 +181,7 @@ export default function PausaPage() {
   }
 
   return <div className="pausa-page">
-    <header className="pausa-nav container"><a className="brand" href="/"><span className="brand-mark">↗</span><span>liberalismo<br/><em>comunal</em></span></a><div><a href="/">Inicio</a><a href="/#mapa">Explorar mapa</a><a href="/mi-distrito/">Otro distrito</a></div></header>
+    <header className="pausa-nav container"><a className="brand" href="/"><Marca/></a><div><a href="/">Inicio</a><a href="/#mapa">Explorar mapa</a><a href="/mi-distrito/">Otro distrito</a></div></header>
     <main>
       <div className="container pausa-breadcrumb"><a href="/">Perú</a><span>›</span><a href="/#mapa">Ayacucho</a><span>›</span><span>Páucar del Sara Sara</span><span>›</span><strong>Pausa</strong></div>
       <section className="pausa-hero container"><div><span className="pausa-kicker"><MapPin size={13}/> AYACUCHO / UBIGEO 050801</span><h1>{data ? data.title : <>Pausa<br/><i>Páucar del Sara Sara</i></>}</h1>{data && <p>{data.lead}</p>}{data && <div className="pausa-hero-actions"><button type="button" onClick={() => selectTopic('')}><ArrowLeft size={16}/> Ver panorama de Pausa</button></div>}{!data && <div className="pausa-hero-actions"><a href="#prioridades">Explorar prioridades <ArrowUpRight size={16}/></a><a href="#soluciones">Ver soluciones y alternativas <ArrowUpRight size={16}/></a></div>}</div><figure className="pausa-place-photo"><img src="/plaza-pausa.jpg" alt="Plaza principal de Pausa con su pileta, jardines y la iglesia al fondo"/><figcaption><span>PLAZA PRINCIPAL DE PAUSA</span><a href="https://radiotauroperu.blogspot.com/2017/06/recuerdan-escenificacion-del-quijote-de-la-mancha-en-pauza.html" target="_blank" rel="noreferrer">Fotografía · Radio Tauro Perú ↗</a></figcaption></figure></section>

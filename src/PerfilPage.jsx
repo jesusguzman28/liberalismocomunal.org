@@ -7,6 +7,7 @@ import { districtPath, slug } from './district-url.js'
 import { solucionesHtml } from './soluciones.js'
 import DistrictSolutions from './DistrictSolutions.jsx'
 import './perfil-page.css'
+import Marca from './Marca.jsx'
 
 const textosSoluciones = import.meta.glob('../content/soluciones/*.md', { query: '?raw', import: 'default' })
 
@@ -38,7 +39,7 @@ export default function PerfilPage({ place }) {
   }, [perfil, path])
 
   return <div className="puyusca-page lampa-page perfil-page">
-    <header className="puyusca-nav"><a className="brand" href="/"><span className="brand-mark">↗</span><span>liberalismo<br/><em>comunal</em></span></a><nav><a href="/">Inicio</a><a href="/mi-distrito/">Otro distrito</a></nav></header>
+    <header className="puyusca-nav"><a className="brand" href="/"><Marca/></a><nav><a href="/">Inicio</a><a href="/mi-distrito/">Otro distrito</a></nav></header>
     <main>
       <section className="puyusca-hero lampa-hero"><div className="puyusca-hero-copy"><div className="puyusca-kicker"><MapPin size={14}/> {titulo(place.departamento).toLocaleUpperCase('es-PE')} · {titulo(place.provincia).toLocaleUpperCase('es-PE')}</div><h1>{perfil.nombre}<span>.</span></h1><p>{perfil.intro}</p><div className="lampa-hero-meta"><span>Perfil preliminar</span><span>UBIGEO {place.ubigeo}</span></div><a className="solution-jump" href="#soluciones">Ver soluciones y alternativas <ArrowUpRight size={16}/></a></div>
         <aside className="perfil-aviso"><b>Qué es este perfil</b><p>Reúne datos oficiales y documentos públicos revisados el 23 de diciembre de 2026. Todavía no hemos consultado a las comunidades ni a sus organizaciones, y nada de lo que sigue es un acuerdo con ellas.</p></aside></section>

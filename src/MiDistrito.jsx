@@ -16,6 +16,7 @@ import { researchStatus } from './data/territorial-research.js'
 import './mi-distrito.css'
 import './district-overview.css'
 import './district-editorial.css'
+import Marca from './Marca.jsx'
 
 const titleCase = value => value.toLocaleLowerCase('es-PE').replace(/(^|[\s-])\p{L}/gu, match => match.toLocaleUpperCase('es-PE'))
 const districtName = row => row.ubigeo === '050801' ? 'Pausa (Pauza)' : titleCase(row.distrito)
@@ -107,7 +108,7 @@ function MunicipalDistrict() {
   }
 
   return <div className="district-page">
-    <header className="district-nav container"><a className="brand" href="/"><span className="brand-mark">↗</span><span>liberalismo<br/><em>comunal</em></span></a><div><a href="/">Inicio</a><a href="/proyecto/">Nosotros</a><a href="/liberalismo-comunal/">La doctrina</a></div></header>
+    <header className="district-nav container"><a className="brand" href="/"><Marca/></a><div><a href="/">Inicio</a><a href="/proyecto/">Nosotros</a><a href="/liberalismo-comunal/">La doctrina</a></div></header>
     <main>
       <section className={`district-hero container ${showResults && place ? 'has-place' : ''}`}><p className="eyebrow"><span></span> Desarrollo desde el territorio</p>{showResults && place ? <><h1>Problemas y soluciones<br/><i>para {districtName(place)}.</i></h1><p>{provinceName(place)}, {titleCase(place.departamento)} · UBIGEO {place.ubigeo}. {status === 'analisis' ? 'Revisa un análisis piloto con datos del INEI, documentos municipales, prioridades para verificar y primeros pasos concretos.' : status === 'datos' ? 'Revisa indicadores oficiales del distrito y las preguntas que deben validarse antes de priorizar una solución.' : `${place.ubigeo === '150144' ? 'Explora' : 'Revisa los datos del Censo 2025 y explora'} ideas iniciales. Aún no hay una investigación propia de este distrito.`}</p><a className="solution-jump" href="#problemas-soluciones">Ver soluciones y alternativas <ArrowUpRight size={16}/></a></> : <><h1>¿Qué podemos hacer<br/><i>por tu distrito?</i></h1><p>Elige un lugar para explorar problemas municipales, soluciones preliminares y una simulación de presupuesto.</p></>}</section>
       {showResults && place && (territorialResearch[place.ubigeo] ? <TerritorialResearch place={place}/> : <CensoDistrito place={place} name={districtName(place)}/>)}

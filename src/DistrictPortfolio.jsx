@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowUpRight, Droplets, GraduationCap, HeartPulse, Landmark,
 import { getDefaultTotal, getQuantityRule } from './data/portfolio-helpers.js'
 import './puyusca-page.css'
 import './lampa-page.css'
+import Marca from './Marca.jsx'
 
 // Página distrital común: la cartera de proyectos, la ficha de cada proyecto, el simulador
 // y el presupuesto. Cada distrito aporta sus datos (d) y su propia portada (Overview).
@@ -177,5 +178,5 @@ export default function DistrictPortfolioPage({ d, Overview }) {
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', `https://liberalismocomunal.org${d.path}`)
     if (window.location.pathname !== d.path) window.history.replaceState(null, '', `${d.path}${project ? `?problema=${project.id}` : ''}`)
   }, [project, d])
-  return <div className="puyusca-page lampa-page"><header className="puyusca-nav"><a className="brand" href="/"><span className="brand-mark">↗</span><span>liberalismo<br/><em>comunal</em></span></a><nav><a href="/">Inicio</a><a href="/mi-distrito/">Otro distrito</a></nav></header><main>{project ? <ProjectDetail key={project.id} d={d} project={project}/> : <Overview/>}</main><footer className="puyusca-footer"><b>Liberalismo Comunal</b><span>Banco municipal de iniciativas territoriales</span><a href="/mi-distrito/">Explorar otro distrito ↗</a></footer></div>
+  return <div className="puyusca-page lampa-page"><header className="puyusca-nav"><a className="brand" href="/"><Marca/></a><nav><a href="/">Inicio</a><a href="/mi-distrito/">Otro distrito</a></nav></header><main>{project ? <ProjectDetail key={project.id} d={d} project={project}/> : <Overview/>}</main><footer className="puyusca-footer"><b>Liberalismo Comunal</b><span>Banco municipal de iniciativas territoriales</span><a href="/mi-distrito/">Explorar otro distrito ↗</a></footer></div>
 }

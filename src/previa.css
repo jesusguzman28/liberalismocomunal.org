@@ -1,7 +1,7 @@
 /* Aspecto del texto que trae el HTML antes de que arranque React. Va dentro de cada página; Router quita la clase «previa». */
 body.previa{margin:0;background:#f4f1e9;color:#132d2d;font-family:'DM Sans',system-ui,-apple-system,sans-serif;line-height:1.6}
 body.previa #root>header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:22px max(24px,calc((100% - 1120px)/2));border-bottom:1px solid #d5d2c8}
-body.previa #root>header>a{font-weight:700;color:#132d2d;text-decoration:none}
+body.previa #root>header>a{box-sizing:border-box;min-height:38px;width:138px;padding-left:43px;font:700 19px/19px Alegreya,Georgia,serif;color:#132d2d;text-decoration:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 6 7'%3E%3Cpath d='M2 0H5V1H6V2H2V5H6V6H5V7H2V6H1V5H0V2H1V1H2Z' fill='%23132d2d'/%3E%3Ccircle cx='4.75' cy='3.5' r='.95' fill='%23e7653e'/%3E%3C/svg%3E") left center/auto 38px no-repeat}
 body.previa #root>header nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;font-weight:600}
 body.previa #root>header nav a{color:inherit;text-decoration:none}
 body.previa #root>main{box-sizing:border-box;max-width:1168px;margin:0 auto;padding:44px 24px 90px}

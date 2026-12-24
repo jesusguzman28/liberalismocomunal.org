@@ -1,7 +1,8 @@
 /* Cabecera y pie compartidos por las páginas estáticas del sitio. */
+@font-face{font-family:Alegreya;src:url(/fonts/alegreya-normal-latin.woff2) format('woff2');font-weight:400 900;font-display:swap}
 .site-nav{display:flex;align-items:center;justify-content:space-between;gap:10px 22px;flex-wrap:wrap;margin:0 0 56px;padding-bottom:16px;border-bottom:1px solid #d5d2c8;font:700 14px/1.3 Arial,sans-serif}
-.site-nav .marca{font:700 15px/1.05 Georgia,serif;letter-spacing:.04em;text-transform:uppercase;color:#132d2d;text-decoration:none}
-.site-nav .marca span{color:#e7653e}
+.site-nav .marca{display:inline-flex;align-items:center;gap:10px;font:700 19px/.95 Alegreya,Georgia,serif;letter-spacing:-.015em;white-space:nowrap;color:#132d2d;text-decoration:none}
+.site-nav .marca .logo{display:block;flex:none;width:auto;height:38px}
 .site-nav ul{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:0;padding:0}
 .site-nav li{margin:0}
 .site-nav ul a{color:#132d2d;text-decoration:none}
