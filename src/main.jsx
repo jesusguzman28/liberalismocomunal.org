@@ -1,48 +1,17 @@
 import React, { useLayoutEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { ArrowUpRight, Menu, X, Mountain, Users, Sprout, Scale, Radio, ChevronDown } from 'lucide-react'
+import { ArrowUpRight, Menu, X } from 'lucide-react'
 import './styles.css'
 import MiDistrito from './MiDistrito.jsx'
 import HomeMap from './HomeMap.jsx'
+import './casa.css'
 import Marca from './Marca.jsx'
 
-const principles = [
-  { icon: Users, number: '01', title: 'La reciprocidad es libertad', text: 'En el ayni, la minka y la feria la gente coopera entre iguales y porque quiere. Ahí nadie obedece a un comisario, y eso no tiene nada de socialismo de Estado.' },
-  { icon: Mountain, number: '02', title: 'Abajo, no en medio', text: 'No buscamos un lugar entre izquierdas y derechas. La pregunta decisiva es otra: ¿quién decide, la gente o el poder concentrado?' },
-  { icon: Sprout, number: '03', title: 'El territorio debe decidir', text: 'Quien cuida la tierra, el agua y la montaña debe tener voz real sobre su uso, su propiedad y su futuro.' },
-  { icon: Scale, number: '04', title: 'Orden sin amo', text: 'La libertad no significa ausencia de reglas. Significa reglas cercanas, legítimas y vigiladas por quienes viven sus consecuencias.' },
-]
-
-// Las tres partes de Libertad en los Andes, tal como están en el índice del libro.
-const parts = [
-  ['I', 'Fundamentos', 'Qué es la libertad y quién la pisa', 'Capítulos 1 al 5'],
-  ['II', 'Los pilares', 'Tierra, justicia, salud, escuela, fe y cultura', 'Capítulos 6 al 15'],
-  ['III', 'El Perú que se gobierna a sí mismo', 'Agua, minería, mujeres, migración, seguridad y Lima', 'Capítulos 16 al 27'],
-]
-
-const agenda = [
-  ['01', 'Libertad', 'La persona y la comunidad deciden', 'Libertad personal, asociación voluntaria y autogobierno local dentro de una democracia constitucional.'],
-  ['02', 'Territorio', 'Tierra, agua y recursos con voz local', 'Quien cuida y vive en un territorio debe participar realmente en sus decisiones y beneficios.'],
-  ['03', 'Economía', 'Producir sin pedir permiso infinito', 'Formalización simple, propiedad segura, crédito, compras públicas locales y emprendimiento sin persecución.'],
-  ['04', 'Estado', 'Un Estado que sirve y rinde cuentas', 'Seguridad, justicia, salud y educación de calidad, con presupuesto y resultados transparentes.'],
-  ['05', 'Educación', 'Pensar, crear y trabajar en el territorio', 'Escuelas de calidad, interculturales y conectadas con la vocación productiva de cada región.'],
-  ['06', 'Salud', 'Atención que llegue a cada comunidad', 'Redes de atención primaria, personal estable y tecnología al servicio de los pacientes.'],
-  ['07', 'Seguridad', 'Orden cercano, derechos protegidos', 'Policía profesional coordinada con juntas vecinales y rondas, dentro de la Constitución.'],
-  ['08', 'Mujeres y jóvenes', 'La comunidad también tiene voz propia', 'Participación real y liderazgo para quienes sostienen el presente y construirán el futuro.'],
-  ['09', 'Cultura', 'Modernos sin dejar de ser andinos', 'Quechua, fiestas, memorias y formas propias de organización como parte del futuro peruano.'],
-  ['10', 'Transparencia', 'Cada sol y cada decisión a la vista', 'Presupuesto, contrataciones, obras, reuniones y resultados publicados en formatos comprensibles.'],
-]
-
-const library = [
-  ['Liberalismo Peruano', 'Historia, ideas y futuro', '/liberalismo-peruano/'],
-  ['Liberalismo Comunal', 'La doctrina peruana de libertad desde abajo', '/liberalismo-comunal/'],
-  ['Genealogía', 'Dos siglos de ideas, de Sánchez Carrión a Hernando de Soto', '/genealogia-liberalismo-comunal/'],
-  ['Libertarismo en el Perú', 'Cuánto poder puede tener el Estado sobre tu vida', '/libertarismo-peru/'],
-  ['Liberalismo económico', 'El emprendedor informal, la propiedad y el mercado', '/liberalismo-economico-peru/'],
-  ['Descentralización', 'Que el poder y la plata bajen al distrito', '/descentralizacion-peru/'],
-  ['Ensayos', 'La coyuntura peruana leída desde abajo', '/ensayos/'],
-  ['Manifiesto', 'Diez principios y diez prioridades para el Perú', '/manifiesto/'],
-  ['Libertad en los Andes', 'Índice, contraportada y primeras páginas', '/libertad-en-los-andes/'],
+// Tres historias que ya están contadas completas en la página de su distrito.
+const historias = [
+  ['Ismael, 17 años', 'El bote salió tarde. Cuando llegó, la puerta del examen ya estaba cerrada. Recogió una hoja de preguntas del suelo y la contestó completa, sentado en la vereda.', 'Río Santiago, Amazonas', '/mi-distrito/amazonas/condorcanqui/rio-santiago/soluciones/educacion/'],
+  ['Milena, 10 años', 'Conoce las goteras de su salón por su nombre. La suya se llama Pancho. Cuando llueve, pone el codo donde cae y escribe con la otra mano.', 'Cahuapanas, Loreto', '/mi-distrito/loreto/datem-del-maranon/cahuapanas/soluciones/educacion/'],
+  ['Irene, mamá', 'Mira el agua que queda en la olla y hace la cuenta de siempre. Un poco para el desayuno, un poco para la comida, algo para lavarse las manos.', 'Pacaipampa, Piura', '/mi-distrito/piura/ayabaca/pacaipampa/soluciones/agua/'],
 ]
 
 const topicPages = {
@@ -75,7 +44,6 @@ function Router() {
 
 function App() {
   const [open, setOpen] = useState(false)
-  const [active, setActive] = useState(0)
   const close = () => setOpen(false)
 
   return <>
@@ -102,23 +70,36 @@ function App() {
         <HomeMap />
       </section>
 
-      <section id="manifiesto" className="manifesto section-dark"><div className="container manifesto-grid"><p className="eyebrow warm"><span></span> La idea central</p><div><blockquote>"No venimos a importar la libertad. Venimos a reconocerla donde ya estaba."</blockquote><p className="manifesto-text"><em>Libertad en los Andes</em> sale a buscarla al campo, a la feria, al comité de riego, a las rondas y a la chacra con título o sin él. Liberalismo Comunal toma esa tesis y la convierte en propuesta política para el Perú.</p><a className="light-link" href="#autor">Sobre el autor <ArrowUpRight size={16}/></a></div></div></section>
+      <section id="historias" className="casa-historias"><div className="container">
+        <h2>Detrás de cada número <i>hay alguien.</i></h2>
+        <div className="casa-tarjetas">{historias.map(([nombre, texto, lugar, href]) => <a href={href} key={nombre}><h3>{nombre}</h3><p>{texto}</p><small>{lugar}</small><b>Leer y ver soluciones <ArrowUpRight size={16}/></b></a>)}</div>
+        <p className="casa-nota">Las personas son inventadas. Los problemas son reales.</p>
+      </div></section>
 
-      <section id="doctrina" className="doctrine section-light"><div className="container"><div className="section-intro"><p className="eyebrow"><span></span> La doctrina</p><h2>Libertad y<br /><i>comunidad.</i></h2><p>Del liberalismo peruano heredamos lo básico, que es la libertad individual, la propiedad, el mercado y el Estado de derecho. Lo que agregamos viene de los Andes. La comunidad a la que uno entra porque quiere, el ayni y la costumbre de decidir en asamblea lo que le toca al pueblo.</p></div><div className="axis"><div className="axis-top"><b>ARRIBA</b><span>Redistribución forzada · centralismo · decisiones lejanas</span></div><div className="axis-line"><div className="axis-dot"></div><div className="axis-arrow">↓</div></div><div className="axis-bottom"><b>ABAJO</b><span>Libertad · propiedad · comunidad · autogobierno</span></div></div></div></section>
+      <section id="doctrina" className="casa-idea"><div className="container">
+        <blockquote>No venimos a importar la libertad. Venimos a reconocerla donde ya estaba.</blockquote>
+        <div>
+          <p>Está en el ayni, en la feria y en la ronda. La gente se organiza bien cuando puede decidir cerca. Por eso proponemos que la plata y las decisiones bajen al distrito.</p>
+          <p className="casa-enlaces"><a className="light-link" href="/liberalismo-comunal/">Qué proponemos <ArrowUpRight size={16}/></a><a className="light-link" href="/manifiesto/">Leer el manifiesto <ArrowUpRight size={16}/></a></p>
+        </div>
+      </div></section>
 
-      <section id="principios" className="principles section-paper"><div className="container"><div className="section-heading"><p className="eyebrow"><span></span> Principios</p><h2>Qué defendemos<br /><i>en el Perú.</i></h2></div><div className="principle-grid">{principles.map(({icon: Icon, number, title, text}) => <article className="principle" key={number}><div className="principle-top"><span>{number}</span><Icon size={22} strokeWidth={1.5}/></div><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
-
-      <section id="autor" className="author-section"><div className="container author-grid"><div className="author-portrait"><img src="/autor-pedro.jpg" alt="Pedro Jesús Guzmán Ramos" /></div><div><p className="eyebrow warm"><span></span> Sobre el autor</p><h2>Pedro Jesús<br /><i>Guzmán Ramos.</i></h2><p>Ayacuchano, ingeniero de Tecnologías de la Información y Sistemas por la Universidad ESAN y docente desde hace tres años. Escribe sobre el Perú tal como se ve desde la sierra.</p><p>En <em>Libertad en los Andes</em> (2026) formuló el liberalismo comunal.</p><div className="social-links"><a href="https://x.com/pjguzmanr" target="_blank" rel="noreferrer">X / @pjguzmanr ↗</a><a href="https://www.linkedin.com/in/jesusguzman01/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/jesusguzman28" target="_blank" rel="noreferrer">GitHub ↗</a></div><a className="light-link" href="/pedro-jesus-guzman-ramos/">Ver página del autor <ArrowUpRight size={16}/></a></div></div></section>
-
-      <section id="agenda" className="agenda section-light"><div className="container"><div className="agenda-intro"><div><p className="eyebrow"><span></span> Agenda política</p><h2>Propuestas para<br /><i>el Perú.</i></h2></div><p>Criticar al centralismo es fácil. Una doctrina seria tiene que decir qué hará con la tierra, el agua, la seguridad, la escuela y el presupuesto. Estas son las primeras prioridades del proyecto.</p></div><div className="agenda-grid">{agenda.map(([number, label, title, text]) => <article className="agenda-card" key={number}><span className="agenda-label">{number} · {label}</span><h3>{title}</h3><p>{text}</p></article>)}</div><div className="agenda-footer"><p>Las propuestas se revisarán con ciudadanos, comunidades, trabajadores, productores, jóvenes y autoridades locales.</p><a className="button button-dark" href="mailto:hola@liberalismocomunal.org?subject=Quiero%20participar">Participar <ArrowUpRight size={17}/></a></div></div></section>
-
-      <section id="biblioteca" className="library section-paper"><div className="container"><div className="section-heading"><div><p className="eyebrow"><span></span> Textos y documentos</p><h2>Biblioteca<br /><i>del proyecto.</i></h2></div><p className="library-intro">Historia, conceptos y propuestas para entender el liberalismo peruano, el liberalismo comunal y los problemas del país.</p></div><div className="library-grid">{library.map(([title, description, href], index) => <a className="library-card" href={href} key={title}><span>{String(index + 1).padStart(2, '0')}</span><h3>{title}</h3><p>{description}</p><ArrowUpRight size={18}/></a>)}</div></div></section>
-
-      <section id="libro" className="book-section"><div className="container book-grid"><div className="book-cover"><img src="/tapa-libertad.webp" alt="Portada de Libertad en los Andes, de Pedro Guzmán Ramos" width="559" height="794" loading="lazy" /></div><div className="book-copy"><p className="eyebrow warm"><span></span> Ensayo · 2026</p><h2>Libertad<br /><i>en los Andes.</i></h2><p>Nos dijeron que la libertad llegó en barco, de afuera, escrita en otro idioma y pensada por señores de peluca. Mentira. La libertad ya estaba aquí, en el ayni que techa la casa sin contrato, en la feria que se ordena sin amo y en la ronda que hace justicia sin un juez lejano.</p><p>No es un libro de izquierda ni de derecha. Las dos son arriba.</p><div className="book-facts"><span>Pedro Jesús Guzmán Ramos</span><span>ISBN 978-612-03-2813-2</span><span>Impreso: 224 págs. · Digital: 216 págs.</span><span>27 capítulos</span></div><div className="chapter-list">{parts.map(([n, title, sub, range]) => <a className="chapter" href="/libertad-en-los-andes/#indice" key={n}><span>{n}</span><div><b>Parte {n}. {title}</b><small>{sub} · {range}</small></div><ArrowUpRight size={16}/></a>)}</div><div className="book-actions"><a className="button button-light" href="https://www.amazon.com/Libertad-en-los-Andes-Spanish-ebook/dp/B0HCXB894L/" target="_blank" rel="noreferrer">Comprar en Amazon <ArrowUpRight size={17}/></a><a className="light-link" href="/libertad-en-los-andes-muestra.pdf" download>Muestra gratis (PDF)</a><a className="light-link" href="/libertad-en-los-andes/">Índice completo</a></div></div></div></section>
-
-      <section id="participa" className="participate section-light"><div className="container participate-grid"><div><p className="eyebrow"><span></span> Participa</p><h2>Escríbenos<br /><i>desde tu región.</i></h2><p className="participate-note">Si quieres recibir los textos y participar en las conversaciones del proyecto, escríbenos directamente.</p></div><div className="join-card"><p>Recibe nuevos artículos, debates y convocatorias.</p><a className="button button-dark" href="mailto:hola@liberalismocomunal.org?subject=Quiero%20participar">Escribir a hola@liberalismocomunal.org <ArrowUpRight size={17}/></a></div></div></section>
+      <section id="libro" className="casa-libro"><div className="container">
+        <img className="casa-tapa" src="/tapa-libertad.webp" alt="Portada de Libertad en los Andes, de Pedro Jesús Guzmán Ramos" width="559" height="794" loading="lazy" />
+        <div>
+          <h2>Libertad <i>en los Andes.</i></h2>
+          <p>Nos dijeron que la libertad llegó en barco, de afuera. Mentira. Ya estaba aquí, en el ayni que techa la casa sin contrato y en la feria que se ordena sin amo.</p>
+          <p className="casa-enlaces"><a className="button button-dark" href="/libertad-en-los-andes-muestra.pdf" download>Leer una muestra gratis</a><a className="text-link" href="https://www.amazon.com/Libertad-en-los-Andes-Spanish-ebook/dp/B0HCXB894L/" target="_blank" rel="noreferrer">Comprar en Amazon <ArrowUpRight size={16}/></a></p>
+          <a id="autor" className="casa-autor" href="/pedro-jesus-guzman-ramos/"><img src="/autor-pedro.jpg" alt="" width="64" height="64" loading="lazy" /><span><b>Pedro Jesús Guzmán Ramos</b>Ayacuchano, ingeniero, docente y autor del libro.</span></a>
+        </div>
+      </div></section>
     </main>
-    <footer><div className="container footer-inner"><a className="brand footer-brand" href="#inicio"><Marca/></a><p>Pedro Jesús Guzmán Ramos · Liberalismo peruano desde abajo</p><div><a href="#doctrina">Doctrina</a><a href="#agenda">Agenda</a><a href="#autor">Autor</a><a href="#biblioteca">Biblioteca</a><a href="/manifiesto/">Manifiesto</a><a href="/ensayos/">Ensayos</a><a href="/proyecto/">Proyecto</a><a href="/prensa/">Prensa</a><a href="/contacto/">Contacto</a><a href="/privacidad/">Privacidad</a><a href="/aviso-legal/">Aviso legal</a></div></div><div className="container footer-sello"><a className="sello-bitone" href="https://bitone.pe/" title="BIT-ONE: fábrica de software y desarrollo a medida en Perú"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#121632"/><rect x="10" y="14" width="44" height="5" rx="2.5" fill="#E9E3D2"/><rect x="17" y="17" width="5" height="34" rx="2.5" fill="#D91023"/><rect x="30" y="17" width="5" height="26" rx="2.5" fill="#E9E3D2"/><rect x="43" y="17" width="5" height="38" rx="2.5" fill="#E8A317"/><ellipse cx="19.5" cy="30" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="19.5" cy="40" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="32.5" cy="33" rx="5" ry="3.6" fill="#D91023"/><ellipse cx="45.5" cy="28" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="38" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="48" rx="5" ry="3.6" fill="#E9E3D2"/></svg><span className="sb-a"><span className="sb-k">Hecho por</span><strong>BIT-ONE</strong></span><span className="sb-b">Software a medida<br />en Perú</span></a></div></footer>
+    <footer><div id="participa" className="container casa-pie">
+      <div><a className="brand footer-brand" href="#inicio"><Marca/></a><p>¿Qué le falta a tu distrito? Cuéntanos.<br /><a className="casa-correo" href="mailto:hola@liberalismocomunal.org?subject=Mi%20distrito">hola@liberalismocomunal.org</a></p></div>
+      <nav aria-label="Ideas"><b>Ideas</b><a href="/liberalismo-comunal/">Qué proponemos</a><a href="/manifiesto/">Manifiesto</a><a href="/descentralizacion-peru/">Descentralización</a><a href="/ensayos/">Ensayos</a></nav>
+      <nav aria-label="Para leer más"><b>Para leer más</b><a href="/liberalismo-peruano/">Liberalismo peruano</a><a href="/genealogia-liberalismo-comunal/">Genealogía</a><a href="/libertarismo-peru/">Libertarismo</a><a href="/liberalismo-economico-peru/">Liberalismo económico</a></nav>
+      <nav aria-label="Proyecto"><b>Proyecto</b><a href="/proyecto/">Quiénes somos</a><a href="/prensa/">Prensa</a><a href="/privacidad/">Privacidad</a><a href="/aviso-legal/">Aviso legal</a></nav>
+    </div><div className="container footer-sello"><a className="sello-bitone" href="https://bitone.pe/" title="BIT-ONE: fábrica de software y desarrollo a medida en Perú"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#121632"/><rect x="10" y="14" width="44" height="5" rx="2.5" fill="#E9E3D2"/><rect x="17" y="17" width="5" height="34" rx="2.5" fill="#D91023"/><rect x="30" y="17" width="5" height="26" rx="2.5" fill="#E9E3D2"/><rect x="43" y="17" width="5" height="38" rx="2.5" fill="#E8A317"/><ellipse cx="19.5" cy="30" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="19.5" cy="40" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="32.5" cy="33" rx="5" ry="3.6" fill="#D91023"/><ellipse cx="45.5" cy="28" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="38" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="48" rx="5" ry="3.6" fill="#E9E3D2"/></svg><span className="sb-a"><span className="sb-k">Hecho por</span><strong>BIT-ONE</strong></span><span className="sb-b">Software a medida<br />en Perú</span></a></div></footer>
   </>
 }
 

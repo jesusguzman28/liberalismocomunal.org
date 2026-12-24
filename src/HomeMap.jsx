@@ -104,6 +104,7 @@ export default function HomeMap() {
   const [district, setDistrict] = useState('')
   const [hovered, setHovered] = useState(null)
   const [query, setQuery] = useState('')
+  const [listOpen, setListOpen] = useState(false)
   const [provinceMaps, setProvinceMaps] = useState({})
   const [districtMaps, setDistrictMaps] = useState({})
   const [mapError, setMapError] = useState(false)
@@ -192,7 +193,8 @@ export default function HomeMap() {
     </div>
     <div className="home-map-list">
       <h3>O elige tu {step} en la lista</h3>
-      <ul>{sorted.map(([code, name, path]) => <li key={code}>{path ? <a href={path} className={code === district ? 'is-selected' : ''}>{name}</a> : <button type="button" onClick={() => department ? chooseProvince(code) : chooseDepartment(code)}>{name}</button>}</li>)}</ul>
+      {!department && !listOpen && <button type="button" className="map-list-open" onClick={() => setListOpen(true)}>Ver los 25 departamentos</button>}
+      <ul className={!department && !listOpen ? 'is-folded' : ''}>{sorted.map(([code, name, path]) => <li key={code}>{path ? <a href={path} className={code === district ? 'is-selected' : ''}>{name}</a> : <button type="button" onClick={() => department ? chooseProvince(code) : chooseDepartment(code)}>{name}</button>}</li>)}</ul>
     </div>
   </div>
 }
