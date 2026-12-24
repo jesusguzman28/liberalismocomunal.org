@@ -77,6 +77,16 @@ export function DistrictSolutionPage({ place, path, name }) {
   useEffect(() => {
     if (page) document.title = `${page.titulo} | Liberalismo Comunal`
   }, [page?.titulo])
+  useEffect(() => {
+    if (!page || excludedDepartments.has(place.ubigeo.slice(0, 2))) return
+    const stylesheet = document.createElement('link')
+    stylesheet.rel = 'stylesheet'
+    stylesheet.href = '/soluciones-calculos.css'
+    const calculations = document.createElement('script')
+    calculations.src = '/soluciones-calculos.js'
+    document.head.append(stylesheet, calculations)
+    return () => { stylesheet.remove(); calculations.remove() }
+  }, [page?.ruta, place.ubigeo])
   return <div className="solution-standalone">
     <header><a href="/">Liberalismo Comunal</a></header>
     <p className="migas"><a href="/mi-distrito/">Mi distrito</a> / <a href={route}>{name || state?.data?.name || place.distrito}</a> / <a href={route + '#soluciones'}>Soluciones</a></p>

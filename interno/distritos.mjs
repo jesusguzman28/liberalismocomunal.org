@@ -9,9 +9,12 @@
 //   ev:   evidencia por etiqueta: dónde (localidades), año y fuente.
 //   Lo que no esté en ningún lado queda DESCONOCIDO.
 
-import { numerosDe } from './censo.mjs'
+import { numerosDe, perfilCensal } from './censo.mjs'
 
 const NO_DATEM = ['agua:mar', 'region:costa', 'region:sierra', 'acceso:capital-provincia', 'ambito:vraem-directo', 'ambito:vraem-influencia']
+
+const pisacomaCenso = perfilCensal('210405')
+const kelluyoCenso = perfilCensal('210404')
 
 export const distritos = {
   andoas: {
@@ -250,4 +253,37 @@ export const distritos = {
       'salud:solo-puesto': { fuente: 'Centro de salud I-3 en Chumpi y puestos I-1 en Acos, Bellavista, Carhuanilla' },
     },
   },
+  pisacoma: {
+    ...pisacomaCenso,
+    nombre: 'Pisacoma (Chucuito, Puno)',
+    si: [...pisacomaCenso.si, 'region:sierra', 'acceso:carretera-asfaltada', 'peligro:heladas', 'riego:canales', 'servicio:jass?', 'salud:essalud-en-provincia', 'educacion:superior-en-provincia'],
+    no: [...pisacomaCenso.no, 'region:costa', 'region:selva', 'agua:mar'],
+    ev: {
+      'region:sierra': { año: 2017, fuente: 'INEI, directorio de localidades: 3 885 a 4 592 m s. n. m.' },
+      'acceso:carretera-asfaltada': { año: 2024, fuente: 'Gobierno Regional Puno, entrega tramo II Kelluyo–Pisacoma de 27,303 km, 25/09/2024' },
+      'peligro:heladas': { año: 2025, donde: ['Bajo Chambalaya', 'Central Rosario', 'Amotiri', 'Centro Chambalaya', 'Alto Chambalaya', 'Quenta', 'Fato', 'Aziruni'], fuente: 'COEN-INDECI reporte 0633, 16/01/2025: 370 ha afectadas al corte' },
+      'riego:canales': { año: 2025, donde: ['Calasani', 'Callasa', 'Chambalaya Kaquingorani', 'Vilcallamas Arriba'], fuente: 'ANA RA 0200-2025: mantenimiento de 14 sistemas, 176,2 km' },
+      'servicio:jass': { año: 2021, donde: ['Bajo Vilcallamas'], fuente: 'ANA RD 0017-2021, licencia de uso poblacional; verificar operación actual' },
+      'salud:essalud-en-provincia': { fuente: 'Directorio de EsSalud, CAP I Desaguadero; verificar establecimiento asignado' },
+      'educacion:superior-en-provincia': { año: 2025, fuente: 'RVM 114-2025-MINEDU, licenciamiento del IES público Juli' },
+    },
+  },
+  kelluyo: {
+    ...kelluyoCenso,
+    nombre: 'Kelluyo (Chucuito, Puno)',
+    si: [...kelluyoCenso.si, 'region:sierra', 'acceso:carretera-asfaltada', 'peligro:heladas', 'peligro:inundacion', 'peligro:incendio-pastos', 'riesgo:sequia-alto', 'clima:viento-fuerte', 'salud:essalud-en-provincia', 'educacion:superior-en-provincia'],
+    no: [...kelluyoCenso.no, 'region:costa', 'region:selva', 'agua:mar'],
+    ev: {
+      'region:sierra': { año: 2017, fuente: 'INEI, directorio de localidades: 3 831 a 4 320 m s. n. m.' },
+      'acceso:carretera-asfaltada': { año: 2024, fuente: 'Gobierno Regional Puno, entrega tramo II Kelluyo–Pisacoma de 27,303 km, 25/09/2024' },
+      'peligro:heladas': { año: 2025, fuente: 'COEN-INDECI reporte 1445, 04/02/2025, daños agrícolas por helada del 14/01/2025' },
+      'peligro:inundacion': { año: 2026, donde: ['Jacha Queluyo', 'Chiuanuma', 'Huanune', 'Tulacollo'], fuente: 'PPRRD Kelluyo 2026-2030, pp. 59-81: 3 inundaciones históricas y localidades de riesgo muy alto' },
+      'peligro:incendio-pastos': { año: 2026, fuente: 'PPRRD Kelluyo, registro SINPAD 2003-2024: 8 incendios forestales' },
+      'riesgo:sequia-alto': { año: 2026, fuente: 'PPRRD Kelluyo 2026-2030, tablas 64-65, escenarios de sequía por centro poblado' },
+      'clima:viento-fuerte': { año: 2026, fuente: 'PPRRD Kelluyo, registro SINPAD 2003-2024: 9 eventos de viento fuerte' },
+      'salud:essalud-en-provincia': { fuente: 'Directorio de EsSalud, CAP I Desaguadero; verificar establecimiento asignado' },
+      'educacion:superior-en-provincia': { año: 2025, fuente: 'RVM 114-2025-MINEDU, licenciamiento del IES público Juli' },
+    },
+  },
+
 }
