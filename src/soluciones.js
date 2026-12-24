@@ -2,7 +2,10 @@
 // Lee content/soluciones/<ubigeo>.md y arma el HTML de «Soluciones y alternativas».
 // PerfilPage y build-district-routes muestran la lista; scripts/build-solution-pages.mjs crea una página por solución.
 export const EJES = ['Seguridad y convivencia', 'Limpieza y ambiente', 'Agua y saneamiento', 'Caminos y movilidad', 'Territorio y propiedad', 'Economía y empleo', 'Salud y protección social', 'Educación y cultura', 'Riesgos y emergencias', 'Gobierno y participación']
-const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+// Los miles y el «S/» van con espacio fijo, para que una cifra no se parta entre dos renglones.
+const fijo = (s) => s.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/S\/ (?=\d)/g, 'S/\u00a0').replace(/(\d) %/g, '$1\u00a0%')
+const esc = (s) => fijo(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+const miles = (v) => v.replace(/^\d{4,}$/, (n) => n.replace(/\B(?=(\d{3})+$)/g, ' '))
 
 export function leerSoluciones(md) {
   const [, cabecera, cuerpo] = md.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/)
@@ -32,7 +35,7 @@ export function bloquesHtml(t, linea) {
     if (b.startsWith('|')) return `<div class="tabla" tabindex="0" role="region" aria-label="Tabla"><table><thead><tr>${celdas(filas[0]).map((c) => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${filas.slice(2).map((f) => `<tr>${celdas(f).map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
     if (b.startsWith('barras: ')) {
       const [titulo, total] = filas[0].slice(8).split(' | '), datos = filas.slice(1).map((f) => f.slice(2).split(' | ')), max = total ? num(total) : Math.max(...datos.map((d) => num(d[1])))
-      return `<figure class="barras"><figcaption>${linea(titulo)}</figcaption><ul>${datos.map(([n, v, nota]) => `<li><span>${linea(n)}${nota ? ` <small>${linea(nota)}</small>` : ''}</span><b>${linea(v)}</b><i aria-hidden="true"><em style="width:${(num(v) / max * 100).toFixed(1)}%"></em></i></li>`).join('')}</ul></figure>`
+      return `<figure class="barras"><figcaption>${linea(titulo)}</figcaption><ul>${datos.map(([n, v, nota]) => `<li><span>${linea(n)}${nota ? ` <small>${linea(nota)}</small>` : ''}</span><b>${linea(miles(v))}</b><i aria-hidden="true"><em style="width:${(num(v) / max * 100).toFixed(1)}%"></em></i></li>`).join('')}</ul></figure>`
     }
     if (/^\d+\. /.test(b)) return `<ol>${filas.map((f) => `<li>${linea(f.replace(/^\d+\. /, ''))}</li>`).join('')}</ol>`
     if (b.startsWith('- ')) return `<ul>${filas.map((f) => `<li>${linea(f.slice(2))}</li>`).join('')}</ul>`

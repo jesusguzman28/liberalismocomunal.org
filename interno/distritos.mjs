@@ -38,6 +38,26 @@ export const distritos = {
     },
   },
 
+  tahuania: {
+    nombre: 'Tahuanía (Atalaya, Ucayali)',
+    ubigeo: '250203',
+    alt_min: 169, alt_max: 272,
+    num: { ...numerosDe('250203'), centros_poblados: 55, pob2017: 8264 },
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'energia:cortes', 'lengua:amazonica', 'potable:anexos-sin-red', 'acceso:fluvial', 'acceso:aislado-lluvias', 'peligro:inundacion', 'eco:agricultura', 'org:asociaciones-productores', 'org:rondas', 'seguridad:serenazgo', 'seguridad:robo-equipos?', 'ambiente:deforestacion?'],
+    no: ['agua:mar', 'region:costa', 'region:sierra', 'acceso:capital-provincia'],
+    ev: {
+      'potable:anexos-sin-red': { año: 2025, fuente: 'Censo 2025, cuadro 1144: 2 127 de 2 388 viviendas sin red ni pilón' },
+      'energia:cortes': { año: 2026, donde: ['Bolognesi'], fuente: 'Acuerdo de concejo 023-2026, emergencia por el motor de luz' },
+      'acceso:aislado-lluvias': { año: 2025, fuente: 'Gaceta Ucayalina, diciembre de 2025 (vía Atalaya–Tahuanía) y julio de 2026 (quebrada Parocancha)' },
+      'peligro:inundacion': { año: 2025, donde: ['9 de Octubre'], fuente: 'Acuerdo de concejo 030-2025; Gaceta Ucayalina, marzo de 2024 (25 ha de plátano); Cenepred 031-2013' },
+      'org:asociaciones-productores': { año: 2024, donde: ['9 de Octubre'], fuente: 'Asociación de plataneros, Gaceta Ucayalina, enero de 2024' },
+      'org:rondas': { año: 2026, donde: ['Bolognesi'], fuente: 'Gaceta Ucayalina, marzo de 2026' },
+      'seguridad:serenazgo': { año: 2026, donde: ['Bolognesi'], fuente: 'Gaceta Ucayalina, marzo de 2026' },
+      'seguridad:robo-equipos': { año: 2024, donde: ['9 de Octubre'], fuente: 'Indicio: un asalto documentado, Gaceta Ucayalina, enero de 2024; faltan denuncias por año' },
+      'ambiente:deforestacion': { año: 2024, fuente: 'Indicio: 1 269 ha de coca, Devida 2024; falta la pérdida de bosque por distrito' },
+    },
+  },
+
   pastaza: {
     nombre: 'Pastaza (Datem del Marañón, Loreto)',
     ubigeo: '160705',
