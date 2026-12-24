@@ -119,6 +119,31 @@ export const distritos = {
     },
   },
 
+  riosantiago: {
+    nombre: 'Río Santiago (Condorcanqui, Amazonas)',
+    ubigeo: '010403',
+    alt_min: 107, alt_max: 375,
+    num: { ...numerosDe('010403'), centros_poblados: 68 },
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'ambito:frontera', 'lengua:amazonica', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'potable:anexos-sin-red', 'acceso:fluvial', 'peligro:lluvias', 'peligro:inundacion', 'salud:dci-alta', 'educacion:eib', 'educacion:pocos-siguen-estudios', 'seguridad:sin-comisaria', 'seguridad:datos-dispersos', 'eco:cacao', 'eco:agricultura', 'org:asociaciones-productores', 'residuos:botadero', 'conflicto:activo', 'ambiente:contaminacion-agua?'],
+    no: NO_DATEM,
+    ev: {
+      'potable:anexos-sin-red': { año: 2025, fuente: 'Censo 2025, cuadro 1144: 3 095 de 4 799 viviendas sin red ni pilón' },
+      'lengua:amazonica': { año: 2025, fuente: 'Censo 2025, cuadro 1083: 13 450 otra lengua originaria y 5 641 awajún' },
+      'ambito:frontera': { año: 2026, fuente: 'Decreto Supremo 018-2026-PCM' },
+      'peligro:lluvias': { año: 2025, donde: ['Onanga'], fuente: 'Decreto Supremo 102-2025-PCM; INDECI, 3/7/2025' },
+      'peligro:inundacion': { año: 2025, donde: ['Onanga'], fuente: 'INDECI, resumen de emergencias 111 de 2025' },
+      'salud:dci-alta': { año: 2026, fuente: 'Gobierno Regional de Amazonas, corte 28/2/2026: 36 %' },
+      'educacion:eib': { año: 2026, fuente: 'Defensoría del Pueblo, Informe 287' },
+      'educacion:pocos-siguen-estudios': { año: 2025, fuente: 'Alcalde distrital, audiencia del Congreso, 11/3/2025' },
+      'seguridad:sin-comisaria': { año: 2026, fuente: 'Exposición de motivos del DS 018-2026-PCM' },
+      'seguridad:datos-dispersos': { año: 2026, fuente: 'Exposición de motivos del DS 018-2026-PCM' },
+      'eco:cacao': { año: 2026, fuente: 'Climate Alliance, 11/8/2026' },
+      'residuos:botadero': { año: 2021, donde: ['Puerto Galilea', 'La Poza'], fuente: 'Plan de cierre del botadero, SINIA' },
+      'conflicto:activo': { año: 2025, donde: ['Fortaleza', 'San Rafael'], fuente: 'Actualidad Ambiental, 15/7/2025; Caretas, 9/1/2026' },
+      'ambiente:contaminacion-agua': { año: 2026, fuente: 'Denuncias del GTANW y La República, 22/10/2026; falta análisis de laboratorio' },
+    },
+  },
+
   cahuapanas: {
     nombre: 'Cahuapanas (Datem del Marañón, Loreto)',
     ubigeo: '160702',

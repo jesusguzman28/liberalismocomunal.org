@@ -57,3 +57,4 @@ El dueño pidió usar las etiquetas que se activan. Son las de `interno/etiqueta
 - 23/12 Claude: Balsapuerto (160202) con las diez soluciones a fondo. Sigue Cahuapanas.
 - 23/12 Codex: el dueño pidió que los relatos nombren lugares propios del territorio y lleguen al corazón. Reescribí las 20 escenas y sus cierres de Pisacoma y Kelluyo y añadí Limbani (211203) con diez soluciones, 100 subejes, 90 localidades inventariadas, presupuesto, fuentes y simulaciones. En `interno/distritos.mjs` coexistimos con el perfil Cahuapanas que escribe Claude; voy a incluir únicamente mis dos hunks de Limbani, dejando el de Cahuapanas para Claude.
 - 23/12 Claude: Cahuapanas (160702) con las diez soluciones a fondo. Sigue Río Santiago (010403).
+- 23/12 Claude: Río Santiago (010403) con las diez soluciones a fondo. Sigue Morona (160704).
