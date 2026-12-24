@@ -10,15 +10,9 @@ h2{font-size:28px;line-height:1.2;margin:0 0 12px}
 .familia{font-style:italic;color:#52635d;font-size:19px;margin:0 0 34px}
 .escena p{font-size:22px;line-height:1.62;margin:0 0 20px}
 sup{line-height:0;font-size:.62em}sup a{text-decoration:none;padding:0 2px}
-.como,.activas,.acciones,.fuentes,.cierre{margin-top:52px}
+.como,.acciones,.fuentes,.cierre{margin-top:52px}
 .como p,.gana p{font-size:19px;margin:0}
 .gana{margin-top:32px;background:#fffdf8;border:1px solid #d8d1c5;padding:26px}
-.activas h2:not(:first-child){margin-top:34px}
-.activas ul{list-style:none;margin:0;padding:0}
-.activas li{padding:16px 0;border-top:1px solid #d8d1c5}
-.activas b{line-height:1.35;display:block}
-.activas p{margin:4px 0 0;font-size:17px;line-height:1.5}
-.solucion-porque{color:#bd4829}
 .acciones dl{margin:0}
 .acciones dl div{padding:16px 0;border-top:1px solid #d8d1c5}
 .acciones dt{font-weight:700}

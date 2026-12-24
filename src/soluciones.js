@@ -1,3 +1,4 @@
+// «### Motor» es interno: dice qué soluciones activadas por las etiquetas usa el texto. Nunca se pinta.
 // Lee content/soluciones/<ubigeo>.md y arma el HTML de «Soluciones y alternativas».
 // PerfilPage y build-district-routes muestran la lista; scripts/build-solution-pages.mjs crea una página por solución.
 export const EJES = ['Seguridad y convivencia', 'Limpieza y ambiente', 'Agua y saneamiento', 'Caminos y movilidad', 'Territorio y propiedad', 'Economía y empleo', 'Salud y protección social', 'Educación y cultura', 'Riesgos y emergencias', 'Gobierno y participación']
@@ -17,17 +18,10 @@ export function leerSoluciones(md) {
       const [escena, ...bloques] = texto.split(/^### /m)
       const b = Object.fromEntries(bloques.map((x) => [x.slice(0, x.indexOf('\n')).trim(), x.slice(x.indexOf('\n') + 1).trim()]))
       const subejes = [...(b.Subejes ?? '').matchAll(/^- \*\*(\d+\.\d+) (.+?)\*\* (.+)$/gm)].map(([, codigo, tema, idea]) => ({ codigo, tema, idea }))
-      r.ejes.push({ eje: +eje, titulo: nombre, quien: b['Quién'], escena: escena.trim(), como: b['Cómo se haría'], gana: b['Qué se gana'], subejes })
+      r.ejes.push({ eje: +eje, titulo: nombre, quien: b['Quién'], escena: escena.trim(), como: b['Cómo se haría'], gana: b['Qué se gana'], subejes, motor: b.Motor ?? '' })
     }
   }
   return r
-}
-
-// activas: lo que calcula interno/etiquetar-soluciones.mjs con las etiquetas del distrito.
-function activasHtml(a) {
-  if (!a) return ''
-  const lista = (xs) => `<ul>${xs.join('')}</ul>`
-  return `<section class="activas">${a.activas.length ? `<h2>Lo que se activa en este distrito</h2>${lista(a.activas.map((x) => `<li><b>${esc(x.nombre)}</b><p class="solucion-porque">Por qué aquí: ${esc(x.por.join(', '))}${x.indicio ? ' (indicio por confirmar)' : ''}.</p>${x.nota ? `<p>${esc(x.nota)}</p>` : ''}</li>`))}` : `<h2>Antes hay que averiguar</h2><p>Todavía no hay un dato comprobado que active una solución en este eje. Falta saber ${esc(a.preguntas.join('; '))}.</p>`}${a.evitar.length ? `<h2>Lo que no conviene</h2>${lista(a.evitar.map((x) => `<li><b>${esc(x.nombre)}</b><p>${esc(x.nota)}</p></li>`))}` : ''}</div>`
 }
 
 const SLUGS = ['seguridad', 'limpieza', 'agua', 'caminos', 'territorio', 'economia', 'salud', 'educacion', 'emergencias', 'gobierno']
@@ -42,7 +36,7 @@ export function solucionesHtml(md, ruta) {
 }
 
 // Una página por solución. Devuelve lo que cambia de una a otra; el marco lo pone scripts/build-solution-pages.mjs.
-export function paginasSoluciones(md, activas, ruta, distrito) {
+export function paginasSoluciones(md, ruta, distrito) {
   const s = leerSoluciones(md)
   return s.ejes.map((e, i) => {
     // Las fuentes se numeran de nuevo en cada página, en el orden en que aparecen.
@@ -55,7 +49,6 @@ export function paginasSoluciones(md, activas, ruta, distrito) {
 <section class="escena">${parrafos(e.escena)}</section>
 <section class="como"><h2>Cómo se haría</h2>${parrafos(e.como)}</section>
 <section class="gana"><h2>Qué se gana</h2>${parrafos(e.gana)}</section>
-${activasHtml(activas[e.eje])}
 <section class="acciones"><h2>Diez acciones para empezar</h2><dl>${e.subejes.map((x) => `<div><dt>${esc(x.tema.replace(/\.$/, ''))}</dt><dd>${linea(x.idea)}</dd></div>`).join('')}</dl></section>
 ${final ? `<section class="escena cierre">${parrafos(s.cierre)}</section>` : ''}
 ${orden.length ? `<section class="fuentes"><h2>Fuentes</h2><ol>${orden.map((n, k) => `<li id="fuente-${k + 1}"><a href="${esc(s.fuentes[n].url)}" target="_blank" rel="noreferrer">${esc(s.fuentes[n].nombre)}</a></li>`).join('')}</ol></section>` : ''}

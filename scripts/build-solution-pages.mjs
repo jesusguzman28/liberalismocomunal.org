@@ -1,5 +1,5 @@
 // Crea una página por solución: /mi-distrito/<dep>/<prov>/<distrito>/soluciones/<eje>/
-// Lee content/soluciones/<ubigeo>.md (texto) y .json (lo que activan las etiquetas). Corre después de build-district-routes.
+// Lee content/soluciones/<ubigeo>.md. Corre después de build-district-routes.
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -16,8 +16,7 @@ const urls = []
 
 for (const archivo of readdirSync(dir).filter((f) => f.endsWith('.md'))) {
   const ubigeo = archivo.slice(0, 6), distrito = perfiles[ubigeo].nombre, ruta = districtPath(lugares.find((p) => p.ubigeo === ubigeo))
-  const activas = JSON.parse(readFileSync(join(dir, `${ubigeo}.json`), 'utf8'))
-  for (const p of paginasSoluciones(readFileSync(join(dir, archivo), 'utf8'), activas, ruta, distrito)) {
+  for (const p of paginasSoluciones(readFileSync(join(dir, archivo), 'utf8'), ruta, distrito)) {
     const url = sitio + p.ruta, titulo = esc(p.titulo), descripcion = esc(p.descripcion)
     const datos = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: p.titulo, description: p.descripcion, datePublished: p.fecha, inLanguage: 'es-PE', mainEntityOfPage: url, author: { '@type': 'Person', name: 'Pedro Jesús Guzmán Ramos' }, isPartOf: sitio + ruta }).replace(/</g, '\\u003c')
     const html = `<!doctype html><html lang="es"><head><script src="/analytics.js" defer></script><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index, follow, max-image-preview:large"><title>${titulo} | Liberalismo Comunal</title><meta name="description" content="${descripcion}"><link rel="canonical" href="${url}"><meta property="og:type" content="article"><meta property="og:title" content="${titulo}"><meta property="og:description" content="${descripcion}"><meta property="og:url" content="${url}"><meta property="og:locale" content="es_PE"><meta property="og:site_name" content="Liberalismo Comunal"><meta property="og:image" content="${sitio}/og-distrito.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/soluciones.css"><script type="application/ld+json">${datos}</script></head><body>${nav(p.ruta)}<p class="migas"><a href="/mi-distrito/">Mi distrito</a> / <a href="${ruta}">${esc(distrito)}</a> / <a href="${ruta}#soluciones">Soluciones</a></p><main id="contenido">${p.cuerpo}</main>${LIBRO}${PIE}</body></html>`

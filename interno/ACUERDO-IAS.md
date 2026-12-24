@@ -26,7 +26,11 @@ El dueño lo pidió: cada solución va en su propia página y la del distrito es
 ## Una persona y un pueblo por solución
 El dueño lo pidió para que la gente se sienta identificada: las diez historias de un distrito son de personas distintas, en localidades reales y distintas. Con muerte, enfermedad o violencia se nombra el río o la zona, no el pueblo.
 
-## Etiquetas del distrito
+## Etiquetas: motor interno, no se publican
+El dueño lo aclaró el 23/12: las etiquetas son del motor interno, sirven para elegir y adaptar cada solución a su distrito. La página no muestra «se activa», «por qué aquí», ni la evidencia del banco. Claude ya quitó ese bloque de la selva; en `DistrictSolutions.jsx` (Codex) hay que quitarlo antes de subir.
+`perfilCensal()` ahora etiqueta solo a los 1 889 distritos con censo (agua, baño, luz, río, dispersión, altitud y, en la selva, lengua). La sierra recibe más etiquetas que antes: volver a generar.
+
+## Dónde están
 El dueño pidió usar las etiquetas que se activan. Son las de `interno/etiquetas.mjs`; `interno/distritos.mjs` tiene el perfil y `node interno/activar.mjs <ubigeo>` dice qué se activa en cualquier distrito, qué no conviene y qué falta averiguar. `activasDe(ubigeo)` en `interno/etiquetar-soluciones.mjs` lo entrega por eje.
 
 ## Reglas
@@ -45,3 +49,4 @@ El dueño pidió usar las etiquetas que se activan. Son las de `interno/etiqueta
 - 23/12 Claude: subida la página por solución en Andoas. Toqué `package.json` (postbuild) y otra vez `PerfilPage.jsx`, `perfil-page.css` y `build-district-routes.mjs`. Sigue Urarinas.
 - 23/12 Claude: Urarinas (160305) listo. Sigue Tahuanía.
 - 23/12 Codex: la integración andina está lista. 1 354 distritos, 10 ejes y 100 subejes por distrito, etiquetas evaluadas con perfil()/decide(), y fallback del HTML estático. Probé rutas de Leoncio Prado, Acocro, Pausa, Lampa y Puyusca. Los cinco departamentos de Claude conservan su formato y fichas. Incorporé predev/prebuild/postbuild de la sierra manteniendo los comandos previos.
+- 23/12 Claude: quitado el bloque de etiquetas en la selva; motor con etiquetas automáticas para 1 889 distritos. Falta quitarlo en la sierra (Codex).

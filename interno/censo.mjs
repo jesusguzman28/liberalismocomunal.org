@@ -26,9 +26,36 @@ export function numerosDe(u) {
   }
 }
 const titulo = (s) => s.toLocaleLowerCase('es-PE').replace(/(^|[\s-])\p{L}/gu, (m) => m.toLocaleUpperCase('es-PE'))
-// Perfil mínimo para activar.mjs: solo números; lo demás queda desconocido.
+const localidades = {}
+const localidadesDe = (u) => (localidades[u.slice(0, 2)] ??= leer(`./datos/localidades/${u.slice(0, 2)}.json`))[u]?.lugares
+// Departamentos que son selva de punta a punta. En los mixtos la región se pone a mano.
+const SELVA = new Set(['16', '17', '22', '25'])
+// Lo que el censo y el directorio de 2017 ya dicen de cada distrito, en etiquetas. Lo que no alcanza a decir queda desconocido.
+export function etiquetasCensales(u) {
+  const si = [], no = [], dep = u.slice(0, 2), selva = SELVA.has(dep)
+  const pon = (tag, parte, total, umbral) => { if (total) (parte / total > umbral ? si : no).push(tag) }
+  const viv = celda(1144, u, 'Total'), pob3 = celda(1083, u, 'Total')
+  pon('potable:anexos-sin-red', viv - celda(1144, u, 'Red pública') - celda(1144, u, 'Pilón'), viv, 0.25)
+  pon('potable:agua-por-cisterna', celda(1144, u, 'Camión'), viv, 0.10)
+  if (celda(1144, u, 'Río') / viv > 0.10) si.push('agua:rio')
+  if (celda(1144, u, 'Manantial') / viv > 0.10) si.push('agua:manantiales')
+  pon('sanea:defecacion-aire-libre', celda(1152, u, 'Sin conexión') + celda(1152, u, 'Río'), celda(1152, u, 'Total'), 0.10)
+  pon('energia:sin-red-anexos', celda(1161, u, 'Total') - celda(1161, u, 'Red pública'), celda(1161, u, 'Total'), 0.10)
+  if (selva) {
+    si.push('region:selva'); no.push('region:costa', 'region:sierra', 'agua:mar')
+    pon('lengua:amazonica', celda(1083, u, 'Ashaninka') + celda(1083, u, 'Awaj') + celda(1083, u, 'Shipibo') + celda(1083, u, 'Otros idiomas'), pob3, 0.05)
+  }
+  return { si, no }
+}
+// Perfil automático para activar.mjs: censo y directorio. Lo demás queda desconocido hasta que alguien lo investigue.
 export function perfilCensal(u) {
   const l = lugares.find((x) => x.ubigeo === u), num = l && numerosDe(u)
-  return num ? { nombre: `${titulo(l.distrito)} (${titulo(l.provincia)}, ${titulo(l.departamento)}) · solo Censo 2025`, ubigeo: u, num, si: [], no: [], ev: {} } : null
+  if (!num) return null
+  const pueblos = localidadesDe(u), alturas = (pueblos ?? []).map((x) => x[2]).filter((a) => a > 0)
+  if (pueblos?.length) num.centros_poblados = pueblos.length
+  return {
+    nombre: `${titulo(l.distrito)} (${titulo(l.provincia)}, ${titulo(l.departamento)}) · automático`, ubigeo: u, num, ev: {}, ...etiquetasCensales(u),
+    ...(alturas.length && { alt_min: Math.min(...alturas), alt_max: Math.max(...alturas) }),
+  }
 }
 export { titulo }

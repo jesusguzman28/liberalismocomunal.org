@@ -4,6 +4,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { leerSoluciones } from '../src/soluciones.js'
 import { perfiles } from '../src/data/perfiles-editorial.js'
 import { numerosDe } from './censo.mjs'
+import { activasDe } from './etiquetar-soluciones.mjs'
 const dir = new URL('../content/soluciones/', import.meta.url), urls = new Set()
 let fallas = 0
 for (const f of readdirSync(dir).filter((x) => x.endsWith('.md'))) {
@@ -16,6 +17,14 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith('.md'))) {
   // Cada historia es de otra persona: nadie repite.
   const nombres = s.ejes.map((e) => e.quien?.split(',')[0])
   if (new Set(nombres).size !== nombres.length) mal.push('personaje repetido')
+  // Lo que activan las etiquetas tiene que estar en el texto (usa:) o descartado con su razón (no: id = razón).
+  const guia = activasDe(u)
+  for (const e of s.ejes) {
+    const usa = e.motor.match(/^usa: (.*)$/m)?.[1].split(', ') ?? [], no = [...e.motor.matchAll(/^no: (\S+) = .{10,}$/gm)].map((m) => m[1])
+    const ids = guia[e.eje].activas.map((a) => a.id)
+    for (const id of ids) if (!usa.includes(id) && !no.includes(id)) mal.push(`eje ${e.eje}: falta ${id}`)
+    for (const id of [...usa, ...no].filter((x) => x !== 'nada')) if (!ids.includes(id)) mal.push(`eje ${e.eje}: ${id} no se activa aquí`)
+  }
   const citas = new Set([...md.split('## Fuentes')[0].matchAll(/\[(\d+)\]/g)].map((m) => m[1]))
   for (const c of citas) if (!s.fuentes[c]) mal.push(`cita [${c}] sin fuente`)
   for (const [n, x] of Object.entries(s.fuentes)) { if (!citas.has(n)) mal.push(`fuente ${n} sin usar`); urls.add(x.url) }
