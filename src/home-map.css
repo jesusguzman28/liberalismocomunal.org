@@ -64,3 +64,6 @@
   .home-map-list a,.home-map-list button{min-height:48px;line-height:1.2}
 }
 @media(prefers-reduced-motion:reduce){.peru-area{transition:none}}
+
+.nav .nav-links{font-size:15px}
+@media(max-width:1100px){.nav .nav-links{gap:0;padding:8px 20px;font-size:18px}.nav .nav-links a{padding:15px 0;border-bottom:1px solid var(--line)}.nav .nav-links a:last-child{border-bottom:0}}

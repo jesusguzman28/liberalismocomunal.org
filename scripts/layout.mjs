@@ -4,17 +4,14 @@
 
 const MENU = [
   ['/mi-distrito/', 'Mi distrito'],
-  ['/liberalismo-comunal/', 'Doctrina'],
-  ['/manifiesto/', 'Manifiesto'],
-  ['/genealogia-liberalismo-comunal/', 'Genealogía'],
-  ['/ensayos/', 'Ensayos'],
-  ['/libertad-en-los-andes/', 'Libertad en los Andes'],
-  ['/pedro-jesus-guzman-ramos/', 'Autor'],
+  ['/liberalismo-comunal/', 'Qué proponemos'],
+  ['/libertad-en-los-andes/', 'El libro'],
+  ['/contacto/', 'Escríbenos'],
 ]
 
 export function nav(path = '') {
   const items = MENU.map(([href, label]) => {
-    const current = path === href || (href !== '/' && path.startsWith(href) && href === '/ensayos/')
+    const current = path === href
     return `<li><a href="${href}"${current ? ' aria-current="page"' : ''}>${label}</a></li>`
   }).join('')
   return `<a class="salto" href="#contenido">Saltar al contenido</a><nav class="site-nav" aria-label="Principal"><a class="marca" href="/"><svg class="logo" viewBox="0 0 6 7" aria-hidden="true"><path d="M2 0H5V1H6V2H2V5H6V6H5V7H2V6H1V5H0V2H1V1H2Z" fill="currentColor"/><circle cx="4.75" cy="3.5" r=".95" fill="#e7653e"/></svg><span>Liberalismo<br>Comunal</span></a><ul>${items}</ul></nav>`

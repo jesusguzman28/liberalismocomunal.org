@@ -85,13 +85,9 @@ function App() {
         <button className="menu-btn" onClick={() => setOpen(!open)} aria-label={open ? 'Cerrar menú' : 'Abrir menú'} aria-expanded={open}>{open ? <X /> : <Menu />}</button>
         <div className={`nav-links ${open ? 'is-open' : ''}`}>
           <a href="/mi-distrito/" onClick={close}>Mi distrito</a>
-          <a href="/liberalismo-comunal/" onClick={close}>Doctrina</a>
-          <a href="/manifiesto/" onClick={close}>Manifiesto</a>
-          <a href="/ensayos/" onClick={close}>Ensayos</a>
-          <a href="/libertad-en-los-andes/" onClick={close}>Libertad en los Andes</a>
-          <a href="#agenda" onClick={close}>Agenda</a>
-          <a href="#participa" onClick={close}>Participa</a>
-          <a className="nav-cta" href="#manifiesto" onClick={close}>Nuestra posición <ArrowUpRight size={16}/></a>
+          <a href="/liberalismo-comunal/" onClick={close}>Qué proponemos</a>
+          <a href="/libertad-en-los-andes/" onClick={close}>El libro</a>
+          <a href="/contacto/" onClick={close}>Escríbenos</a>
         </div>
       </nav>
     </header>
@@ -122,7 +118,7 @@ function App() {
 
       <section id="participa" className="participate section-light"><div className="container participate-grid"><div><p className="eyebrow"><span></span> Participa</p><h2>Escríbenos<br /><i>desde tu región.</i></h2><p className="participate-note">Si quieres recibir los textos y participar en las conversaciones del proyecto, escríbenos directamente.</p></div><div className="join-card"><p>Recibe nuevos artículos, debates y convocatorias.</p><a className="button button-dark" href="mailto:hola@liberalismocomunal.org?subject=Quiero%20participar">Escribir a hola@liberalismocomunal.org <ArrowUpRight size={17}/></a></div></div></section>
     </main>
-    <footer><div className="container footer-inner"><a className="brand footer-brand" href="#inicio"><Marca/></a><p>Pedro Jesús Guzmán Ramos · Liberalismo peruano desde abajo</p><div><a href="#doctrina">Doctrina</a><a href="#autor">Autor</a><a href="#biblioteca">Biblioteca</a><a href="/manifiesto/">Manifiesto</a><a href="/ensayos/">Ensayos</a><a href="/proyecto/">Proyecto</a><a href="/prensa/">Prensa</a><a href="/contacto/">Contacto</a><a href="/privacidad/">Privacidad</a><a href="/aviso-legal/">Aviso legal</a></div></div><div className="container footer-sello"><a className="sello-bitone" href="https://bitone.pe/" title="BIT-ONE: fábrica de software y desarrollo a medida en Perú"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#121632"/><rect x="10" y="14" width="44" height="5" rx="2.5" fill="#E9E3D2"/><rect x="17" y="17" width="5" height="34" rx="2.5" fill="#D91023"/><rect x="30" y="17" width="5" height="26" rx="2.5" fill="#E9E3D2"/><rect x="43" y="17" width="5" height="38" rx="2.5" fill="#E8A317"/><ellipse cx="19.5" cy="30" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="19.5" cy="40" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="32.5" cy="33" rx="5" ry="3.6" fill="#D91023"/><ellipse cx="45.5" cy="28" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="38" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="48" rx="5" ry="3.6" fill="#E9E3D2"/></svg><span className="sb-a"><span className="sb-k">Hecho por</span><strong>BIT-ONE</strong></span><span className="sb-b">Software a medida<br />en Perú</span></a></div></footer>
+    <footer><div className="container footer-inner"><a className="brand footer-brand" href="#inicio"><Marca/></a><p>Pedro Jesús Guzmán Ramos · Liberalismo peruano desde abajo</p><div><a href="#doctrina">Doctrina</a><a href="#agenda">Agenda</a><a href="#autor">Autor</a><a href="#biblioteca">Biblioteca</a><a href="/manifiesto/">Manifiesto</a><a href="/ensayos/">Ensayos</a><a href="/proyecto/">Proyecto</a><a href="/prensa/">Prensa</a><a href="/contacto/">Contacto</a><a href="/privacidad/">Privacidad</a><a href="/aviso-legal/">Aviso legal</a></div></div><div className="container footer-sello"><a className="sello-bitone" href="https://bitone.pe/" title="BIT-ONE: fábrica de software y desarrollo a medida en Perú"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#121632"/><rect x="10" y="14" width="44" height="5" rx="2.5" fill="#E9E3D2"/><rect x="17" y="17" width="5" height="34" rx="2.5" fill="#D91023"/><rect x="30" y="17" width="5" height="26" rx="2.5" fill="#E9E3D2"/><rect x="43" y="17" width="5" height="38" rx="2.5" fill="#E8A317"/><ellipse cx="19.5" cy="30" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="19.5" cy="40" rx="5" ry="3.6" fill="#E8A317"/><ellipse cx="32.5" cy="33" rx="5" ry="3.6" fill="#D91023"/><ellipse cx="45.5" cy="28" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="38" rx="5" ry="3.6" fill="#E9E3D2"/><ellipse cx="45.5" cy="48" rx="5" ry="3.6" fill="#E9E3D2"/></svg><span className="sb-a"><span className="sb-k">Hecho por</span><strong>BIT-ONE</strong></span><span className="sb-b">Software a medida<br />en Perú</span></a></div></footer>
   </>
 }
 
