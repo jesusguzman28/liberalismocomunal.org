@@ -109,7 +109,7 @@ export const distritos = {
     ubigeo: '160704',
     alt_min: 129, alt_max: 208,
     num: { ...numerosDe('160704'), centros_poblados: 51 }, // sin pob2017: el censo de 2017 dejó comunidades fuera
-    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'ambito:frontera', 'ambiente:contaminacion-agua', 'salud:malaria-alta', 'salud:desabastecimiento', 'acceso:fluvial'],
+    si: ['region:selva', 'agua:rio', 'org:comunidades-nativas', 'sanea:defecacion-aire-libre', 'energia:sin-red-anexos', 'lengua:amazonica', 'ambito:frontera', 'ambiente:contaminacion-agua', 'salud:malaria-alta', 'salud:desabastecimiento', 'acceso:fluvial', 'potable:anexos-sin-red', 'peligro:inundacion', 'educacion:eib', 'conflicto:activo', 'ambiente:deforestacion', 'eco:agricultura', 'eco:forestal', 'residuos:botadero', 'tic:sin-senal-anexos'],
     no: NO_DATEM,
     ev: {
       'ambiente:contaminacion-agua': { donde: ['Puerto Alegría', 'Puerto América', 'Mayuriaga'], año: 2016, fuente: 'OEFA, vía Actualidad Ambiental; estado actual sin confirmar' },
@@ -117,6 +117,15 @@ export const distritos = {
       'salud:malaria-alta': { año: 2026, fuente: 'GERESA Loreto, sala situacional SE 37: 328 casos' },
       'salud:desabastecimiento': { donde: ['Shoroya Nuevo'], año: 2023, fuente: 'Nación Chapra, vía Actualidad Ambiental' },
       'acceso:fluvial': { donde: ['Yankuntich'], año: 2023, fuente: 'MINSA: tres días por río desde San Lorenzo' },
+      'potable:anexos-sin-red': { donde: ['Antena 4', 'Copacabana', 'Luz del Oriente', 'Dos Hermanos', 'Paragua Poza', 'Puerto Libre', 'Vista Alegre'], año: 2022, fuente: 'RVM 020-2022-VIVIENDA-VMCS: proceso de supervisión desierto; sin estado posterior' },
+      'peligro:inundacion': { donde: ['Santa Rosa', 'Copales Unidos', 'Vista Alegre', 'Yamakay', 'Bancal', 'Paragua Poza', 'Puerto Libre', 'Copacabana', 'Antena 4', 'Puerto América'], año: 2025, fuente: 'ANA, vía Andina, 8/5/2025: trece puntos críticos' },
+      'educacion:eib': { año: 2023, fuente: 'Plan de Vida de la Nación Chapra: docentes EIB en inicial, primaria y secundaria' },
+      'conflicto:activo': { año: 2026, fuente: 'Convoca, 1/9/2026: oposición a reactivar el Lote 64' },
+      'ambiente:deforestacion': { año: 2025, fuente: 'Vigilante Amazónico, 13/1/2025: tala ilegal denunciada; sin superficie medida' },
+      'eco:agricultura': { año: 2025, fuente: 'INEI, Censo 2025: 2 485 de 3 379 ocupados en agricultura, pesca o minería' },
+      'eco:forestal': { año: 2023, fuente: 'Plan de Vida de la Nación Chapra: madera vendida en Yurimaguas' },
+      'residuos:botadero': { año: 2023, fuente: 'Plan de Vida de la Nación Chapra: botaderos comunales llenos' },
+      'tic:sin-senal-anexos': { donde: ['Puerto América'], año: 2024, fuente: 'UNICEF, 19/2/2024: personal de salud sin señal ni internet' },
     },
   },
 

@@ -59,3 +59,4 @@ El dueño pidió usar las etiquetas que se activan. Son las de `interno/etiqueta
 - 23/12 Claude: Cahuapanas (160702) con las diez soluciones a fondo. Sigue Río Santiago (010403).
 - 23/12 Claude: Río Santiago (010403) con las diez soluciones a fondo. Sigue Morona (160704).
 - 23/12 Codex: Pacaipampa (200206), sierra de Piura, con diez soluciones propias, 100 subejes y 135 localidades inventariadas. Cruce nominal de 104 localidades con el cuadro histórico de movimientos en masa del PPRRD. Cada relato comienza en el territorio y cada ficha incluye implementación, presupuesto editable y medición. Río Santiago queda a cargo de Claude.
+- 24/12 Claude: Morona (160704) con las diez soluciones a fondo. Sigue Iparía (250103).
