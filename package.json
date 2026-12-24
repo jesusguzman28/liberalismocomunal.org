@@ -4,11 +4,12 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "predev": "node interno/publicar-soluciones-sierra.mjs",
     "dev": "vite",
     "ensayos": "node scripts/build-ensayos.mjs && node scripts/aplicar-layout.mjs",
-    "prebuild": "node scripts/build-ensayos.mjs && node scripts/aplicar-layout.mjs",
+    "prebuild": "node interno/publicar-soluciones-sierra.mjs && node scripts/build-ensayos.mjs && node scripts/aplicar-layout.mjs",
     "build": "vite build",
-    "postbuild": "node scripts/build-district-routes.mjs && node scripts/build-solution-pages.mjs",
+    "postbuild": "node scripts/build-district-routes.mjs && node scripts/build-solution-pages.mjs && node scripts/build-sierra-solutions.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

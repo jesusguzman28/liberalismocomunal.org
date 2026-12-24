@@ -1,0 +1,662 @@
+[
+  {
+    "id": 1,
+    "title": "Seguridad y convivencia ciudadana",
+    "subaxes": [
+      {
+        "id": "1.1",
+        "title": "Diagnóstico del delito",
+        "actors": "Comisaría y juntas vecinales",
+        "indicator": "% de sectores con diagnóstico actualizado."
+      },
+      {
+        "id": "1.2",
+        "title": "Patrullaje preventivo",
+        "actors": "Serenazgo y Policía Nacional",
+        "indicator": "% de rondas críticas verificadas."
+      },
+      {
+        "id": "1.3",
+        "title": "Atención de alertas",
+        "actors": "Central municipal y emergencias",
+        "indicator": "Mediana de minutos hasta la llegada, por zona."
+      },
+      {
+        "id": "1.4",
+        "title": "Videovigilancia",
+        "actors": "Seguridad ciudadana e informática",
+        "indicator": "% de horas de cámara disponibles."
+      },
+      {
+        "id": "1.5",
+        "title": "Entornos seguros",
+        "actors": "Obras y distribuidora eléctrica",
+        "indicator": "Días hasta corregir la falla reportada."
+      },
+      {
+        "id": "1.6",
+        "title": "Redes vecinales",
+        "actors": "Vecinos, comunidades y comisaría",
+        "indicator": "% de alertas con respuesta comunicada."
+      },
+      {
+        "id": "1.7",
+        "title": "Rutas escolares seguras",
+        "actors": "Escuelas, familias y Policía",
+        "indicator": "% de accesos críticos con medidas verificadas."
+      },
+      {
+        "id": "1.8",
+        "title": "Convivencia y conflictos",
+        "actors": "Participación vecinal y centros de conciliación",
+        "indicator": "% de acuerdos revisados que se cumplen."
+      },
+      {
+        "id": "1.9",
+        "title": "Orden en locales públicos",
+        "actors": "Fiscalización y Policía según el caso",
+        "indicator": "% de locales que reinciden en 90 días."
+      },
+      {
+        "id": "1.10",
+        "title": "Prevención de violencia",
+        "actors": "Policía, salud y centros de atención especializada",
+        "indicator": "% de alertas urgentes derivadas según protocolo."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Limpieza pública y medio ambiente",
+    "subaxes": [
+      {
+        "id": "2.1",
+        "title": "Cobertura y frecuencia",
+        "actors": "Limpieza pública y centros poblados",
+        "indicator": "% de viviendas atendidas con la frecuencia prevista."
+      },
+      {
+        "id": "2.2",
+        "title": "Rutas y contingencias",
+        "actors": "Operaciones y mantenimiento",
+        "indicator": "% de rutas completadas en el turno previsto."
+      },
+      {
+        "id": "2.3",
+        "title": "Recojo omitido",
+        "actors": "Atención vecinal y limpieza pública",
+        "indicator": "Horas de demora hasta el retiro efectivo."
+      },
+      {
+        "id": "2.4",
+        "title": "Barrido y espacios públicos",
+        "actors": "Cuadrillas y organizadores",
+        "indicator": "% de puntos limpios en inspecciones aleatorias."
+      },
+      {
+        "id": "2.5",
+        "title": "Botaderos y puntos críticos",
+        "actors": "Fiscalización, provincia y vecinos",
+        "indicator": "% de puntos que vuelven a acumular basura en 30 días."
+      },
+      {
+        "id": "2.6",
+        "title": "Residuos voluminosos y especiales",
+        "actors": "Operadores habilitados y generadores",
+        "indicator": "% de solicitudes con entrega documentada."
+      },
+      {
+        "id": "2.7",
+        "title": "Transporte y transferencia",
+        "actors": "Transportista y estación receptora",
+        "indicator": "% de viajes con recepción acreditada."
+      },
+      {
+        "id": "2.8",
+        "title": "Tratamiento y disposición final",
+        "actors": "Provincia, planta y relleno sanitario",
+        "indicator": "% del peso recolectado con destino final comprobado."
+      },
+      {
+        "id": "2.9",
+        "title": "Contaminación local",
+        "actors": "Fiscalización y autoridades ambientales",
+        "indicator": "% de casos con corrección verificada."
+      },
+      {
+        "id": "2.10",
+        "title": "Parques y áreas verdes",
+        "actors": "Parques y jardines, asociaciones vecinales",
+        "indicator": "% de parques que cumplen el estándar local."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Agua y saneamiento",
+    "subaxes": [
+      {
+        "id": "3.1",
+        "title": "Cobertura de agua",
+        "actors": "Prestador y organizaciones comunales",
+        "indicator": "% de viviendas con acceso al servicio."
+      },
+      {
+        "id": "3.2",
+        "title": "Continuidad y presión",
+        "actors": "Prestador de agua y usuarios",
+        "indicator": "Horas diarias de suministro por sector."
+      },
+      {
+        "id": "3.3",
+        "title": "Calidad del agua",
+        "actors": "Prestador y autoridad sanitaria",
+        "indicator": "% de muestras conformes entre las evaluadas."
+      },
+      {
+        "id": "3.4",
+        "title": "Fuentes y reservas",
+        "actors": "Comunidades, prestador y autoridad del agua",
+        "indicator": "% de captaciones con riesgos prioritarios atendidos."
+      },
+      {
+        "id": "3.5",
+        "title": "Fugas y averías",
+        "actors": "Prestador y obras municipales",
+        "indicator": "Mediana de horas de reparación."
+      },
+      {
+        "id": "3.6",
+        "title": "Saneamiento rural y JASS",
+        "actors": "Área técnica municipal y JASS",
+        "indicator": "% de sistemas rurales operativos."
+      },
+      {
+        "id": "3.7",
+        "title": "Alcantarillado",
+        "actors": "Prestador y autoridad sanitaria",
+        "indicator": "Reboses por mes y por sector."
+      },
+      {
+        "id": "3.8",
+        "title": "Saneamiento sin red",
+        "actors": "Área técnica y hogares usuarios",
+        "indicator": "% de unidades inspeccionadas operativas."
+      },
+      {
+        "id": "3.9",
+        "title": "Aguas residuales",
+        "actors": "Operador y autoridades competentes",
+        "indicator": "% del volumen recolectado que se trata."
+      },
+      {
+        "id": "3.10",
+        "title": "Financiamiento y reposición",
+        "actors": "Prestador, JASS y presupuesto",
+        "indicator": "% del costo anual de mantenimiento financiado."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Infraestructura y movilidad",
+    "subaxes": [
+      {
+        "id": "4.1",
+        "title": "Mantenimiento de calles",
+        "actors": "Obras y mantenimiento",
+        "indicator": "% de vías locales en estado bueno o regular."
+      },
+      {
+        "id": "4.2",
+        "title": "Caminos vecinales",
+        "actors": "Provincia, distrito y comunidades",
+        "indicator": "Días al año sin acceso vehicular por localidad."
+      },
+      {
+        "id": "4.3",
+        "title": "Veredas y accesibilidad",
+        "actors": "Obras y organizaciones de discapacidad",
+        "indicator": "% de rutas evaluadas con paso accesible continuo."
+      },
+      {
+        "id": "4.4",
+        "title": "Puentes y pasos peatonales",
+        "actors": "Titular de la vía y especialistas",
+        "indicator": "% de fallas graves con medida de protección."
+      },
+      {
+        "id": "4.5",
+        "title": "Drenaje pluvial",
+        "actors": "Obras y gestión del riesgo",
+        "indicator": "Puntos que se inundan nuevamente por temporada."
+      },
+      {
+        "id": "4.6",
+        "title": "Seguridad vial",
+        "actors": "Provincia y Policía de Tránsito",
+        "indicator": "Siniestros con lesiones en cruces intervenidos."
+      },
+      {
+        "id": "4.7",
+        "title": "Transporte y paraderos",
+        "actors": "Provincia o autoridad de transporte",
+        "indicator": "Minutos de espera en hora punta por sector."
+      },
+      {
+        "id": "4.8",
+        "title": "Carga y estacionamiento",
+        "actors": "Comerciantes y autoridad de tránsito",
+        "indicator": "Minutos de bloqueo en puntos observados."
+      },
+      {
+        "id": "4.9",
+        "title": "Infraestructura comunal",
+        "actors": "Administradores y usuarios",
+        "indicator": "% de instalaciones disponibles para uso."
+      },
+      {
+        "id": "4.10",
+        "title": "Calidad y vida útil de obras",
+        "actors": "Supervisión y unidad de obras",
+        "indicator": "% de obras en uso un año después de la entrega."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Ordenamiento territorial y propiedad",
+    "subaxes": [
+      {
+        "id": "5.1",
+        "title": "Planificación territorial",
+        "actors": "Provincia y comunidades",
+        "indicator": "% de sectores con información territorial vigente."
+      },
+      {
+        "id": "5.2",
+        "title": "Catastro urbano y rural",
+        "actors": "Catastro y entidades de información predial",
+        "indicator": "% de predios con ficha revisada."
+      },
+      {
+        "id": "5.3",
+        "title": "Nomenclatura y direcciones",
+        "actors": "Catastro y organizaciones barriales",
+        "indicator": "% de viviendas con dirección identificable."
+      },
+      {
+        "id": "5.4",
+        "title": "Zonificación y usos",
+        "actors": "Planeamiento distrital y provincia",
+        "indicator": "Días para responder consultas de uso."
+      },
+      {
+        "id": "5.5",
+        "title": "Habilitaciones urbanas",
+        "actors": "Desarrollo urbano y prestadores",
+        "indicator": "% de expedientes resueltos dentro de plazo."
+      },
+      {
+        "id": "5.6",
+        "title": "Edificaciones",
+        "actors": "Licencias y fiscalización de obras",
+        "indicator": "% de observaciones críticas subsanadas."
+      },
+      {
+        "id": "5.7",
+        "title": "Formalización predial",
+        "actors": "Provincia, COFOPRI y registros públicos",
+        "indicator": "% de expedientes derivados con respuesta."
+      },
+      {
+        "id": "5.8",
+        "title": "Espacios de uso público",
+        "actors": "Patrimonio y fiscalización",
+        "indicator": "Metros cuadrados de uso público recuperados."
+      },
+      {
+        "id": "5.9",
+        "title": "Expansión y ocupación insegura",
+        "actors": "Gestión del riesgo y autoridad del agua",
+        "indicator": "Nuevas ocupaciones detectadas en zonas de alto riesgo."
+      },
+      {
+        "id": "5.10",
+        "title": "Suelo comunal y patrimonio",
+        "actors": "Comunidades y autoridades agrarias y culturales",
+        "indicator": "% de expedientes sensibles con revisión documentada."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Desarrollo económico y empleo",
+    "subaxes": [
+      {
+        "id": "6.1",
+        "title": "Licencias y apertura de negocios",
+        "actors": "Licencias y emprendedores",
+        "indicator": "Días de trámite por tipo de licencia."
+      },
+      {
+        "id": "6.2",
+        "title": "Comercio ambulatorio",
+        "actors": "Asociaciones, fiscalización y provincia",
+        "indicator": "% de corredores con paso peatonal libre."
+      },
+      {
+        "id": "6.3",
+        "title": "Mercados de abastos",
+        "actors": "Administración y comerciantes",
+        "indicator": "% de puestos con servicios operativos."
+      },
+      {
+        "id": "6.4",
+        "title": "Agricultura y ganadería",
+        "actors": "Productores y agencias agrarias",
+        "indicator": "% de productores atendidos que resuelven la dificultad reportada."
+      },
+      {
+        "id": "6.5",
+        "title": "Riego productivo",
+        "actors": "Organizaciones de usuarios y autoridades agrarias",
+        "indicator": "Hectáreas con riego restablecido."
+      },
+      {
+        "id": "6.6",
+        "title": "Logística y acceso a mercados",
+        "actors": "Productores y transportistas",
+        "indicator": "Costo de llevar un kilogramo al mercado de referencia."
+      },
+      {
+        "id": "6.7",
+        "title": "Empleo y formación laboral",
+        "actors": "Empresas, institutos y sector Trabajo",
+        "indicator": "% de inscritos colocados a los tres meses."
+      },
+      {
+        "id": "6.8",
+        "title": "Emprendimiento y asociatividad",
+        "actors": "Gremios y centros empresariales",
+        "indicator": "% de negocios atendidos activos al año."
+      },
+      {
+        "id": "6.9",
+        "title": "Turismo y artesanía",
+        "actors": "Prestadores y asociaciones culturales",
+        "indicator": "Ventas por participante en ferias comparables."
+      },
+      {
+        "id": "6.10",
+        "title": "Inversión y conectividad digital",
+        "actors": "Operadores, empresas y gobierno regional",
+        "indicator": "% de zonas productivas con conectividad comprobada."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Salud y protección social",
+    "subaxes": [
+      {
+        "id": "7.1",
+        "title": "Prevención y acceso a salud",
+        "actors": "Red de salud y agentes comunitarios",
+        "indicator": "% de derivaciones con atención confirmada."
+      },
+      {
+        "id": "7.2",
+        "title": "Nutrición y primera infancia",
+        "actors": "Salud y programas de infancia",
+        "indicator": "% de menores del grupo atendido con controles al día."
+      },
+      {
+        "id": "7.3",
+        "title": "Salubridad alimentaria",
+        "actors": "Fiscalización sanitaria y comerciantes",
+        "indicator": "% de locales que corrigen incumplimientos."
+      },
+      {
+        "id": "7.4",
+        "title": "Sanidad animal y zoonosis",
+        "actors": "Salud, veterinarios y propietarios",
+        "indicator": "% de reportes con intervención verificada."
+      },
+      {
+        "id": "7.5",
+        "title": "Apoyo alimentario",
+        "actors": "Comités y programas sociales",
+        "indicator": "% de entregas completas y puntuales."
+      },
+      {
+        "id": "7.6",
+        "title": "Niñez y adolescencia",
+        "actors": "DEMUNA y red de protección",
+        "indicator": "% de casos con seguimiento dentro del plazo."
+      },
+      {
+        "id": "7.7",
+        "title": "Personas adultas mayores",
+        "actors": "Centro integral del adulto mayor y salud",
+        "indicator": "% de solicitudes de apoyo atendidas."
+      },
+      {
+        "id": "7.8",
+        "title": "Discapacidad e inclusión",
+        "actors": "Oficina municipal de discapacidad y aliados",
+        "indicator": "% de barreras reportadas que se corrigen."
+      },
+      {
+        "id": "7.9",
+        "title": "Atención a víctimas de violencia",
+        "actors": "Servicios especializados y protección social",
+        "indicator": "% de derivaciones con recepción confirmada."
+      },
+      {
+        "id": "7.10",
+        "title": "Acceso a programas sociales",
+        "actors": "Unidad local de empadronamiento y MIDIS",
+        "indicator": "Días de espera para la visita de empadronamiento."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Educación, cultura y deporte",
+    "subaxes": [
+      {
+        "id": "8.1",
+        "title": "Permanencia escolar",
+        "actors": "Familias, escuelas y UGEL",
+        "indicator": "% de estudiantes derivados que retoman la asistencia."
+      },
+      {
+        "id": "8.2",
+        "title": "Condiciones de los locales educativos",
+        "actors": "UGEL, directores y titular del local",
+        "indicator": "% de incidencias prioritarias corregidas."
+      },
+      {
+        "id": "8.3",
+        "title": "Bibliotecas y lectura",
+        "actors": "Bibliotecas y docentes",
+        "indicator": "Usuarios que regresan durante el trimestre."
+      },
+      {
+        "id": "8.4",
+        "title": "Competencias digitales",
+        "actors": "Institutos y organizaciones locales",
+        "indicator": "% de participantes que completan una tarea sin ayuda."
+      },
+      {
+        "id": "8.5",
+        "title": "Formación técnica comunitaria",
+        "actors": "Institutos, técnicos y artesanos",
+        "indicator": "% de inscritos que demuestran la competencia."
+      },
+      {
+        "id": "8.6",
+        "title": "Juventud y participación",
+        "actors": "Organizaciones juveniles y centros educativos",
+        "indicator": "% de propuestas elegidas que llegan a ejecutarse."
+      },
+      {
+        "id": "8.7",
+        "title": "Cultura e identidad local",
+        "actors": "Artistas, mayores y comunidades",
+        "indicator": "% de talleres que completan el ciclo previsto."
+      },
+      {
+        "id": "8.8",
+        "title": "Patrimonio y archivos",
+        "actors": "Ministerio de Cultura y custodios locales",
+        "indicator": "% de bienes priorizados con acción de conservación."
+      },
+      {
+        "id": "8.9",
+        "title": "Deporte formativo",
+        "actors": "Clubes, escuelas y entrenadores",
+        "indicator": "% de inscritos con asistencia regular."
+      },
+      {
+        "id": "8.10",
+        "title": "Recreación y vida comunitaria",
+        "actors": "Asociaciones y gestores de espacios",
+        "indicator": "% de localidades con programación trimestral."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Gestión de riesgos y emergencias",
+    "subaxes": [
+      {
+        "id": "9.1",
+        "title": "Conocimiento del riesgo",
+        "actors": "Equipo técnico, comunidad y CENEPRED",
+        "indicator": "% de sectores con riesgos actualizados."
+      },
+      {
+        "id": "9.2",
+        "title": "Prevención de nuevos riesgos",
+        "actors": "Planeamiento, catastro y especialistas",
+        "indicator": "% de proyectos revisados antes de elegir el sitio."
+      },
+      {
+        "id": "9.3",
+        "title": "Reducción del riesgo existente",
+        "actors": "Obras y entidades competentes",
+        "indicator": "% de puntos críticos con riesgo reducido y verificado."
+      },
+      {
+        "id": "9.4",
+        "title": "Alerta temprana",
+        "actors": "Autoridades técnicas, radio y comunidades",
+        "indicator": "Minutos entre aviso oficial y recepción en anexos."
+      },
+      {
+        "id": "9.5",
+        "title": "Rutas de evacuación",
+        "actors": "Defensa Civil y organizaciones locales",
+        "indicator": "% de rutas señalizadas y transitables en la revisión."
+      },
+      {
+        "id": "9.6",
+        "title": "Preparación y simulacros",
+        "actors": "Escuelas, brigadas y bomberos",
+        "indicator": "% de fallas del simulacro corregidas a tiempo."
+      },
+      {
+        "id": "9.7",
+        "title": "Coordinación de respuesta",
+        "actors": "Centro de operaciones local y niveles superiores",
+        "indicator": "Tiempo hasta el primer reporte verificado."
+      },
+      {
+        "id": "9.8",
+        "title": "Ayuda humanitaria",
+        "actors": "Logística, salud y protección social",
+        "indicator": "% de hogares priorizados atendidos en el plazo previsto."
+      },
+      {
+        "id": "9.9",
+        "title": "Continuidad de servicios",
+        "actors": "Prestadores y administración municipal",
+        "indicator": "Horas sin servicio esencial por evento."
+      },
+      {
+        "id": "9.10",
+        "title": "Rehabilitación y recuperación",
+        "actors": "Distrito, región y titulares de infraestructura",
+        "indicator": "Días para recuperar los servicios prioritarios."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Gobierno, transparencia y participación comunal",
+    "subaxes": [
+      {
+        "id": "10.1",
+        "title": "Planificación y prioridades",
+        "actors": "Planeamiento y organizaciones territoriales",
+        "indicator": "% de objetivos con indicador, responsable y recursos."
+      },
+      {
+        "id": "10.2",
+        "title": "Presupuesto participativo",
+        "actors": "Presupuesto y agentes participantes",
+        "indicator": "% de acuerdos viables con avance publicado."
+      },
+      {
+        "id": "10.3",
+        "title": "Tributos y costo de servicios",
+        "actors": "Rentas y administración tributaria",
+        "indicator": "% de reclamos resueltos dentro del plazo."
+      },
+      {
+        "id": "10.4",
+        "title": "Compras y contrataciones",
+        "actors": "Abastecimiento y áreas usuarias",
+        "indicator": "% de entregas conformes dentro del plazo."
+      },
+      {
+        "id": "10.5",
+        "title": "Inversión y seguimiento de obras",
+        "actors": "Inversiones, obras y supervisión",
+        "indicator": "% de proyectos con desviación de plazo explicada."
+      },
+      {
+        "id": "10.6",
+        "title": "Transparencia y rendición de cuentas",
+        "actors": "Secretaría y responsable de transparencia",
+        "indicator": "% de solicitudes de información respondidas a tiempo."
+      },
+      {
+        "id": "10.7",
+        "title": "Integridad y control",
+        "actors": "Integridad, administración y órganos de control",
+        "indicator": "% de medidas correctivas verificadas al vencimiento."
+      },
+      {
+        "id": "10.8",
+        "title": "Trámites y atención al vecino",
+        "actors": "Atención ciudadana e informática",
+        "indicator": "Mediana de días hasta la solución, por trámite."
+      },
+      {
+        "id": "10.9",
+        "title": "Participación y autogobierno local",
+        "actors": "Concejo, juntas y comunidades",
+        "indicator": "% de propuestas con respuesta pública motivada."
+      },
+      {
+        "id": "10.10",
+        "title": "Personal, bienes y cooperación municipal",
+        "actors": "Administración y municipios aliados",
+        "indicator": "% de servicios críticos con respaldo probado."
+      }
+    ]
+  }
+]
