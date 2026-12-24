@@ -24,6 +24,25 @@ Fuentes: [INEI · Censos Nacionales 2025, cuadros 977, 1025, 1032, 1083, 1144, 1
 
 El corredor asfaltado entregado en 2024 conecta Kelluyo y Pisacoma hacia Desaguadero. Existe una gestión aparte para el Hito 28; no hay confirmación de conclusión de ese proyecto en las fuentes revisadas. El CAP I de EsSalud de Desaguadero y el IES público Juli son servicios provinciales identificados. La construcción del nuevo hospital de Juli se inició en 2025; no se presupone que esté operativo. Hay que medir tiempo, costo, disponibilidad y asignación de la IPRESS por localidad. [Gobierno Regional Puno · Puesta en servicio de la carretera Kelluyo–Pisacoma, 25/09/2024](https://www.gob.pe/institucion/regionpuno/noticias/1029064-con-66-millones-de-soles-gobierno-regional-pone-en-servicio-nueva-carretera-asfaltada-kelluyo-pisacoma-chucuito) [Radio Onda Azul · Gestión del corredor Hito 28, 14/08/2026](https://radioondaazul.com/autoridades-de-la-provincia-de-chucuito-exigen-avanzar-con-la-carretera-kelluyo-pisacoma/) [EsSalud · Directorio de redes y establecimientos, Puno](https://essalud.gob.pe/transparencia/DIRECTORIO_Redes_Provincias.pdf#page=17) [MINEDU · RVM 114-2025, licenciamiento del IES público Juli](https://www.drepuno.gob.pe/web/archivos/2025/Comunicaciones/Normas/RVM%20N%20114-2025-MINEDU%20LICENCIAMIENTO%20IS%20JULI.pdf) [Red de Salud Chucuito · Inicio del Hospital Rafael Ortiz Ravines de Juli, 2025](https://www.gob.pe/institucion/regionpuno-rschucuito/noticias/1132818-con-mas-de-s-202-millones-iniciamos-construccion-del-hospital-rafael-ortiz-ravines-de-juli)
 
+## Fundamento del Liberalismo Comunal
+
+El [Manifiesto](../../MANIFIESTO.md) orienta el diseño de los pilotos. El prólogo de *Libertad en los Andes*, pp. 8–12, pone en primer plano la capacidad de una persona para vender su producción, ejercer sus derechos sobre la tierra, acceder a infraestructura y participar en la organización de su comunidad. El capítulo 1, pp. 14–17 de la obra, distingue la reciprocidad elegida de la obligación impuesta y examina la administración colectiva de recursos. En Pisacoma, la agenda aplica esos argumentos al mantenimiento documentado de canales, las decisiones de la JASS y la elección de compradores. La participación debe poder aceptarse o rechazarse. [Muestra e índice de la obra](https://liberalismocomunal.org/libertad-en-los-andes/).
+
+| Eje | Principio aplicado y decisión concreta | Lectura pertinente en el índice de la obra |
+|---|---|---|
+| Seguridad | Estado al servicio de las personas: alertas coordinadas con PNP y prevención respetuosa de derechos | 9 y 26, justicia cercana y seguridad |
+| Limpieza | Reciprocidad voluntaria y territorio responsable: entrega programada y manejo de residuos con elección de las familias | 1 y 19, cooperación y ambiente |
+| Agua | Autogobierno local: recuperar la capacidad de operación de la JASS en Bajo Vilcallamas, con acuerdos y responsabilidades | 1 y 17, cooperación y agua |
+| Caminos | Estado al servicio de las personas: acceso vecinal y conservación de la vía entregada | 3 y 16, centralismo y autogobierno |
+| Territorio | Propiedad con raíces: facilitar la orientación predial y la seguridad jurídica familiar y comunal | 6, tierra y capital |
+| Economía | Libertad personal y economía libre: recuperar canales y facilitar información de precios y transporte para vender por decisión propia | 7 y 8, agricultura y emprendimiento |
+| Salud | Igual dignidad: aseguramiento y visitas accesibles para quienes envejecen lejos de los servicios | 10, 11 y 23, salud y vejez |
+| Educación | Cultura viva e igual dignidad: elegir trayecto educativo y aprender con pertinencia lingüística | 12 y 14, educación e identidad |
+| Emergencias | Territorio responsable: avisos verificados de heladas y preparación comunitaria voluntaria | 1 y 16, cooperación y autogobierno |
+| Gobierno | Democracia vigilada desde abajo: dar seguimiento público al presupuesto y a la culminación de obras | 16 y 21, autogobierno y corrupción |
+
+La interpretación del prólogo y del capítulo 1 se basa en la muestra disponible. Los demás capítulos se indican por su temática en el índice, cuya lectura completa queda pendiente.
+
 ## Diagnóstico, pertinencia y cartera
 
 | Eje | Conclusión de pertinencia documental | Alcance del piloto (S/) |
