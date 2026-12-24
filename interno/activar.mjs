@@ -7,6 +7,7 @@
 //   node interno/activar.mjs --revisar        solo valida
 //   agregar --tema 1 a cualquier orden para ver solo un eje (subejes 1.x)
 
+import { pathToFileURL } from 'node:url'
 import { etiquetas, familias, fuenteDe, nivelTI, derivadas, deducidas } from './etiquetas.mjs'
 import { distritos } from './distritos.mjs'
 import { banco, ajustesPorRasgo } from './banco.mjs'
@@ -14,7 +15,7 @@ import { perfilCensal } from './censo.mjs'
 
 const Q = undefined // desconocido
 
-function perfil(d) {
+export function perfil(d) {
   const der = derivadas(d)
   const indicio = new Set(d.si.filter((t) => t.endsWith('?')).map((t) => t.slice(0, -1)))
   const si = new Set([...der.si, ...d.si.map((t) => t.replace(/\?$/, ''))])
@@ -36,7 +37,7 @@ const todasCumplen = (conds, p) => {
   return vs.includes(false) ? false : vs.includes(Q) ? Q : true
 }
 
-function decide(s, p) {
+export function decide(s, p) {
   const todas = s.necesidad?.todas ?? [], alguna = s.necesidad?.alguna ?? []
   const falta = [], duda = [], motivo = []
   for (const c of todas) { const v = evalua(c, p); if (v === false) falta.push(c); else if (v === Q) duda.push(c); else motivo.push(c) }
@@ -175,18 +176,21 @@ function porSolucion(id) {
   }
 }
 
-const args = process.argv.slice(2)
-const it = args.indexOf('--tema')
-if (it >= 0) {
-  const tema = args.splice(it, 2)[1]
-  const resto = banco.filter((s) => s.subejes.some((x) => x.split('.')[0] === tema))
-  banco.splice(0, banco.length, ...resto)
+function orden() {
+  const args = process.argv.slice(2)
+  const it = args.indexOf('--tema')
+  if (it >= 0) {
+    const tema = args.splice(it, 2)[1]
+    const resto = banco.filter((s) => s.subejes.some((x) => x.split('.')[0] === tema))
+    banco.splice(0, banco.length, ...resto)
+  }
+  const [arg, val] = args
+  if (revisar() && arg !== '--revisar') {
+    if (arg === '--todos') matriz()
+    else if (arg === '--sol') porSolucion(val)
+    else if (arg === '--etiquetas') for (const f of Object.values(familias)) { console.log(`\n${f.titulo}\n  fuente: ${f.fuente}`); for (const [t, x] of Object.entries(f.tags)) console.log(`  ${t.padEnd(34)} ${x}`) }
+    else if (arg) informe(arg)
+    else console.log('Uso: node interno/activar.mjs <distrito> | --todos | --sol <id> | --etiquetas | --revisar')
+  }
 }
-const [arg, val] = args
-if (revisar() && arg !== '--revisar') {
-  if (arg === '--todos') matriz()
-  else if (arg === '--sol') porSolucion(val)
-  else if (arg === '--etiquetas') for (const f of Object.values(familias)) { console.log(`\n${f.titulo}\n  fuente: ${f.fuente}`); for (const [t, x] of Object.entries(f.tags)) console.log(`  ${t.padEnd(34)} ${x}`) }
-  else if (arg) informe(arg)
-  else console.log('Uso: node interno/activar.mjs <distrito> | --todos | --sol <id> | --etiquetas | --revisar')
-}
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) orden()

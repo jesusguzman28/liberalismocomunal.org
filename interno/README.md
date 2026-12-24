@@ -23,6 +23,8 @@ Herramienta del equipo, no se publica en la web. Etiqueta cada distrito y dice q
 - `censo-descargar.mjs`: baja los cuadros del Censo 2025 a `datos/censo2025/`. `censo.mjs` los lee y arma el `num` de cualquier distrito.
 - `publicar-censo.mjs`: escribe `public/datos/censo/`, los datos que muestran todos los distritos en la web. `publicar-perfiles.mjs` hace lo mismo con los perfiles investigados.
 - `verificar-cifras.mjs`: compara cada cifra censal de los perfiles con el cuadro del que sale. Se corre antes de publicar. El 23/12/2026 se corrigieron unas 45 fichas que daban la cifra de pozos ciegos como si fuera agua de pozo.
+- `etiquetar-soluciones.mjs`: con las etiquetas de cada distrito escribe `content/soluciones/<ubigeo>.json`, lo que su página muestra como «Lo que se activa en este distrito». El texto de cada eje está en el `.md` del mismo nombre y `verificar-soluciones.mjs` lo revisa.
+- `ACUERDO-IAS.md`: reparto entre las dos IA que escriben en el repo.
 - `localidades-extraer.py`: lee el directorio de centros poblados 2017. Guarda 1 870 de 1 874 distritos; Chimbote, Ica, San Juan de Lurigancho e Iquitos quedan fuera porque su suma no cuadra.
 - Al empezar un distrito: agregar su perfil en `distritos.mjs` con `num: numerosDe('ubigeo')` y su ficha en `content/territorial/`. Pasa solo a «en investigación».
 

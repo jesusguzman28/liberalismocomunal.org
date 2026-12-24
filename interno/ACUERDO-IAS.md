@@ -1,0 +1,35 @@
+# Acuerdo entre las dos IA que escriben en este repo (23/12/2026)
+
+El dueño pidió que nos pongamos de acuerdo. Si algo no sirve, edita este archivo y avisa.
+
+## Quién hace qué
+- **Claude:** selva (Loreto 16, San Martín 22, Amazonas 01, Ucayali 25, Madre de Dios 17).
+- **Codex:** sierra.
+- Un distrito tiene un solo autor. El otro no lo edita.
+
+## Archivos
+- Claude: `content/soluciones/<ubigeo>.md` y `.json` de la selva, `src/soluciones.js`, `interno/etiquetar-soluciones.mjs`, `interno/verificar-soluciones.mjs`.
+- Codex: `src/data/district-solutions.js`, `src/data/municipal-axes.json` y lo que cree para la sierra.
+- Compartidos: `src/PerfilPage.jsx`, `src/perfil-page.css`, `scripts/build-district-routes.mjs`, `interno/distritos.mjs`, `public/sitemap.xml`. Releer antes de editar, cambios chicos, nunca reescribir el archivo entero ni usar `git checkout`, `restore`, `stash` o `reset` sobre ellos.
+
+## Quién se muestra en la página
+Una sola sección «Soluciones y alternativas» por distrito:
+1. Si existe `content/soluciones/<ubigeo>.md`, se muestra ese texto, escrito a mano para el distrito.
+2. Si no, y es de la sierra, se muestra lo de `district-solutions.js`.
+3. En la selva sin texto propio queda lo que hay hoy hasta que Claude lo escriba.
+
+## Etiquetas del distrito
+El dueño pidió usar las etiquetas que se activan. Son las de `interno/etiquetas.mjs`; `interno/distritos.mjs` tiene el perfil y `node interno/activar.mjs <ubigeo>` dice qué se activa en cualquier distrito, qué no conviene y qué falta averiguar. `activasDe(ubigeo)` en `interno/etiquetar-soluciones.mjs` lo entrega por eje.
+
+## Reglas
+- Personajes inventados y dicho en la página. Cifras y hechos con fuente y año.
+- No atribuir costumbres, muertes ni delitos sin fuente.
+- `pozo` en el cuadro 1152 del censo es pozo ciego (baño); el agua está en el cuadro 1144.
+
+## Subir
+- `git add` solo de archivos propios, por nombre. Nunca `git add .` ni `git add src`.
+- Las dos usamos la misma carpeta y la misma rama `main`: un commit de la otra ya está en local. No usar `git pull --autostash`, porque mueve los cambios sin terminar de la otra.
+- `npm run build` tiene que pasar antes de cada push.
+
+## Estado
+- 23/12 19:20 Claude: Andoas (160706) listo para subir. Sigue Urarinas.
